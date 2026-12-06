@@ -51,8 +51,17 @@ struct ComparisonView: View {
                 }
                 ArticleLinkView(article: .raster)
                 Text("Component technology notes").font(.title2.bold())
-                ForEach(viewModel.parts) { part in
-                    PartResourceView(part: part)
+                if viewModel.kind == .gpu {
+                    VStack(alignment: .leading, spacing: 12) {
+                        Text("Where DLSS and FSR began").font(.headline)
+                        Text("DLSS debuted with NVIDIA’s Turing-based GeForce RTX 20 series in 2018, including the RTX 2080 and 2080 Ti. FSR 1 launched in June 2021 as software integrated into games, supporting existing GPUs—including Radeon RX 460, 470, and 480—not a feature exclusive to one new card.")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                        NavigationLink("Learn about upscaling and GPU generations") { GPULearningView() }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .workshopCard()
+                } else {
+                    ForEach(viewModel.parts) { part in PartResourceView(part: part) }
                 }
             }
             .padding(24)

@@ -10,6 +10,13 @@ struct KnowledgeView: View {
             VStack(alignment: .leading, spacing: 20) {
                 PageIntroView(eyebrow: "THE KNOWLEDGE LIBRARY", title: "Know what goes\ninto your build.",
                           subtitle: "A little context makes every component choice clearer.", icon: "books.vertical")
+                if viewModel.query.isEmpty || "GPU catalog graphics benchmarks comparisons performance".localizedCaseInsensitiveContains(viewModel.query) {
+                    NavigationLink { GPULearningView() } label: {
+                        Label("GPU catalog & understanding comparisons", systemImage: "chart.xyaxis.line")
+                            .font(.headline)
+                    }
+                    .workshopCard()
+                }
                 if viewModel.articles.isEmpty {
                     ContentUnavailableView.search(text: viewModel.query)
                 }

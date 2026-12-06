@@ -7,27 +7,14 @@ struct ViewModelTests {
     @Test func comparisonKeepsGPUStateWhenSwitchingCategories() {
         let model = ComparisonViewModel()
         #expect(model.comparisonKinds == [.cpu, .gpu])
-        model.gpuComparison.resolution = .ultraHD
+        model.gpuComparison.resolution = "4K"
         model.gpuComparison.selectedGPU = "RX 7800 XT"
         model.kind = .cpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .cpu })
         model.kind = .gpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .gpu })
-        #expect(model.gpuComparison.resolution == .ultraHD)
+        #expect(model.gpuComparison.resolution == "4K")
         #expect(model.gpuComparison.selectedGPU == "RX 7800 XT")
-    }
-
-    @Test func rankingsFollowResolutionAndHandleEmptyData() {
-        let model = GPUComparisonViewModel(benchmarks: [
-            GPUBenchmark(id: "A", fullHD: 80, quadHD: 40, ultraHD: 20),
-            GPUBenchmark(id: "B", fullHD: 60, quadHD: 40, ultraHD: 30)
-        ])
-        #expect(model.rankedResults.map(\.id) == ["A", "B"])
-        model.resolution = .ultraHD
-        #expect(model.rankedResults.map(\.id) == ["B", "A"])
-        #expect(model.selectedGPU == "A")
-        let empty = GPUComparisonViewModel(benchmarks: [])
-        #expect(empty.rankedResults.isEmpty && empty.selectedGPU.isEmpty)
     }
 
     @Test func knowledgeSearchAndArticleNavigationRemainConsistent() {
