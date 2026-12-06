@@ -1,0 +1,70 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 4,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 6
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/test-console-log-2026-12-05T19-21-52-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/BE025277-C90B-4D83-B406-FAA34A8C5C8D.txt",
+  "results": [
+    {
+      "displayName": "testEmptySharingAndFilePickerCancellation()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift:95 BuildSharingUITests/testEmptySharingAndFilePickerCancellation(): failed - The native Files picker did not expose its cancellation control. Inspect the retained screenshot before attributing this to app data or navigation."
+      ],
+      "identifier": "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testArticleAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:477 RedComputingAccessibilityTests/testArticleAccessibilityAudit(): Contrast failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompatibilityDisclosureAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:477 RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit(): Contrast failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPartialBuildNamingCopyAndCancel()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:416 RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel(): XCTAssertTrue failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testMyBuildsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "6 tests: 2 passed, 4 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 6,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.05_19-21-51--0500.xcresult"
+}

@@ -1,0 +1,45 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 410, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Filters', hitPoint: {195.0, 90.0}
+         StaticText, {{165.3, 72.3}, {59.3, 25.3}}, label: 'Filters', hitPoint: {195.0, 85.0}
+         Other, {{295.3, 67.0}, {74.7, 36.0}}, hitPoint: {332.7, 85.0}
+          Other, {{295.3, 67.0}, {74.7, 36.0}}, hitPoint: {332.7, 85.0}
+           Button, {{295.3, 67.0}, {74.7, 36.0}}, identifier: 'filtersDone', label: 'Done', hitPoint: {332.7, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, -1475.7}, {390.0, 2285.7}}, hitPoint: {195.0, 405.0}
+              StaticText, {{24.0, -512.0}, {342.0, 638.7}}, label: 'Choose any values within a group. Different groups and search must all match. Products with unspecified values may be excluded by active requirements.', hitPoint: {195.0, 63.3}
+              StaticText, {{44.0, 166.7}, {211.3, 125.3}}, label: 'Article category', hitPoint: {149.7, 229.3}
+              Switch, {{44.0, 304.0}, {302.0, 187.3}}, identifier: 'filterChoice-article-category-text-BUILD ESSENTIALS', label: 'BUILD ESSENTIALS', value: 0, hitPoint: {195.0, 397.7}
+               StaticText, {{44.0, 304.0}, {183.3, 187.3}}, label: 'BUILD ESSENTIALS', hitPoint: {135.7, 397.7}
+               Switch, {{285.0, 383.7}, {63.0, 28.0}}, value: 0, hitPoint: {316.5, 397.7}
+              Switch, {{44.0, 503.3}, {302.0, 125.3}}, identifier: 'filterChoice-article-category-text-PERFORMANCE', label: 'PERFORMANCE', value: 0, hitPoint: {195.0, 566.0}
+               StaticText, {{44.0, 503.3}, {215.3, 125.3}}, label: 'PERFORMANCE', hitPoint: {151.7, 566.0}
+               Switch, {{285.0, 552.0}, {63.0, 28.0}}, value: 0, hitPoint: {316.5, 566.0}
+              Switch, {{44.0, 640.7}, {302.0, 125.3}}, identifier: 'filterChoice-article-category-text-TECHNOLOGY', label: 'TECHNOLOGY', value: 0, hitPoint: {195.0, 703.3}
+               StaticText, {{44.0, 640.7}, {212.7, 125.3}}, label: 'TECHNOLOGY', hitPoint: {150.3, 703.3}
+               Switch, {{285.0, 689.3}, {63.0, 28.0}}, value: 0, hitPoint: {316.5, 703.3}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{357.0, 117.0}, {30.0, 679.7}}, label: 'Vertical scroll bar, 4 pages', value: 100%, hitPoint: {372.0, 456.8}
+              Other, {{384.0, 569.0}, {3.0, 224.7}}, hitPoint: {385.5, 681.3}
+             Other, {{357.0, 117.0}, {30.0, 679.7}}, label: 'Vertical scroll bar, 4 pages', value: 100%, hitPoint: {372.0, 456.8}
+              Other, {{384.0, 569.0}, {3.0, 224.7}}, hitPoint: {385.5, 681.3}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}

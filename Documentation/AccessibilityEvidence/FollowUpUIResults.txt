@@ -1,0 +1,131 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-04T23:06:40Z
+Total Results: 8
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()
+TEST_DISPLAY_NAME: testMyBuildsAccessibilityAudit()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 19
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 2
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit(): Contrast failed
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit(): Contrast failed
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 2/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testCompareAccessibilityAudit()
+TEST_DISPLAY_NAME: testCompareAccessibilityAudit()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 24
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 3/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testLearnAccessibilityAudit()
+TEST_DISPLAY_NAME: testLearnAccessibilityAudit()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 30
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 2
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testLearnAccessibilityAudit(): Text clipped
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testLearnAccessibilityAudit(): Contrast failed
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 4/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testArticleAccessibilityAudit()
+TEST_DISPLAY_NAME: testArticleAccessibilityAudit()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 36
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 2
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testArticleAccessibilityAudit(): Text clipped
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testArticleAccessibilityAudit(): Contrast failed
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 5/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()
+TEST_DISPLAY_NAME: testProcessorSelectionAndRemoval()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 45
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 6/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()
+TEST_DISPLAY_NAME: testNamingSheetAccessibilityAudit()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 62
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 5
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit(): Dynamic Type font sizes are partially unsupported
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit(): Dynamic Type font sizes are partially unsupported
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit(): Text clipped
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit(): Contrast failed
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit(): Contrast failed
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 7/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()
+TEST_DISPLAY_NAME: testPartialBuildNamingCopyAndCancel()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 69
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 8/8
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()
+TEST_DISPLAY_NAME: testLoadFailureRemainsDiscoverable()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 129
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 3
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable(): Contrast failed
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable(): Contrast failed
+    Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:154 RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable(): Contrast failed
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

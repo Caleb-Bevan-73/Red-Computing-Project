@@ -1,0 +1,146 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 18,
+    "skipped": 0,
+    "total": 18
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunAllTests/test-console-log-2026-12-04T23-35-02-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunAllTests/D011A506-FDF5-4037-8CCD-6084EF4255E3.txt",
+  "results": [
+    {
+      "displayName": "testMyBuildsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompatibilityDisclosureAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompareAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testArticleAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testProcessorSelectionAndRemoval()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNamingSheetAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNamingFieldHitRegion()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testNamingFieldHitRegion()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPartialBuildNamingCopyAndCancel()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnSearchAndEmptyResults()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextNamingActionsAndLongName()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testAppHeadingsScaleThroughLargestTextSize()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLoadFailureRemainsDiscoverable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testStorageSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testBackupWarningDoesNotHideCommittedSnapshot()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFutureStorageKeepsOtherTabsUsable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "18 tests: 18 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 18,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunAllTests/Test-Red ComputingAccessibilityTests-2026.12.04_23-35-02--0500.xcresult"
+}

@@ -1,12 +1,13 @@
 import Foundation
 
-struct BuildConfiguration: Codable, Equatable {
+nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
     var cpuID = ""
     var gpuID = ""
     var motherboardID = ""
     var ramID = ""
     var storageID = ""
     var psuID = ""
+    var transferRetention: TransferRetention?
 
     subscript(kind: PartKind) -> String {
         get {
@@ -20,6 +21,21 @@ struct BuildConfiguration: Codable, Equatable {
             }
         }
         set {
+            if let index = transferRetention?.entries.firstIndex(where: { $0.category == kind.transferID }) {
+                // Optional metadata stays inert provenance even after an edit.
+                // Only these ordinary IDs determine the editable selection.
+                var fields = transferRetention?.entries[index].fields ?? [:]
+                fields.removeValue(forKey: "nameHint")
+                if newValue.isEmpty {
+                    fields["product"] = .null
+                } else {
+                    var product = fields["product"]?.object ?? [:]
+                    product["namespace"] = .string(PortableBuild.catalogNamespace)
+                    product["id"] = .string(newValue)
+                    fields["product"] = .object(product)
+                }
+                transferRetention?.entries[index] = PortableComponent(fields: fields)
+            }
             switch kind {
             case .cpu: cpuID = newValue
             case .gpu: gpuID = newValue
@@ -32,7 +48,7 @@ struct BuildConfiguration: Codable, Equatable {
     }
 
     private enum CodingKeys: String, CodingKey {
-        case cpuID, gpuID, motherboardID, ramID, storageID, psuID
+        case cpuID, gpuID, motherboardID, ramID, storageID, psuID, transferRetention
     }
 
     init(cpuID: String = "", gpuID: String = "", motherboardID: String = "",
@@ -54,5 +70,6 @@ struct BuildConfiguration: Codable, Equatable {
         ramID = try values.decodeIfPresent(String.self, forKey: .ramID) ?? ""
         storageID = try values.decodeIfPresent(String.self, forKey: .storageID) ?? ""
         psuID = try values.decodeIfPresent(String.self, forKey: .psuID) ?? ""
+        transferRetention = try values.decodeIfPresent(TransferRetention.self, forKey: .transferRetention)
     }
 }

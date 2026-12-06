@@ -1,0 +1,4 @@
+Debug simulator workload; Apple M1 MacBook Pro,8 CPU cores,16GB; iOS27.2 disposable iPhone. ProcessInfo.systemUptime; full-suite context, not device profiling.
+FILTER_WORKLOAD items=5000 queries=40 preparation_ms=76.2337916821707 combined_query_ms=551.2095833255444 checksum=50010
+FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=3373.367958323797 queries=20 combined_query_ms=71.88479165779427 build_refresh_ms=4153.6213333311025 compatibility_calls=2004
+Summary: FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=3373.367958323797 queries=20 combined_query_ms=71.88479165779427 build_refresh_ms=4153.6213333311025 compatibility_calls=2004

@@ -1,0 +1,90 @@
+Latest correction verification: see Documentation/AccessibilityCorrections.txt for subsequent presentation changes, current tests and the documented clipped-contrast test exception. The first-pass chronology below remains historical.
+
+RED COMPUTING — FOCUSED ACCESSIBILITY IMPLEMENTATION
+Date: 2026-12-04
+Status: Implementation and available verification complete. Human verification and unresolved automated/native presentation reports remain explicitly listed below.
+
+Scope and architecture
+User authorized foundational accessibility across My Builds, Compare, and Learn on iPhone/iPad. No settings screen, narration system, dependencies, product/catalog changes, persistence migration, or App Store accessibility declaration changes.
+Views own semantics, focus, layout, and announcements. Existing MyBuildsViewModel exposes transient operation feedback only after successful operations; GPUComparisonViewModel exposes the selected benchmark. Theme colors and button treatment are centralized in styling. There remains one active editor configuration and independent saved snapshots.
+
+Changes
+- Page/section/product headings expose heading traits. Article navigation retains its independent action.
+- Resource names include the associated product while retaining visible action wording. Manufacturer, CPU-support, and guide links stay separately actionable.
+- Build name has an explicit field label, a high-contrast example prompt/header, at least a 44-point field layout, and a stable UI-test identifier. Sheet errors have VoiceOver-specific focus; no forced focus on ordinary selection changes.
+- Save/open/new/retry success is visible in Saved Builds and exposed through a transient uniquely identified feedback event. Changes to selections clear stale completion text. Views announce low-priority outcomes once; a presentation-owned flag defers naming-sheet completion until actual dismissal, rather than the earlier binding change. Error announcements in the parent are suppressed while the sheet owns its own error focus.
+- Component menus expose names, category/status values, and selected traits; saved builds expose active state and a reopen hint.
+- Custom styled action labels have at least 44-point layout dimensions, wrapping, and sufficient foreground/background contrast. Resource link labels have minimum 44-point height/width. Native toolbar measurements and limitations are reported separately below.
+- Comparison/resolution controls use native menu pickers at all sizes: rendered segmented controls were only 32 points tall, so wrapping menu labels provide at least 44 points without limiting text sizes. GPU rankings stack at accessibility sizes and include visible FPS units plus Selected text/symbols, resolution/FPS accessibility values, and selected traits.
+- Charts scale their canvas with Dynamic Type inside horizontal scrolling; CPU example values also appear as text at accessibility sizes. Existing fictional CPU and GPU benchmark disclosures remain intact. No custom chart descriptor was added.
+- Article cards give text the full width at accessibility sizes by omitting decorative side symbols. Typography continues to use system styles without scaling limits or minimumScaleFactor.
+- Red branding now adapts to light/dark and increased contrast. A separate dark-red filled action background keeps white labels readable. Chart mark colors adapt to appearance; color is not the sole selection/status cue.
+
+Verification results
+- Full Xcode build passed after the first implementation and after final resource-label fixes (12:35:51, 5.832 seconds). Two live diagnostic requests returned SourceEditorCallableDiagnosticError 5; full compiler build succeeded instead.
+- All 19 Swift Testing regressions passed on the disposable iPhone simulator, including the new operation-feedback success/failure/identity test.
+- Models, compatibility evaluator, and persistence source files remain unchanged.
+- Initial six UI tests failed: contrast, eyebrow/body clipping reports, article-category Dynamic Type support, and a naming field exposing an empty label. Corrected the explicit field label, removed eyebrow tracking, allowed full vertical text sizing, and increased article category typography. Reverification follows below; no audit issue was suppressed.
+- Separate UI accessibility target added using XCTest/XCUIAutomation; audit categories include contrast, hit region, clipping, descriptions, and traits. UI test results must be reported separately from model regression results.
+- Test data isolation uses disposable iPhone/iPad simulators; no existing user app container is used. The UI suite checks the simulator name before writing fixtures. Build/install the application first, then run the dedicated Red ComputingAccessibilityTests scheme on a disposable simulator whose name contains "Red Computing Accessibility ". Corrupt-load simulation uses a launch-argument UserDefaults override rather than replacing stored bytes.
+
+Calculated contrast, before rendered sampling
+Values are ratios computed by WCAG sRGB relative luminance, not measured screenshot claims.
+Red normal text over card: light 6.54:1; dark 8.15:1.
+Red increased-contrast text over card: light 9.31:1; dark 11.92:1.
+White over dark red filled action: 8.59:1.
+New secondary text over card (8-bit source approximation): light 6.95:1, dark 9.49:1, increased-contrast light 11.59:1, increased-contrast dark 13.96:1.
+Other chart mark colors over card: at least 6.06:1 light; 9.46:1 dark.
+Text target 4.5:1, meaningful graphical marks target 3:1. The first rendered screenshot exposed default secondary text (#8A8A8E over white) at 3.44:1. Replaced secondary foregrounds with a centralized appearance/increased-contrast-aware opaque color. Native controls, overlays and material/chart annotation backgrounds require rendered verification rather than inferred brand-color ratios.
+
+Source-pattern verdicts (limited to the implementation, not App Store declarations)
+VoiceOver: PASS for inspected labels/heading traits/action separation. Speech, focus order and real task completion still require runtime/human verification.
+Dynamic Type: PASS for scalable font patterns and no size clamps. Canvas dimensions scale; selected iPhone/iPad AX5 layouts were inspected. Additional window widths, orientations, keyboard/input combinations and native-control reports still need human review.
+Contrast: PASS for the measured app text/actions/chart pairs listed below; NEEDS VERIFICATION for unmeasured native/translucent states. Automated reports for native and disabled controls remain recorded rather than suppressed.
+
+Human verification required
+- Actual VoiceOver reading/rotor order, pronunciation, native chart exploration/audio graphs, naming-sheet initial focus and return focus after cancel, and confirmation-dialog focus on iPhone/iPad.
+- Announcement timing and duplication when saving directly, saving from a sheet, save-and-switch, repeated failures, and canceled presentation. Hierarchy inspection alone cannot establish speech behavior.
+- Voice Control task completion using visible names, and supported physical iPhone/iPad layouts, keyboard/assistive-input behavior where applicable.
+- A full accessibility audit with people using assistive technologies; automated audits are not proof of complete support.
+
+Official references
+https://developer.apple.com/documentation/swiftui/accessibilityfocusstate
+https://developer.apple.com/documentation/accessibility/accessibilitynotification
+https://developer.apple.com/documentation/swiftui/dynamictypesize
+https://developer.apple.com/documentation/charts
+https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)
+Additional sources and planning assumptions are in DOCUMENTATION_INDEX.txt and Documentation/AccessibilityPlanning.txt.
+
+Rendered evidence — updated implementation
+Documentation/AccessibilityEvidence/iPad-AX5-light.png: final build on disposable iPad A16/iOS 27.2 at accessibility extra-extra-extra-large. Text wraps in visible My Builds content; Save is 90pt and Save as New 94.5pt in the hierarchy. iPad system tab controls remain system-owned (41pt reported).
+Pixel sampling uses the 8-bit PNG RGB values, opaque interior colors (not antialiased edges), and WCAG relative luminance. Heading red #AD1912 over white: 7.18:1. Secondary text #545454 over card #F5F5F5: 6.95:1. White action text over #99120D: 8.58:1. These samples exceed the normal-text target; they do not establish all app/system color pairs.
+
+Documentation/AccessibilityEvidence/iPad-AX5-dark-increased-contrast.png: increased-contrast dark appearance. Secondary #E0E0E0 over card #141414: 13.96:1. Red #FFC2B8 over card #141414: 11.98:1. White/action-fill pair unchanged. The stronger palette resolves in the rendered app.
+Documentation/AccessibilityEvidence/iPad-AX5-compare-light.png: wrapping native controls measured 63.5pt for component type/resolution and 125.5pt for long GPU selection.
+Documentation/AccessibilityEvidence/iPad-AX5-chart-dark.png: enlarged chart scrolls horizontally; textual annotation remains visible. Hierarchy exposes native architecture groups and aggregate values. This confirms existing chart accessibility infrastructure, not spoken per-point exploration/audio-graph behavior; retain the native implementation pending human checks rather than inventing a custom descriptor.
+
+Additional focused iPad AX5 interactions: opened Learn search, entered raster, observed one matching article (Read a rasterization chart), and opened it. Search field measured 44pt; article rows 283.5pt with wrapped text. System Search icon and clear controls remain system-owned. Selected RTX 5090 from stacked GPU rankings: hierarchy reports 1440p, 167.3 frames per second and selected state; visible Selected/checkmark, 211.5pt row. Source link measured 51.5pt. Screenshots saved under AccessibilityEvidence.
+Follow-up chart inspection: the ordinary-light screenshot showed gray axis text below the 4.5 normal-text target and black annotation text over a dark material after an appearance transition. Replaced material with an opaque themed card/primary text/border, and styled CPU/GPU axis value labels and titles with shared secondary text. Official AxisMark.foregroundStyle and chart axis-label content APIs verified through DocumentationSearch. Chart styling compiled successfully (12:43:24, 9.571 seconds); final light/dark captures verify the fix. Later naming prompt adjustment requires the final build listed below.
+
+Final chart rendered checks (AX5, ordinary contrast): iPad-AX5-chart-light-final.png and iPad-AX5-chart-dark-final.png. Axis #545454/card #F5F5F5: 6.95:1 light; axis #BABABA/card #141414: 9.49:1 dark. Annotation black/card: 19.26:1 light; white/card: 18.42:1 dark. Sampled opaque interiors; antialiased edges excluded. The annotation remains readable during appearance changes and axes now meet normal-text contrast targets. Earlier dark-chart evidence predates this last styling change.
+
+Final automated workflow result
+Focused workflow passed 1/1 after correcting the test's outside-popover tap (the first fallback tapped inside the dialog title). Verified selecting a partial build, explicit name field, long-name save, completion status, canceling copy, creating an independent copy, reopening the original with selected state, changing processor, canceling an unsaved switch while retaining the edit, reopening confirmation, and discarding into New Build. See AccessibilityEvidence/WorkflowResults.txt. No app change was needed for native popover cancellation.
+Last broader six-test run: 2 passed (My Builds, Compare); 4 failed (Learn, article, load failure, combined naming/workflow). Learn reports native collapsed search-field sizing and a partially offscreen row behind the tab bar. Article audit timed out (-56). Load-failure contrast reports identify inactive Save/Save as New/New Build controls; inactive controls are exempt from normal WCAG contrast requirements, but these reports remain unsuppressed. Naming reports identify native toolbar Dynamic Type/contrast, one-line field clipping, and section-header contrast. Header/example contrast and minimum field layout were subsequently strengthened; a full audit rerun after these final adjustments was not performed. Separately rerun workflow passed as above. Native/translucent reports need human review; do not describe the entire automated audit as passing.
+Final application build including naming header/prompt/minimum height: 12:47:30, succeeded in 5.837 seconds; build log had zero warnings/errors. No model/persistence changes occurred after the 19 passing regressions. Scoped source/project diff whitespace check passed.
+
+Final iPhone AX5 naming verification
+Explicitly installed the final 12:47 build on the original disposable iPhone (test clones had separate installs). Stable capture iPhone-AX5-naming-screenshot.png / hierarchy verifies buildNameField label Build name and a 318×64pt field, stronger header/example text, wrapping help text and usable sheet controls. Native toolbar Save/Cancel report 36pt; this is retained as a native-control/human-verification limitation, not claimed as a custom 44pt control. Actual VoiceOver focus/speech was not tested by this capture.
+
+iPad resolution follow-up: native Resolution menu changed to 1080p; hierarchy then exposed Resolution: 1080p and Highlighted: RTX 5090, 1080p, 203.8 FPS, retaining selection. Light/dark captures, including increased contrast, were reviewed; important sampled pairs are above, not every system/material combination. Interaction sessions were closed and the original Red Computing app scheme / iPhone 18 Pro Max destination restored after device checks. Disposable verification simulators retained for repeatability; existing user containers untouched.
+
+Final selection/removal result
+Independent UI test passed 1/1 on the disposable iPhone: chose Ryzen 5 7600, verified selected control, used None / Remove selection, and verified Choose Processor plus No selection restored. See AccessibilityEvidence/SelectionRemovalResults.txt. Together with the separate workflow result, two independent UI acceptance tests actually passed. UI-test tab queries were made portable across iPhone bottom tabs/iPad top tabs; live diagnostics reported no issues. The full audit suite was not rerun after this test-only change.
+
+Handoff limits
+Actual VoiceOver speech, heading rotor/focus order, sheet/dialog entry/return focus, native escape dismissal, chart point exploration/audio graphs, repeated failure announcement timing and Voice Control were not performed. Native toolbar/field/search Dynamic Type and touch behavior, translucent-bar overlap reports, article audit timeout, iPad landscape/split-view and additional device/input combinations require human review. Save-write failure behavior is covered by injected regression tests, not a production on-device disk-failure reproduction. No automated audit is proof of complete accessibility.
+No App Store accessibility declarations or app release settings were changed. Project configuration additions are confined to the UI-test target; existing signing/bundle/encryption edits were preserved. Catalog, compatibility, saved formats, snapshots and benchmark values/disclosures remain unchanged. No dependency or custom chart descriptor was added.
+
+Follow-up full verification — 2026-12-04, 18:00 run
+See AccessibilityReview.txt for current results and efficiency comments. Fresh app build: zero compiler warnings/errors; 19 regressions passed again. Full current UI suite: 3 passed / 5 failed, no skips. Both functional acceptance workflows and Compare audit pass; 14 current audit reports remain across My Builds/Learn/Article/naming/load-failure states. Article now completes rather than timing out. No issues suppressed and no app code changed in the follow-up review. Historical results above remain attributed to their runs; the latest full suite does not establish complete accessibility. FollowUp* evidence files contain current summaries, element details and representative screenshots.

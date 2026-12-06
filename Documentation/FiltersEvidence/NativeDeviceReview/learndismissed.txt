@@ -1,0 +1,81 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 99705, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 106.0}}, identifier: 'Learn', hitPoint: {195.0, 100.0}
+              StaticText, {{16.0, 104.7}, {89.7, 40.7}}, label: 'Learn', hitPoint: {60.8, 125.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 169.0}, {390.0, 576.0}}, hitPoint: {195.0, 457.0}
+                  Other, {{0.0, 169.0}, {390.0, 989.3}}, hitPoint: {195.0, 506.5}
+                   StaticText, {{25.3, 205.7}, {188.7, 14.3}}, label: 'THE KNOWLEDGE LIBRARY', hitPoint: {119.7, 212.9}
+                   StaticText, {{24.0, 236.3}, {260.3, 81.7}}, label: 'Know what goes
+into your build.', hitPoint: {154.2, 277.2}
+                   StaticText, {{24.0, 334.0}, {304.3, 42.3}}, label: 'A little context makes every component choice clearer.', hitPoint: {176.2, 355.2}
+                   StaticText, {{44.0, 428.3}, {118.7, 20.3}}, label: 'Search articles', hitPoint: {103.3, 438.5}
+                   SearchField, {{44.0, 467.7}, {302.0, 22.0}}, identifier: 'articleSearchField', label: 'Search articles', placeholderValue: 'Search guides', hitPoint: {195.0, 478.7}
+                    Other, {{44.0, 475.7}, {302.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 481.2}
+                     Other, {{47.0, 483.7}, {296.0, 3.0}}, hitPoint: {195.0, 485.2}
+                   StaticText, {{44.0, 508.7}, {282.0, 38.0}}, label: 'Search titles, categories, summaries and article text.', hitPoint: {185.0, 527.7}
+                   StaticText, {{44.0, 554.7}, {152.3, 18.0}}, identifier: 'articleSearchCount', label: 'Results: 2 of 4 articles', hitPoint: {120.2, 563.7}
+                   Button, {{24.0, 612.7}, {127.3, 44.0}}, identifier: 'articleFilters', label: 'Filters (1)', hitPoint: {87.7, 634.7}
+                    StaticText, {{40.0, 624.5}, {97.3, 20.3}}, label: 'Filters (1)', hitPoint: {88.7, 634.7}
+                    Image, {{40.0, 630.0}, {17.0, 10.0}}, identifier: 'line.3.horizontal.decrease', label: 'Filter', hitPoint: {48.5, 635.0}
+                   StaticText, {{24.0, 668.7}, {144.3, 18.0}}, identifier: 'articleFiltersCount', label: 'Active filter groups: 1', hitPoint: {96.2, 677.7}
+                   StaticText, {{24.0, 698.7}, {127.3, 20.3}}, label: 'Article category', hitPoint: {87.7, 708.8}
+                   StaticText, {{24.0, 723.0}, {134.7, 18.0}}, label: 'BUILD ESSENTIALS', hitPoint: {91.3, 732.0}
+                   Button, {{24.0, 745.0}, {253.0, 44.0}}, identifier: 'removeFilter-article-category', label: 'Remove Article category filter', hitPoint: {150.5, 767.0}
+                   Button, {{24.0, 801.0}, {122.0, 44.0}}, identifier: 'articleFiltersReset', label: 'Reset Filters', hitPoint: {85.0, 822.5}
+                  Other, {{357.0, 169.0}, {30.0, 576.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 457.0}
+                   Other, {{384.0, 172.0}, {3.0, 301.0}}, hitPoint: {385.5, 322.5}
+                  Other, {{357.0, 169.0}, {30.0, 576.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 457.0}
+                   Other, {{384.0, 172.0}, {3.0, 301.0}}, hitPoint: {385.5, 322.5}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', Selected, hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+             Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                 Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}

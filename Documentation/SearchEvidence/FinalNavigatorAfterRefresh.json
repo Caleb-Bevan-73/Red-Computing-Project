@@ -1,0 +1,54 @@
+{
+  "issues": [
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift, origin: live)",
+      "line": 14,
+      "message": "Cannot find 'ScopedSearchField' in scope",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    },
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+      "line": 6,
+      "message": "Cannot find 'SavedBuildSearchViewModel' in scope",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    },
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift, origin: live)",
+      "line": 4,
+      "message": "Cannot find type 'ComponentSearchViewModel' in scope",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    },
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+      "line": 45,
+      "message": "Cannot find 'ScopedSearchField' in scope",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    },
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+      "line": 9,
+      "message": "Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    },
+    {
+      "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift, origin: live)",
+      "line": 59,
+      "message": "Cannot find type 'ComponentSearchViewModel' in scope",
+      "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "severity": "error",
+      "vitality": "fresh"
+    }
+  ],
+  "totalFound": 6,
+  "truncated": false
+}

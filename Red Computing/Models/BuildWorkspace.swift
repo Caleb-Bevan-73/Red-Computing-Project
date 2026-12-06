@@ -1,7 +1,7 @@
 import Foundation
 
 /// A single persisted snapshot keeps saved builds and the independent working draft consistent.
-struct BuildWorkspace: Codable, Equatable {
+nonisolated struct BuildWorkspace: Codable, Equatable, Sendable {
     var savedBuilds: [SavedBuild] = []
     var configuration = BuildConfiguration()
     var activeBuildID: UUID?

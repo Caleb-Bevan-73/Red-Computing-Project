@@ -1,0 +1,55 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 5,
+    "skipped": 0,
+    "total": 5
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/test-console-log-2026-12-05T18-38-54-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/D197AD7C-C582-48B6-B4FB-3CAE2A795E50.txt",
+  "results": [
+    {
+      "displayName": "testComponentScopeFilteringValidationAndHiddenSelection()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnCategoryMultiwordNavigationAndClear()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "5 tests: 5 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 5,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.05_18-38-54--0500.xcresult"
+}

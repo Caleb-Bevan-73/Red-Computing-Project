@@ -1,0 +1,117 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"activeTestPlanName\":\"Red ComputingAccessibilityTests\",\"counts\":{\"expectedFailures\":0,\"failed\":6,\"notRun\":0,\"passed\":5,\"skipped\":0,\"total\":11},\"fullConsoleLogsPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/test-console-log-2026-12-06T00-21-12-05-00.txt\",\"fullSummaryPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/B071CAFA-CFD1-4412-B7BB-C6F6EF9D0D94.txt\",\"results\":[{\"displayName\":\"testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:45 OnboardingUITests\\/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild(): failed - Could not expose Save\"],\"identifier\":\"OnboardingUITests\\/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:45 OnboardingUITests\\/testSkipReplayMediaAndBackgroundDoNotCreateBuilds(): failed - Could not expose Getting Started\"],\"identifier\":\"OnboardingUITests\\/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testCanceledNamingExitResumeAndDirtyStartNewProtection()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:45 OnboardingUITests\\/testCanceledNamingExitResumeAndDirtyStartNewProtection(): failed - Could not expose Cancel\"],\"identifier\":\"OnboardingUITests\\/testCanceledNamingExitResumeAndDirtyStartNewProtection()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testLargeTextTourAndKeyboardNaming()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:18 OnboardingUITests\\/testLargeTextTourAndKeyboardNaming(): XCTAssertTrue failed\"],\"identifier\":\"OnboardingUITests\\/testLargeTextTourAndKeyboardNaming()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:45 OnboardingUITests\\/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry(): failed - Could not expose Getting Started\"],\"identifier\":\"OnboardingUITests\\/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testOnboardingTourAccessibilityAudit()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift:508 RedComputingAccessibilityTests\\/testOnboardingTourAccessibilityAudit(): Contrast failed\"],\"identifier\":\"RedComputingAccessibilityTests\\/testOnboardingTourAccessibilityAudit()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testFailedStorageDoesNotOfferAutomaticOnboarding()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testFailedStorageDoesNotOfferAutomaticOnboarding()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testMyBuildsAccessibilityAudit()\",\"errorMessages\":[],\"identifier\":\"RedComputingAccessibilityTests\\/testMyBuildsAccessibilityAudit()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testLearnAccessibilityAudit()\",\"errorMessages\":[],\"identifier\":\"RedComputingAccessibilityTests\\/testLearnAccessibilityAudit()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testPartialBuildNamingCopyAndCancel()\",\"errorMessages\":[],\"identifier\":\"RedComputingAccessibilityTests\\/testPartialBuildNamingCopyAndCancel()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()\",\"errorMessages\":[],\"identifier\":\"RedComputingAccessibilityTests\\/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"}],\"schemeName\":\"Red ComputingAccessibilityTests\",\"summary\":\"11 tests: 5 passed, 6 failed, 0 skipped, 0 expected failures, 0 not run\",\"totalResults\":11,\"truncated\":false,\"xcresultBundlePath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/Test-Red ComputingAccessibilityTests-2026.12.06_00-21-12--0500.xcresult\"}"
+    }
+  ],
+  "structuredContent": {
+    "activeTestPlanName": "Red ComputingAccessibilityTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 6,
+      "notRun": 0,
+      "passed": 5,
+      "skipped": 0,
+      "total": 11
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/test-console-log-2026-12-06T00-21-12-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/B071CAFA-CFD1-4412-B7BB-C6F6EF9D0D94.txt",
+    "results": [
+      {
+        "displayName": "testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:45 OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild(): failed - Could not expose Save"
+        ],
+        "identifier": "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:45 OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds(): failed - Could not expose Getting Started"
+        ],
+        "identifier": "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:45 OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection(): failed - Could not expose Cancel"
+        ],
+        "identifier": "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testLargeTextTourAndKeyboardNaming()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:18 OnboardingUITests/testLargeTextTourAndKeyboardNaming(): XCTAssertTrue failed"
+        ],
+        "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:45 OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry(): failed - Could not expose Getting Started"
+        ],
+        "identifier": "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testOnboardingTourAccessibilityAudit()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:508 RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit(): Contrast failed"
+        ],
+        "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testFailedStorageDoesNotOfferAutomaticOnboarding()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testFailedStorageDoesNotOfferAutomaticOnboarding()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testMyBuildsAccessibilityAudit()",
+        "errorMessages": [],
+        "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testLearnAccessibilityAudit()",
+        "errorMessages": [],
+        "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testPartialBuildNamingCopyAndCancel()",
+        "errorMessages": [],
+        "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+        "errorMessages": [],
+        "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      }
+    ],
+    "schemeName": "Red ComputingAccessibilityTests",
+    "summary": "11 tests: 5 passed, 6 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 11,
+    "truncated": false,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_00-21-12--0500.xcresult"
+  }
+}

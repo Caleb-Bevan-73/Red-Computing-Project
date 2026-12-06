@@ -1,0 +1,29 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 0,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/test-console-log-2026-12-06T00-15-53-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/50A28E15-8085-49D9-A908-DF92CF32F9E2.txt",
+  "results": [
+    {
+      "displayName": "testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:50 OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild(): Failed to tap \"Skip Intro\" Button: No matches found for Elements matching predicate '\"Skip Intro\" IN identifiers' from input {(\n    Button, label: 'Skip tour / Explore the app',\n    Button, label: 'My Builds', Selected,\n    Button, label: 'Compare',\n    Button, label: 'Learn',\n    Button, label: 'Continue',\n    Button, label: 'Save',\n    Button, label: 'Save as New',\n    Button, label: 'New Build',\n    Button, label: 'Share Current Configuration',\n    Button, label: 'Import Build',\n    Button, label: 'Choose Processor', value: Processor, No sele...,\n    Button, label: 'Browse CPU options and compatibility',\n    Button, label: 'Choose Graphics card', value: Graphics card, No ...,\n    Button, label: 'Browse GPU options and compatibility',\n    Button, label: 'Choose Motherboard', value: Motherboard, No se...,\n    Button, label: 'Browse Motherboard options and compatibility',\n    Button, label: 'Choose Memory kit', value: Memory kit, No sel...,\n    Button, label: 'Browse RAM options and compatibility',\n    Button, label: 'Choose Storage drive', value: Storage drive, No ...,\n    Button, label: 'Browse Storage options and compatibility',\n    Button, label: 'Choose Power supply', value: Power supply, No s...,\n    Button, label: 'Browse PSU options and compatibility',\n    Button, label: 'BUILD ESSENTIALS, Start with the platform, Sockets, motherboards, memory, and BIOS.',\n    Button, label: 'BUILD ESSENTIALS, Before you order, The physical checks a parts list cannot skip.',\n    Button, label: 'Explore performance comparisons',\n    Button,\n    Button,\n    Button,\n    Button,\n    Button,\n    Button\n)}\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nSee test report attachments for more detail."
+      ],
+      "identifier": "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "1 tests: 0 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_00-15-53--0500.xcresult"
+}

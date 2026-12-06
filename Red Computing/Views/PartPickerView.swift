@@ -3,10 +3,31 @@ import SwiftUI
 struct PartPickerView: View {
     let kind: PartKind
     let viewModel: MyBuildsViewModel
+    let onBrowse: (PartKind) -> Void
+    @State private var search: ComponentSearchViewModel
+    @Binding private var isBrowsing: Bool
+
+    init(kind: PartKind, viewModel: MyBuildsViewModel, isBrowsing: Binding<Bool>, onBrowse: @escaping (PartKind) -> Void = { _ in }) {
+        self.onBrowse = onBrowse
+        _isBrowsing = isBrowsing
+        self.kind = kind
+        self.viewModel = viewModel
+        // Keep each category's query through browser closure without preparing
+        // documents or compatibility until that category browser is opened.
+        _search = State(initialValue: ComponentSearchViewModel(kind: kind, workspace: viewModel, prepareImmediately: false))
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(kind.title).font(.headline)
+                .accessibilityAddTraits(.isHeader)
+            if let unavailable = viewModel.unavailableSelection(for: kind) {
+                Label("Unavailable selection: \(unavailable). Replace or remove it explicitly.", systemImage: "exclamationmark.triangle")
+                    .font(.subheadline)
+                Button("Remove unavailable \(kind.title)") { viewModel.select("", for: kind) }
+                    .buttonStyle(WorkshopButtonStyle())
+                    .disabled(!viewModel.canEdit)
+            }
             Menu {
                 Button("None / Remove selection") {
                     viewModel.select("", for: kind)
@@ -15,23 +36,35 @@ struct PartPickerView: View {
                     Button {
                         viewModel.select(option.id, for: kind)
                     } label: {
-                        Text("\(option.part.name) — \(option.status.rawValue)")
+                        Label("\(option.part.name) — \(option.status.rawValue)",
+                              systemImage: viewModel.configuration[kind] == option.id ? "checkmark.circle" : "circle")
                     }
                     .disabled(!option.canSelect)
+                    .accessibilityAddTraits(viewModel.configuration[kind] == option.id ? .isSelected : [])
                 }
             } label: {
-                Label(viewModel.selectedPart(for: kind)?.name ?? "Choose \(kind.title)",
+                Label(viewModel.selectionLabel(for: kind),
                       systemImage: "chevron.up.chevron.down")
                     .multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(minWidth: 44, minHeight: 44, alignment: .leading)
+                    .contentShape(Rectangle())
             }
-            .accessibilityLabel(kind.title)
-            .accessibilityValue(viewModel.selectedPart(for: kind)?.name ?? "None")
-            NavigationLink {
-                PartSelectionView(kind: kind, viewModel: viewModel)
+            .accessibilityLabel(viewModel.selectionLabel(for: kind))
+            .disabled(!viewModel.canEdit)
+            .accessibilityValue("\(kind.title), \(viewModel.options(for: kind).first { $0.id == viewModel.configuration[kind] }?.status.rawValue ?? (viewModel.unavailableSelection(for: kind) == nil ? "No selection" : "Unavailable selection"))")
+            Button {
+                isBrowsing = true
             } label: {
                 Text("Browse \(kind.rawValue) options and compatibility")
                     .font(.subheadline)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(minWidth: 44, minHeight: 44, alignment: .leading)
+                    .contentShape(Rectangle())
             }
+        }
+        .navigationDestination(isPresented: $isBrowsing) {
+            PartSelectionView(search: search).onAppear { onBrowse(kind) }
         }
     }
 }

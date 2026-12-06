@@ -1,0 +1,69 @@
+Red Computing — feature planning follow-up
+Date: 2026-12-05. Planning snapshot; concurrent Filters work continues.
+
+Request and scope
+Use the attached sessions/2026 Red Computing logs, prior questions and answers to explain worthwhile features and prepare effective later Codex implementation prompts. Follow-up questions are welcome. No feature implementation authorized by this request.
+
+Review and limits
+Enumerated20 JSONL sessions:19 have Red Computing working directories; excluded the unrelated Test session. Extracted/deduplicated user and assistant final messages into /tmp/red-planning-refresh-messages.json for inspection. Reviewed message excerpts and selected full product-direction messages alongside existing history/index/planning/implementation records. This is not an exhaustive reread of every message, code block, tool event or historical attachment. Several combined reads were truncated; no complete historical/source audit claimed. Scratch extraction is not the durable authority; original sessions and the pointers below are.
+Targeted current Xcode reads/searches: ContentView, ComparisonView, MyBuildsView/SavedBuildsView actions, filtering view-model integration. No app-wide code reread, fresh build, tests, diagnostics, device session or performance measurement in this planning turn.
+
+Current status correction
+Accessibility presentation, Reliable App States, Sharing Builds and contextual Search are implemented according to existing handoffs. Filters source is now implemented and verification remains active in the other conversation; older planning descriptions calling Filters merely proposed are superseded. The inspected checkpoint records113/113 model executions before a later numeric-parser/unit-name edit, an unresolved new native contrast finding, and pending final current-source model/build/native checks. These are that task's historical/interim reports, not results obtained here. Read FiltersImplementation.txt and latest history for completion rather than assuming an all-green result. SavedBuildsView latest recorded live retrieval is clean; older3-error/source-service reports remain historical, not proof of a current persistent failure.
+
+Questions/answers and product decisions to retain
+- MVVM and shared services: prior explanation says services fit MVVM when domain/storage work stays outside views and view models retain focused presentation responsibilities. One authoritative editable workspace remains required.
+- Saving: Save updates the named snapshot; Save as New creates an independent copy. Partial builds remain valid, and persisted draft versus explicit snapshot save are different concepts. User previously asked how to find saving controls; treat this as a discoverability lead, not measured usability evidence.
+- Catalog growth: partner is adding components. User explicitly wants practical extension support despite today's small catalog; do not dismiss filters or expansion on catalog-size grounds.
+- Onboarding: user chose a real build saved at completion, with icon-inspired welcome animation and actual video/photo feature tour, skip and replay. Exact skip timing and first-use/repeat policy are not confirmed. Earlier assistant defaults do not count as user answers.
+- Navigation: user wants familiar symbols/clear labels, worthwhile focused cleanup and maintainable extension; ask before major restructuring. Familiarity is a design goal, not proof that every icon is universally understood.
+- Prompts: preserve original prompt bodies. New revisions must be labeled as revisions; included/excluded summaries belong outside copyable implementation text.
+- Errors/warnings: failed tests, compiler problems, simulator messages and live editor discrepancies require separate evidence. Prior clean builds do not prove current source or every UI audit passes.
+- Integration review: user earlier requested a cross-feature cleanup/review when they announce the feature-addition batch is done. They have not announced that here.
+
+Source navigation within attached sessions/2026
+11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl:1819/1829 — MVVM and services answers.
+11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl:1482 — partner/catalog growth and Filters direction;1600 — real saved onboarding build/media/skip/replay;1734 — navigation direction;1990/2023 — preserve original prompts.
+12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl:353 — wait for user announcement before requested post-batch integration review.
+12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl:522/3035/6573 — Sharing/Search implementation requests and post-Search handoff.
+12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl:572 — actual Filters implementation request.
+12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl:420 — limited native Filters verification report; not entire feature completion.
+
+Recommended next choices (proposals)
+1. Clear Navigation after Filters verification. ContentView owns3 tabs; MyBuildsView still constructs a separate ComparisonView through a NavigationLink. Route the shortcut to the established Compare destination if that is the agreed behavior, preserve comparison state, native contextual Back and all dirty-work protection. Benefit: consistent destinations/state. Risk: unintended state/reset or return-path changes; define examples before implementation. No app-wide router rewrite assumed.
+2. Saved-build management: rename/delete existing snapshots. Current saved controls include save/copy/new/open/share/import/search, with no rename/delete action found in inspected view. Clarify active snapshot deletion, dirty-draft retention, confirmation/undo and storage-failure behavior before implementation. Do not assume draft deletion follows snapshot deletion.
+3. Guided onboarding: preserve confirmed real-build/media direction. Stabilize demonstrated navigation first, then capture actual media. Clarify skip timing, replay entry and progress/resume. Completion requires intended named save success, not merely a Save tap. Keep flow short/optional with accessible media/Reduce Motion alternatives.
+4. Saved-build comparison: side-by-side component differences and available compatibility explanations. Define missing/unavailable-part behavior. Do not infer whole-system FPS from separate GPU benchmarks or illustrative CPU data.
+Cases/cooling, pricing/budgets and real CPU benchmark expansion need additional domain/data/source decisions. Price freshness/provenance and benchmark comparability are requirements to settle, not implied existing capabilities. No new legal/source-rights conclusion here.
+Sequence is a dependency-based recommendation, not user research or permission to implement all choices.
+
+Prompt preparation workflow
+Ask which user task matters next. For the chosen feature, explain the workflow simply; inspect affected current code; clarify only material unanswered policies; define concrete acceptance cases; specify model/service, view-model and view ownership; preserve storage/sharing/search/filter/accessibility contracts; state appropriate checks and limitations. Then produce one focused copyable revised implementation prompt and a separate included/excluded summary. Example navigation acceptance case: choose a GPU/resolution/filter in Compare, switch to My Builds and use its comparison shortcut; arrive at the same Compare state without changing the working build. Explicitly agree desired behavior rather than assuming it.
+
+Research refreshed
+https://learn.chatgpt.com/docs/prompting#prompting-codex — desired behavior, relevant context, constraints and verification make actionable Codex prompts. OpenAI Docs skill used; no model/tool configuration changed.
+https://developer.apple.com/design/human-interface-guidelines/onboarding — brief optional interactive teaching, replay discoverability and after-launch presentation. Does not determine the user's unresolved skip policy.
+https://developer.apple.com/design/human-interface-guidelines/navigation-and-search — tabs represent top-level destinations. Canonical Compare routing is the project recommendation, not an Apple mandate.
+Existing Documentation/PlanningContextRefresh.txt, NavigationPlanning.txt, OnboardingPlanning.txt and CodexPromptCollection.txt retain earlier context/original wording. This follow-up supersedes their older current-status claims only where explicitly stated.
+
+Pending next question
+Which next task should we clarify first: Clear Navigation, saved-build management, guided onboarding, or a different user idea? No answer assumed and no feature coding started.
+
+
+LATEST PLANNING REFRESH — after Filters follow-up review, 2026-12-05
+This section supersedes the earlier in-progress Filters and verification statements above. Current FiltersReview.txt records completed review:113 passing model executions/110 functions, fresh related phone10/10, focused tablet audit and final normal/AX5 numeric2/2 across documented batches. Closing build passes; all69 live source diagnostics0 after retrieval rechecks and Navigator0. Raw metadata/simulator AX warnings, positive Keyboard→Show Keyboard recovery-path coverage, human assistive-technology/physical-device/hardware-keyboard and broader rendered-layout/performance coverage remain explicit limits. These are recorded earlier results, not rerun during planning.
+
+Latest supplied-log snapshot:21 JSONL files enumerated;20 Red Computing by session_meta.cwd,1 unrelated Test excluded. Scratch /tmp/red-feature-planning-latest.json selects268 deduplicated response_item user/final-text records with source filenames/line pointers; excludes analysis/commentary and injected context. Different inclusion rules mean its count is not directly comparable with the older682-public-text snapshot. Reviewed selected full product-direction messages and prior answers plus handoffs; combined read truncation occurred. No exhaustive raw-log, attachment, full-history or all-source reread claimed. Original supplied sessions remain authoritative; scratch files are not durable authority.
+
+Confirmed original exchanges: original development session11/06 15:36 lines1001/1004 (how to save; named Save versus Save as New, partial builds);1816–1829 (MVVM/services Q&A). Main11/24 session lines1482 (partner catalog growth),1600 (real saved-build onboarding, animated welcome, actual video/photo tour, skip/replay),1734 (navigation familiarity/maintainability/ask before big changes),2023 (original-prompt fidelity). Onboarding user wording permits skip after introduction video; earlier assistant immediate-skip direction was a proposal and needs reconciliation if selected.
+
+Later role assignments are scoped to their respective conversations: Main programming12/05 20:46 line153, debugging20:50 line108, integration21:28 line125. Partner owns component/chart/core additions; user focuses on quality-of-life work. Integration needs the incoming partner source before actual conflict assessment. This planning request does not authorize a merge, implementation of archived prompts, or background monitoring.
+
+Current targeted Xcode inspection: ContentView retains3 native tabs; MyBuildsView still constructs a separate ComparisonView; SavedBuildsView exposes save/copy/new/open/share/import/search but no rename/delete action. Learn/GPU filter-bar integration present. No runtime-state or usability claim from these source checks.
+
+Provisional recommendation: discuss Clear Navigation first (same Compare destination/state, native contextual return, editor data preserved), then choose saved-build rename/delete or saved-build comparison as needed. Onboarding media should depict settled actual workflows; confirmed real-save/media decisions carry forward. Pricing, cases/cooling and benchmark expansion require separate sourced data/domain policy and coordination with the partner. This is an engineering recommendation, not measured user research or feature authorization.
+
+User preference question presented: which task first—clear navigation, saved-build management, guided onboarding, or another idea? Await response. For the selected task, explain simply, inspect affected source, settle material policies and acceptance examples, then prepare a focused revised copyable Codex prompt with included/excluded summary outside it. Preserve original prompt collection unchanged. Official prompting guidance emphasizes behavior/context/constraints/verification; mandatory MVVM, current storage/sharing/search/filter/accessibility contracts and appropriate isolated verification remain explicit.
+
+Research refreshed: https://learn.chatgpt.com/docs/prompting#prompting-codex ; https://developer.apple.com/design/human-interface-guidelines/onboarding ; https://developer.apple.com/design/human-interface-guidelines/navigation-and-search ; Xcode DocumentationSearch for TabView/NavigationStack/Understanding the navigation stack. Apple onboarding supports brief optional interactive teaching with replay access; exact project skip timing remains a user choice.
+Changes/verification: planning/status/history/index documentation only. No app/test/assets/settings/data edits, builds/tests, diagnostics/device sessions, performance measurements, commits/merges/deployment or messages to other agents.

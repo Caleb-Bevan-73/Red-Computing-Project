@@ -1,0 +1,43 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 3
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/RunSomeTests/test-console-log-2026-12-05T23-08-41-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/RunSomeTests/E27862D9-4316-4923-87E0-035D410998BA.txt",
+  "results": [
+    {
+      "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:83 SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight(): XCTAssertTrue failed"
+      ],
+      "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFilterSheetsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 3,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.05_23-08-41--0500.xcresult"
+}

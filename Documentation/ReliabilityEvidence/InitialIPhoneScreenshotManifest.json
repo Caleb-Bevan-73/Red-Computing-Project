@@ -1,0 +1,86 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "7B239642-DB69-4277-BBC8-AA1F7659E9CC.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Successful workspace commit with backup warning_0_D20BC23C-BF47-4E34-9906-939AA5FDF4A8.png",
+        "timestamp" : 1796443837.939
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "FC88C6EF-5DF7-4E14-A148-84684234CAC1.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Failed named save retains name and draft_0_61E4AA72-061D-4F6A-8699-F34F41554B23.png",
+        "timestamp" : 1796443907.644
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "E1FBA366-BDE7-4F35-8F34-887E106AFB35.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Unsupported future workspace remains protected_0_B47E216B-2C48-49FB-87CB-7A2C6CD8A889.png",
+        "timestamp" : 1796443930.422
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "915FFD93-DC2D-43DE-B084-F814526C9676.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Other workspace retained after selection and relaunch_0_78EB790B-66EA-4EA4-B54E-0E8171401F23.png",
+        "timestamp" : 1796444009.138
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "2FAED8D1-C382-4B8B-B307-2A1A3103FE29.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Both recovery alternatives before selection_0_EF6880E7-5B34-4424-8E1F-FAF486DB1075.png",
+        "timestamp" : 1796443994.481
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "exportedFileName" : "306013A3-B3F2-43F2-AA5B-4BC7D6CB3F75.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Committed build after real process relaunch_0_B6D5CBD9-DF33-4EB9-9CF4-27B1D6A11CC6.png",
+        "timestamp" : 1796444054.721
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch"
+  }
+]

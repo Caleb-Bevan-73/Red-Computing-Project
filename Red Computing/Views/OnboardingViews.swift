@@ -1,0 +1,225 @@
+import SwiftUI
+
+struct OnboardingPresentationView: View {
+    let onboarding: OnboardingViewModel
+    var reducedMotionFixture = false
+    @Environment(\.scenePhase) private var scenePhase
+    @AccessibilityFocusState private var headingFocused: Bool
+
+    var body: some View {
+        NavigationStack {
+            ScrollViewReader { proxy in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 24) {
+                        Color.clear.frame(height: 1).id("top")
+                        switch onboarding.presentation {
+                        case .welcome:
+                            OnboardingWelcomeView(onboarding: onboarding, reducedMotionFixture: reducedMotionFixture)
+                        case .tour:
+                            let page = OnboardingPage.pages[onboarding.pageIndex]
+                            Text("EXPLORE RED COMPUTING").font(.caption.bold()).foregroundStyle(WorkshopTheme.secondaryText)
+                            Text(page.title).font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
+                                .accessibilityFocused($headingFocused)
+                            Text(page.text).font(.body)
+                            OnboardingMediaView(page: page).id(page.id)
+                            Text("Page \(onboarding.pageIndex + 1) of \(OnboardingPage.pages.count)")
+                                .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
+                            if onboarding.pageIndex == OnboardingPage.pages.count - 1 {
+                                Button("Start Guided Build", action: onboarding.requestGuide)
+                                    .buttonStyle(WorkshopButtonStyle(prominent: true))
+                                Button("Explore on My Own", action: onboarding.explore)
+                                    .buttonStyle(WorkshopButtonStyle())
+                            } else {
+                                Button("Continue") { onboarding.movePage(1) }
+                                    .buttonStyle(WorkshopButtonStyle(prominent: true))
+                            }
+                            if onboarding.pageIndex > 0 {
+                                Button("Back") { onboarding.movePage(-1) }.buttonStyle(WorkshopButtonStyle())
+                            }
+                        case .chooseDraft:
+                            Text("Build something real.").font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
+                                .accessibilityFocused($headingFocused)
+                            Text("The guide uses your normal My Builds editor. Every choice is real. Exiting keeps edits under the app’s normal draft behavior; check its storage status.")
+                            if onboarding.hasExistingWork {
+                                Text("Your current work stays intact. Continue it, or choose Start New Build and decide what to do with unsaved changes.")
+                            }
+                            Button(onboarding.hasExistingWork ? "Continue Current Draft" : "Use Current Empty Draft") {
+                                onboarding.continueDraft()
+                            }.buttonStyle(WorkshopButtonStyle(prominent: true))
+                            if onboarding.hasExistingWork {
+                                Button("Start New Build", action: onboarding.startNewBuild).buttonStyle(WorkshopButtonStyle())
+                            }
+                            Button("Explore the App", action: onboarding.explore).buttonStyle(WorkshopButtonStyle())
+                        case nil: EmptyView()
+                        }
+                    }
+                    .padding(24)
+                    .frame(maxWidth: 760, alignment: .leading)
+                    .frame(maxWidth: .infinity)
+                }
+                .accessibilityIdentifier("onboardingScroll")
+                .onChange(of: onboarding.presentation, initial: true) {
+                    proxy.scrollTo("top", anchor: .top)
+                    headingFocused = true
+                }
+                .onChange(of: onboarding.pageIndex) {
+                    proxy.scrollTo("top", anchor: .top)
+                    headingFocused = true
+                }
+            }
+            .navigationTitle("Getting Started")
+            .navigationBarTitleDisplayMode(.inline)
+            // Bright instructional media must not reduce title contrast through the bar.
+            .toolbarBackground(WorkshopTheme.cardBackground, for: .navigationBar)
+            .toolbarBackgroundVisibility(.visible, for: .navigationBar)
+            .safeAreaInset(edge: .bottom) {
+                Button(onboarding.presentation == .welcome ? "Skip Intro" : "Skip Tour") {
+                    if onboarding.presentation == .welcome { onboarding.finishWelcome() }
+                    else { onboarding.explore() }
+                }
+                .buttonStyle(WorkshopButtonStyle())
+                .accessibilityIdentifier("onboardingExit")
+                .accessibilityHint(onboarding.presentation == .welcome ? "Continue to the feature tour." : "Close Getting Started and explore the app.")
+                .padding().frame(maxWidth: .infinity, alignment: .leading)
+                .background(WorkshopTheme.cardBackground)
+            }
+        }
+        .tint(WorkshopTheme.accent)
+        .interactiveDismissDisabled(false)
+        .onChange(of: scenePhase) { _, phase in
+            // Welcome's task is canceled by its scene-phase identity. Tour stays user-paced.
+            if phase != .active { headingFocused = false }
+        }
+    }
+}
+
+private struct OnboardingWelcomeView: View {
+    let onboarding: OnboardingViewModel
+    let reducedMotionFixture: Bool
+    @Environment(\.accessibilityReduceMotion) private var systemReduceMotion
+    private var reduceMotion: Bool { systemReduceMotion || reducedMotionFixture }
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var illuminated = false
+    @State private var titleVisible = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 24) {
+            ZStack {
+                Image("WelcomeTower").resizable().scaledToFit()
+                    .brightness(illuminated || reduceMotion ? 0 : -0.42)
+                // Artwork-relative placement, purely decorative; never a coach mark or hit target.
+                GeometryReader { geometry in
+                    Circle().fill(Color.red).frame(width: 8, height: 8)
+                        .shadow(color: .red, radius: illuminated ? 12 : 0)
+                        .position(x: geometry.size.width * 0.671, y: geometry.size.height * 0.195)
+                        .opacity(illuminated || reduceMotion ? 0.9 : 0)
+                }
+            }
+            .aspectRatio(1, contentMode: .fit)
+            .frame(maxWidth: 380).frame(maxWidth: .infinity)
+            .clipShape(RoundedRectangle(cornerRadius: 28))
+            .accessibilityHidden(true)
+            Text("Red Computing").font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
+                .opacity(titleVisible || reduceMotion ? 1 : 0)
+            Text("Understand your parts.\nMake the build your own.").font(.title2)
+            Button("Explore Red Computing", action: onboarding.finishWelcome)
+                .buttonStyle(WorkshopButtonStyle(prominent: true))
+        }
+        .task(id: reduceMotion ? nil : scenePhase) {
+            // Motion preference changes cancel an in-flight automatic transition as well.
+            guard scenePhase == .active else { return }
+            if reduceMotion {
+                illuminated = true
+                titleVisible = true
+                // Static equivalent; the user decides when to leave it.
+                return
+            }
+            withAnimation(.easeInOut(duration: 1.1)) { illuminated = true }
+            do {
+                try await Task.sleep(for: .milliseconds(650))
+                withAnimation(.easeIn(duration: 0.7)) { titleVisible = true }
+                try await Task.sleep(for: .milliseconds(1750))
+                try Task.checkCancellation()
+                onboarding.finishWelcome()
+            } catch { /* Skip, backgrounding and dismissal cancel this transition. */ }
+        }
+    }
+}
+
+struct GettingStartedView: View {
+    let onboarding: OnboardingViewModel
+    let revealBuilds: () -> Void
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Label("Getting Started", systemImage: "power").font(.title2.bold()).accessibilityAddTraits(.isHeader)
+            Text("Explore the app or learn by making a real, named build. Replaying the tour leaves your components and saved builds unchanged.")
+            if onboarding.guideActive {
+                Button("Return to Guided Build", action: revealBuilds).buttonStyle(WorkshopButtonStyle(prominent: true))
+                Button("Exit guide", action: onboarding.exitGuide).buttonStyle(WorkshopButtonStyle())
+            } else {
+                Button("Replay Tour") { onboarding.showTour(includeWelcome: true) }.buttonStyle(WorkshopButtonStyle()).disabled(!onboarding.canPresent)
+                if onboarding.canResume {
+                    Button("Resume Guide") { onboarding.resumeGuide(); revealBuilds() }
+                        .buttonStyle(WorkshopButtonStyle(prominent: true)).disabled(!onboarding.canPresent)
+                }
+                Button("Start Guided Build") { onboarding.requestGuide(); revealBuilds() }
+                    .buttonStyle(WorkshopButtonStyle()).disabled(!onboarding.canPresent)
+            }
+            if !onboarding.canPresent { Text("Finish the current operation or resolve workspace storage before starting guidance.").font(.subheadline) }
+            if let error = onboarding.settingsError { Text(error).font(.subheadline) }
+        }.workshopCard()
+    }
+}
+
+struct BuildGuidanceCard: View {
+    let onboarding: OnboardingViewModel
+    let lesson: BuildLesson
+    @AccessibilityFocusState private var headingFocused: Bool
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            Text("GUIDED BUILD").font(.caption.bold()).foregroundStyle(WorkshopTheme.secondaryText)
+            Text(lesson.title).font(.title2.bold()).accessibilityAddTraits(.isHeader).accessibilityFocused($headingFocused)
+            Text(lesson.explanation)
+            if let error = onboarding.settingsError { Text(error).font(.subheadline) }
+            if onboarding.workspace.activeBuild != nil {
+                Text("You are editing a named build. Save updates its original snapshot. Save as New preserves the original and creates an independent copy.")
+                if lesson == .save {
+                    Button("Name an Independent Copy", action: onboarding.workspace.saveAsNew)
+                        .buttonStyle(WorkshopButtonStyle(prominent: true)).disabled(!onboarding.workspace.canManageBuilds)
+                }
+            }
+            if lesson == .save, onboarding.workspace.activeBuild == nil {
+                Button("Name and Save Build", action: onboarding.workspace.save)
+                    .buttonStyle(WorkshopButtonStyle(prominent: true)).disabled(!onboarding.workspace.canManageBuilds)
+            }
+            if lesson != .save {
+                Button("Next Lesson", action: onboarding.advanceLesson).buttonStyle(WorkshopButtonStyle(prominent: true))
+                    .disabled(!onboarding.canAdvanceLesson)
+            }
+            if lesson != onboarding.lessons.first {
+                Button("Back") { onboarding.moveLesson(-1) }.buttonStyle(WorkshopButtonStyle())
+            }
+            Button("Skip step") { onboarding.moveLesson(1) }.buttonStyle(WorkshopButtonStyle())
+            Button("Exit guide", action: onboarding.exitGuide).buttonStyle(WorkshopButtonStyle())
+            Text("Exiting retains real edits under normal draft behavior. Completing this guide does not certify a complete or fully compatible PC.").font(.subheadline)
+        }
+        .workshopCard()
+        .accessibilityIdentifier("buildGuidanceCard")
+        .onChange(of: lesson, initial: true) { headingFocused = true }
+    }
+}
+
+struct GuidedBuildCompletionView: View {
+    let saved: SavedBuild
+    let viewBuild: () -> Void
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Label("Your build is saved", systemImage: "checkmark.circle").font(.title2.bold()).accessibilityAddTraits(.isHeader)
+            Text(saved.name).font(.headline)
+            Text("This is an ordinary named snapshot in Saved Builds. Reopen it any time. Your next build uses the same editor and saving controls. Check unresolved compatibility and physical requirements before buying.")
+            Button("View My Build", action: viewBuild).buttonStyle(WorkshopButtonStyle(prominent: true))
+        }.workshopCard().accessibilityIdentifier("guidedBuildCompletion")
+    }
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "file": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildTransferCodec.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/TransferJSON.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/TransferJSON.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red ComputingTests/BuildSharingTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingAccessibilityTests\\/BuildSharingUITests.swift': The operation couldn\u2019t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+        }
+      ],
+      "isError": true
+    }
+  }
+]

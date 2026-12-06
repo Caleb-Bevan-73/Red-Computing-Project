@@ -1,0 +1,61 @@
+{
+  "status": "review_complete_keyboard_visible_verification_pending_user_readiness",
+  "appOrTestSourceChanged": false,
+  "modelExecutions": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 127,
+    "skipped": 0,
+    "total": 127
+  },
+  "modelFunctions": 124,
+  "phoneFocused": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 8,
+    "skipped": 0,
+    "total": 8
+  },
+  "iPadFocused": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 2
+  },
+  "uiScope": "10 executions across 8 distinct selected UI methods; not full 41-method UI suite.",
+  "finalSwiftDiagnostics": {
+    "files": 78,
+    "diagnostics": 0,
+    "retrievalErrorsRechecked": [
+      "SavedBuildsView.swift",
+      "SearchTests.swift"
+    ]
+  },
+  "closingBuild": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 13.021,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/BuildProject/BuildProject-Log-20261206-023219.txt"
+  },
+  "restored": {
+    "scheme": "Red Computing",
+    "destination": "iPhone 18 Pro Max",
+    "developerWorkspaceLaunched": false
+  },
+  "rawToolingMessages": "ReviewRawToolingMessages.json; iPad also ignores remote hierarchy kAXErrorServerNotFound during Home/activation.",
+  "media": "ReviewMediaIntegrity.json: 7/7 match, 2625111 source bytes.",
+  "whitespace": {
+    "unstaged": "pass",
+    "cached": "Two preexisting doc-only blank lines at EOF: AccessibilityPlanning.txt:96 and CodingBaseline.txt:92. Index untouched."
+  },
+  "pending": [
+    "Strong keyboard-visible AX5 naming on both disposables, awaiting host software keyboard readiness.",
+    "Human assistive technology, physical device/hardware keyboard, real audio interruption, broader layouts, rendered workload/memory/energy profiling.",
+    "Prior Filters Keyboard→Show Keyboard positive recovery branch."
+  ],
+  "nextAction": "Await user feedback and requirements; no unspecified next feature, release/signing change, publish or deploy."
+}

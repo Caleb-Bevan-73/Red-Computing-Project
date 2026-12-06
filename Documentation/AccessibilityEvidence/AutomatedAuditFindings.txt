@@ -1,0 +1,63 @@
+Automated accessibility audit evidence — 2026-12-04 12:35 run
+iPhone 17e/iOS 27.2, disposable simulator. Before final chart styling and naming-header/prompt updates.
+Actual outcome: 2 passed, 4 failed. No issue-handler suppression.
+My Builds and Compare passed. Article audit timed out. Naming workflow failed at native dialog Cancel lookup after successful save/copy/reopen.
+
+RedComputingAccessibilityTests/testLearnAccessibilityAudit()
+Text of this UISearchBarTextField may be clipped at larger Dynamic Type sizes.
+Contrast failed for SwiftUI.AccessibilityNode
+
+RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()
+Contrast failed for SwiftUI.AccessibilityNode
+Contrast failed for SwiftUI.AccessibilityNode
+Contrast failed for SwiftUI.AccessibilityNode
+
+RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()
+User will not be able to change the font size of this SwiftUI.AccessibilityNode
+User will not be able to change the font size of this SwiftUI.AccessibilityNode
+Text of this SwiftUI.UIKitTextField may be clipped at larger Dynamic Type sizes.
+Contrast failed for SwiftUI.AccessibilityNode
+Contrast failed for SwiftUI.AccessibilityNode
+Contrast is not high enough for SwiftUI.AccessibilityNode unless font size is larger.
+Failed to tap "Cancel" Button: No matches found for Elements matching predicate '"Cancel" IN identifiers' from input {(
+    Button, identifier: 'pc', label: 'My Builds', Selected,
+    Button, identifier: 'chart.bar.xaxis', label: 'Compare',
+    Button, identifier: 'books.vertical', label: 'Learn',
+    Button, label: 'Save',
+    Button, label: 'Save as New',
+    Button, label: 'New Build',
+    Button, label: 'Open saved build Accessibility partial build with a long descriptive name', value: Active build, Selected,
+    Button, label: 'Open saved build Copy', value: Saved build,
+    Button, label: 'Core i5-14600K', value: Processor, Unknown,
+    Button, label: 'Browse CPU options and compatibility',
+    Button, label: 'Choose Graphics card', value: Graphics card, No ...,
+    Button, label: 'Browse GPU options and compatibility',
+    Button, label: 'Choose Motherboard', value: Motherboard, No se...,
+    Button, label: 'Browse Motherboard options and compatibility',
+    Button, label: 'Choose Memory kit', value: Memory kit, No sel...,
+    Button, label: 'Browse RAM options and compatibility',
+    Button, label: 'Choose Storage drive', value: Storage drive, No ...,
+    Button, label: 'Browse Storage options and compatibility',
+    Button, label: 'Choose Power supply', value: Power supply, No s...,
+    Button, label: 'Browse PSU options and compatibility',
+    Button, label: 'Understand platform compatibility for Core i5-14600K',
+    Button, label: 'BUILD ESSENTIALS, Start with the platform, Sockets, motherboards, memory, and BIOS.',
+    Button, label: 'BUILD ESSENTIALS, Before you order, The physical checks a parts list cannot skip.',
+    Button, label: 'Explore performance comparisons',
+    Button,
+    Button,
+    Button,
+    Button,
+    Button,
+    Button,
+    Button, label: 'Save and Continue',
+    Button, label: 'Discard Changes'
+)}
+Possibly caused by runtime issues:
+Automation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {
+    "XC_kAXXCAttributeAutomationType" = 14;
+    "XC_kAXXCAttributeElementBaseType" = NSObject;
+    "XC_kAXXCAttributeElementType" = "SwiftUI.AccessibilityNode";
+    "XC_kAXXCAttributeTraits" = 1108101562369;
+}
+See test report attachments for more detail.

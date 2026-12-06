@@ -1,37 +1,73 @@
 import SwiftUI
 
 struct PartSelectionView: View {
-    let kind: PartKind
-    let viewModel: MyBuildsViewModel
+    @Bindable var search: ComponentSearchViewModel
+    @Environment(\.locale) private var locale
+    private var kind: PartKind { search.kind }
+    private var viewModel: MyBuildsViewModel { search.workspace }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Text("One \(kind.title.lowercased()) per build. Incompatible choices are unavailable; conditional and unknown checks need your attention.")
-                    .font(.subheadline).foregroundStyle(.secondary)
-                ForEach(viewModel.options(for: kind)) { option in
-                    VStack(alignment: .leading, spacing: 16) {
-                        PartResourceView(part: option.part)
-                        ForEach(option.checks) { check in
-                            CompatibilityCheckView(check: check)
-                        }
-                        if viewModel.configuration[kind] == option.id {
-                            Label("Selected", systemImage: "checkmark.circle").font(.headline)
-                            Button("Remove \(kind.title)") { viewModel.select("", for: kind) }
-                                .buttonStyle(.bordered)
-                        } else {
-                            Button("Select \(option.part.name)") { viewModel.select(option.id, for: kind) }
-                                .buttonStyle(.borderedProminent)
-                                .disabled(!option.canSelect)
-                        }
-                    }
-                    Divider()
+                Text("One \(kind.title) per build. Incompatible choices are unavailable; conditional and unknown checks need your attention.")
+                    .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
+                ScopedSearchField(title: "Search \(kind.title) options", placeholder: "Name, SKU or catalog descriptor",
+                                  identifier: "componentSearchField", query: $search.query)
+                FilterBarView(filters: search.filters, scope: kind.title, identifier: "componentFilters",
+                              resultCount: search.results.count, totalCount: search.totalCount)
+                Text("Results: \(search.results.count) of \(search.totalCount) options")
+                    .font(.subheadline).accessibilityIdentifier("componentSearchCount")
+                if let unavailable = viewModel.unavailableSelection(for: kind) {
+                    Text("Unavailable selection: \(unavailable). It is retained until you replace or remove it.")
+                    Button("Remove unavailable \(kind.title)") { search.select("") }
+                        .buttonStyle(WorkshopButtonStyle()).disabled(!viewModel.canEdit)
+                } else if let hidden = search.hiddenSelection {
+                    Text("Selected component hidden by search or filters: \(hidden). Your selection is unchanged.")
+                        .accessibilityIdentifier("hiddenComponentSelection")
+                    Button("Remove selected \(kind.title)") { search.select("") }
+                        .buttonStyle(WorkshopButtonStyle()).disabled(!viewModel.canEdit)
+                }
+                if search.totalCount == 0 {
+                    Text("No catalog options are available in this category.")
+                } else if search.textMatchCount == 0 {
+                    Text("No text matches in \(kind.title). Try a name, SKU or catalog descriptor, or clear search.")
+                } else if search.results.isEmpty {
+                    Text("Text matches are excluded by active filters. Reset Filters to review their specifications and compatibility explanations.")
+                }
+                ForEach(search.results) { option in
+                    ComponentSearchOptionView(option: option, search: search)
                 }
             }
             .padding(24)
             .frame(maxWidth: 850)
             .frame(maxWidth: .infinity)
         }
+        .padding(.vertical, 16)
         .navigationTitle(kind.title)
+        .onChange(of: viewModel.configuration, initial: true) { search.synchronize(locale: locale) }
+        .onChange(of: viewModel.catalogParts) { search.synchronize(locale: locale) }
+        .onChange(of: locale.identifier, initial: true) { search.synchronize(locale: locale) }
+    }
+}
+
+private struct ComponentSearchOptionView: View {
+    let option: PartOption
+    let search: ComponentSearchViewModel
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            PartResourceView(part: option.part)
+            ForEach(option.checks) { check in CompatibilityCheckView(check: check) }
+            if search.workspace.configuration[search.kind] == option.id {
+                Label("Selected", systemImage: "checkmark.circle").font(.headline)
+                Button("Remove \(search.kind.title)") { search.select("") }
+                    .buttonStyle(WorkshopButtonStyle()).disabled(!search.workspace.canEdit)
+            } else {
+                Button("Select \(option.part.name)") { search.select(option.id) }
+                    .buttonStyle(WorkshopButtonStyle(prominent: true))
+                    .disabled(!option.canSelect || !search.workspace.canEdit)
+            }
+            Divider()
+        }
     }
 }

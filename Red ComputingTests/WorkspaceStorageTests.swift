@@ -1,0 +1,332 @@
+import Foundation
+import Testing
+@testable import Red_Computing
+
+@MainActor
+struct WorkspaceStorageTests {
+    private func bytes(_ fixture: WorkspaceTestFixture, _ name: String) throws -> Data {
+        try Data(contentsOf: fixture.directory.appendingPathComponent(name))
+    }
+
+    private func write(_ data: Data, _ fixture: WorkspaceTestFixture, _ name: String) throws {
+        try FileManager.default.createDirectory(at: fixture.directory, withIntermediateDirectories: true)
+        try data.write(to: fixture.directory.appendingPathComponent(name), options: .atomic)
+    }
+
+    private func workspace(in data: Data) throws -> BuildWorkspace {
+        struct Envelope: Decodable { let workspace: BuildWorkspace }
+        return try JSONDecoder().decode(Envelope.self, from: data).workspace
+    }
+
+    @Test func migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let id = UUID()
+        let original = BuildWorkspace(
+            savedBuilds: [SavedBuild(id: id, name: "Original", configuration: BuildConfiguration(cpuID: "7600"))],
+            configuration: BuildConfiguration(cpuID: "7600", gpuID: "unavailable-gpu"),
+            activeBuildID: id)
+        let legacy = try JSONEncoder().encode(original)
+        f.defaults.set(legacy, forKey: "buildWorkspace.v1")
+        let loaded = try await f.store().load()
+        #expect(loaded.workspace == original)
+        #expect(try bytes(f, "backup.json") == bytes(f, "workspace.json"))
+        #expect(f.defaults.data(forKey: "buildWorkspace.v1") == legacy)
+        f.defaults.set(Data("bad".utf8), forKey: "buildWorkspace.v1")
+        #expect(try await f.store().load().workspace == original)
+    }
+
+    @Test(arguments: ["migration.json", "workspace.json", "manifest.json"])
+    func interruptedMigrationIsRepeatable(failure: String) async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        f.defaults.set("7600", forKey: "selectedCPU")
+        let io = FaultWorkspaceFiles()
+        if failure == "manifest.json" {
+            io.failWrite(to: failure, ordinal: 2) // Primary exists, final marker failed.
+        } else { io.failWrites(to: failure) }
+        await #expect(throws: BuildStoreError.writeFailed) { _ = try await f.store(files: io).load() }
+        let loaded = try await f.store().load()
+        #expect(loaded.workspace.configuration.cpuID == "7600")
+        #expect(loaded.workspace.savedBuilds.isEmpty)
+        let again = try await f.store().load()
+        #expect(again.id == loaded.id)
+        #expect(f.defaults.string(forKey: "selectedCPU") == "7600")
+    }
+
+    @Test func pendingJournalWinsOverChangedLegacyData() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        io.failWrites(to: "workspace.json")
+        f.defaults.set("7600", forKey: "selectedCPU")
+        await #expect(throws: BuildStoreError.writeFailed) { _ = try await f.store(files: io).load() }
+        f.defaults.set("14600k", forKey: "selectedCPU")
+        #expect(try await f.store().load().workspace.configuration.cpuID == "7600")
+    }
+
+    @Test func establishedMissingPrimaryNeverReimportsLegacy() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        f.defaults.set("7600", forKey: "selectedCPU")
+        _ = try await f.store().load()
+        try FileManager.default.removeItem(at: f.directory.appendingPathComponent("workspace.json"))
+        await #expect(throws: BuildStoreError.missingWorkspace) { _ = try await f.store().load() }
+        #expect(await f.store().hasValidBackup())
+    }
+
+    @Test func corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let invalid = Data("{bad".utf8)
+        f.defaults.set(invalid, forKey: "buildWorkspace.v1")
+        await #expect(throws: BuildStoreError.invalidData) { _ = try await f.store().load() }
+        #expect(f.defaults.data(forKey: "buildWorkspace.v1") == invalid)
+        #expect(!FileManager.default.fileExists(atPath: f.directory.appendingPathComponent("workspace.json").path))
+    }
+
+    @Test func primaryReadFailureIsNotANewInstallation() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        io.failReads(from: "workspace.json")
+        await #expect(throws: BuildStoreError.readFailed) { _ = try await f.store(files: io).load() }
+        #expect(!FileManager.default.fileExists(atPath: f.directory.appendingPathComponent("migration.json").path))
+    }
+
+    @Test func futurePrimaryBlocksLoadingSavingAndBackupRestoration() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        let initial = try await store.load()
+        let future = Data(#"{"version":99,"futureData":"preserve me"}"#.utf8)
+        try write(future, f, "workspace.json")
+        await #expect(throws: BuildStoreError.unsupportedVersion(99)) { _ = try await store.load() }
+        await #expect(throws: BuildStoreError.changedOnDisk) {
+            _ = try await store.save(BuildWorkspace(), replacing: initial.id)
+        }
+        await #expect(throws: BuildStoreError.unsupportedVersion(99)) { _ = try await store.restoreBackup() }
+        #expect(try bytes(f, "workspace.json") == future)
+    }
+
+    @Test func futureManifestAndRecoveryAreNeverOverwritten() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let future = Data(#"{"version":99}"#.utf8)
+        try write(future, f, "manifest.json")
+        await #expect(throws: BuildStoreError.unsupportedVersion(99)) { _ = try await f.store().load() }
+        try write(future, f, "recovery.json")
+        var recovery = WorkspaceRecovery()
+        recovery.updateCurrent(BuildWorkspace())
+        await #expect(throws: BuildStoreError.unsupportedVersion(99)) { try await f.store().writeRecovery(recovery) }
+        #expect(try bytes(f, "recovery.json") == future)
+        #expect(try bytes(f, "manifest.json") == future)
+    }
+
+    @Test func structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        let initial = try await store.load()
+        let snapshot = SavedBuild(id: UUID(), name: "A", configuration: BuildConfiguration())
+        let invalid = [
+            BuildWorkspace(savedBuilds: [snapshot, snapshot]),
+            BuildWorkspace(savedBuilds: [SavedBuild(id: UUID(), name: "  ", configuration: BuildConfiguration())]),
+            BuildWorkspace(activeBuildID: UUID())
+        ]
+        for workspace in invalid {
+            await #expect(throws: BuildStoreError.invalidData) { _ = try await store.save(workspace, replacing: initial.id) }
+        }
+        #expect(try await store.load().id == initial.id)
+    }
+
+    @Test func backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        let initial = try await store.load()
+        let first = BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600"))
+        let second = BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600", gpuID: "4070s"))
+        let one = try await store.save(first, replacing: initial.id)
+        _ = try await store.save(second, replacing: one.id)
+        #expect(try workspace(in: bytes(f, "backup.json")) == first)
+        let invalid = Data("broken primary".utf8)
+        try write(invalid, f, "workspace.json")
+        await #expect(throws: BuildStoreError.invalidData) { _ = try await store.load() }
+        let restored = try await store.restoreBackup()
+        #expect(restored.workspace == first)
+        let preserved = try FileManager.default.contentsOfDirectory(at: f.directory, includingPropertiesForKeys: nil)
+            .filter { $0.lastPathComponent.hasPrefix("preserved-") }
+        #expect(preserved.count == 1)
+        #expect(try Data(contentsOf: #require(preserved.first)) == invalid)
+    }
+
+    @Test func primaryWriteFailureLeavesPrimaryAndBackupUnchanged() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        let store = f.store(files: io)
+        let initial = try await store.load()
+        let primary = try bytes(f, "workspace.json")
+        let backup = try bytes(f, "backup.json")
+        io.failWrites(to: "workspace.json")
+        await #expect(throws: BuildStoreError.writeFailed) {
+            _ = try await store.save(BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600")), replacing: initial.id)
+        }
+        #expect(try bytes(f, "workspace.json") == primary)
+        #expect(try bytes(f, "backup.json") == backup)
+        io.failWrites(to: "workspace.json", enabled: false)
+        _ = try await store.save(BuildWorkspace(), replacing: initial.id)
+    }
+
+    @Test func committedWorkspaceSurvivesBackupFailureAndRepair() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        let store = f.store(files: io)
+        let initial = try await store.load()
+        let backup = try bytes(f, "backup.json")
+        io.failWrites(to: "backup.json")
+        let changed = BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600"))
+        let outcome = try await store.save(changed, replacing: initial.id)
+        #expect(outcome.backupNeedsRepair)
+        #expect(try await f.store().load().workspace == changed)
+        #expect(try bytes(f, "backup.json") == backup)
+        io.failWrites(to: "backup.json", enabled: false)
+        try await store.repairBackup()
+        #expect(try workspace(in: bytes(f, "backup.json")) == changed)
+    }
+
+    @Test func missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        io.failWrites(to: "backup.json")
+        let initial = try await f.store(files: io).load()
+        #expect(initial.backupNeedsRepair)
+        #expect(try await f.store().load().backupNeedsRepair)
+        let future = Data(#"{"version":99,"futureBackup":true}"#.utf8)
+        try write(future, f, "backup.json")
+        let store = f.store()
+        let loaded = try await store.load()
+        let outcome = try await store.save(BuildWorkspace(), replacing: loaded.id)
+        #expect(outcome.backupNeedsRepair)
+        #expect(try bytes(f, "backup.json") == future)
+    }
+
+    @Test func staleIndependentOwnerCannotOverwriteCommittedWorkspace() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let a = f.store()
+        let b = f.store()
+        let first = try await a.load()
+        let stale = try await b.load()
+        let changed = BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600"))
+        _ = try await a.save(changed, replacing: first.id)
+        await #expect(throws: BuildStoreError.changedOnDisk) { _ = try await b.save(BuildWorkspace(), replacing: stale.id) }
+        #expect(try await a.load().workspace == changed)
+    }
+
+    @Test func malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        _ = try await store.load()
+        let primary = try bytes(f, "workspace.json")
+        try write(Data("bad backup".utf8), f, "backup.json")
+        #expect(await store.hasValidBackup() == false)
+        await #expect(throws: BuildStoreError.invalidData) { _ = try await store.restoreBackup() }
+        #expect(try bytes(f, "workspace.json") == primary)
+    }
+
+    @Test func recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        var recovery = WorkspaceRecovery()
+        recovery.updateCurrent(BuildWorkspace(configuration: BuildConfiguration(cpuID: "missing")))
+        _ = recovery.retain(BuildWorkspace(configuration: BuildConfiguration(gpuID: "4070s")), label: "Stored workspace")
+        _ = recovery.retain(BuildWorkspace(configuration: BuildConfiguration(gpuID: "4070s")), label: "Same retry")
+        #expect(recovery.drafts.count == 2)
+        try await store.writeRecovery(recovery)
+        #expect(try await f.store().readRecovery() == recovery)
+        let bad = Data("bad recovery".utf8)
+        try write(bad, f, "recovery.json")
+        await #expect(throws: BuildStoreError.invalidData) { try await store.writeRecovery(recovery) }
+        #expect(try bytes(f, "recovery.json") == bad)
+    }
+    @Test func corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        let initial = try await store.load()
+        let corrupt = Data("bad manifest".utf8)
+        try write(corrupt, f, "manifest.json")
+        await #expect(throws: BuildStoreError.invalidData) { _ = try await store.load() }
+        #expect(try await store.restoreBackup().workspace == initial.workspace)
+        let retained = try FileManager.default.contentsOfDirectory(at: f.directory, includingPropertiesForKeys: nil)
+            .filter { $0.lastPathComponent.hasPrefix("preserved-manifest-") }
+        #expect(try Data(contentsOf: #require(retained.first)) == corrupt)
+    }
+
+    @Test func preservationFailurePreventsBackupRestoreFromReplacingPrimary() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        let store = f.store(files: io)
+        _ = try await store.load()
+        let original = Data("broken primary".utf8)
+        try write(original, f, "workspace.json")
+        io.failWrites(to: "preserved-")
+        await #expect(throws: BuildStoreError.writeFailed) { _ = try await store.restoreBackup() }
+        #expect(try bytes(f, "workspace.json") == original)
+    }
+
+    @Test func invalidRecoveryStructureCannotReplaceGoodRecovery() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let store = f.store()
+        var archive = WorkspaceRecovery()
+        archive.updateCurrent(BuildWorkspace())
+        try await store.writeRecovery(archive)
+        let good = try bytes(f, "recovery.json")
+        archive.drafts.append(try #require(archive.drafts.first))
+        await #expect(throws: BuildStoreError.recoveryUnavailable) { try await store.writeRecovery(archive) }
+        #expect(try bytes(f, "recovery.json") == good)
+    }
+
+    @Test func backupWarningForAnOlderValidBackupSurvivesReload() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        let io = FaultWorkspaceFiles()
+        let store = f.store(files: io)
+        let initial = try await store.load()
+        let first = try await store.save(BuildWorkspace(configuration: BuildConfiguration(cpuID: "7600")), replacing: initial.id)
+        io.failWrites(to: "backup.json")
+        let latest = try await store.save(BuildWorkspace(configuration: BuildConfiguration(gpuID: "4070s")), replacing: first.id)
+        #expect(latest.backupNeedsRepair)
+        #expect(try await f.store().load().backupNeedsRepair)
+    }
+
+    @Test func completedJournalCannotResurrectStaleInitialWorkspace() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        _ = try await f.store().load()
+        for name in ["workspace.json", "backup.json", "manifest.json"] {
+            try FileManager.default.removeItem(at: f.directory.appendingPathComponent(name))
+        }
+        await #expect(throws: BuildStoreError.missingWorkspace) { _ = try await f.store().load() }
+    }
+
+    @Test func interruptedJournalFinalizationResumesWithoutReimportingDefaults() async throws {
+        let f = try WorkspaceTestFixture()
+        defer { f.cleanup() }
+        f.defaults.set("7600", forKey: "selectedCPU")
+        let io = FaultWorkspaceFiles()
+        io.failWrite(to: "migration.json", ordinal: 2)
+        await #expect(throws: BuildStoreError.writeFailed) { _ = try await f.store(files: io).load() }
+        f.defaults.set("14600k", forKey: "selectedCPU")
+        #expect(try await f.store().load().workspace.configuration.cpuID == "7600")
+    }
+
+}

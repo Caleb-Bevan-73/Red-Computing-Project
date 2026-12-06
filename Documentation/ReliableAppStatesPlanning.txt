@@ -1,0 +1,87 @@
+RED COMPUTING — RELIABLE APP STATES PLANNING
+Prepared: 2026-12-04
+
+Later implementation update — 2026-12-04
+The user subsequently authorized and implemented Reliable App States. Documentation/ReliableAppStatesImplementation.txt supersedes the storage, workspace ownership, feature-status and verification claims in this historical record. Other proposed features remain unimplemented unless separately recorded. Preserve the earlier observations below as historical evidence.
+
+Implementation-prompt scope selected — 2026-12-04
+User endorsed a strong foundation for future additions by both developers and requested a copyable Codex prompt with included/excluded summaries. This authorizes drafting a stronger proposed implementation scope, not performing application edits in this chat. The prompt includes versioned Application Support file storage, atomic replacement, safe/idempotent migration from current and older defaults, a validated last-known-good backup, explicit restoration, separate recoverable scratch work, revision-aware serialized operations, typed states/errors, unavailable-component preservation and isolated behavioral/migration/failure tests. Preserve raw damaged/future-version data; no automatic reset, downgrade or stale legacy reimport. Define primary commit versus backup maintenance outcomes truthfully. Keep later same-workspace accessibility work and operation feedback intact.
+Recommended recovery policy in prompt: restore full workspace when no new scratch edits exist; otherwise persist recoverable alternatives where possible, ask which to resume and retain the other separately until explicitly resolved. State honestly when storage failure prevents durable protection. Include modest Learn/GPU unavailable-state refinements; exclude cloud sync/accounts, full history, generic state frameworks, unrelated build-management features and automatic destructive resets. These are draft-prompt defaults, not claims of implemented functionality.
+Research refreshed: official OpenAI Prompting Codex page and Apple atomic-file-writing documentation; rechecked current BuildStore and top of MyBuildsViewModel, which now has OperationFeedback from the concurrent accessibility implementation. No build/tests/runtime checks in prompt drafting.
+
+Request and evidence
+Explain how Reliable App States could work in this app, inspect existing feature notes and source, research official guidance, give simple and deeper explanations, assess tradeoffs and identify decisions for a later implementation prompt. Planning only; no application implementation authorized by this request.
+Read the project instructions, history/index and feature planning. Earlier conversation review is preserved in ConversationReference.txt; older attachment paths were not reopened for this task. No explicit Reliable App States specification was found in the inspected planning notes. Working interpretation: predictable empty, ready, validation, persistence-failure and recovery behavior, prioritizing the user's builds. This interpretation is proposed, not approved scope.
+Read current BuildStore, BuildWorkspace, BuildConfiguration, SavedBuild, MyBuildsViewModel, SavedBuildsView, MyBuildsView, BuildNameView, KnowledgeView/KnowledgeViewModel, GPUComparisonViewModel/GPUComparisonChartView and saved-build/component tests. Used targeted source searches and prior baseline records for broader app context. Another Xcode conversation is editing the shared workspace; findings refer to the inspected snapshot and should be rechecked before implementation.
+
+Simple explanation
+For each meaningful situation, the app should explain what happened, what work remains safe, and what the person can do next. An empty saved-build list is different from a failed load; a draft automatically kept on the device is different from an explicitly saved named snapshot; a partial build is valid work rather than a storage error. Preserve existing work before adding more screens or state abstractions.
+
+Existing foundations
+- BuildWorkspace contains one editable configuration, independent saved snapshots and active saved-build ID. One authoritative workspace is appropriate; avoid copied mutable selections in multiple views.
+- Snapshot saves and switching construct a candidate, call store.save, and replace in-memory workspace only if it returns successfully.
+- Draft selection changes update memory first so the current edits remain usable if persistence reports failure.
+- Failed initial loading leaves storageAvailable false and blocks writes/snapshot actions. The UI distinguishes no saved builds from unavailable saved builds and offers Retry Loading.
+- Naming/switch cancellation preserves work; named-save failure keeps the naming sheet and text available.
+- BuildStore validates stored data structure, duplicate snapshot IDs, names and active reference. Legacy CPU/GPU migration and missing newer component-field decoding exist.
+- Learn already displays ContentUnavailableView.search when filtering yields no articles. GPU comparison already has an empty picker entry and tolerates an empty dataset, although it still renders chart/ranking framing.
+- Catalog, guides and benchmark data are bundled/static. No URLSession or scenePhase path was found in the targeted source search. External website links do not establish an app-owned network loading pipeline.
+
+Source findings and limits
+1. Retry recovery: MyBuildsViewModel.retryLoad restores savedBuilds but ignores loaded.configuration and clears activeBuildID. This deliberately protects scratch edits after a failed load, but also ignores the stored working draft when there have been no new edits. That draft may not exist in any named snapshot; a later persistence action can overwrite it. Source inference, not a reproduced runtime loss.
+   Proposed behavior: if no scratch edits occurred, restore the full validated workspace. If both stored work and scratch edits exist, retain both recoverable versions and require an explicit choice before any write replaces one. Never merge component IDs automatically. Define what survives termination during this recovery process; in-memory retention alone is insufficient for a durable recovery promise. A first phase can keep writes blocked while presenting the choice, but must truthfully warn if scratch work only exists in memory. A durable second-draft/recovery record is additional scope.
+2. Ambiguous saved status: hasUnsavedChanges compares the draft against its named snapshot/empty baseline; it does not track whether draft persistence succeeded. SavedBuildsView uses that value for Unsaved changes/All changes saved. Track these concepts independently and derive wording. A persisted draft can still differ from the named snapshot; a matching snapshot does not prove the latest draft-write attempt succeeded.
+3. Shared errors: a single errorMessage carries selection, loading, naming and persistence failures. Successful persistDraft clears it, and requestName also clears it without a storage operation. Prefer typed operation/context issues with explicit resolution rules. Clear a storage issue only after its relevant recovery succeeds; keep validation messages local and avoid stale alerts.
+4. Production persistence semantics: BuildStore.save throws for encoding, then calls nonthrowing UserDefaults.set. Its interface and injected failure tests do not demonstrate a real disk-write acknowledgement or disk-full reporting. Apple documents immediate in-memory updates and asynchronous disk writes. Do not claim crash-proof persistence or use synchronize(), which Apple says is unnecessary and should not be used.
+5. Catalog changes: validDraft silently removes unknown/wrong-category IDs at initialization. Opening a saved snapshot with unavailable IDs is rejected and preserves current work. Incompatible but known components remain visible for correction. Future catalog-removal policy should expose unavailable selections and preserve original recoverable data; partial builds must stay valid. This is a product/data-model decision, not permission to alter selection semantics now.
+6. Save and Continue currently performs a save followed by a separate switch write. If saving succeeds and switching fails, the save is still successful. Define truthful partial-success feedback and test failure on the second write; do not assert that both operations form one transaction.
+
+Recommended first scope (proposal)
+- Focus on My Builds persistence status, error ownership, retry recovery and cancellation/switching rules.
+- Separate draft persistence state, named-snapshot differences, storage availability and modal workflow state. Use small typed enums where they prevent contradictory states; do not force all independent dimensions into one global loading/empty/error enum.
+- Preserve current load/write protection, partial-build support and legacy data. Do not add a reset/delete action as an automatic corruption recovery mechanism.
+- Use one typed presentation flow for mutually exclusive naming and switch decisions if it simplifies the existing booleans/pending values. Treat sheet swipe dismissal as cancellation; never persist a pending destructive confirmation for automatic replay after relaunch.
+- Provide precise contextual feedback: named build saved; changes not yet saved to named build; draft write failed and edits remain open; saved builds could not be loaded. Do not claim a durable save acknowledgement the chosen store cannot provide.
+- Use compact empty/error content at the affected section. Native ContentUnavailableView is appropriate where content is unavailable; retain usable components elsewhere. Only show ProgressView while actual work is in progress, without artificial delays. Do not invent network retry/offline banners for bundled content.
+- Consider a follow-up state pass for Learn library-empty versus query-no-results and the GPU empty dataset. These are smaller refinements, not currently observed production data outages.
+
+MVVM implementation responsibilities
+Models: workspace, snapshots, stable IDs and any agreed recovery/version metadata; domain validity remains separate from presentation.
+Supporting services: serialization, schema/migration, persistence, typed storage errors, optional backup/recovery storage. Extend BuildStoring rather than accessing UserDefaults from views.
+MyBuildsViewModel: coordinate user actions and screen transitions, track edits/relevant persistence outcomes, expose derived status and available actions. Keep file operations in services and domain compatibility in existing model/supporting code.
+Views: render status and contextual actions, present sheets/dialogs, send intents and own UI-specific focus. Retain existing @MainActor @Observable ownership; do not introduce Combine or a large app-wide state framework.
+If file persistence becomes asynchronous, isolate I/O appropriately, serialize writes and associate completions with draft revisions so an older completion cannot mark newer edits saved. Avoid adding this concurrency machinery to the present synchronous service without need.
+
+Storage decision for a later prompt
+Option A: retain UserDefaults in the first scope. Smaller change, preserves existing data path, supports clearer status/recovery and deterministic protocol failure tests; does not add a production disk-error acknowledgement or independent backup.
+Option B: a separately scoped durable workspace store in Application Support with versioned JSON, atomic replacement, tested migration and a validated last-known-good backup. More suitable if recoverability after damaged storage or reported file-write failures is an explicit requirement. Apple defines atomic as temporary-write then replacement; this is not a guarantee against every power-loss, hardware, deletion or corruption scenario. Preserve old data until migration is validated, never back up known-bad data over the good copy, and avoid silently falling back on an unsupported future schema version. A full SwiftData migration/backend/iCloud account system is not required merely to improve app states.
+Recommendation: first settle UX and recovery policy; choose storage scope explicitly. UserDefaults is not proven broken by this review, and a storage migration immediately before release adds risk.
+
+Acceptance and verification plan
+Extend existing injected-store tests rather than replacing them. Current tests already cover save/copy identity, partial/empty builds, naming and switch cancellation, failures before a save, migration, malformed JSON and preserving scratch work on retry. They do not establish physical disk durability, actual process relaunch or power-loss recovery; reconstructed view models in the same process are not an actual cold launch.
+Add meaningful cases: failed load then retry with zero edits restores full workspace; failed load then retry with scratch edits never silently replaces either draft; repeated failed retries do not write; draft failure remains visible after unrelated actions; successful relevant retry clears only that issue; Cancel/dismiss never runs pending switch; second-write switch failure reports save success plus switch failure; unavailable IDs are surfaced according to agreed policy; malformed/unsupported data never overwritten; invalid IDs/names/active references rejected as intended. If file store approved, add real isolated-file migration/backup/failure tests.
+Then Xcode diagnostics/build and focused Swift Testing tests. Manually check first launch, empty build, named draft changes, modal cancellation/dismissal, save failure UI via isolated fixtures, background/foreground and real cold launch. Test iPhone/iPad and accessibility of new feedback. Never corrupt the user's standard defaults or delete real builds for testing.
+This planning turn ran no build, test, simulator, physical-device check or runtime failure reproduction. Earlier clean build/18 passing tests belong to their earlier recorded run. No application, asset, setting or saved-data changes were made here.
+
+Balanced assessment
+Good investment because predictable preservation/recovery is foundational for saved-build management, catalog expansion, comparison and eventual sharing. Much of the foundation already exists. Benefits are reduced ambiguity and fewer dangerous recovery transitions, not a substantiated numerical reduction in crashes. Costs include testing rare branches, added state complexity and migration risk if storage is changed. Start with demonstrated gaps and user-visible guarantees, then add recovery infrastructure only to meet agreed requirements.
+
+Questions for the next prompt
+1. Is the priority UI clarity, protecting work through failures, or both (recommended: both, build safety first)? Asked asynchronously during research; no reply received when recorded.
+2. On successful retry after editing in scratch mode, should stored work reopen with scratch work retained separately, or should the person choose which to resume? Recommendation: explicit choice with both retained; durable retention needs defined storage scope.
+3. Is independent backup/recovery part of this first implementation, or should a UserDefaults-to-file migration be a later task? Optional UI restoration of tab/search/GPU selection is a separate lower-priority decision.
+
+Official sources consulted through Xcode DocumentationSearch, with web Markdown cross-checks for the first three
+UserDefaults — immediate memory changes/asynchronous disk writes; store capability limits:
+https://developer.apple.com/documentation/foundation/userdefaults
+ContentUnavailableView — empty/unavailable/search content and actions:
+https://developer.apple.com/documentation/swiftui/contentunavailableview
+NSData.WritingOptions.atomic — auxiliary file then replacement:
+https://developer.apple.com/documentation/foundation/nsdata/writingoptions/atomic
+UserDefaults.synchronize — unnecessary and should not be used:
+https://developer.apple.com/documentation/foundation/userdefaults/synchronize()
+Restoring your app's state with SwiftUI — scene-scoped UI restoration; SceneStorage persistence timing not guaranteed, distinct from data model:
+https://developer.apple.com/documentation/swiftui/restoring-your-app-s-state-with-swiftui
+ProgressView — task progress, not a mandatory screen state for synchronous bundled data:
+https://developer.apple.com/documentation/swiftui/progressview
+Applied local Apple SwiftUI specialist dataflow guidance to review state ownership. Mandatory MVVM comes from the user's project instructions; it is not asserted as an Apple requirement.

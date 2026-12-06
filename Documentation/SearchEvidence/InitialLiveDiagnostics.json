@@ -1,0 +1,547 @@
+[
+  {
+    "file": "Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/ComponentSearchViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/SavedBuildSearchViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "Current issues in 'Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift' (3 total):\n\n1. [Error] [Line: 15] Cannot find type 'SearchRecord' in scope\n2. [Error] [Line: 43] Cannot find 'SearchAdapters' in scope\n3. [Error] [Line: 56] Cannot find 'SearchQuery' in scope\n",
+      "diagnosticsCount": 3,
+      "filePath": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "Current issues in 'Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift' (4 total):\n\n1. [Error] [Line: 13] Cannot find type 'SearchRecord' in scope\n2. [Error] [Line: 36] Cannot find 'SearchAdapters' in scope\n3. [Error] [Line: 43] Cannot find 'LocalSearch' in scope\n4. [Error] [Line: 43] Cannot find 'SearchQuery' in scope\n",
+      "diagnosticsCount": 4,
+      "filePath": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "Current issues in 'Red Computing/Red Computing/Views/GPUComparisonChartView.swift' (1 total):\n\n1. [Error] [Line: 134] Cannot find 'ScopedSearchField' in scope\n",
+      "diagnosticsCount": 1,
+      "filePath": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/LocalSearch.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Models\\/LocalSearch.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 2.)\",\"type\":\"error\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "Current issues in 'Red Computing/Red Computing/Views/SavedBuildsView.swift' (3 total):\n\n1. [Error] [Line: 6] Cannot find 'SavedBuildSearchViewModel' in scope\n2. [Error] [Line: 9] Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)\n3. [Error] [Line: 45] Cannot find 'ScopedSearchField' in scope\n",
+      "diagnosticsCount": 3,
+      "filePath": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/KnowledgeView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "Current issues in 'Red Computing/Red Computing/Views/PartSelectionView.swift' (5 total):\n\n1. [Error] [Line: 6] Cannot find type 'ComponentSearchViewModel' in scope\n2. [Error] [Line: 12] Cannot find 'ComponentSearchViewModel' in scope\n3. [Error] [Line: 15] Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)\n4. [Error] [Line: 21] Cannot find 'ScopedSearchField' in scope\n5. [Error] [Line: 66] Cannot find type 'ComponentSearchViewModel' in scope\n",
+      "diagnosticsCount": 5,
+      "filePath": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/ScopedSearchField.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Views\\/ScopedSearchField.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/SearchAdapters.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Models\\/SearchAdapters.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildTransferCodec.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/TransferJSON.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/TransferJSON.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/ContentView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ContentView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ContentView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/CompatibilityCheck.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildTransferFiles.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildTransferViews.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildShareSnapshot.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/PartKind.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PartKind.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PartKind.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildConfiguration.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/MyBuildsView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildStorageStatusView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/WorkspaceStorageState.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildStore.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/PortableBuild.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PortableBuild.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PortableBuild.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildStoreFactory.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/PartPickerView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PartPickerView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PartPickerView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Red_ComputingApp.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Red_ComputingApp.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Red_ComputingApp.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/BuildNameView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildNameView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildNameView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildWorkspace.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/SavedBuild.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/SavedBuild.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/SavedBuild.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ArticleDetailView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/ComparisonView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ComparisonView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ComparisonView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Styling/WorkshopTheme.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/PartResourceView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PartResourceView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PartResourceView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ArticleLinkView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/PageIntroView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PageIntroView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PageIntroView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildCompatibilityView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Views/CompatibilityCheckView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Styling/WorkshopCardModifier.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/Part.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/Part.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/Part.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/ComponentCatalog.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/GuideArticle.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/GuideArticle.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/GuideArticle.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/PartOption.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PartOption.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PartOption.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Compatibility/BuildCompatibility.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/ComponentSpecifications.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/DemoResult.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/DemoResult.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/DemoResult.swift",
+      "success": true
+    }
+  },
+  {
+    "file": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+    "status": "fulfilled",
+    "result": {
+      "content": "No issues found in 'Red Computing/Red Computing/Models/GPUBenchmark.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+      "success": true
+    }
+  }
+]

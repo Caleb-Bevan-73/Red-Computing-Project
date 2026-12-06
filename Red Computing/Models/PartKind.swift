@@ -1,6 +1,6 @@
 import Foundation
 
-enum PartKind: String, CaseIterable, Identifiable, Codable {
+nonisolated enum PartKind: String, CaseIterable, Identifiable, Codable {
     case cpu = "CPU"
     case gpu = "GPU"
     case motherboard = "Motherboard"
@@ -11,12 +11,12 @@ enum PartKind: String, CaseIterable, Identifiable, Codable {
     var id: String { rawValue }
     var title: String {
         switch self {
-        case .cpu: "Processor"
-        case .gpu: "Graphics card"
-        case .motherboard: "Motherboard"
-        case .ram: "Memory kit"
-        case .storage: "Storage drive"
-        case .psu: "Power supply"
+        case .cpu: String(localized: "Processor")
+        case .gpu: String(localized: "Graphics card")
+        case .motherboard: String(localized: "Motherboard")
+        case .ram: String(localized: "Memory kit")
+        case .storage: String(localized: "Storage drive")
+        case .psu: String(localized: "Power supply")
         }
     }
 }

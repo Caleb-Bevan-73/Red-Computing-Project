@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"Skip Intro" IN identifiers'

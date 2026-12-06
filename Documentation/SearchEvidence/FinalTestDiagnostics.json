@@ -1,0 +1,67 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Red ComputingTests/SearchTests.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/SearchTests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Red ComputingTests/ViewModelTests.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/ViewModelTests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingAccessibilityTests\\/SearchUITests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+          "success": true
+        }
+      }
+    }
+  }
+]

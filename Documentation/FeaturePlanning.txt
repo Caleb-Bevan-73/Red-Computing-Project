@@ -1,0 +1,110 @@
+RED COMPUTING — HISTORY REVIEW AND FEATURE PLANNING
+Prepared: 2026-12-04
+
+Latest planning follow-up — 2026-12-05: Read the LATEST PLANNING REFRESH section in Documentation/FeaturePlanningFollowUp2026-12-05.txt and current FiltersReview.txt. Filters implementation and follow-up review are complete with documented tooling/manual limits; older in-progress notes below are historical. Navigation, saved-build management/comparison and onboarding remain proposed next choices. Original historical prompt bodies remain unchanged.
+
+Current planning status — 2026-12-05
+Read Documentation/PlanningContextRefresh.txt before using the historical proposals below. Accessibility, Reliable App States, Sharing Builds and contextual Search have since been implemented and reviewed. Filters beyond the existing Hide known incompatible toggle, Clear Navigation, guided onboarding and the new icon refinement remain planning topics. Earlier statements below that sharing/search are absent or that all options are unimplemented describe older revisions. Original prompt bodies remain historical originals and are not updated by this note. Latest verification/IDE limitations are in PostSearchAppReview.txt; no new build/tests were run for this refresh.
+
+Later implementation update — 2026-12-04
+The user subsequently authorized and implemented Reliable App States. Documentation/ReliableAppStatesImplementation.txt supersedes the storage, workspace ownership, feature-status and verification claims in this historical record. Other proposed features remain unimplemented unless separately recorded. Preserve the earlier observations below as historical evidence.
+
+Current-status correction from the later readiness review: the source observations and proposals below preserve earlier planning. Accessibility (I) was subsequently implemented and corrected; consult AccessibilityCorrections.txt for actual verification and limits. Later prompts were drafted for J through N and H, but those features remain unimplemented. Onboarding's later user direction requires a real named saved-build completion and a media tour. See ReadinessReview.txt and each feature's planning record before drafting or executing further prompts.
+
+Evidence and scope
+Read the user requests and assistant final answers from the six prior Red Computing sessions in the supplied 2026 log folder. Excluded the unrelated Test project; the December session is this conversation. Overlapping history was deduplicated in ConversationReference.txt. The log filenames identify sessions, not necessarily the dates of every message they contain.
+Inspected current build configuration/workspace, component catalog, build view model, persistence, compatibility evaluator, comparison view models, GPU dataset, guide library, tab structure, and saved-build controls using Xcode tools. Located the three test files and read ComponentResearch.txt. This is a targeted source review, not a complete audit. No build, tests, or simulator workflows were run in this review.
+Older archived attachments mentioned inside the logs were not independently opened. Some historical assistant claims may be wrong or out of date; current source inspection takes precedence for implementation planning.
+
+Navigation to the source conversations
+Main development and architecture: 11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl
+Greeting-only session: 11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl
+Warning fix and explicit revert: 11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl
+Overlapping saved-build work: 11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl
+Component/UI verification: 11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl
+Context recovery, TestFlight, content, and release questions: 11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl
+Paths above are relative to the supplied sessions/2026 folder.
+
+Existing behavior confirmed in inspected source
+- Three tabs: My Builds, Compare, Learn.
+- Curated editor catalog: two CPUs, two GPUs, two motherboards, two RAM kits, two storage drives, two PSUs. Twelve products total. One selected product per category; incomplete builds are allowed.
+- BuildConfiguration stores six component IDs. BuildWorkspace stores the editable configuration, saved snapshots, and active saved-build ID.
+- MyBuildsViewModel coordinates selection, saving, copying, naming, switching, cancellation, and errors. BuildStore encodes the workspace to UserDefaults; old CPU/GPU draft migration and missing-field decoding exist.
+- Explicit Save updates a named snapshot; Save as New creates a UUID copy. Draft persistence is separate from changing the saved snapshot.
+- Compatibility has compatible, incompatible, conditional, and unknown results. Selection rejects known incompatible candidates. Case fit, cooling, exact memory qualification and some other constraints are explicitly unverified.
+- GPU comparison uses a separate fixed 48-entry dataset attributed in code to Tom's Hardware, with 1080p/1440p/4K values. These are not 48 selectable editor GPUs and do not predict an arbitrary complete build's performance.
+- CPU comparison uses Example CPU A/B/C fictional scores. It is not real CPU performance data.
+- Four guide articles are present. Prior logs describe searchable Learn and linked manufacturer resources.
+- No rename/delete actions appear in the inspected saved-build view/model. No price fields appear in the inspected catalog. Existing component research explicitly records no pricing, totals, sharing, or export.
+
+Historical work and verification
+The main development conversation reports an iOS-first conversion, My Builds rename, dedicated view models, persistence/compatibility work, icon generation and revision, concurrency cleanup, and later consolidation into ComponentCatalog and PartResourceViewModel.
+Earlier simulator failures were reported honestly; later logs report successful limited UI checks. Do not treat every workflow as visually tested. A component/UI pass explicitly excluded storage/PSU selections and saved-build UI workflows.
+The final development answers report a clean build and 18 passing tests. These are historical results, not a fresh health check.
+A separate session explicitly reverted its own ComparisonViewModel warning fix. Do not infer the final source solely from that session; the current source has a convenience initializer using ComponentCatalog.parts.
+
+Question and answer index (historical answers, summarized)
+1. Is MVVM already correct? Initially no dedicated view models existed; the assistant reported a refactor and later reviews. Current source includes models, views, observable view models, compatibility, and persistence layers.
+2. Which files/folders fit MVVM? Models carry data/domain concepts, views present UI, view models coordinate screen state/actions, and supporting services handle reusable operations. Not every small display view needs a separate view model.
+3. Are shared services consistent with MVVM? Yes, as previously explained: persistence and compatibility can be injected or delegated without introducing global mutable state. This remains consistent with the approved agreement.
+4. Where/how do I save a build? My Builds > Saved Builds > Save > enter a name. Save updates the active named snapshot; Save as New makes a separate copy. Incomplete builds can be saved. The user said they found it; this alone does not prove the interface needs redesign.
+5. Can the icon be redone? The assistant reported replacing the large front fan with a normal red PC tower. Preserve that direction unless asked to change it.
+6. Why errors/warnings? Logs describe both real concurrency warnings and stale Xcode diagnostics. Each new report requires evidence; do not assume future errors are stale.
+7. Did I already request My Builds? Yes. The logs contain the request and confirmation; current tab source uses My Builds.
+8. Do new chats retain context, and can archived chats be used? Previous answers said context is not automatically complete and attached transcripts can be read. Earlier wording that transcripts could not be opened was too broad for an explicitly supplied accessible path. This review reads the provided files; that is context use, not retraining.
+9. Where are the relevant logs? The previous conversation eventually identified Xcode's CodingAssistant/codex/sessions location. The general ~/.codex/archived_sessions attachments were reported unrelated. This review does not independently establish their contents.
+10. How do I fix a stuck older chat? Historical suggestions included pending approvals, restarting Xcode, and continuing a fresh chat with a handoff. No verified repair of the broken thread was established.
+11. What subtitle/categories? Proposed subtitle: Plan your next PC build. Proposed categories: Utilities and Reference. These were suggestions, not evidence of saved App Store Connect selections.
+12. Are external links the only third-party content? No: the November review identified the bundled GPU benchmark dataset. Rights/permission remained unresolved in the provided conversation. No new legal conclusion is made here, and attribution must not be treated as proof of permission.
+13. Does educational purpose settle copyright? The historical answer said it does not automatically settle permission or fair use. Do not present the app as legally cleared.
+14. What encryption settings? The prior code review recommended no custom/non-exempt encryption declaration, and the assistant reported setting ITSAppUsesNonExemptEncryption to NO and verifying a build. Not reverified here; reassess if capabilities change.
+15. Are server notifications needed? Previously described as unnecessary for the then-current app without purchases/subscriptions. Not a permanent rule for future features.
+16. Does the app collect data? The earlier review recommended no collection based on local-only builds and no analytics/ads SDKs. This is historical advice, not a fresh privacy audit; accounts, sync, analytics, or remote services require reassessment.
+17. Why China compliance fields/signing errors? Prior answers discussed distribution-region settings and development-device provisioning, including the distinction from TestFlight. Account settings and successful distribution were not independently established by this review.
+18. What release text/test details? The assistant drafted descriptions, beta notes, reviewer notes, and test areas: components, snapshots, unsaved changes, persistence, comparisons, guides, larger text, and Dark Mode. Drafted text is not evidence it was submitted or approved.
+
+Feature options for discussion — none approved or implemented
+A. Manage saved builds: rename and delete, with explicit behavior for the active build, unsaved edits, cancellation, and recovery. Builds on existing persistence; modest scope compared with introducing a backend.
+B. Compare two saved configurations: component differences and compatibility differences first. Decide how incomplete builds and matching parts appear. Do not invent full-system FPS or prices.
+C. Explain compatibility in context: show what failed, why it matters, and what action resolves it. Keep manual acknowledgments separate from machine-verified results. Existing article/link surfaces may be reused.
+D. Budget planning: start by discussing manual prices versus live data. Define currency, unknown prices, quantities, and whether saved builds retain historical prices before designing totals. No fabricated retailer prices.
+E. Cases and cooling: closes some known coverage gaps, but requires exact dimensions, mounting, clearance and cooling data, additional categories, migration, and carefully limited compatibility claims. This is a larger data/validation task.
+F. Broader component catalog: requires maintainable provenance, stable IDs, update/removal policy, compatibility coverage, and handling saved products no longer available. It should not be a bulk list of names without specifications.
+G. More useful performance comparisons: choose permitted data and comparable test methods first. Decide whether to replace, remove, or retain fictional CPU demonstrations. Do not mix unrelated benchmark suites or assume attribution grants redistribution rights.
+H. Build summary sharing: agree on text versus structured export/import; whether to include unresolved compatibility notes, names, source dates, and missing products. Reuse one active/saved configuration as the source. Documentation/BuildSharingPlanning.txt records the 2026-12-04 source review, Apple sharing/file-type research, proposed summary-first scope, editable-copy expansion, public-format/import considerations and acceptance cases. Planning only; source choice and transfer scope await the user.
+
+I. Accessibility of existing workflows: improve native VoiceOver semantics, large-text layouts, contrast, input targets and chart access across existing screens. Documentation/AccessibilityPlanning.txt records the 2026-12-04 source review and official research, options, acceptance criteria and unresolved scope questions. System-driven improvements are recommended first; settings/narration are separate optional proposals. No implementation or App Store support declaration is approved.
+
+J. Reliable App States: make storage status, snapshot-versus-draft wording, error ownership, recovery after failed loading, and cancel/switch outcomes predictable. Documentation/ReliableAppStatesPlanning.txt records the 2026-12-04 code review, official storage/UI research, proposed scope and tests. No explicit earlier specification was found in these notes; current interpretation and any backup/storage migration remain proposals, not approved implementation.
+
+K. Search: improve contextual component/GPU/saved-build lookup and refine existing Learn search, with global search as a separate scope decision. Documentation/SearchPlanning.txt records the 2026-12-04 current-code review, matching/scope proposals, MVVM/growth design, verification cases and balanced assessment. No broader search implementation is approved; current Learn input is being corrected under the separate accessibility task.
+
+L. Filters: narrow the component browser using typed category-specific attributes and existing compatibility results, sharing query/filter state with the Search proposal. Documentation/FiltersPlanning.txt records the 2026-12-04 source-backed facet inventory, missing-data/combination rules, UI/MVVM/growth proposals, optional benchmark threshold and acceptance cases. Research only; first facets/screens and interaction policy remain proposals.
+
+M. Guided app onboarding: brief optional introduction plus opt-in guidance through actual component/check/save tasks, using the authoritative current draft and existing unsaved-work protection. Documentation/OnboardingPlanning.txt records the 2026-12-04 source/API review, TipKit limits, eligibility/resume/version policy, MVVM ownership and validation cases. Planning only; intro-versus-guide and real-draft-versus-sandbox choices await the user.
+
+N. Clear Navigation: preserve the three-tab structure, make the My Builds Compare shortcut target the existing tab, retain contextual guide Back behavior, clarify labels and add lightweight within-build section wayfinding. Documentation/NavigationPlanning.txt records the 2026-12-04 source map, state/intent findings, MVVM/native API options, future integration and acceptance cases. Planning only; navigation policies await user scope approval.
+
+Proposed planning approach
+First decide the audience and most important user task. Then take one feature through user workflow, data needs, failure/cancel behavior, MVVM responsibilities, migration, and acceptance examples. Write the implementation prompt once those decisions are clear. These proposals do not authorize implementation.
+
+Reusable implementation-prompt structure
+Goal and audience: [user task and reason].
+Current behavior: [verified files/behavior; keep historical reports separate].
+Required behavior: [observable actions and outcomes].
+Data and sources: [fields, IDs, provenance, currency/date or licensing needs].
+Edge cases: [empty/incomplete builds, unsaved changes, cancellation, failures, unavailable products].
+Architecture: preserve mandatory MVVM, one authoritative configuration, independent saved snapshots, and appropriate shared services.
+Compatibility/migration: [old saves and current supported behavior].
+Scope: [included work and explicit exclusions].
+Acceptance examples: [concrete before/action/after cases].
+Validation: relevant diagnostics/build and focused behavioral tests; report actual results and limits.
+Stop conditions: explain and ask before an architectural exception or a material unresolved product decision; avoid unrelated refactors.
+
+Official prompting source consulted
+OpenAI Codex Prompting Guide, opened 2026-12-04:
+https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide
+The project-specific structure above is a planning proposal, not a mandatory OpenAI template.
+
+Next discussion
+Unanswered: Who should the next iteration primarily serve, and what should they be able to accomplish better? Suggested choices: first-time builders learning parts; planners maintaining and comparing configurations; performance-focused users evaluating hardware.

@@ -1,58 +1,111 @@
 import SwiftUI
+import Accessibility
 
 struct MyBuildsView: View {
-    @State private var viewModel = MyBuildsViewModel()
+    @Bindable var viewModel: MyBuildsViewModel
+    @Bindable var transfer: BuildTransferViewModel
+    var onboarding: OnboardingViewModel? = nil
+    @Binding var editorNavigation: BuildEditorNavigation
+    @State private var announcedFeedbackID: UUID?
+    @State private var namingSheetVisible = false
+
+    private func destinationBinding(for route: BuildEditorDestination) -> Binding<Bool> {
+        $editorNavigation[dynamicMember: \.[presenting: route]]
+    }
 
     var body: some View {
-        @Bindable var viewModel = viewModel
-
-        ScrollView {
-            VStack(alignment: .leading, spacing: 26) {
-                PageIntroView(eyebrow: "RED COMPUTING / WORKSHOP", title: "Your next build\nstarts here.",
-                          subtitle: "Choose your parts. Understand your options. Build with confidence.", icon: "square.stack.3d.up")
-                SavedBuildsView(viewModel: viewModel)
-
-                VStack(alignment: .leading, spacing: 18) {
-                    Label("Your core components", systemImage: "cpu").font(.title3.bold())
-                    Text("Choose one component in each category. Incomplete builds can be saved.")
-                        .font(.subheadline).foregroundStyle(.secondary)
-                    ForEach(viewModel.componentKinds) { kind in
-                        PartPickerView(kind: kind, viewModel: viewModel)
-                        Divider()
+        // Separate the reading viewport from translucent navigation and tab bars.
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 26) {
+                    PageIntroView(eyebrow: "RED COMPUTING / WORKSHOP", title: "Your next build\nstarts here.",
+                              subtitle: "Choose your parts. Understand your options. Build with confidence.", icon: "square.stack.3d.up")
+                    if let onboarding {
+                        if let saved = onboarding.completedBuild {
+                            GuidedBuildCompletionView(saved: saved) {
+                                onboarding.dismissCompletion()
+                                viewModel.openBuild(saved.id)
+                            }.id("guideCompletion")
+                        }
+                        if let lesson = onboarding.lesson, lesson == .save, viewModel.storageAvailable,
+                           !viewModel.showingRecovery, !viewModel.showingBackupConfirmation {
+                            BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
+                        }
                     }
-                    Text("\(viewModel.selectedParts.count) of \(viewModel.componentKinds.count) components selected")
-                        .font(.caption).foregroundStyle(.secondary)
-                }
-                .workshopCard()
-
-                BuildCompatibilityView(checks: viewModel.compatibilityChecks)
-
-                VStack(alignment: .leading, spacing: 14) {
-                    Text("Made for your build").font(.title2.bold())
-                    if viewModel.selectedParts.isEmpty {
-                        Label("Select components to unlock matching manufacturer resources.", systemImage: "link")
-                            .foregroundStyle(.secondary)
-                            .workshopCard()
+                    SavedBuildsView(viewModel: viewModel, transfer: transfer)
+                    if let details = viewModel.retainedTransferDetails {
+                        RetainedTransferDetailsView(details: details).workshopCard()
                     }
-                    ForEach(viewModel.selectedParts) { part in
-                        PartResourceView(part: part)
+
+                    if let onboarding, let lesson = onboarding.lesson,
+                       lesson == .select || lesson == .inspect, viewModel.storageAvailable {
+                        BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
                     }
-                    ArticleLinkView(article: .compatibility)
-                    ArticleLinkView(article: .checklist)
+                    VStack(alignment: .leading, spacing: 18) {
+                        Label("Your core components", systemImage: "cpu").font(.title3.bold())
+                            .accessibilityAddTraits(.isHeader)
+                            .accessibilityIdentifier("coreComponentsHeading")
+                        Text("Choose one component in each category. Incomplete builds can be saved.")
+                            .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
+                        ForEach(viewModel.componentKinds) { kind in
+                            PartPickerView(kind: kind, viewModel: viewModel, isBrowsing: destinationBinding(for: .component(kind))) { onboarding?.didInspect($0) }
+                            Divider()
+                        }
+                        Text("\(viewModel.selectedComponentCount) of \(viewModel.componentKinds.count) components selected")
+                            .font(.caption).foregroundStyle(WorkshopTheme.secondaryText)
+                    }
+                    .workshopCard()
+
+                    if let onboarding, onboarding.lesson == .understand, viewModel.storageAvailable {
+                        BuildGuidanceCard(onboarding: onboarding, lesson: .understand).id("guidance")
+                    }
+                    BuildCompatibilityView(checks: viewModel.compatibilityChecks)
+
+                    VStack(alignment: .leading, spacing: 14) {
+                        Text("Made for your build").font(.title2.bold())
+                            .accessibilityAddTraits(.isHeader)
+                        if viewModel.selectedParts.isEmpty {
+                            Label("Select components to unlock matching manufacturer resources.", systemImage: "link")
+                                .foregroundStyle(WorkshopTheme.secondaryText)
+                                .workshopCard()
+                        }
+                        ForEach(viewModel.selectedParts) { part in
+                            PartResourceView(part: part)
+                        }
+                        ArticleLinkView(article: .compatibility, presentation: destinationBinding(for: .compatibilityGuide))
+                        ArticleLinkView(article: .checklist, presentation: destinationBinding(for: .purchaseChecklist))
+                    }
+                    Button {
+                        editorNavigation[presenting: .comparison] = true
+                    } label: {
+                        Label("Explore performance comparisons", systemImage: "arrow.up.right")
+                            .font(.headline).frame(maxWidth: .infinity).padding()
+                    }
+                    .buttonStyle(WorkshopButtonStyle())
+                    .navigationDestination(isPresented: destinationBinding(for: .comparison)) {
+                        ComparisonView()
+                    }
                 }
-                NavigationLink {
-                    ComparisonView()
-                } label: {
-                    Label("Explore performance comparisons", systemImage: "arrow.up.right")
-                        .font(.headline).frame(maxWidth: .infinity).padding()
-                }
-                .buttonStyle(.bordered)
+                .padding(24)
+                .frame(maxWidth: 850)
+                .frame(maxWidth: .infinity)
             }
-            .padding(24)
-            .frame(maxWidth: 850)
-            .frame(maxWidth: .infinity)
+            .onChange(of: onboarding?.lesson) { _, lesson in
+                if lesson != nil { proxy.scrollTo("guidance", anchor: .top) }
+            }
+            .onChange(of: onboarding?.completedBuild?.id) { _, id in
+                if id != nil { proxy.scrollTo("guideCompletion", anchor: .top) }
+            }
         }
+        .scrollEdgeEffectHidden()
+        .padding(.vertical, 16)
         .navigationTitle("My Builds")
+        .fileImporter(isPresented: $transfer.showingFileImporter, allowedContentTypes: [.redBuild]) { result in
+            switch result {
+            case .success(let url): transfer.receive(url, workspace: viewModel)
+            case .failure(let error): transfer.notice = error.localizedDescription
+            }
+        }
         .confirmationDialog("Save your changes before continuing?",
                             isPresented: $viewModel.showingUnsavedChanges,
                             titleVisibility: .visible) {
@@ -62,8 +115,34 @@ struct MyBuildsView: View {
         } message: {
             Text("Your saved builds will stay unchanged unless you save.")
         }
-        .sheet(isPresented: $viewModel.showingNamePrompt, onDismiss: viewModel.cancelNaming) {
-            BuildNameView(viewModel: viewModel)
+        .onChange(of: viewModel.showingUnsavedChanges) { _, visible in
+            if !visible { viewModel.switchDialogDidDismiss() }
         }
+        .onChange(of: viewModel.errorMessage) { _, message in
+            // The sheet owns focus for its own error; do not speak it twice.
+            if let message, !viewModel.showingNamePrompt {
+                AccessibilityNotification.Announcement(message).post()
+            }
+        }
+        .onChange(of: viewModel.operationFeedback?.id) { _, _ in
+            announceCompletion()
+        }
+        .sheet(isPresented: $viewModel.showingNamePrompt, onDismiss: {
+            viewModel.cancelNaming()
+            namingSheetVisible = false
+            announceCompletion()
+        }) {
+            BuildNameView(viewModel: viewModel)
+                .onAppear { namingSheetVisible = true }
+        }
+    }
+
+    private func announceCompletion() {
+        guard !namingSheetVisible, !viewModel.showingNamePrompt, !viewModel.showingUnsavedChanges,
+              let feedback = viewModel.operationFeedback, feedback.id != announcedFeedbackID else { return }
+        announcedFeedbackID = feedback.id
+        var announcement = AttributedString(feedback.message)
+        announcement.accessibilitySpeechAnnouncementPriority = .low
+        AccessibilityNotification.Announcement(announcement).post()
     }
 }

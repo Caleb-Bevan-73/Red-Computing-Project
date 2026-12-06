@@ -1,0 +1,13 @@
+Agent intentionally stopped the obsolete test-helper run after the component failure. This is partial progress, not a complete nine-test result.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testCompareAccessibilityAudit]' started.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testCompareAccessibilityAudit]' passed (17.766 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnAccessibilityAudit]' started.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnAccessibilityAudit]' passed (19.344 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnSearchAndEmptyResults]' started.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnSearchAndEmptyResults]' passed (18.903 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testMyBuildsAccessibilityAudit]' started.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testMyBuildsAccessibilityAudit]' passed (36.537 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.SearchUITests testComponentScopeFilteringValidationAndHiddenSelection]' started.
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:29: error: -[Red_ComputingAccessibilityTests.SearchUITests testComponentScopeFilteringValidationAndHiddenSelection] : failed - Could not expose Select ASUS TUF GAMING Z790-PLUS WIFI
+Test Case '-[Red_ComputingAccessibilityTests.SearchUITests testComponentScopeFilteringValidationAndHiddenSelection]' failed (108.491 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.SearchUITests testGPURankingsKeepChartHighlightAndQueryAcrossResolution]' started.

@@ -4,20 +4,48 @@ import Observation
 @MainActor
 @Observable
 final class KnowledgeViewModel {
-    var query = ""
-    private let library: [GuideArticle]
+    var query = "" { didSet { applySearch() } }
+    let filters = FilterViewModel()
+    private(set) var textMatchCount = 0
+    private(set) var articles: [GuideArticle] = []
+    private(set) var libraryIsEmpty = true
+    private(set) var totalCount = 0
+    @ObservationIgnored private var library: [GuideArticle]
+    @ObservationIgnored private var locale: Locale
+    @ObservationIgnored private var records: [SearchRecord<GuideArticle>] = []
 
-    convenience init() {
-        self.init(library: GuideArticle.library)
-    }
+    convenience init() { self.init(library: GuideArticle.library) }
 
-    init(library: [GuideArticle]) {
+    init(library: [GuideArticle], locale: Locale = .current) {
         self.library = library
+        self.locale = Locale(identifier: locale.identifier)
+        filters.onChange = { [weak self] in self?.applySearch() }
+        prepare()
     }
 
-    var articles: [GuideArticle] {
-        library.filter {
-            query.isEmpty || "\($0.title) \($0.summary) \($0.body)".localizedCaseInsensitiveContains(query)
-        }
+    func replaceLibrary(_ library: [GuideArticle]) {
+        guard self.library != library else { return }
+        self.library = library
+        prepare()
+    }
+
+    func updateLocale(_ locale: Locale) {
+        guard self.locale.identifier != locale.identifier else { return }
+        self.locale = Locale(identifier: locale.identifier)
+        prepare()
+    }
+
+    private func prepare() {
+        records = library.map { SearchAdapters.article($0, locale: locale) }
+        filters.synchronize(FilterAdapters.articles.map { $0.facet(in: library, locale: locale) }, locale: locale)
+        libraryIsEmpty = library.isEmpty
+        totalCount = library.count
+        applySearch()
+    }
+
+    private func applySearch() {
+        let matches = LocalSearch.results(records, query: SearchQuery(query, locale: locale))
+        textMatchCount = matches.count
+        articles = matches.filter { FilterEngine.matches($0, definitions: FilterAdapters.articles, criteria: filters.criteria) }
     }
 }

@@ -1,6 +1,6 @@
 import Foundation
 
-struct SavedBuild: Identifiable, Codable, Equatable {
+nonisolated struct SavedBuild: Identifiable, Codable, Equatable, Sendable {
     let id: UUID
     var name: String
     var configuration: BuildConfiguration

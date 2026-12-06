@@ -1,0 +1,34 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 2
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/test-console-log-2026-12-05T01-55-44-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/D448FD34-3BE3-4132-95E6-CDF853728C60.txt",
+  "results": [
+    {
+      "displayName": "testEmptySharingAndFilePickerCancellation()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "2 tests: 2 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 2,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.05_01-55-44--0500.xcresult"
+}

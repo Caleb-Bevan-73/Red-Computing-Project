@@ -1,0 +1,34 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 2
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/test-console-log-2026-12-04T23-50-16-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/5E676023-A4BD-4D1C-A533-E890018264F9.txt",
+  "results": [
+    {
+      "displayName": "testLoadFailureRemainsDiscoverable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "2 tests: 2 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 2,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.04_23-50-16--0500.xcresult"
+}

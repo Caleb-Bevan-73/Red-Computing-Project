@@ -1,0 +1,42 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/Views/ContentView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red Computing\\/Views\\/ContentView.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/ContentView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red Computing/Views/ContentView.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red Computing/Views/ContentView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+          "success": true
+        }
+      }
+    }
+  }
+]

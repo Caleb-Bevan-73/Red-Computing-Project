@@ -1,0 +1,38 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 21408, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Filters', hitPoint: {195.0, 90.0}
+         StaticText, {{165.3, 72.3}, {59.3, 25.3}}, label: 'Filters', hitPoint: {195.0, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, -1577.7}, {390.0, 2264.3}}, hitPoint: {195.0, 343.3}
+              StaticText, {{24.0, -486.0}, {342.0, 638.7}}, label: 'Choose any values within a group. Different groups and search must all match. Items with unspecified values may be excluded by active requirements.', hitPoint: {195.0, 76.3}
+              StaticText, {{44.0, 192.7}, {279.3, 187.3}}, label: 'Minimum benchmark FPS', hitPoint: {183.7, 286.3}
+              StaticText, {{44.0, 392.0}, {246.7, 174.7}}, label: 'Units: FPS · Inclusive minimum', hitPoint: {167.3, 479.3}
+              TextField, {{44.0, 578.7}, {302.0, 64.0}}, identifier: 'filterMinimum-minimum-fps', label: 'Minimum benchmark FPS, frames per second', placeholderValue: 'No minimum', hitPoint: {195.0, 610.7}
+               Other, {{44.0, 609.7}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 624.7}
+                Other, {{47.0, 636.7}, {296.0, 3.0}}, hitPoint: {195.0, 638.2}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{357.0, 117.0}, {30.0, 569.7}}, label: 'Vertical scroll bar, 4 pages', value: 100%, hitPoint: {372.0, 401.8}
+              Other, {{384.0, 503.3}, {3.0, 180.3}}, hitPoint: {385.5, 593.5}
+             Other, {{357.0, 117.0}, {30.0, 569.7}}, label: 'Vertical scroll bar, 4 pages', value: 100%, hitPoint: {372.0, 401.8}
+              Other, {{384.0, 503.3}, {3.0, 180.3}}, hitPoint: {385.5, 593.5}
+            Button, {{225.3, 710.7}, {148.7, 83.3}}, identifier: 'filtersDone', label: 'Done', hitPoint: {299.7, 752.3}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}

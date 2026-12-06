@@ -9,12 +9,14 @@ struct ViewModelTests {
         #expect(model.comparisonKinds == [.cpu, .gpu])
         model.gpuComparison.resolution = .ultraHD
         model.gpuComparison.selectedGPU = "RX 7800 XT"
+        model.gpuComparison.query = "RX"
         model.kind = .cpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .cpu })
         model.kind = .gpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .gpu })
         #expect(model.gpuComparison.resolution == .ultraHD)
         #expect(model.gpuComparison.selectedGPU == "RX 7800 XT")
+        #expect(model.gpuComparison.query == "RX")
     }
 
     @Test func rankingsFollowResolutionAndHandleEmptyData() {
@@ -39,6 +41,8 @@ struct ViewModelTests {
         model.query = ""
         #expect(model.articles.count == GuideArticle.library.count)
         let detail = ArticleDetailViewModel(article: .compatibility)
+        #expect(detail.paragraphs.joined(separator: "\n\n") == detail.article.body)
+        #expect(detail.paragraphs.count == 2)
         #expect(detail.sourceURL?.absoluteString == GuideArticle.compatibility.source)
         #expect(!detail.relatedArticles.contains { $0.id == detail.article.id })
         #expect(detail.relatedArticles.count == GuideArticle.library.count - 1)

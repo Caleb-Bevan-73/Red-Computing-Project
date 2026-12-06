@@ -1,0 +1,71 @@
+{
+  "contentVersion": 1,
+  "captureDate": "2026-12-05/06",
+  "assets": [
+    {
+      "path": "Red Computing/Assets.xcassets/TourChecks.imageset/TourChecks.png",
+      "bytes": 94412,
+      "sha256": "f02a1ba6e804c7dd2d5afe0e4191ca4eeda9a3f6de038af687890fe366c361f2"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/TourCompare.imageset/TourCompare.png",
+      "bytes": 98199,
+      "sha256": "55162b9ed0536cee258fba435274c2d19d74c862671c8947dc390f0707d9e1ab"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/TourComponents.imageset/TourComponents.png",
+      "bytes": 78133,
+      "sha256": "b08e8f649d8b1672d51e8ba2457a1f9a658a3825381139291f6b149bd7a00487"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/TourLearn.imageset/TourLearn.png",
+      "bytes": 131321,
+      "sha256": "03dd69164df392ea5c85d6d726f048cc5f4b96815b4ef3960ada6ae21237c9f5"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/TourSaved.imageset/TourSaved.png",
+      "bytes": 71160,
+      "sha256": "5fc30428411e93498c3bc471226a3eddd5e38cfa2f987b753cf6c3c3da073dca"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/WelcomeTower.imageset/WelcomeTower.png",
+      "bytes": 1194895,
+      "sha256": "4e6586fd6492888a612d8b90af6ee255419cca201316bcb763bf37adcb582978"
+    },
+    {
+      "path": "Red Computing/TourSelection.mp4",
+      "bytes": 956991,
+      "sha256": "2e78dd91b618d797b1ba4888e82b339db2bbab2edeb9d925a1f725decd881f18",
+      "durationSeconds": 14,
+      "dimensions": "592x1280",
+      "audioTracks": 0
+    }
+  ],
+  "totalBundledSourceBytes": 2625111,
+  "provenance": "Genuine current Red Computing app captures in UUID-isolated workspace on disposable iOS27.2 simulators. WelcomeTower is exact approved AppIcon source copy, shipping icon unchanged.",
+  "supportedCaptureLayouts": [
+    {
+      "simulator": "iPhone17e",
+      "os": "iOS27.2",
+      "logicalPoints": "390x844",
+      "orientation": "portrait",
+      "appearance": "light",
+      "textSize": "Large"
+    },
+    {
+      "simulator": "iPad(A16)",
+      "os": "iPadOS27.2",
+      "logicalPoints": "820x1180",
+      "orientation": "portrait",
+      "appearance": "dark",
+      "textSize": "Large"
+    }
+  ],
+  "runtimeLayoutPolicy": "Adaptive phone/tablet scrollable native SwiftUI; essential instructions are readable text independent of screenshot scale. Broader layouts require verification.",
+  "videoSourceTrimSeconds": {
+    "start": 3,
+    "end": 17,
+    "originalDuration": 28.985
+  },
+  "captureWorkspaceNamespace": "C884E553-FBC3-435F-993F-DCD3CA7BFDBD"
+}

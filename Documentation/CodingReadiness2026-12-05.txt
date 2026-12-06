@@ -1,0 +1,206 @@
+POST-FILTERS CODE AND CONVERSATION READINESS — 2026-12-05
+Status: Requested all-code and supplied-conversation review complete; ready for the next explicit coding prompt. This section supersedes the earlier64-file/pre-Filters readiness snapshot retained below.
+
+Request: Read all project code and supplied Red Computing logs again; prepare to start coding. No new feature, cleanup, merge, deployment or execution of historical implementation prompts inferred.
+
+Reading completed
+- All69 Swift files (57 app,9 model/service-test,3 UI-test files),8749 filesystem lines, through XcodeRead. MyBuildsViewModel's600-line tool limit was completed with601–660; aggregate display gaps were recovered using targeted reads. Source inventory below records file hashes at review completion.
+- Current project.xcproj, both shared schemes, BuildTransfer-Info.plist and all3 asset-catalog Contents.json files. Current supported platforms remain iPhone/iPad, deployment27.2; app default isolation MainActor, Swift language setting5.0 with approachable concurrency. No alternate-language code/scripts were returned by the scoped source-extension inventory. No settings changed.
+-20 Red Computing session files from supplied2026 folder;1 unrelated Test excluded. Reread269 distinct user/final-answer records in the snapshot, with exact repeated role/text omitted and repeated fenced blocks referenced to their first occurrence. Method intentionally excludes commentary/progress, raw tool events and nested historical attachments; no exhaustive raw-log claim. Session-start filenames do not date all contained messages. Later live-session messages are outside the fixed extraction snapshot.
+- Current AGENTS/history/index and Filters implementation/review; earlier planning/Q&A reconciled with actual current code. Some larger initial outputs were truncated; targeted reads recovered source/log gaps and subsequent document chunks covered the remaining handoff text. Official model ownership documentation refreshed with Xcode DocumentationSearch; applied relevant SwiftUI specialist state/structure guidance, not exhaustive documentation research.
+
+Current contracts and extension boundaries
+App-owned MyBuildsViewModel remains the sole editable workspace owner. Models/services retain domain, compatibility, storage and transfer responsibilities; focused observable VMs coordinate screen state; views own composition/focus/native presentation. FIFO/revisions/commit tokens and non-suspending BuildStore actor transactions remain intact. No MVVM exception is needed for readiness.
+Private storage v2 reads1/2, preserves legacy/journal/tombstone precedence, validates backup/recovery and blocks unsupported data. Primary replacement is the commit point; backup failure is a warning after success. Draft persistence differs from explicit snapshot saving. Partial builds and unavailable references remain valid/preserved until explicit change.
+Public .redbuild v1 remains separate from workspace storage, with bounded inert optional-field/category retention, immutable current-versus-saved previews, fresh-UUID confirmed import, current draft preserved and separately protected Open. Trusted manufacturer links are initially off; no delivery guarantee from sheet dismissal.
+Search uses literal all-term locale folding and stable relevance, significant SKU punctuation, approved adapters and explicit source/build/locale invalidation. GPU list filtering preserves full chart/highlight/FPS ordering and stays separate from editor product selection.
+Filters are implemented: typed descriptors/adapters/predicates, per-context transient criteria, OR within a facet and AND across query/facets, inclusive finite nonnegative minima, missing values nil, unavailable criteria restrictive until cleared, reset independent of query. Units remain kit GB/decimal storage GB/MT/s/rated PSU W/bundled benchmark FPS. Prepared CatalogIndex preserves original first-match rule semantics; query/facet edits reuse contextual compatibility. Filter UI has adaptive footer and explicit view-owned editing dismissal. See FiltersImplementation.txt for exact extension recipes; do not persist browsing filters in builds.
+Current shipped data remains12 selectable editor products/six categories,48 separate benchmark entries/four guides and fictional CPU example scores. Manufacturer/specification recency and benchmark redistribution rights were not newly established. Product-specific compatibility prose/assumptions need review when the catalog expands.
+Clear Navigation, saved rename/delete/comparison, onboarding/media and icon refinement remain proposed/drafted. My Builds still creates a separate Compare destination. Onboarding's real-save/media requirement is settled; skip-after-video versus assistant immediate-skip proposal remains unresolved if that feature is chosen. Partner component/chart/core work and independent main/debug/integration roles remain preserved; this review performs no two-clone merge.
+
+Fresh verification versus prior evidence
+- BuildProject23:42:07 succeeds0.526s, errors[]. Incremental build only; no clean rebuild or runtime launch.
+- Structured warning-or-higher log0/buildIsRunning=false and Issue Navigator0. Detailed log still includes prior23:26:28 App Intents metadata/no-framework warning at line512; not a warning-free full log claim. No setting/framework workaround introduced.
+- SavedBuildsView live diagnostics succeeds with0 findings. Full69-file diagnostic cleanliness belongs to the earlier Filters review, not a fresh all-file scan here. Intermittent SourceEditor failures can recur.
+- No test suite, UI session, simulator interaction or performance workload run here. Prior Filters review independently verified113 model executions/110 functions, phone10/10 and tablet batches; retain exact attribution and failures in FiltersReview.txt. Never treat an empty MCP summary as a pass.
+- iPad Keyboard→Show Keyboard recovery branch still lacks positive end-to-end exercise. Human VoiceOver/Voice Control, hardware keyboards, physical devices, broader layouts/appearances and rendered large-list memory/energy remain pending. Prior automated results are not accessibility certification.
+
+Evidence: Documentation/ReadinessEvidence/PostFilters-ContextReview2026-12-05.json stores new build/log/navigator/live-check results. Existing prior evidence remains unchanged. No application/test/assets/settings/saved-data edits, new tests, Git staging/branch operations, commits, deployment or delegated work. Existing uncommitted work preserved; next requirements must come from the user.
+
+Source inventory at this review (lines, SHA256, filesystem-relative path)
+ 168  5f05e4cc72a038fde71991cc3c485f45938155f04e991337954320230da70e52  Red Computing/Compatibility/BuildCompatibility.swift
+  75  d17da281baf89e8e7a1435450d1a1720a80f131c7a31c7e0e85c1870ab39961e  Red Computing/Models/BuildConfiguration.swift
+  76  6dec73804e23054bc843f1ffdd91f98ae7a31dcb054cd855dfdaaaaa58631bfd  Red Computing/Models/BuildShareSnapshot.swift
+ 167  1fedbf7bfe0bd5102153a6286ced3d52dd4c8be8a72d6c7005a414bf67c95fac  Red Computing/Models/BuildTransferCodec.swift
+   8  cec38ea6154239cadd2c5b3e89982c9464530b0e6f3e53cb6594d4c5e64f3e7c  Red Computing/Models/BuildWorkspace.swift
+  26  384f204e7a474252a32f567965c852a6f1f4cf5f08ff3e84f08dd6ac92b3a327  Red Computing/Models/CompatibilityCheck.swift
+  84  84dd4747ceecf195b399c55b46c00e68c3562340fe9b6aae7e467effcc915e6a  Red Computing/Models/ComponentCatalog.swift
+  80  2cad26c98af84f142f28ff31b0d2b59142ff98c677c4318a9286c88be7fef12c  Red Computing/Models/ComponentSpecifications.swift
+   6  4eadbff99a4a03ce727ead6d7a5eb15988f98c6bd2757809b796cda5b6ee14a4  Red Computing/Models/DemoResult.swift
+  72  5e3c7060ae1f83f5a4e5e560fafe80f8a5d3e9a92e4589198f4e64d10c845a88  Red Computing/Models/FilterAdapters.swift
+ 190  be15b5df5e431ab1c8edb8afb7024aaf219ec91cccf7145d13b6e92bff1efbdd  Red Computing/Models/Filters.swift
+  89  17adae5080f670b523c1ac744cd1205e9d99371bbff3ae379325ec05c5f4bb63  Red Computing/Models/GPUBenchmark.swift
+  40  a0a2c4b2d51679d9b0b787d2a9c801516d82654acf87b4d5dbca21958b66315f  Red Computing/Models/GuideArticle.swift
+  64  163dac3101a02555b898ebfe66a3b9c7780afa22d2f5e79ec2444a30ad8c4a98  Red Computing/Models/LocalSearch.swift
+  12  88f5a236cc0ee78db9f687b604edf49c67cd60c8d2b332099e6f2555537b0067  Red Computing/Models/Part.swift
+  22  6397a0ba722f9eb444ce0fa0d9bb3cae65ed22181be700a4051c7e960508fedb  Red Computing/Models/PartKind.swift
+  14  0e96ff92a5a08d70722c8c259222c34b8d57f65ff8e3ac0cfe208b0f110258f7  Red Computing/Models/PartOption.swift
+  61  9323248ff0b9016533101b8e0967f0a33c6f51128caaa53783503a1fddd36511  Red Computing/Models/PortableBuild.swift
+   7  1812f3ed3db4bd0597490950e0a0db3f5f4629767c2494e30f8a1678a600a102  Red Computing/Models/SavedBuild.swift
+  71  40a3d9771ba933983ae841db00e7efc04ef0ca3fa0f83a5336cac06fd1dcede8  Red Computing/Models/SearchAdapters.swift
+ 136  db9918ae43701d5e8fd04ecb4a0b797d58961f26ea7c892d6199ade133bf300a  Red Computing/Models/TransferJSON.swift
+  53  b60e3a743adf487eb7c9085be5344efb299cf3a37e4b239ab9ef4fc17717825f  Red Computing/Models/WorkspaceStorageState.swift
+ 349  5721ae371a9ddbf5d89bc50be9ec6134985f547bdf5493f6c5838e0c605209da  Red Computing/Persistence/BuildStore.swift
+  57  0f33d8827c66457afdf778063d7e4eddf02fae41dd42a06eb7bf107c09641c83  Red Computing/Persistence/BuildStoreFactory.swift
+  72  0075467c302ce82858f5edb9a8d01da7cd8c530dd86b093577d3740c8c47a48e  Red Computing/Persistence/BuildTransferFiles.swift
+  19  62927f569d8eeeeb374c04afdbfc5fbb6f0fbab897a4928b4d826ba9ce0dd9c6  Red Computing/Red_ComputingApp.swift
+  19  10f56e00c60f7280b3d7bae24a30cd6d2b60aecb64550c85742e64dd348c4414  Red Computing/Styling/WorkshopCardModifier.swift
+  71  0d75b6327bc01e8c52ac296b8c3432569fa0684b21e460ce7c9109f7dd0aa46d  Red Computing/Styling/WorkshopTheme.swift
+  19  d5afa2e99367c0538e81449001e34929e4680ec4e483a179f38fa98a59b9175a  Red Computing/ViewModels/ArticleDetailViewModel.swift
+ 127  66c68efb332ae90e5badd6dd470bec803ca111804df3cf7e3fe02000e552099c  Red Computing/ViewModels/BuildTransferViewModel.swift
+  29  1cd8963297c4362f4c4d964abd7013b4b62aa698dad9e1c206be14b8dbf78074  Red Computing/ViewModels/ComparisonViewModel.swift
+  87  6bf1c4a5cd7f00a72cc730193e490da7e3115ff9ae23f6e7f04aaf4c510a2ae8  Red Computing/ViewModels/ComponentSearchViewModel.swift
+ 135  990a6a2f0bc659bd9613df1ecdd35ff52152c29ee1f6bdc4f0641b4fbd87f12d  Red Computing/ViewModels/FilterViewModel.swift
+  69  471465239be1661e8115fd4d7d24ac5303bf639cac0b2ab1d7bd0e60ccba72eb  Red Computing/ViewModels/GPUComparisonViewModel.swift
+  51  6e3a4d8ea0e93e224ff67e0e0b170fc4976ab1f7c9f88c8cbe5ac0d9c53419ca  Red Computing/ViewModels/KnowledgeViewModel.swift
+ 659  bf5b4f7912afee44bc96bd67cbb406e0bf6a3a2a959c2f84c3d6179315d9cc27  Red Computing/ViewModels/MyBuildsViewModel.swift
+  22  64504f30c93b1cfe72b8883075874476315065cbc565f17d1602d3ed4251f319  Red Computing/ViewModels/PartResourceViewModel.swift
+  28  40fec5784b1c3dd3260efd58d530f3606b1d6a3aa209e3df02ee113b63af3e42  Red Computing/ViewModels/SavedBuildSearchViewModel.swift
+  43  0f7cb615798507c5482a064756701c6e4ded72c00bd5be24330594ad2d205ab5  Red Computing/Views/ArticleDetailView.swift
+  35  6302da36852f13ab0bcaa599ad7c868bc7dd294702ee367c9f1c6b795be01021  Red Computing/Views/ArticleLinkView.swift
+  18  648b52b36d7a5974905ae035f07e37d3a302fd4dbb5b0ddfc36a9de500fb5d8e  Red Computing/Views/BuildCompatibilityView.swift
+  73  5e55097e5243a8c46cf1b3c6f6400574db4ef9ee892e8080ba3cd2b3247e4531  Red Computing/Views/BuildNameView.swift
+ 138  6d5458448d615e0d424096e86b55dded5a8a761dd6bf82336cb4755716cdb5fe  Red Computing/Views/BuildStorageStatusView.swift
+ 165  d65468b864bcf27e9772efe1cc7b07046ac0192acd70f17399da99a80616fd4f  Red Computing/Views/BuildTransferViews.swift
+ 101  67e2109b25dc869d038b562945bb6d7926eb8a09d00934db4d8375f7c1b68f35  Red Computing/Views/ComparisonView.swift
+  17  8ad0f562eae43a46f66d18541982b7b603654716711607fdde32ed8703024971  Red Computing/Views/CompatibilityCheckView.swift
+  70  921b5ad86ec15403efbbe2a213a47f82d04458da17b53c618e36afc8a75c918a  Red Computing/Views/ContentView.swift
+ 181  726dff2a23cd54f1d4feda1a067afd8d446ade22f46b936d07f174a880447cc9  Red Computing/Views/FilterViews.swift
+ 211  c717c921af9a589e8f4ddb99f89e345541634888e5edc11c2af56e3a60a6f0fb  Red Computing/Views/GPUComparisonChartView.swift
+  71  13422cdc5e1c236e29fe43bf66600c3faf952832af9d38cf93429430059789fa  Red Computing/Views/KnowledgeView.swift
+ 112  5edb1466a7c4a431f9a2c101f8af95446414a6153eac550bd20564db3c5279c5  Red Computing/Views/MyBuildsView.swift
+  27  080933199527d7265de7088c27e676e6caca93d4ba342e1bb62d9116179f9e69  Red Computing/Views/PageIntroView.swift
+  63  46615efe5ea8bbf0ab2553c929fef198c5d0c5ee6dc5fb67e8934fd7d11effda  Red Computing/Views/PartPickerView.swift
+  48  633b847027c622b24845367f059652c76a48c3f172e10813d7fa841c71ca0aa0  Red Computing/Views/PartResourceView.swift
+  73  7bf01a45705d0381c1b2c4a184fc77df7728cd32161a90b4f9dde49d519265e3  Red Computing/Views/PartSelectionView.swift
+ 108  532b0b0831d7cd51bdb929feb5ded17883f03b0b703bea8e9a4a33ac4271a042  Red Computing/Views/SavedBuildsView.swift
+  42  f9458d61ca21afcca3239793aefa5ac2901bea8add7e66f88cc542b4323bb572  Red Computing/Views/ScopedSearchField.swift
+ 269  3b8e9b00865fc28e51284761abeee0244d85aea29a1f90ba09dd9186d630ad05  Red ComputingAccessibilityTests/BuildSharingUITests.swift
+ 532  ff6dadb72c9c6a934f38642c3adf14bde23b789ef47d3a1528a2069390117776  Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+ 448  b91733c150907a9b38fe92bfd5ec22ba90c9d877555e47b777fe439509f2edbb  Red ComputingAccessibilityTests/SearchUITests.swift
+ 460  bfbbe45657bbdf7db5b674a1bfc13ace92c2b8e7b3cad0de521afdf862ae5d83  Red ComputingTests/BuildSharingTests.swift
+ 231  c9865b7ccdad56f5fb780538fa714ddc858f4f0e567d3967cdf00209ca3c275c  Red ComputingTests/ComponentBuildTests.swift
+ 354  ab3936825060c2744da18fc749d0120fcfe559ffb184e083d35c56e1a307c410  Red ComputingTests/FilterTests.swift
+ 407  c497f8fe7bc0daab4bf022243ab33c5c5d23ca4905a835545683afc80796ccad  Red ComputingTests/ReliableStateTests.swift
+ 264  cfb80bb3a4a844fc983eea16acff05507097366c07dec6a2516626d2bc672464  Red ComputingTests/SavedBuildsTests.swift
+ 342  90086ac2a6881aef02186556609e6c2d5a0090edf382f65655786540b002c442  Red ComputingTests/SearchTests.swift
+  64  1ae3bb3696a8a33010ffbfae7da00fecfbabe49507c40b306acfe158a94bd941  Red ComputingTests/ViewModelTests.swift
+ 332  866d59e51321e0743b5734cbb8226c2f6557a45b1fcdb5d6311b074a28f3a568  Red ComputingTests/WorkspaceStorageTests.swift
+ 116  642d78b961cfcc5ed742c22fc4d3575ea5d282f5e16b2d393d66cd76f9568d43  Red ComputingTests/WorkspaceTestSupport.swift
+
+EARLIER PRE-FILTERS READINESS SNAPSHOT — historical attribution follows
+
+RED COMPUTING — CURRENT CODE AND CONVERSATION READINESS
+Date: 2026-12-05 (America/New_York)
+Status: Requested reading and baseline verification complete. Await the next explicit coding task.
+
+Request and scope
+Read all project code and reread the supplied logs to prepare for coding. No new feature, cleanup/refactor, account change or deployment inferred. Existing approved MVVM/project rules remain mandatory.
+
+Completed reading
+- All64 Swift files through XcodeRead:53 application,8 unit/service and3 UI-test files;7504 filesystem-counted source lines. MyBuildsViewModel was read in two contiguous chunks. Re-read portions lost to aggregate output truncation. Complete inventory follows.
+- Application project configuration is Red Computing.xcodeproj/project.xcproj (not project.pbxproj); read it, both shared .xcscheme files, workspace reference, BuildTransfer-Info.plist and asset-catalog JSON. An initial conventional project.pbxproj read returned file-not-found before the actual project.xcproj was located/read; no project conversion or edit.
+- Supplied12 Red Computing session files (one unrelated Test session excluded). Reread the236-message deduplicated snapshot's full public user/final-answer text, replacing exact repeated fenced blocks with pointers to the already-read first occurrence. This expands the preceding excerpt-based planning review. Covered all extracted conversation text in contiguous chunks, including recovered output gaps. Later messages in the active conversation are also context. Did not reprocess every historical tool event or reopen every attachment nested inside old conversations.
+- Reviewed current rules/history/index and feature-planning context; current SearchImplementation/SearchReview and PostSearchAppReview govern current behavior/verification over historical pre-reliability/readiness notes. Original prompt bodies remain untouched.
+- Applied SwiftUI specialist guidance to state ownership/view structure and refreshed official model-data/Observation references with Xcode DocumentationSearch. This is scoped research, not exhaustive documentation knowledge.
+
+Architecture and behavior to preserve
+Models/services: BuildConfiguration/BuildWorkspace/SavedBuild own domain state; BuildCompatibility supplies pure contextual checks; BuildStore owns serialized non-suspending file transactions; BuildTransferCodec/TransferJSON own bounded public transport; BuildTransferFiles owns coordinated file I/O/staging. No Combine dependency.
+Workspace owner: app-owned @State MyBuildsViewModel is injected into views. FIFO tasks/revisions/commit IDs coordinate edits, named snapshots, recovery and import commits. A new feature must not add a competing editable workspace or bypass validated selection/commit operations.
+View models: focused component/saved/GPU/Knowledge search state; immutable article/resource presentation; transfer preview/coordinator state separate from storage/domain ownership. Browser query/compatibility invalidation are separate. Search uses actual source metadata and stable original identities.
+Views/styling: native containers, menus, focus, announcements and Dynamic Type adaptations compose UI. Preserve expanding search inputs, keyboard-safe naming actions, independent resource/share controls, existing contrast palette and native navigation. The prior SavedBuildsView child-split experiment was discarded; current source retains original structure.
+Persistence: private v2 writers/readers accept1/2; validated previous-primary backups; migration journal/tombstone precedence; damaged/future bytes preserved; scratch alternatives protected separately with explicit whole-workspace choice. Primary commit plus backup failure remains committed work with a warning. No automatic silent reset or stale migration fallback.
+Sharing: immutable current-versus-saved source, readable summary/copy, independent .redbuild export/import and bounded inert unknown metadata retention. Explicit Add as New uses latest owner workspace and fresh UUID without changing draft. Open is separate and protected. Manufacturer links initially off. Keep public transfer v1 separate from private storage versions.
+Search: four contextual scopes, literal all-term locale folding, significant SKU punctuation, stable relevance buckets; GPU rankings retain FPS order/full chart/hidden highlight. No persistent query/history, fuzzy search or network effects. Hidden selected components remain selected; conditional/unknown choices are not fully verified compatibility.
+Catalog/content:12 editor products/six categories,48 separate benchmark entries,four guides; CPU values are fictional examples. One selection per category; incomplete builds valid. Exact BIOS/QVL/physical/cooling/partner-card limitations remain. Existing catalog-specific compatibility wording must be reconsidered when real category/product requirements expand. No product/benchmark refresh or content-rights determination in this turn.
+Planned only: broader specification filters, Clear Navigation, guided real-save onboarding/media and latest icon refinement. Existing incompatible-toggle and imported-build cross-tab Open are already implemented. Historical requests in logs do not authorize executing pending prompts now.
+
+Fresh verification
+1. Xcode BuildProject20:39:17 EST passed in5.454s on original Red Computing / iPhone18ProMax. BuildProject.errors empty. Raw build log line145 still reports appintentsmetadataprocessor warning: Metadata extraction skipped, no AppIntents.framework dependency found. No new Swift compiler warning identified; do not call the entire raw log warning-free.
+2. Red ComputingTests lists95 enabled functions. RunAllTests20:39:26 EST on Red Computing Accessibility iPhone Disposable/iOS27.2 arm64 completed98/98 parameterized executions passed,0 failed/skipped/expected-failure/not-run. Fixtures use memory stores, UUID defaults and temporary directories. Test functions execute in7 suites. No fresh UI suite/audit, iPad, human VoiceOver/keyboard or physical-device/delivery checks performed.
+3. Restored original Red Computing scheme / iPhone18ProMax destination. Latest GetBuildLog reports succeeded,buildIsRunning=false,0 warning-or-higher structured entries. Raw warning above remains separately recorded. Issue Navigator0 warning-or-higher issues.
+4. SavedBuildsView live refresh returned SourceEditorCallableDiagnosticError5 (two retrieval attempts), not a successful clean diagnostic result. Earlier three live helper/expression errors are therefore not declared resolved. No workspace reload/reindex or source-service restart was performed. Successful build/tests and empty navigator do not settle the existing source-analysis discrepancy.
+5. Test-console workload observations:64 records prepare1.543ms,300 queries27.518ms total;synthetic5000 guides/240-character bodies prepare317.556ms,25 queries809.345ms total;1000 saved snapshots prepare41.239ms,one query2.208ms. Debug simulator wall-clock observations, not Instruments/production/device/UI/energy guarantees or evidence of an optimization. No new performance threshold or source change.
+
+Evidence
+Documentation/ReadinessEvidence/2026-12-05-Results.json preserves build/test/diagnostic summaries and tool paths. The xcresult and full console/summary paths are in that JSON. Existing SearchEvidence/SharingEvidence/ReliabilityEvidence and accessibility records retain historical UI/manual scope.
+
+Remaining readiness limits
+The IDE diagnostic service discrepancy remains; no claim of an entirely clean development environment. Historical simulator accessibility-loader warnings were not disproved by this unit-test run. Human assistive-technology, physical-device, keyboard, rotation/multitasking and broader appearance checks remain as previously documented. Source reading and passing regressions do not prove every possible behavior correct.
+No material requirement conflict or MVVM exception blocks preparation. Await the user's concrete coding prompt before changing application behavior. Preserve existing staged/unstaged source/settings/assets/docs. Only readiness/history/index documentation and evidence are new; scheme/destination selection was restored.
+
+Source inventory (filesystem-relative paths and line counts)
+ 144  Red Computing/Compatibility/BuildCompatibility.swift
+  75  Red Computing/Models/BuildConfiguration.swift
+  76  Red Computing/Models/BuildShareSnapshot.swift
+ 167  Red Computing/Models/BuildTransferCodec.swift
+   8  Red Computing/Models/BuildWorkspace.swift
+  26  Red Computing/Models/CompatibilityCheck.swift
+  84  Red Computing/Models/ComponentCatalog.swift
+  80  Red Computing/Models/ComponentSpecifications.swift
+   6  Red Computing/Models/DemoResult.swift
+  89  Red Computing/Models/GPUBenchmark.swift
+  40  Red Computing/Models/GuideArticle.swift
+  64  Red Computing/Models/LocalSearch.swift
+  12  Red Computing/Models/Part.swift
+  22  Red Computing/Models/PartKind.swift
+  14  Red Computing/Models/PartOption.swift
+  61  Red Computing/Models/PortableBuild.swift
+   7  Red Computing/Models/SavedBuild.swift
+  71  Red Computing/Models/SearchAdapters.swift
+ 136  Red Computing/Models/TransferJSON.swift
+  53  Red Computing/Models/WorkspaceStorageState.swift
+ 349  Red Computing/Persistence/BuildStore.swift
+  57  Red Computing/Persistence/BuildStoreFactory.swift
+  72  Red Computing/Persistence/BuildTransferFiles.swift
+  19  Red Computing/Red_ComputingApp.swift
+  19  Red Computing/Styling/WorkshopCardModifier.swift
+  71  Red Computing/Styling/WorkshopTheme.swift
+  19  Red Computing/ViewModels/ArticleDetailViewModel.swift
+ 127  Red Computing/ViewModels/BuildTransferViewModel.swift
+  29  Red Computing/ViewModels/ComparisonViewModel.swift
+  72  Red Computing/ViewModels/ComponentSearchViewModel.swift
+  60  Red Computing/ViewModels/GPUComparisonViewModel.swift
+  45  Red Computing/ViewModels/KnowledgeViewModel.swift
+ 659  Red Computing/ViewModels/MyBuildsViewModel.swift
+  22  Red Computing/ViewModels/PartResourceViewModel.swift
+  28  Red Computing/ViewModels/SavedBuildSearchViewModel.swift
+  43  Red Computing/Views/ArticleDetailView.swift
+  35  Red Computing/Views/ArticleLinkView.swift
+  18  Red Computing/Views/BuildCompatibilityView.swift
+  73  Red Computing/Views/BuildNameView.swift
+ 138  Red Computing/Views/BuildStorageStatusView.swift
+ 165  Red Computing/Views/BuildTransferViews.swift
+ 101  Red Computing/Views/ComparisonView.swift
+  17  Red Computing/Views/CompatibilityCheckView.swift
+  70  Red Computing/Views/ContentView.swift
+ 205  Red Computing/Views/GPUComparisonChartView.swift
+  61  Red Computing/Views/KnowledgeView.swift
+ 112  Red Computing/Views/MyBuildsView.swift
+  27  Red Computing/Views/PageIntroView.swift
+  63  Red Computing/Views/PartPickerView.swift
+  48  Red Computing/Views/PartResourceView.swift
+  77  Red Computing/Views/PartSelectionView.swift
+ 108  Red Computing/Views/SavedBuildsView.swift
+  36  Red Computing/Views/ScopedSearchField.swift
+ 269  Red ComputingAccessibilityTests/BuildSharingUITests.swift
+ 516  Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+ 223  Red ComputingAccessibilityTests/SearchUITests.swift
+ 460  Red ComputingTests/BuildSharingTests.swift
+ 231  Red ComputingTests/ComponentBuildTests.swift
+ 407  Red ComputingTests/ReliableStateTests.swift
+ 264  Red ComputingTests/SavedBuildsTests.swift
+ 342  Red ComputingTests/SearchTests.swift
+  64  Red ComputingTests/ViewModelTests.swift
+ 332  Red ComputingTests/WorkspaceStorageTests.swift
+ 116  Red ComputingTests/WorkspaceTestSupport.swift

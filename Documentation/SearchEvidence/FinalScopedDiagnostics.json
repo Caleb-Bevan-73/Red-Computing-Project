@@ -1,0 +1,237 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Models/LocalSearch.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Models\\/LocalSearch.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 2.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Models/SearchAdapters.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Models\\/SearchAdapters.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "ViewModels/ComponentSearchViewModel.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/ComponentSearchViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "ViewModels/SavedBuildSearchViewModel.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/SavedBuildSearchViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/ScopedSearchField.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Views\\/ScopedSearchField.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/PartPickerView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/Views\\/PartPickerView.swift' (2 total):\\n\\n1. [Error] [Line: 6] Cannot find type 'ComponentSearchViewModel' in scope\\n2. [Error] [Line: 13] Cannot find 'ComponentSearchViewModel' in scope\\n\",\"diagnosticsCount\":2,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/PartPickerView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/Views/PartPickerView.swift' (2 total):\n\n1. [Error] [Line: 6] Cannot find type 'ComponentSearchViewModel' in scope\n2. [Error] [Line: 13] Cannot find 'ComponentSearchViewModel' in scope\n",
+          "diagnosticsCount": 2,
+          "filePath": "Red Computing/Red Computing/Views/PartPickerView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/PartSelectionView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/Views\\/PartSelectionView.swift' (3 total):\\n\\n1. [Error] [Line: 4] Cannot find type 'ComponentSearchViewModel' in scope\\n2. [Error] [Line: 14] Cannot find 'ScopedSearchField' in scope\\n3. [Error] [Line: 59] Cannot find type 'ComponentSearchViewModel' in scope\\n\",\"diagnosticsCount\":3,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/PartSelectionView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/Views/PartSelectionView.swift' (3 total):\n\n1. [Error] [Line: 4] Cannot find type 'ComponentSearchViewModel' in scope\n2. [Error] [Line: 14] Cannot find 'ScopedSearchField' in scope\n3. [Error] [Line: 59] Cannot find type 'ComponentSearchViewModel' in scope\n",
+          "diagnosticsCount": 3,
+          "filePath": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/SavedBuildsView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift' (3 total):\\n\\n1. [Error] [Line: 6] Cannot find 'SavedBuildSearchViewModel' in scope\\n2. [Error] [Line: 9] Failed to produce diagnostic for expression; please submit a bug report (https:\\/\\/swift.org\\/contributing\\/#reporting-bugs)\\n3. [Error] [Line: 45] Cannot find 'ScopedSearchField' in scope\\n\",\"diagnosticsCount\":3,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/Views/SavedBuildsView.swift' (3 total):\n\n1. [Error] [Line: 6] Cannot find 'SavedBuildSearchViewModel' in scope\n2. [Error] [Line: 9] Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)\n3. [Error] [Line: 45] Cannot find 'ScopedSearchField' in scope\n",
+          "diagnosticsCount": 3,
+          "filePath": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/KnowledgeView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red Computing\\/Views\\/KnowledgeView.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/KnowledgeView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red Computing/Views/KnowledgeView.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "Views/GPUComparisonChartView.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/Views\\/GPUComparisonChartView.swift' (1 total):\\n\\n1. [Error] [Line: 134] Cannot find 'ScopedSearchField' in scope\\n\",\"diagnosticsCount\":1,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/GPUComparisonChartView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/Views/GPUComparisonChartView.swift' (1 total):\n\n1. [Error] [Line: 134] Cannot find 'ScopedSearchField' in scope\n",
+          "diagnosticsCount": 1,
+          "filePath": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "ViewModels/MyBuildsViewModel.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red Computing\\/ViewModels\\/MyBuildsViewModel.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red Computing\\/ViewModels\\/MyBuildsViewModel.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "ViewModels/GPUComparisonViewModel.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/ViewModels\\/GPUComparisonViewModel.swift' (3 total):\\n\\n1. [Error] [Line: 15] Cannot find type 'SearchRecord' in scope\\n2. [Error] [Line: 43] Cannot find 'SearchAdapters' in scope\\n3. [Error] [Line: 56] Cannot find 'SearchQuery' in scope\\n\",\"diagnosticsCount\":3,\"filePath\":\"Red Computing\\/Red Computing\\/ViewModels\\/GPUComparisonViewModel.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift' (3 total):\n\n1. [Error] [Line: 15] Cannot find type 'SearchRecord' in scope\n2. [Error] [Line: 43] Cannot find 'SearchAdapters' in scope\n3. [Error] [Line: 56] Cannot find 'SearchQuery' in scope\n",
+          "diagnosticsCount": 3,
+          "filePath": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+          "success": true
+        }
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "file": "ViewModels/KnowledgeViewModel.swift",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/ViewModels\\/KnowledgeViewModel.swift' (4 total):\\n\\n1. [Error] [Line: 13] Cannot find type 'SearchRecord' in scope\\n2. [Error] [Line: 36] Cannot find 'SearchAdapters' in scope\\n3. [Error] [Line: 43] Cannot find 'LocalSearch' in scope\\n4. [Error] [Line: 43] Cannot find 'SearchQuery' in scope\\n\",\"diagnosticsCount\":4,\"filePath\":\"Red Computing\\/Red Computing\\/ViewModels\\/KnowledgeViewModel.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift' (4 total):\n\n1. [Error] [Line: 13] Cannot find type 'SearchRecord' in scope\n2. [Error] [Line: 36] Cannot find 'SearchAdapters' in scope\n3. [Error] [Line: 43] Cannot find 'LocalSearch' in scope\n4. [Error] [Line: 43] Cannot find 'SearchQuery' in scope\n",
+          "diagnosticsCount": 4,
+          "filePath": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+          "success": true
+        }
+      }
+    }
+  }
+]

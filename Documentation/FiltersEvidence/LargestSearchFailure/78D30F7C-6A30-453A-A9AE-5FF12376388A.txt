@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate '"gpuSearchField" IN identifiers'
+      ↪︎Find: First Match

@@ -1,0 +1,94 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 19964, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'My Builds', hitPoint: {195.0, 74.0}
+              StaticText, {{16.0, 52.7}, {153.3, 40.7}}, label: 'My Builds', hitPoint: {92.7, 73.0}
+              StaticText, {{156.3, 58.7}, {77.3, 20.7}}, label: 'My Builds', hitPoint: {195.0, 69.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 117.0}, {390.0, 628.0}}, hitPoint: {195.0, 431.0}
+                  Other, {{0.0, -210.7}, {390.0, 3491.0}}, hitPoint: {195.0, 422.0}
+                   StaticText, {{46.7, 55.9}, {167.7, 26.3}}, label: 'Saved Builds', hitPoint: {130.5, 69.1}
+                   StaticText, {{44.0, 98.3}, {79.7, 20.3}}, label: 'New Build', hitPoint: {83.8, 108.4}
+                   StaticText, {{44.0, 134.6}, {270.7, 38.0}}, identifier: 'draftPersistenceStatus', label: 'Draft kept on this device · Changes not saved to a named build', hitPoint: {179.3, 153.6}
+                   Button, {{44.0, 188.7}, {92.0, 44.0}}, label: 'Save', hitPoint: {90.0, 210.7}
+                    Image, {{60.0, 201.0}, {15.0, 19.3}}, identifier: 'square.and.arrow.down', label: 'Download', hitPoint: {67.5, 210.7}
+                    StaticText, {{60.0, 201.0}, {62.0, 20.6}}, label: 'Save', hitPoint: {91.0, 211.3}
+                   Button, {{44.0, 242.7}, {154.3, 44.0}}, label: 'Save as New', hitPoint: {121.2, 264.7}
+                    Image, {{60.0, 254.0}, {17.0, 21.0}}, identifier: 'doc.on.doc', label: 'Copy', hitPoint: {68.5, 264.5}
+                    StaticText, {{60.0, 254.0}, {124.3, 21.0}}, label: 'Save as New', hitPoint: {122.2, 264.5}
+                   Button, {{44.0, 296.7}, {130.7, 44.0}}, label: 'New Build', hitPoint: {109.3, 318.7}
+                    StaticText, {{60.0, 308.4}, {100.7, 20.3}}, label: 'New Build', hitPoint: {110.3, 318.6}
+                    Image, {{60.0, 311.7}, {14.0, 14.0}}, identifier: 'plus', label: 'Add', hitPoint: {67.0, 318.7}
+                   Button, {{44.0, 356.7}, {269.0, 44.0}}, label: 'Share Current Configuration', hitPoint: {178.5, 378.7}
+                    StaticText, {{60.0, 368.7}, {239.0, 21.3}}, label: 'Share Current Configuration', hitPoint: {179.5, 379.3}
+                    Image, {{60.0, 368.7}, {15.0, 20.0}}, identifier: 'square.and.arrow.up', label: 'Share', hitPoint: {67.5, 378.7}
+                   Button, {{44.0, 410.7}, {147.3, 44.0}}, label: 'Import Build', hitPoint: {117.7, 432.7}
+                    Image, {{60.0, 423.0}, {15.0, 19.3}}, identifier: 'square.and.arrow.down', label: 'Download', hitPoint: {67.5, 432.7}
+                    StaticText, {{60.0, 423.0}, {117.3, 20.6}}, label: 'Import Build', hitPoint: {118.7, 433.3}
+                   StaticText, {{44.0, 486.9}, {290.3, 58.0}}, label: 'No saved builds yet. Save a name for your current configuration—even if you haven’t chosen every part.', hitPoint: {189.2, 515.9}
+                   StaticText, {{46.3, 611.0}, {237.3, 24.0}}, identifier: 'coreComponentsHeading', label: 'Your core components', hitPoint: {165.0, 623.0}
+                   StaticText, {{44.0, 653.0}, {288.3, 38.0}}, label: 'Choose one component in each category. Incomplete builds can be saved.', hitPoint: {188.2, 672.0}
+                   StaticText, {{44.0, 709.0}, {80.3, 20.3}}, label: 'Processor', hitPoint: {84.2, 719.2}
+                   Button, {{44.0, 737.3}, {129.0, 44.0}}, label: 'Ryzen 5 7600', value: Processor, Unknown, hitPoint: {108.5, 759.3}
+                    Button, {{44.0, 737.3}, {129.0, 44.0}}, hitPoint: {108.5, 759.3}
+                     StaticText, {{44.0, 737.3}, {129.0, 44.0}}, label: 'Ryzen 5 7600', hitPoint: {108.5, 759.3}
+                     Image, {{46.0, 751.7}, {11.3, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {51.7, 759.7}
+                   Button, {{44.0, 789.3}, {261.3, 44.0}}, label: 'Browse CPU options and compatibility', hitPoint: {174.7, 811.3}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 6 pages', value: 11%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 178.3}, {3.0, 112.0}}, hitPoint: {385.5, 234.3}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 6 pages', value: 11%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 178.3}, {3.0, 112.0}}, hitPoint: {385.5, 234.3}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected, hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+             Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                 Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}

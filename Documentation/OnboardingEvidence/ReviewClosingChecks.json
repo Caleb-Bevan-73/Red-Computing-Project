@@ -1,0 +1,57 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"issues\":[],\"totalFound\":0,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "issues": [],
+        "totalFound": 0,
+        "truncated": false
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"buildIsRunning\":false,\"buildLogEntries\":[],\"buildResult\":\"The build succeeded\",\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/GetBuildLog\\/6C76313F-7367-4897-97E7-A91C2D5C7B20.txt\",\"totalFound\":0,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "buildIsRunning": false,
+        "buildLogEntries": [],
+        "buildResult": "The build succeeded",
+        "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/GetBuildLog/6C76313F-7367-4897-97E7-A91C2D5C7B20.txt",
+        "totalFound": 0,
+        "truncated": false
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "a38dc4",
+      "wall_time_seconds": 0.147962375,
+      "exit_code": 0,
+      "original_token_count": 269,
+      "output": "{\n  \"devicesAndConfigurations\" : [\n    {\n      \"device\" : {\n        \"architecture\" : \"arm64\",\n        \"deviceId\" : \"06A90986-5008-44E3-8191-2544AB867F81\",\n        \"deviceName\" : \"Red Computing Accessibility iPad Disposable\",\n        \"modelName\" : \"iPad (A16)\",\n        \"osBuildNumber\" : \"24B8117\",\n        \"osVersion\" : \"27.2\",\n        \"platform\" : \"iOS Simulator\"\n      },\n      \"expectedFailures\" : 0,\n      \"failedTests\" : 0,\n      \"passedTests\" : 2,\n      \"skippedTests\" : 0,\n      \"testPlanConfiguration\" : {\n        \"configurationId\" : \"1\",\n        \"configurationName\" : \"Test Scheme Action\"\n      }\n    }\n  ],\n  \"environmentDescription\" : \"Red ComputingAccessibilityTests · Built with macOS 27.2.1\",\n  \"expectedFailures\" : 0,\n  \"failedTests\" : 0,\n  \"finishTime\" : 1796542288.028,\n  \"passedTests\" : 2,\n  \"result\" : \"Passed\",\n  \"runtimeWarnings\" : [\n\n  ],\n  \"skippedTests\" : 0,\n  \"startTime\" : 1796542141.119,\n  \"statistics\" : [\n\n  ],\n  \"testFailures\" : [\n\n  ],\n  \"title\" : \"Test - Red ComputingAccessibilityTests\",\n  \"topInsights\" : [\n\n  ],\n  \"totalTestCount\" : 2\n}\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "f5edf6",
+      "wall_time_seconds": 27.261303209,
+      "exit_code": 0,
+      "original_token_count": 41,
+      "output": "582:            2026-12-06 02:32:19.268 appintentsmetadataprocessor[95551:6231137] warning: Metadata extraction skipped, no AppIntents.framework dependency found\n"
+    }
+  }
+]

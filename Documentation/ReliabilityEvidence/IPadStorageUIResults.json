@@ -1,0 +1,48 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 4,
+    "skipped": 0,
+    "total": 4
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/test-console-log-2026-12-04T23-16-41-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/73D32917-7F2F-4BC8-97A8-30E72BF3C4CD.txt",
+  "results": [
+    {
+      "displayName": "testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testBackupWarningDoesNotHideCommittedSnapshot()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextNamingActionsAndLongName()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "4 tests: 4 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 4,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.04_23-16-41--0500.xcresult"
+}

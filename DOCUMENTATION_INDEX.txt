@@ -1,0 +1,465 @@
+Red Computing — official documentation index
+
+Current follow-up review —2026-12-06: Documentation/OnboardingReview.txt records fresh diagnostics/tests, explicit efficiency assessment and next-feature readiness checklist. No app/test source changes required. Full124model functions/127executions pass, phone8/8+iPad2/2 focused UI executions pass with independent actual xcresult confirmations, all78 Swift diagnostics0 after two retrieval rechecks, closing original-scheme BuildProject13.021s/Navigator0/structuredwarnings0. Raw metadata/simulator AX/Metal coverage-tool messages remain; no coverage percentage or blanket warning-free claim. Two existing staged-document EOF formatting notes remain preserved. Strong keyboard-visible naming reruns on BOTH devices still await software-keyboard readiness; user was asked again, no answer yet. Human AT/device and actual profiling limits remain. Read OnboardingImplementation.txt for source/state/media details; await feedback before unspecified additions. Review evidence is under Documentation/OnboardingEvidence/Review*.json.
+
+Prior implementation checkpoint: optional onboarding implemented; required genuine media complete. Read Documentation/OnboardingImplementation.txt for state/source map, typed actual-save gate, media provenance/refresh and exact verification boundary. Model124functions/127executions pass, both latest strict tour audits pass, closing original-scheme BuildProject14.164seconds/Navigator0/19 scoped diagnostics0. Strengthened phone/tablet keyboard-visible naming reruns remain pending Device Hub input readiness; earlier existence-only keyboard claims were explicitly withdrawn. Host menu access is blocked by macOS assistive-access error-1728 and user adjustment request is pending. OnboardingContrastReview.txt records scoped title Verdict: PASS, not app-wide certification. Earlier Filters-only await-feedback and onboarding in-progress checkpoints below are historical; final current boundary takes precedence. Official media/lifecycle/motion/native destination/toolbar/Device Hub references are indexed at the end.
+
+Follow-up research: https://developer.apple.com/documentation/avfoundation/avplayer/pause() — Xcode DocumentationSearch confirms pause stops the current item (rate0); paused state does not automatically resume. Supports explicit foreground Play/Replay and background pause verification. Consulted Apple's supplied SwiftUI specialist/dataflow and xctrace overview for review guidance; no Instruments trace captured. Existing media/task/Observation/scenePhase references below remain applicable.
+
+Filters follow-up review: Documentation/FiltersReview.txt — completed23:26 with fresh113 passing model executions/110 functions, phone10/10 and focused tablet audit plus final2/2 keyboard workflows across batches; all69 source diagnostics0 after retrieval rechecks and final BuildProject10.626s/Navigator0. Raw metadata/simulator warnings remain. Test-only iPad Keyboard→Show Keyboard recovery follows observed failure/menu; positive recovery-branch execution remains unverified despite passing later runs. Exact failures, source/test boundaries, measured-efficiency comments and next-feature readiness checklist are retained. App code unchanged; await feedback/new requirements.
+
+Filters implementation: Documentation/FiltersImplementation.txt — semantics, source map, MVVM/cache boundaries, precise attribute/category/screen extension steps, tests and verification limits (2026-12-05; implemented and scoped verification complete; final status/matrix and limitations at the top of the guide).
+Initial research: 2026-12-03. Index saved: 2026-12-04.
+
+2026-12-05 Filters follow-up research
+- Creating performant scrollable stacks: https://developer.apple.com/documentation/swiftui/creating-performant-scrollable-stacks — Xcode DocumentationSearch confirms regular stacks are a sound starting point; switch to lazy stacks when profiling shows worthwhile improvement. Applied to the review's explicit distinction between pipeline fixture timings and unmeasured rendering of large component/Learn lists.
+- Understanding and improving SwiftUI performance: https://developer.apple.com/documentation/xcode/understanding-and-improving-swiftui-performance — reference for future rendered-workload investigation; this review did not capture an Instruments trace or measure physical-device memory/energy.
+- Bindable key-path projection: https://developer.apple.com/documentation/swiftui/bindable/subscript(dynamicmember:) — DocumentationSearch verifies writable-key-path binding projection. Apple SwiftUI specialist dataflow guidance prefers labeled subscript projections over closure bindings; recorded as a focused control-maintenance opportunity, with no measured savings claimed.
+- App Intents: https://developer.apple.com/documentation/appintents — targeted DocumentationSearch explains system integration capabilities but did not document the exact metadata-extraction/no-framework warning. Review warning classification remains a source/build-context inference, not a claimed official fix. No unused framework or suppression added.
+- iPad keyboard research: https://support.apple.com/guide/ipad/switch-between-keyboards-ipaddd28d7ed/ipados — Apple Support search excerpts distinguish onscreen/external keyboard input; full-page opening failed in the web tool. Exact native Keyboard → Show Keyboard selectors came from the failing XCUI hierarchy/screenshot, not assumed from this reference. FiltersReview records reproduction limits, failed and corrected readiness attempts, and final coverage separately.
+
+Purpose
+Latest feature planning follow-up: Documentation/FeaturePlanningFollowUp2026-12-05.txt — attached20-session inventory (19 Red Computing), selected prior Q&A/product decisions, current Filters verification boundary, targeted navigation/saved-action source checks, next-feature choices and prompt preparation. Official onboarding/navigation HIG and https://learn.chatgpt.com/docs/prompting#prompting-codex refreshed. Planning only; no fresh build/tests or app edits. Earlier original prompt bodies remain unchanged.
+Provide a navigable reference for implementation choices and code explanations.
+This is a growing index, not an exhaustive copy or review of Apple's documentation.
+2026-12-05 rule-review refresh: Xcode DocumentationSearch revisited Swift, Swift Standard Library and Managing model data in your app. Entries 1–5 remain the starting references; no app implementation or exhaustive documentation review performed.
+Verify API availability against the project's SDK and deployment targets when implementing features.
+2026-12-05 additional rule-review refresh: Xcode DocumentationSearch revisited Swift and Standard Library references (including Task, Sendable and Codable). Official Swift language-book and Apple Swift entry points opened; web pages require JavaScript, so substantive API reference text came from local DocumentationSearch. Existing entries 1–5 remain the starting index. No exhaustive reading or new application implementation claimed.
+
+1. Swift language
+The Swift Programming Language — syntax, concepts, and formal language reference.
+https://www.swift.org/documentation/tspl/
+
+2. Swift APIs and data modeling
+Apple's Swift documentation — framework reference and data modeling guidance.
+https://developer.apple.com/documentation/swift
+
+3. Swift Standard Library
+Core types, collections, protocols, and programming tasks.
+https://developer.apple.com/documentation/swift/swift-standard-library
+
+4. SwiftUI
+Views, layout, controls, and framework behavior.
+https://developer.apple.com/documentation/swiftui
+
+5. Managing model data in your app
+Separation between model data and views; observable data flow.
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+Apple's article supports model/view separation. The project's mandatory MVVM architecture is the user's requirement, not a claim that Apple requires MVVM.
+
+Research record
+Official sources were searched through web search and Xcode DocumentationSearch.
+Xcode results included Swift, Swift Standard Library, SwiftUI, Choosing Between Structures and Classes, and Managing model data in your app.
+No implementation decision or complete architecture audit has been made from this initial research.
+2026-12-04 working-rule refresh: Xcode DocumentationSearch revisited Swift, Swift Standard Library, SwiftUI and Managing model data in your app. Existing entry points remain relevant; this was a targeted reference refresh, not an exhaustive documentation review or new source audit.
+
+Maintenance
+Current all-code readiness — post-Filters,2026-12-05: Latest leading section of Documentation/CodingReadiness2026-12-05.txt records all69 Swift files/8749 lines and269 distinct user/final-answer records from20 Red Computing sessions, project configuration, MVVM/data contracts, prior decisions and remaining limits. Fresh incremental BuildProject0.526s passes, Navigator0 and SavedBuildsView live diagnostics0; detailed log retains prior metadata warning. Tests/UI not rerun; earlier113 model executions/native matrix remain FiltersReview evidence. New evidence: Documentation/ReadinessEvidence/PostFilters-ContextReview2026-12-05.json. Older64-file/98-test readiness section and2026-12-05-Results.json remain historical. Official Managing model data/source-of-truth ownership reference refreshed through Xcode DocumentationSearch: https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app . No app implementation or exhaustive documentation claim.
+Feature planning context refresh — 2026-12-05: Documentation/PlanningContextRefresh.txt indexes the supplied sessions, prior Q&A/product decisions, implemented-versus-proposed status, targeted current-source checks and next-feature questions. FeaturePlanning.txt now points to the corrected status; original Codex prompt bodies remain unchanged. Navigation/search/onboarding HIG and SwiftUI search documentation refreshed. Planning only; no new runtime verification.
+Reliability validation/efficiency follow-up: Documentation/ReliabilityReview.txt — diagnostic cleanup, recovery retry corrections, fresh test matrix, source-based scaling assessment and next-feature checklist. Complete: 64/64 unit/service, iPhone full 18 plus final affected 2, iPad focused 7, all 41 app-file diagnostics clean; see exact revision attribution and human limits. Supersedes the earlier unresolved-helper diagnostic.
+Reliable App States implementation: Documentation/ReliableAppStatesImplementation.txt — file schema/commit point, migration journal/precedence, backup rotation, recovery choices, actor/revision ownership, test isolation, actual verification and limitations. Implementation complete; initial 61/61 and initial UI matrix recorded there. ReliabilityReview.txt contains the later 64/64/review test matrix, resolved diagnostic and two retry corrections; earlier planning findings are historical.
+Collected original Codex implementation prompts: Documentation/CodexPromptCollection.txt — eight numbered feature prompts extracted verbatim from this conversation's transcript, with source line references; latest standalone ChatGPT icon-concept prompt and its superseded attached-reference version in separate appendices. Historical text, not authorization to execute all features; recheck current implementation and rules.
+Historical pre-reliability source/log readiness: Documentation/ReadinessReview.txt — earlier 42-file inventory, Q&A and 19/19 regression baseline. Its UserDefaults-only and reliability-not-implemented statements are superseded by ReliableAppStatesImplementation.txt and ReliabilityReview.txt. Those later records govern current storage ownership, recovery and verification.
+App icon prompt follow-up: Documentation/AppIconToolResearch.txt records current asset/target inspection, appearance requirements and two distinct prompts (refinement/integration versus plugin-assisted concepts). Apple asset-catalog reference: https://developer.apple.com/documentation/xcode/configuring-your-app-icon . Recheck against the installed toolchain; future-platform artwork does not establish app support.
+Add relevant official references as tasks arise. Note the related decision, affected code, and verification date when useful. Prefer Xcode DocumentationSearch for Apple frameworks.
+
+App icon tool research — 2026-12-04
+Documentation/AppIconToolResearch.txt — inspected current raster, design assessment, verified built-in image capability, optional Figma/Adobe discovery and concept/editor/Icon Composer workflow. Recommendations only; no asset generation/replacement or plugin connection.
+https://learn.chatgpt.com/docs/image-generation
+Reference-based generation/editing; availability depends on surface/plan/workspace. No comparative output-quality guarantee.
+https://developer.apple.com/icon-composer/
+https://developer.apple.com/documentation/xcode/creating-your-app-icon-using-icon-composer
+Prepared SVG/PNG layers, system effect/appearance previews and Xcode integration. Icon Composer is not a replacement for artwork creation.
+https://developer.apple.com/design/human-interface-guidelines/app-icons
+Recognizable icon design, system appearances and layered versus bitmap choices.
+https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings-for-static-designs
+https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html
+Editable design/export and raster masking workflows; desktop capabilities are not automatically all exposed by ChatGPT connectors.
+
+Clear Navigation planning — 2026-12-04
+Documentation/NavigationPlanning.txt — current link/tab/sheet map, separate Compare instances, contextual return behavior, draft protection, minimal routing ownership, wayfinding and test scenarios. Source/documentation research only; no runtime navigation validation or redesign implemented.
+Follow-up Codex prompt includes familiar SF Symbols/label semantics, scoped cleanup/extension documentation and explicit approval for major changes. Refreshed official icon/tab/accessibility-label guidance and rechecked duplicate Compare source. No app implementation in prompt preparation.
+https://developer.apple.com/design/human-interface-guidelines/icons
+Recognizable consistent meaning; do not assume any icon is universally understood.
+https://developer.apple.com/design/human-interface-guidelines/sf-symbols
+Platform symbol vocabulary and adaptable presentation. Keep text where meaning requires it and verify actual glyphs.
+https://developer.apple.com/design/human-interface-guidelines/navigation-and-search
+Recognizable navigation structure and consistent destinations.
+https://developer.apple.com/design/human-interface-guidelines/tab-bars
+Stable labeled top-level sections and native platform adaptation.
+https://developer.apple.com/design/human-interface-guidelines/modality
+Focused modal tasks with clear outcomes/dismissal; avoid unnecessary interruption.
+https://developer.apple.com/documentation/swiftui/tabview
+Current typed Tab selection enables canonical cross-tab shortcuts without constructing another screen model.
+https://developer.apple.com/documentation/swiftui/navigationstack
+Native Back/swipe and value-driven optional path control. Separate tab switching from within-stack detail navigation and data replacement.
+Consulted Xcode DocumentationSearch and official web Markdown. Preserve latest accessibility corrections; current recommended implementation is incremental, not an app-wide router rewrite.
+
+Guided app onboarding planning — 2026-12-04
+Documentation/OnboardingPlanning.txt — current entry/state ownership, optional intro/real-draft guide proposal, non-destructive workflow/eligibility/progress policy, extensibility and validation. Research only; no runtime onboarding or user-study evidence.
+Follow-up prompt: user confirms real named saved-build completion and requests icon-inspired animated welcome plus actual video/photo feature tour. Research-only creative direction and deliverables recorded; no app/media implementation in this chat.
+https://developer.apple.com/design/human-interface-guidelines/launching
+Animated welcome belongs after launch in onboarding, not in the system launch screen; avoid repeated delays.
+https://developer.apple.com/design/human-interface-guidelines/motion
+Purposeful restrained motion; keep instructional pacing under user control.
+https://developer.apple.com/documentation/avkit/videoplayer
+Native playback controls; create/manage the player outside repeated body construction and clean up playback lifecycle.
+https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityreducemotion
+Avoid large/3D-simulating motion under Reduce Motion; provide equivalent static presentation.
+https://developer.apple.com/documentation/avfoundation/selecting-subtitles-and-alternative-audio-tracks
+Captions/subtitle support if instructional media contains speech. Text equivalent remains available for visual demonstrations.
+https://developer.apple.com/design/human-interface-guidelines/onboarding
+Fast optional interactive teaching, replay and postponing nonessential setup; separate from app launch.
+https://developer.apple.com/documentation/tipkit
+Independent feature discovery with rules/events/frequency. TipKit explicitly discourages use as app-tour guidance; app-owned state should manage wizard workflow.
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+Share the authoritative build owner; do not create a second default editor model in onboarding. Mandatory MVVM is the user's rule.
+https://developer.apple.com/documentation/foundation/userdefaults
+Separate small nonsensitive onboarding preferences from workspace data. No guaranteed disk completion from defaults writes.
+https://developer.apple.com/documentation/swiftui/navigationstack
+Scoped path-driven navigation where the proposed guide needs routing. No app-wide navigation rewrite assumed.
+Consulted Xcode DocumentationSearch and official Apple web Markdown. Existing accessibility work must be rechecked/preserved before later implementation.
+
+Filters planning — 2026-12-04
+Documentation/FiltersPlanning.txt — typed specification/compatibility inspection, usable and missing facets, combination/unknown/reset rules, Search integration, MVVM and validation plan. Research only; no implementation or runtime/performance verification.
+Follow-up prompt incorporates the user's clarification that component additions are underway: reusable typed facet descriptors, data-derived options and actual extension fixtures are required despite today's small catalog. Components, GPU thresholds and Learn categories are included; undefined saved-build filters and unsupported product attributes deferred. Official Apple search fields/scopes and OpenAI prompting guidance refreshed; app source unchanged by prompt drafting.
+https://developer.apple.com/design/human-interface-guidelines/search-fields
+Scope bars/tokens and understandable search refinement; do not automatically replace the latest accessible input.
+https://developer.apple.com/documentation/swiftui/scoping-a-search-operation
+Scope is app-owned input; predicates and result/count semantics need explicit implementation.
+https://developer.apple.com/documentation/swiftui/picker
+Typed native mutually exclusive controls for discrete specification choices.
+https://developer.apple.com/documentation/swiftui/toggle
+Native on/off filter controls such as Hide known incompatible. Label semantics come from project rules/data, not the control itself.
+Consulted through Xcode DocumentationSearch and official web Markdown.
+
+Search planning — 2026-12-04
+Documentation/SearchPlanning.txt — existing Learn search, proposed component/GPU/saved-build scopes, matching policy, MVVM/data-growth boundaries and acceptance cases. Research only; no implementation, profiling or runtime verification.
+Follow-up Codex prompt prioritizes efficient/effective contextual search across the four existing content areas, shared matching/adapters and measured extension needs over speculative global/indexing infrastructure. Updated planning/history only; source/locale invalidation and meaningful regression/performance verification are requirements for later implementation.
+https://developer.apple.com/design/human-interface-guidelines/searching
+Visible scope, app-wide discovery versus contextual search, and suggestions/history privacy. No automatic authorization for a new search tab.
+https://developer.apple.com/documentation/swiftui/performing-a-search-operation
+App-owned query/filtering and cost-dependent update frequency; do not copy older Combine examples over current Observation patterns.
+https://developer.apple.com/documentation/swiftui/scoping-a-search-operation
+Use scope as a real search input, alongside query/filter rules.
+https://developer.apple.com/documentation/foundation/nsstring/folding(options:locale:)
+Case/diacritic/width normalization with locale-sensitive behavior. Preserve original display text and invalidate prepared docs appropriately.
+Sources consulted through Xcode DocumentationSearch and official web Markdown. Existing Learn custom field reflects concurrent accessibility corrections and must be rechecked before a search implementation.
+
+Sharing Builds planning — 2026-12-04
+Documentation/BuildSharingPlanning.txt — source facts, proposed summary/copy workflow, editable-file schema/import expansion, MVVM boundaries, safety/versioning and verification. No implementation or device sharing checks performed.
+Follow-up prompt expands the recommended scope to text plus editable copies and explicitly tests future-category/unknown-field retention, transfer-versus-local schema separation and backward-compatible persistence. Refreshed Apple transfer/type/decoding/file-access guidance and official Prompting Codex guidance; no application implementation in prompt drafting.
+https://developer.apple.com/documentation/swift/keyeddecodingcontainer
+Explicit decoding/encoding policy is needed to retain unfamiliar fields; a fixed set of modeled fields alone cannot provide semantic round-trip preservation.
+https://developer.apple.com/documentation/swiftui/sharelink
+ShareLink presents native sharing for Transferable content; destinations depend on representations. Plain strings can be shared without a custom file format.
+https://developer.apple.com/documentation/coretransferable/choosing-a-transfer-representation-for-a-model-type
+File/Data/Codable/Proxy options, preference order and import/export direction. Alternative representations are not a guarantee that all recipients receive both text and file.
+https://developer.apple.com/documentation/uniformtypeidentifiers/defining-file-and-data-types-for-your-app
+Custom format identifiers, conformance and extension/type declarations for a proposed portable build file.
+https://developer.apple.com/documentation/swiftui/view/fileimporter(ispresented:allowedcontenttypes:allowsmultipleselection:oncompletion:)
+Explicit file import, cancellation and security-scoped access; parsing/preview must precede workspace mutation.
+https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app
+Domain association and incoming routing; browser-viewable/updatable build links require a separately designed website/data arrangement.
+Sources consulted through Xcode DocumentationSearch and official web Markdown; reusable transfer DTO is a proposal under user-required MVVM.
+
+Project-specific context added 2026-12-04
+Documentation/ComponentResearch.txt — existing manufacturer sources, compatibility assumptions, persistence design, and historical verification. Product specifications were not rechecked against live sources in this context review.
+Documentation/ConversationReference.txt — deduplicated historical Red Computing user requests and assistant answers from the supplied logs.
+Documentation/FeaturePlanning.txt — evidence-based current feature baseline, historical Q&A index, candidate features, and implementation-prompt structure.
+Documentation/CodingBaseline.txt — complete 41-file Swift source inventory, data flow, MVVM responsibilities, current configuration, implementation cautions, and fresh build/18-test verification from 2026-12-04.
+
+Codex implementation prompting (official OpenAI source; opened 2026-12-04)
+https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide
+Used to inform future prompt preparation alongside the project's stricter MVVM and clarification rules. No model migration or configuration change was requested.
+
+Accessibility planning and research — 2026-12-04
+Documentation/AccessibilityPlanning.txt — source findings, proposed scope, MVVM responsibilities, tradeoffs, test matrix, and decisions for a future implementation prompt. Research only; no app changes or accessibility-support certification.
+
+Apple Accessibility Nutrition Labels overview
+https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/
+Common-task evaluation per device; native support and system preferences; custom settings should add useful customization. Do not declare support from source inspection alone.
+
+VoiceOver criteria
+https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voiceover-evaluation-criteria/
+Informs contextual resource labels, field names, headings/navigation, chart alternatives, and timely non-disruptive status feedback.
+
+Larger Text criteria
+https://developer.apple.com/help/app-store-connect/manage-app-accessibility/larger-text-evaluation-criteria/
+At least 200% or system maximum for a support declaration; test all sizes, including largest accessibility sizes. Relevant to chart bounds, segmented controls, ranking rows and long product names.
+
+Sufficient Contrast criteria
+https://developer.apple.com/help/app-store-connect/manage-app-accessibility/sufficient-contrast-evaluation-criteria/
+Evaluate actual foreground/background pairs in both appearances and increased-contrast/transparency settings. Relevant to fixed WorkshopTheme accent and chart styles.
+
+Voice Control criteria
+https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voice-control-evaluation-criteria/
+Visible/spoken/input names and complete voice-operated tasks; relevant to component menus and repeated resource links.
+
+UI design guidance
+https://developer.apple.com/design/tips/
+44 by 44 point hit-region design target; measure app controls instead of assuming standard button styles or contentShape guarantee dimensions.
+
+SwiftUI DynamicTypeSize — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/swiftui/dynamictypesize
+Environment-driven adaptive layouts, including isAccessibilitySize. Do not persist this UI state inside hardware build data.
+
+Swift Charts — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/charts
+Existing charts have framework accessibility support. Inspect actual behavior before adding a custom chart accessibility adapter.
+
+Accessible chart descriptions — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/swiftui/axchartdescriptorrepresentable
+Optional AXChartDescriptorRepresentable adapter if generated chart semantics are insufficient; not assumed mandatory for Swift Charts.
+
+Accessibility focus — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/swiftui/accessibilityfocusstate
+Presentation-owned accessibility focus for sheets/errors when appropriate; avoid stealing focus unnecessarily.
+
+Accessibility announcements — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/accessibility/accessibilitynotification/announcement
+Convey meaningful operation outcomes without excessive interruption or false save-success announcements.
+
+Alternative input labels — consulted via Xcode DocumentationSearch
+https://developer.apple.com/documentation/swiftui/view/accessibilityinputlabels(_:)
+Alternate Voice Control names; preserve visible wording.
+
+Accessibility audits
+https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app
+Accessibility Inspector and XCUIApplication.performAccessibilityAudit; audit screens/states separately and supplement with manual assistive-technology tests.
+
+Accessibility implementation prompt preparation — 2026-12-04
+Official OpenAI prompting guidance, Prompting Codex:
+https://learn.chatgpt.com/docs/prompting#use-editor-context
+Opened the page and Markdown content. Used its behavior/context/constraints/verification structure to draft a concise first-pass accessibility implementation prompt. Rechecked Apple's Nutrition Labels overview and audit guidance; no implementation or support declaration was authorized by this prompt-writing request.
+
+Reliable App States planning — 2026-12-04
+Documentation/ReliableAppStatesPlanning.txt — current safeguards, source-inferred retry/draft gaps, proposed MVVM state boundaries, storage choices, acceptance cases and unresolved scope decisions. Planning only; no runtime reproduction or implementation.
+Follow-up prompt selects a stronger proposed scope: versioned file persistence/migration, backup and draft recovery, revision-aware serialization, future-schema protection, and focused tests. Reopened official Prompting Codex guidance at https://learn.chatgpt.com/docs/prompting and rechecked Apple atomic-writing documentation; no application changes authorized by the prompt-writing request.
+
+UserDefaults (Xcode DocumentationSearch and official web Markdown)
+https://developer.apple.com/documentation/foundation/userdefaults
+Immediate in-memory changes and asynchronous disk writes limit the acknowledgement that BuildStore.save can provide. Current fake-store failure tests do not establish production disk durability.
+
+UserDefaults.synchronize (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/foundation/userdefaults/synchronize()
+Apple says this method is unnecessary and should not be used; do not add it to simulate stronger saving guarantees.
+
+ContentUnavailableView (Xcode DocumentationSearch and official web Markdown)
+https://developer.apple.com/documentation/swiftui/contentunavailableview
+Section-level unavailable/empty/search content; distinguish empty saved builds from failed loading.
+
+Atomic data writing (Xcode DocumentationSearch and official web Markdown)
+https://developer.apple.com/documentation/foundation/nsdata/writingoptions/atomic
+Temporary-file write then replacement. Optional future file-store scope; not a universal crash/power-loss guarantee or authorization to migrate now.
+
+SwiftUI state restoration (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/restoring-your-app-s-state-with-swiftui
+SceneStorage is for scene continuity alongside the data model; persistence timing is not guaranteed. Do not use scene restoration as the sole build-data store.
+
+ProgressView (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/progressview
+Present progress for an actual task. Current bundled catalog/guides/benchmarks do not justify artificial loading or network retry states.
+
+
+
+Focused accessibility implementation — 2026-12-04
+Documentation/AccessibilityImplementation.txt — approved first-pass implementation, changed semantics/layout/feedback/theme, regression and UI-audit evidence, measured contrast, and explicit human verification checklist. See its current status; source-pattern verdicts are not App Store support declarations.
+Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift — targeted XCUIAutomation audits and isolated UI workflows; run only on disposable verification simulators as documented.
+
+AccessibilityNotification (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/accessibility/accessibilitynotification
+Multiplatform announcement API; completion notifications use low-priority speech attributes and do not move focus. Naming-sheet completion waits for actual dismissal.
+
+XCUIApplication.performAccessibilityAudit (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)
+Focused audit types and screen/state-based validation. Automated results must be reported independently of manual VoiceOver/focus verification.
+
+Chart axis styling (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/charts/axismark/foregroundstyle(_:)
+https://developer.apple.com/documentation/swiftui/view/chartyaxislabel(position:alignment:spacing:content:)
+Used to improve rendered axis-text contrast without replacing Charts accessibility or changing benchmark values. GPU annotation now uses an opaque themed surface for predictable contrast over marks.
+
+Accessibility verification evidence
+Documentation/AccessibilityEvidence/ — final iPhone/iPad AX5 screenshots, representative hierarchies,19-test regression summary, two passing independent UI acceptance results and unsuppressed broad-audit findings. Read AccessibilityImplementation.txt for exact scope, chronology and limits; original broad-audit failures predate final visual corrections; FollowUp* results reflect the subsequent full review of current code. Human VoiceOver/Voice Control and native/translucent-state checks remain required.
+
+Accessibility follow-up and feature readiness — 2026-12-04
+Documentation/AccessibilityReview.txt — fresh compiler/regression/UI verification, source-based efficiency assessment, bounded growth costs, diagnostic limitations and next-feature handoff. Read its status/current results before relying on prior passing or failing audit runs.
+
+Observation dependency tracking (refreshed through Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+Computed view-model properties still read their underlying properties; moving work into a computed property does not cache it. Relevant to rankings, filtered guides and compatibility presentation.
+
+Swift Array sorting (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swift/array/sorted(by:)
+Sorting allocates a sorted collection; review repeated ranking computation as data grows. No measured app speedup or hardware performance claim follows from this source review.
+
+Targeted accessibility presentation correction — 2026-12-04
+SwiftUI multiline TextField (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/textfield/init(_:text:prompt:axis:)
+Vertical-axis inputs grow with names/search terms rather than constraining native single-line text at larger sizes. Search stays bound to KnowledgeViewModel.query; naming stays bound to MyBuildsViewModel.buildName.
+
+SwiftUI scroll boundaries (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/scrolledgeeffectstyle
+https://developer.apple.com/documentation/swiftui/view/clipped(antialiased:)
+https://developer.apple.com/documentation/swiftui/geometryreader
+Investigating rendered text beneath floating tab bars. Native hard-edge and simple VStack clipping did not eliminate reports; do not treat research or an experiment as a verified fix.
+
+SwiftUI safe-area actions (Xcode DocumentationSearch)
+https://developer.apple.com/documentation/swiftui/view/safeareainset(edge:alignment:spacing:content:)
+Naming-sheet actions moved into an adaptive safe-area inset to allow wrapping and scaling above the keyboard. ViewThatFits chooses horizontal/vertical action arrangement without text shrinking or size limits.
+
+Audit interpretation and focused contrast rechecks — 2026-12-04
+https://developer.apple.com/videos/play/wwdc2023/10035/
+Apple's session explains issue-handler filtering and the need to interpret audit findings. Consulted transcript/code, especially the filtering section at 9:34. It does not establish a project-specific viewport bug. Current tests log contrast reports for text clipped by its containing scroll viewport, re-expose initially partial targets and fail their focused rechecks if contrast still fails. Other audit categories and fully exposed contrast remain fatal; raw unfiltered results are preserved in earlier evidence.
+https://developer.apple.com/documentation/xcuiautomation/xcuielementquery/containing(_:)
+Containing queries identify scroll ancestors by descendant labels for test-side viewport measurements. Empty/unresolved geometry cannot justify excluding a finding.
+https://developer.apple.com/documentation/swiftui/view/containerrelativeframe(_:alignment:)
+Researched safe-area sizing; prototype did not eliminate the observed audit reports and was removed. Do not describe this API as the implemented correction.
+
+Accessibility presentation correction record — 2026-12-04
+Documentation/AccessibilityCorrections.txt — implemented corrections, actual final results, targeted UI checks, viewport evidence, contrast measurements, test-side exception/recheck policy, MVVM/performance boundaries and required human checks. Read its final verification entry for full-run versus affected-rerun counts and explicit automation limits. Prior AccessibilityReview.txt results are historical.
+
+Scrollable vertical inputs at largest text sizes — 2026-12-04
+https://developer.apple.com/documentation/swiftui/view/linelimit(_:)
+Official closed-range lineLimit behavior, verified through DocumentationSearch: Text truncates at its line limit; a vertical TextField instead scrolls. Applied to naming to bound the visible editing area while preserving full font scaling, input value and native caret scrolling. Learn search expands with the page instead; its two-line nested-scroll trial caused reproducible contrast-audit timeouts and was removed. This does not constrain supported Dynamic Type sizes or saved-name length.
+
+Native tab-bar font audit boundary — 2026-12-04
+https://developer.apple.com/documentation/uikit/uilargecontentviewerinteraction
+Official UIKit guidance permits large-content viewing for constrained items such as tab-bar buttons; it is not a replacement for Dynamic Type in app content. Controlled iPad bar-visible/bar-hidden verification localized anonymous UILabel reports to native tab-bar presentation. Automatic Dynamic Type is deferred only for detected top-tab layouts, with direct app-heading system-metric growth checks and explicit manual native-bar checks; other audits/modal font audits continue. This is a coverage limitation, not Apple confirmation of a framework bug or an App Store declaration.
+
+Inset reading areas and scroll-edge contrast — 2026-12-04
+https://developer.apple.com/documentation/swiftui/view/scrolledgeeffecthidden(_:for:)
+Verified through Xcode DocumentationSearch. Hides automatic edge fading in the already inset My Builds scroll region. Learn/article retain their native effect. Keeps app-owned link/text contrast at the viewport boundary without replacing native navigation.
+
+Reliable App States implementation references — 2026-12-04
+https://developer.apple.com/documentation/foundation/nsdata/writingoptions/atomic
+Atomic replacement used for primary/backup/recovery files; primary replacement is the commit point, without claiming fsync/power-loss durability.
+https://developer.apple.com/documentation/foundation/filemanager/searchpathdirectory/applicationsupportdirectory
+https://developer.apple.com/documentation/foundation/filemanager/createdirectory(at:withintermediatedirectories:attributes:)
+Application Support location and directory creation; file I/O remains in the storage actor's non-suspending transactions.
+https://developer.apple.com/documentation/swiftui/contentunavailableview
+Native bundled-library/search/GPU empty states; no fabricated network/progress states.
+https://developer.apple.com/documentation/XCUIAutomation/XCUICoordinate/press(forDuration:thenDragTo:withVelocity:thenHoldForDuration:)
+Measured coordinate dragging exposes clipped audit targets without weakening full-exposure/contrast assertions. See final iPhone failed-batch/recheck evidence.
+See Documentation/ReliableAppStatesImplementation.txt for source responsibilities, schema extension rules, safe migration/backup/recovery policies, concurrency limitations and exact verification attribution.
+
+Reliability verification and efficiency follow-up — 2026-12-04
+Documentation/ReliabilityReview.txt — current diagnostic/test results and source-based efficiency assessment. BuildStoreFactory separates composition/debug fixtures from transactions; recovery-only retries preserve alternatives and truthful protection status. No runtime profiling result is implied by automated correctness tests.
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+Refreshed via Xcode DocumentationSearch; retain Observation and authoritative app-owned data flow. Installed Apple xctrace skill/overview consulted for profiling methodology; no trace captured. See review for measured-versus-inferred distinctions and next-feature extension checklist.
+
+
+Sharing Builds — 2026-12-05
+Documentation/BuildSharingImplementation.txt — public .redbuild v1 wire contract, limits, preservation strategy, private v1/v2 compatibility, MVVM responsibilities, native workflows, extension guide and verification attribution. Read its final status before relying on interim results.
+Documentation/SharingFixtures/partial.redbuild — partial local-catalog reference example.
+Documentation/SharingFixtures/future-extension.redbuild — unsupported-category and recursive optional-field preservation example.
+Documentation/SharingFixtures/unsupported-version.redbuild — actionable rejection example; never silently downgrade.
+
+Official Apple references researched through Xcode DocumentationSearch:
+https://developer.apple.com/documentation/coretransferable/filerepresentation/init(exportedcontenttype:shouldallowtoopeninplace:exporting:)
+https://developer.apple.com/documentation/coretransferable/senttransferredfile/init(_:allowaccessingoriginalfile:)
+Separate ShareLink actions for summary versus editable attachment. FileRepresentation exports a staged copy, with original-file access denied; alternate representations do not promise two delivered items. Temporary files outlive preview dismissal.
+https://developer.apple.com/documentation/uniformtypeidentifiers/defining-file-and-data-types-for-your-app
+App-owned exported type com.red-apps.red-computing.build, .redbuild extension, public.json/content conformance and viewer association in BuildTransfer-Info.plist. No share extension or document-editor architecture.
+https://developer.apple.com/documentation/swiftui/view/fileimporter(ispresented:allowedcontenttypes:allowsmultipleselection:oncompletion:)
+https://developer.apple.com/documentation/foundation/url/startaccessingsecurityscopedresource()
+Explicit importer and onOpenURL route through the same off-main coordinated, bounded, security-scoped reader. Retain decoded values, not temporary incoming-file dependencies.
+https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/open(_:)
+Supported URL opening used for isolated cold/warm simulator integration and independent process-relaunch coverage. This is distinct from physical-device delivery.
+https://developer.apple.com/documentation/foundation/decimal
+Base-10 optional numeric metadata is preserved within documented bounds; excessive precision/range is rejected rather than intentionally rounded. Synthetic regression fixtures exercise the bounded policy. No universal future-schema compatibility is claimed.
+
+Sharing importer lifecycle clarification: the official fileImporter discussion explicitly sets isPresented to false before completion and does not call completion on user cancellation. The pending coordinator can therefore protect an active picker while accepting its completed selection without a separate callback route. New transfer previews also received scoped Dynamic Type and VoiceOver source reviews using the installed specialist skills; see implementation record for PASS scope and human limitations.
+
+Sharing verification artifacts: Documentation/SharingEvidence contains final model/service results, latest focused iPhone/iPad results, retained earlier failed batches, scoped source diagnostics, built document declarations and native device screenshots/hierarchies. DeviceReview.txt distinguishes early XCTest captures from actual settled native UI evidence and records the real Save to Files -> close preview -> picker re-import roundtrip. BuildSharingTests.swift and BuildSharingUITests.swift are the focused extension points for codec/preservation/commit and native workflow regressions.
+
+2026-12-05 — Sharing Builds completed handoff
+Documentation/BuildSharingImplementation.txt: authoritative implemented v1 .redbuild contract, defaults/bounds, root/entry/product optional-extension preservation, category/namespace mapping, private storage v1-to-v2 compatibility and extension guide. Documentation/SharingFixtures contains partial, future-extension and unsupported-version examples.
+Documentation/SharingEvidence: final80/80 model/service result,17-file clean diagnostics,8.284s final build and empty warning/Issue Navigator queries, final iPhone affected2/2 and iPad4/4 results, earlier UI failure chronology, actual native iPad Files roundtrip and settled iPhone native sheets/picker evidence. DeviceReview distinguishes early screenshots from settled presentation, simulator checks from real delivery and unit reconstruction from selected UI process relaunch.
+Official APIs consulted via Xcode DocumentationSearch include CoreTransferable FileRepresentation/SentTransferredFile, exported UTTypes/document declarations, security-scoped fileImporter cancellation/order, XCUIApplication.open(URL), Observation and Foundation Decimal. Research is scoped to implementation decisions, not exhaustive reading. Remaining human assistive-technology/physical-device/destination checks are listed in the implementation record. PROJECT_HISTORY.txt final completion entry supersedes sharing-in-progress status.
+
+2026-12-05 — Sharing verification and efficiency follow-up
+Documentation/BuildSharingReview.txt: scoped source-based efficiency/correctness assessment, dense JSON node-budget reproduction/correction, truthful memory-only failed-import feedback, final review test/diagnostic matrix and readiness checklist for later explicit features. New transfer admission reserves128/8192 nodes by bounding canonical opaque content to8064; existing local validation does not impose that new transfer-node admission limit. Multiple bounded validation passes versus CPU cost, main-actor retained-detail layout and whole-workspace serialization are documented tradeoffs; no Instruments CPU/memory profiling claim.
+Official Observation refresh: https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro — supports property-read observation tracking/ownership choices. SwiftUI specialist dataflow guidance and Apple xctrace overview used to separate source reasoning from measured profiling.
+Sharing review final matrix: latest82/82 model/service; full iPhone23/24 plus corrected affected2/2; initial iPad1/2 plus final corrected picker1/1. All48 app-file diagnostics clean and changed/test files clean after service retries. Final app build21.034s, zero build-warning/Issue Navigator issues. Simulator accessibility-loader duplicate-class warning remains documented separately. Exact source/run attribution and original failures retained in BuildSharingReview.txt and SharingEvidence/Review*. Next additions await user feedback and scoped requirements.
+Native-test reference verified: https://developer.apple.com/documentation/xcuiautomation/xcuielement/waitfornonexistence(timeout:) — explicit native cancellation disappearance check; tablet fixture still requires documented screen-verified fallback when remote AX is unusable.
+
+2026-12-05 — Contextual Search implementation
+Documentation/SearchImplementation.txt — implemented scope, approved searchable fields, literal all-term normalization/SKU punctuation rules, deterministic relevance versus GPU FPS ordering, per-screen Observation ownership/invalidation, safety and concrete extension guide. SearchPlanning.txt remains historical context.
+Models/LocalSearch.swift and Models/SearchAdapters.swift — shared matcher/prepared records plus centralized domain field adapters; ComponentSearchViewModel/SavedBuildSearchViewModel and existing Knowledge/GPU VMs coordinate transient results. No persistence schema/catalog/domain-rule change.
+Red ComputingTests/SearchTests.swift and Red ComputingAccessibilityTests/SearchUITests.swift — normalization/locales/relevance, compatibility cache/validated selection, snapshot/dirty-state safety, source invalidation, GPU ordering, synthetic growth fixtures and native contextual navigation/clearing/AX5 checks. Documentation/SearchEvidence contains exact run artifacts and screenshots; final result/limitation attribution is in the implementation record.
+Official Apple references refreshed with Xcode DocumentationSearch:
+https://developer.apple.com/documentation/foundation/nsstring/folding(options:locale:) — locale-aware case/diacritic/width folding while retaining SKU punctuation and original display strings.
+https://developer.apple.com/documentation/swiftui/performing-a-search-operation — contextual search state/result coordination; existing accessible Learn input retained. Observation ownership/read tracking follows the official migration reference above and applied SwiftUI specialist guidance.
+
+Search final verification: SearchEvidence/FinalModelResults.json98/98 executions; FinalBuild.json7.822s with empty compiler warning log. Five new workflows pass on both device families across documented batches. IPadFocusedResults/IPadAuditRepeatOccluded retain contrast failures; IPad-SystemWindowOverlay/IPad-AuditElementOccluded show native window chrome and IPadAuditAfterChromeDismiss/IPad-AuditUnobstructed record same strict audit passing after test-only dismissal. IPhoneAuditFinal verifies that setup on phone. FinalScopedDiagnostics/FinalTestDiagnostics/FinalNavigatorAfterRefresh retain unresolved live-source-analysis discrepancy; do not describe Xcode's editor as clean merely because compilation passed. SearchImplementation final handoff documents follow-up reload/reindex and manual assistive-technology checks.
+
+2026-12-05 — Search verification/efficiency follow-up
+Documentation/SearchReview.txt — review of correctness, proportional in-memory efficiency, measured current/synthetic fixtures, persistent source-editor diagnostic investigation and concrete next-feature readiness checklist. Documentation/SearchEvidence/Review* preserves fresh review results, including the initial invalid relative-path diagnostic attempt separately from the corrected app scan. No new feature or performance guarantee inferred from test passes.
+
+Search review final: ReviewModelResults98/98, fresh single iPhone ReviewIPhoneResults5/5, ReviewFinalBuild8.100s and no compiler warning entries. ReviewFinalIssues retains3 live editor errors; corrected ReviewAppDiagnostics42/53 clean with existing helper/source-service discrepancy. SearchReview.txt documents practical efficiency,221ms synthetic cold preparation limit, reversible navigator/GUI-launch fallback attempts, reload/reindex follow-up and next-feature readiness. No app-logic change or claimed fresh iPad rerun.
+
+2026-12-05 — App-wide follow-up after Search
+Documentation/PostSearchAppReview.txt — current review of all64 Swift app/test diagnostics, full98-case model/service regressions, full29-case native baseline, targeted controls and actual remaining IDE/audit/native limitations. SearchEvidence/AppWide* retains passing and failing outcomes; do not infer an all-green result from model tests alone. Read final status before relying on intermediate runs.
+https://developer.apple.com/documentation/XCUIAutomation/XCUIElement/wait(for:toEqual:timeout:)
+https://developer.apple.com/documentation/XCUIAutomation/XCUIElement/isHittable
+Refreshed through Xcode DocumentationSearch: a native cancellation control must exist and be actionable, not merely present in an AX tree. Bounded property waiting is appropriate for test readiness; no app loading delay is implied.
+https://developer.apple.com/videos/play/wwdc2023/10035/
+https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app
+Apple describes audit findings as potential concerns and discusses false positives. Current rendered contrast samples and failed automatic results are retained separately; no new audit exemption based only on that general guidance.
+
+App-wide review final: model/service98/98 twice; initial full iPhone26/29; corrected picker1/1 plus all7 audit-helper callers passing across2+5 focused iPhone batches. Restored-layout saved snapshot/long-name controls pass; iPad controls4/4 then final retained helper2/2. No new exclusions or app refactor retained. Final BuildProject8.951s passes; Issue Navigator0 but refreshed SavedBuildsView3 live errors remain, as does the App Intents metadata-extraction warning in the raw build log. Read PostSearchAppReview.txt for exact attribution, discarded experiment, corrected audit ordering, native readiness evidence, fresh current/synthetic workload measurements, remaining IDE/manual checks and next-feature extension points. All12 AppWide JSON artifacts parse; no all-green full29 rerun claimed.
+
+2026-12-05 renewed rule-list review: Xcode DocumentationSearch refreshed Swift and Swift Standard Library (entries 2–3), Task (https://developer.apple.com/documentation/swift/task), and Adopting strict concurrency in Swift 6 apps (https://developer.apple.com/documentation/swift/adoptingswift6). References support later language/API explanations; no concurrency migration or app implementation performed. Research remains ongoing.
+
+Filters references refreshed 2026-12-05 through Xcode DocumentationSearch (targeted excerpts, not exhaustive reading):
+- Observation in SwiftUI, tracked reads and mutable source-of-truth bindings: https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app ; https://developer.apple.com/documentation/swiftui/binding ; https://developer.apple.com/documentation/swiftui/bindable . Used for retained per-screen observable filter state and native Binding controls; interface focus/sheet remains view-owned.
+- Native accessibility labels/values and focus: https://developer.apple.com/documentation/swiftui/view/accessibilityvalue(_:) ; https://developer.apple.com/documentation/swiftui/view/accessibilitylabel(_:) ; https://developer.apple.com/documentation/swiftui/focusstate . Native Toggle states/text values retained; minimum labels include full units; no automatic accessibility focus/announcement loop.
+- Existing SwiftUI specialist guidance and xctrace measurement skill consulted. Initial workload timing uses ProcessInfo.systemUptime in isolated Swift Testing fixtures; no Instruments trace or physical-device CPU/energy claim.
+
+Filters audit investigation references (2026-12-05): https://developer.apple.com/documentation/swiftui/scrolledgeeffectstyle ; https://developer.apple.com/documentation/swiftui/view/scrolledgeeffecthidden(_:for:) — DocumentationSearch refreshed automatic/soft/hard/hidden edge behavior while investigating rendered contrast; no modifier adopted solely from source assumptions. See FiltersImplementation.txt for actual verdict/evidence.
+
+Filters numeric locale validation (2026-12-05, DocumentationSearch): https://developer.apple.com/documentation/swift/character/wholenumbervalue ; https://developer.apple.com/documentation/foundation/nscharacterset/decimaldigits . wholeNumberValue includes non-decimal numeric characters, so input normalization is deliberately restricted to Unicode decimal digits before full Double parsing; Arabic/full-width digits and locale round-trip tests added.
+
+2026-12-05 current-conversation rules review (refreshed for latest restatement): Xcode DocumentationSearch revisited Swift, Standard Library programming tasks, Adopting strict concurrency in Swift 6 apps and Managing model data in your app. See entries 1–5 and https://developer.apple.com/documentation/swift/adoptingswift6 . These references support later language/API explanations and model/view separation; mandatory MVVM remains the user’s architecture requirement. No exhaustive documentation reading, concurrency migration, source audit or implementation claimed.
+
+2026-12-05 renewed agreement review: Xcode DocumentationSearch revisited Swift, Swift Standard Library and Managing model data in your app; entries 1–5 remain the starting references for language/API explanations. Targeted research only. Mandatory MVVM is the user requirement, not an Apple mandate. No application implementation or new runtime verification.
+
+2026-12-05 renewed attached-log planning: PlanningContextRefresh.txt addendum updates log snapshot to19 Red Computing sessions/248 unique public messages and distinguishes active Filters work from future proposals. Official prompting reference https://learn.chatgpt.com/docs/prompting ; Apple onboarding https://developer.apple.com/design/human-interface-guidelines/onboarding.md . Targeted navigation/saved-action source inspection only; no runtime verification.
+
+2026-12-05 — Renewed feature discussion: Documentation/FeatureDiscussionRefresh2026-12-05.txt updates next-feature options and prior Q&A, with Filters explicitly in progress. Documentation/FeaturePlanningLogSnapshot2026-12-05.txt preserves682 deduplicated public-text messages across19 relevant sessions (legacy unchannelled assistant text/progress included); scoped review, not exhaustive reading. Official onboarding/navigation HIG and TabView/NavigationStack references refreshed. Existing original prompts unchanged. Planning only.
+
+2026-12-05 latest rule-verification request: Xcode DocumentationSearch refreshed Swift and Swift Standard Library, including values/collections, protocols, serialization and concurrency topic pointers, and Apple’s link to The Swift Programming Language. Existing numbered entries 1–5 remain the topic index. Scoped reference research; no exhaustive reading or new implementation decision claimed. Latest organized agreement awaits user verification in the conversation; existing approved rules continue.
+
+Integration branch —2026-12-05: Documentation/IntegrationHandoff.txt records user/partner responsibilities, local Git baseline versus uncommitted/untracked work, pending partner-source reference, integration/conflict-decision workflow and potential semantic overlap map. No actual two-clone comparison or merge performed yet. Read when resuming integration work.
+
+Filters final presentation reference: https://developer.apple.com/documentation/swiftui/view/safeareainset(edge:alignment:spacing:content:) — adaptive body-text Done footer uses the existing app pattern after native toolbar contrast/font audit findings. Keyboard dismissal remains view-owned FocusState and explicitly preserves query/criteria. FiltersImplementation.txt records actual results and unsuccessful trials; no audit exclusions added.
+
+Filters native-test gesture reference (2026-12-05, DocumentationSearch): https://developer.apple.com/documentation/xcuiautomation/xcuicoordinate/press(forduration:thendragto:withvelocity:thenholdforduration:) ; https://developer.apple.com/documentation/xcuiautomation/xcuigesturevelocity/slow — test-only slow settled drags prevent momentum oscillation around large controls in the keyboard-reduced modal viewport. Native isolated AX5 evidence confirms the control is reachable; no app delay/focus workaround/audit exemption added.
+
+Filters completed —2026-12-05: FinalModelResults113/113;10 related iPhone cases pass across recorded batches/rechecks;5 focused iPad cases pass across initial4/5 plus closing2/2; no new skips/audit exclusions. FinalBuildAndIssues records10.691s build, restored Red Computing/iPhone18ProMax, Navigator0/structured warnings0 and retained raw metadata warning. FinalDiagnostics scopes16 files; current SavedBuildsView retrieval0 does not imply historical SourceEditor errors never recur. NativeDeviceReview captures actual sheet/keyboard behavior including iPad two-step input dismissal. Human/device/energy and broader layout limits remain in FiltersImplementation.txt. Earlier in-progress planning checkpoints are historical.
+
+Latest attached-log planning refresh —2026-12-05, after Filters review: see LATEST PLANNING REFRESH in Documentation/FeaturePlanningFollowUp2026-12-05.txt. Updates snapshot to21 supplied sessions/20 Red Computing and records current completed Filters handoff, selected original Q&A, branch-role boundaries, source-backed navigation/saved-management options and pending user priority. Refreshed https://learn.chatgpt.com/docs/prompting#prompting-codex and Apple onboarding/navigation-and-search HIG Markdown plus Xcode TabView/NavigationStack references. Earlier in-progress planning notes are historical. No new runtime verification or implementation.
+
+Onboarding implementation —2026-12-05→06 (final verification in progress)
+Documentation/OnboardingImplementation.txt records phase/state/persistence rules, single-workspace MVVM integration, typed committed-operation contract, creative decisions, extension points and upcoming final media/verification manifest. Earlier OnboardingPlanning.txt is historical; latest explicit implementation prompt governs immediate skip, first-eligible-only branding, optional real guide and required actual named save for completion.
+https://developer.apple.com/documentation/avkit/videoplayer — native playback presentation; custom Play/Pause/Replay remain accessible outside its transient native controls.
+https://developer.apple.com/documentation/avfoundation/avasynchronouskeyvalueloading — async AVAsset.isPlayable loading; no body-based player allocation or remote media.
+https://developer.apple.com/documentation/foundation/notificationcenter/notifications(named:object:) — async notification observation for media interruptions; map notifications to Sendable data, no Combine publisher.
+https://developer.apple.com/documentation/swiftui/environmentvalues/scenephase — pause/cancel welcome/media work during scene inactivity; no timed instructional page advancement.
+https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityreducemotion — static equivalent welcome; no simulated depth or compulsory timed watch.
+Official Xcode DocumentationSearch consulted; no exhaustive-documentation or physical-device performance claim.
+
+Onboarding playback-state follow-up (2026-12-06, Xcode DocumentationSearch): https://developer.apple.com/documentation/avfoundation/avplayer/timecontrolstatus-swift.property — observable actual paused/waiting/playing state drives accessible status and explicit controls. Portrait media descriptors preserve source aspect; poster remains available on loading/failure. OnboardingImplementation.txt records latest cancellation, tab routing and device-review refinements; compiled closing verification remains pending.
+
+Onboarding editor-entry correction (2026-12-06, Xcode DocumentationSearch): https://developer.apple.com/documentation/swiftui/understanding-the-navigation-stack ; https://developer.apple.com/documentation/swiftui/view/navigationdestination(ispresented:destination:) — direct view-destination links expose no app-owned push hooks; native Boolean destinations support these component-owned one-off screens. Bindings let an explicit guide request return to the editor without replacing its owner or category search state. The destination registrations remain outside lazy containers. Apple generally favors path bindings for broader programmatic navigation; this scoped correction does not overhaul all app navigation. https://developer.apple.com/documentation/swiftui/binding/subscript(dynamicmember:) — writable-key-path projection; a labeled Hashable-route subscript avoids Dictionary's default-value autoclosure in the binding key path. Native disposable iPad verifies start/resume from pushed browser/article, and that replay alone preserves browser route/query/selection. Final19 scoped Swift diagnostic retrievals all succeed with0 issues; automated closing batches recorded separately in the implementation guide/evidence.
+
+Onboarding toolbar contrast (2026-12-06, Xcode DocumentationSearch and accessibility-sufficient-contrast-specialist): https://developer.apple.com/documentation/swiftui/view/toolbarbackground(_:for:) ; https://developer.apple.com/documentation/swiftui/view/toolbarbackgroundvisibility(_:for:) — specify both the bar's preferred opaque app color and its persistent visibility. The iPad failure captured bright video blurred through the bar behind the white Getting Started title. Scoped correction applies existing WorkshopTheme.cardBackground to the onboarding navigation bar only, without changing native title fonts, global appearance or audit exclusions. Official reference notes style preferences may depend on the bar, so actual rendered strict-audit reruns are required; do not infer success from compilation/source colors alone. See OnboardingImplementation.txt for final result and source-derived contrast assumptions.
+
+Onboarding keyboard-verification correction (2026-12-06): https://developer.apple.com/documentation/xcuiautomation/xcuiscreen ; https://developer.apple.com/documentation/xcuiautomation/xcuiscreenshotproviding/screenshot() — Xcode DocumentationSearch distinguishes screen/element captures; screenshot inspection led to raw-log confirmation that a keyboard may exist while its frame has zero visible intersection. Tests now require actual visible keyboard area and exact entered value; no existence-only proof. https://developer.apple.com/documentation/xcode-release-notes/xcode-27-release-notes.md — current Device Hub section documents actual keyboard controls and tool issues; host installation confirms DeviceHub.app, not the retired Simulator.app assumption. The archived https://developer.apple.com/library/archive/documentation/IDEs/Conceptual/iOS_Simulator_Guide/InteractingwiththeiOSSimulator/InteractingwiththeiOSSimulator.html explicitly labels itself retired and is not relied on for current keyboard-toggle behavior. No undocumented defaults/private API workaround adopted. Actual tool observations and final keyboard verification status are in OnboardingImplementation.txt/DeviceCaptureNotes.txt.
+
+2026-12-06 latest feature-planning context: Documentation/FeaturePlanningFollowUp2026-12-06.txt supersedes older proposed Filters/onboarding status for planning; indexes22 supplied sessions/21Red Computing, selected original Q&A and partner-role context, current source-backed navigation/saved-management opportunities and pending priority. Official https://learn.chatgpt.com/docs/prompting#prompting-codex and https://developer.apple.com/design/human-interface-guidelines/navigation-and-search.md refreshed, with Xcode SwiftUI tab/navigation-stack DocumentationSearch. No app implementation or fresh runtime verification; prior strong-keyboard verification limits remain. Original prompts unchanged.
+
+2026-12-06 current coding-readiness baseline: Documentation/CodingReadiness2026-12-06.txt and Documentation/ReadinessEvidence/2026-12-06-Results.json supersede older69-file readiness inventories. All78current Swift files and285public user/final messages across21Red Computing sessions reread, with raw-tool/attachment scope limits. Source hashes unchanged; fresh127passing model/service executions (124functions), closing normal build9.96s, Navigator0; raw metadata warning retained. Existing keyboard/manual/device/performance gaps remain. No app changes or next feature selected.
+Official SwiftUI references refreshed with Xcode DocumentationSearch: https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app — stable State/Observation ownership and one authoritative workspace owner; https://developer.apple.com/documentation/swiftui/understanding-the-navigation-stack — native owned navigation for editor guide entry, with broader canonical Compare navigation still proposed. Documentation research remains ongoing and nonexhaustive.

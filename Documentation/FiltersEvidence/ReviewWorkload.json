@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "environment": {
+    "host": "Apple M1 MacBookPro17,1, 8 CPU cores, 16 GB RAM",
+    "configuration": "Debug",
+    "destination": "Red Computing Accessibility iPhone Disposable",
+    "model": "iPhone 17e",
+    "runtime": "iOS 27.2 Simulator arm64"
+  },
+  "component": {
+    "catalogProducts": 1012,
+    "scopedRAMProducts": 1002,
+    "preparationMilliseconds": 46.92787499516271,
+    "queryChanges": 20,
+    "facetActivations": 1,
+    "totalQueryIntervalMilliseconds": 64.59979165811092,
+    "cpuChangeRefreshMilliseconds": 13.378416682826355,
+    "compatibilityEvaluations": 2004,
+    "evaluationsDuringQueryOrFacetEdits": 0
+  },
+  "articles": {
+    "sourceItems": 5000,
+    "preparationMilliseconds": 77.53949999460019,
+    "queryChanges": 40,
+    "facetActivations": 1,
+    "totalQueryIntervalMilliseconds": 516.7557916720398,
+    "checksum": 50010,
+    "finalMatches": 2500
+  },
+  "limits": [
+    "Single run inside full regression suite; not a statistical benchmark",
+    "Intervals include one facet activation and assertions/observable/search coordination",
+    "No UI rendering, physical-device, memory or energy measurement",
+    "No Instruments trace or unlimited-scalability claim"
+  ],
+  "consoleLog": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/RunAllTests/test-console-log-2026-12-05T22-48-28-05-00.txt"
+}

@@ -1,0 +1,57 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 480, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Save Build', hitPoint: {195.0, 90.0}
+         Other, {{20.0, 67.0}, {89.3, 36.0}}, hitPoint: {64.7, 85.0}
+          Other, {{20.0, 67.0}, {89.3, 36.0}}, hitPoint: {64.7, 85.0}
+           Button, {{20.0, 67.0}, {89.3, 36.0}}, label: 'Cancel', hitPoint: {64.7, 85.0}
+         StaticText, {{145.0, 72.3}, {99.7, 25.3}}, label: 'Save Build', hitPoint: {194.8, 85.0}
+         Other, {{299.3, 67.0}, {70.7, 36.0}}, hitPoint: {334.7, 85.0}
+          Other, {{299.3, 67.0}, {70.7, 36.0}}, hitPoint: {334.7, 85.0}
+           Button, {{299.3, 67.0}, {70.7, 36.0}}, label: 'Save', Disabled, hitPoint: {334.7, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            CollectionView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{-16.0, -1477.0}, {422.0, 3619.7}}, hitPoint: {195.0, 422.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Cell, {{16.0, 117.0}, {358.0, 83.3}}, hitPoint: {195.0, 158.7}
+              Other, {{16.0, 117.0}, {358.0, 83.3}}, hitPoint: {195.0, 158.7}
+              Other, {{16.0, 117.0}, {358.0, 83.3}}, hitPoint: {195.0, 158.7}
+               Other, {{16.0, 117.0}, {358.0, 83.3}}, hitPoint: {195.0, 158.7}
+                Other, {{16.0, 117.0}, {358.0, 83.3}}, hitPoint: {195.0, 158.7}
+                 StaticText, {{16.0, 117.0}, {358.0, 83.3}}, label: 'Build name', hitPoint: {195.0, 158.7}
+             Cell, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+              Other, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+               Other, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+              Other, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+               Other, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+                Other, {{16.0, 200.3}, {358.0, 94.0}}, hitPoint: {195.0, 247.3}
+                 TextField, {{36.0, 215.3}, {318.0, 64.0}}, identifier: 'buildNameField', label: 'Build name', placeholderValue: 'For example, Gaming PC', hitPoint: {195.0, 247.3}
+             Cell, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+              Other, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+               Other, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+              Other, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+               Other, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+                Other, {{16.0, 294.3}, {358.0, 234.3}}, hitPoint: {195.0, 411.5}
+                 StaticText, {{16.0, 294.3}, {358.0, 234.3}}, label: 'You can save a build before selecting all its components.', hitPoint: {195.0, 411.5}
+             Other, {{36.0, 293.3}, {318.0, 1.0}}, hitPoint: {195.0, 293.8}
+             Other, {{357.0, 117.0}, {30.0, 679.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {372.0, 456.8}
+              Other, {{384.0, 786.7}, {3.0, 7.0}}, hitPoint: {385.5, 790.2}
+             Other, {{357.0, 117.0}, {30.0, 679.7}}, label: 'Vertical scroll bar, 1 page', value: 0%, hitPoint: {372.0, 456.8}
+              Other, {{384.0, 786.7}, {3.0, 7.0}}, hitPoint: {385.5, 790.2}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}

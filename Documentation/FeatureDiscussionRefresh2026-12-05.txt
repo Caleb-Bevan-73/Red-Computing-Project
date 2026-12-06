@@ -1,0 +1,46 @@
+RED COMPUTING — RENEWED FEATURE DISCUSSION
+Date: 2026-12-05
+
+Request
+Use supplied Red Computing logs, earlier questions and answers to explain worthwhile next features and support follow-up questions and later Codex implementation prompts. Planning only. Preserve concurrent Main/Filters work.
+
+Evidence and limits
+Enumerated20 JSONL sessions:19 Red Computing working directories and1 unrelated Test excluded. Snapshot FeaturePlanningLogSnapshot2026-12-05.txt contains682 exact-role/text-deduplicated messages at extraction time:117 user and565 assistant text messages, including legacy unchannelled public assistant text/progress and final/final_answer channels. Counts differ from older236-message snapshots because selection includes legacy unchannelled assistant text and more sessions. Original logs are authoritative and remain live; no claim of reading every extracted byte, tool event, historical attachment or full source. Initial extraction omitted legacy assistant text; corrected before conclusions. Reviewed selected original product-direction exchanges, existing Q&A/context/planning records and current history/index/handoffs. Some combined output was truncated, so review is scoped rather than exhaustive.
+
+Current targeted source checks
+ContentView retains My Builds/Compare/Learn tabs; a ComparisonView is also constructed by MyBuildsView. SavedBuildsView offers save/copy/new/open/share/import/search and no rename/delete controls. Grep confirms filters owned by component, GPU and Learn view models. No application source modified.
+
+Status
+Accessibility presentation improvements, reliable storage/recovery, sharing/import and contextual Search are implemented according to current project handoffs. Human assistive-technology/device checks remain separate. Filters implementation is active in another session, with latest recorded113/113 model/service executions but native contrast investigation and final reruns outstanding; do not label complete or duplicate implementation. Older diagnostic failures are historical: latest Filters checkpoint reports SavedBuildsView diagnostic retrieval0; no independent diagnostic or final environment certification here. No build/test/device runs performed for this planning task.
+
+Earlier questions/answers and settled preferences
+- MVVM: models/services own domain/data operations, VMs coordinate presentation/actions, views compose UI. Shared injected services fit these boundaries. Preserve one authoritative editable workspace.
+- Save: named snapshots remain independent of edits; Save updates and Save as New copies. Incomplete builds are allowed. User previously found the save action after asking where it was; that alone is not evidence for a complete redesign.
+- Extensibility: partner is adding components; typed capabilities and source-backed specifications must support growth without speculative infrastructure.
+- Onboarding: user chose a real build saved at the end, animated welcome and actual photo/video feature tour, optional skipping and replay. Source:11/24 rollout lines1600ff. Earlier assistant default of immediately available Skip Intro differs from user wording about skipping after the introductory video; exact skip timing remains an explicit question before implementation. The proposed power-on animation/duration are assistant proposals, not confirmed art direction.
+- Navigation: preserve familiar icons/labels, focused maintainability and ask before big changes. Source:11/24 rollout line1734ff. No universally understood icon guarantee.
+- Prompt format: copyable prompt plus included/excluded summary outside it; preserve original historical prompt bodies, label revisions.
+- Red Xs/warnings: distinguish compiler errors, failed tests, automation readiness, runtime warnings and editor indexing based on evidence; no blanket stale-diagnostic assumption.
+- Benchmark rights and App Store/account questions were historical discussions; no current legal/account determination. Do not infer complete-system FPS or legal clearance from current comparison data.
+
+Provisional feature options and sequence
+1. Clear Navigation: unify the editor Compare shortcut with the established tab destination/state; retain native Back, imported-build routing and dirty-work protection. Small, source-backed refinement before recording onboarding media.
+2. Saved-build management: rename/delete, explicit active-build and unsaved-edit rules, cancellation and persistence-failure handling. Useful independent scope; deletion/recovery policy must be chosen.
+3. Compare saved configurations: exact part differences, missing/unavailable products and compatibility outcomes; avoid invented total-system performance or prices.
+4. Guided onboarding: reuse the real editor/save workflow; settle skipping/replay/resume/media behavior and protect existing drafts. Record actual final screens after navigation/Filters settle.
+5. Cases/cooling, budgets/prices and expanded benchmarks: separate larger data/provenance/domain decisions before implementation promises.
+Recommendation is engineering judgment based on dependencies, not measured user research. Await user's next priority; no feature authorization inferred.
+
+Prompt preparation workflow
+Choose one user outcome; explain simple workflow/tradeoffs; inspect affected current source; resolve only material open decisions; specify data/identity/unknown/failure/cancel policies, MVVM ownership and old-save preservation; define concrete acceptance examples; then write a copyable prompt with scoped validation and efficiency evidence. Included/excluded summary remains outside prompt. Recheck live concurrent work before coding.
+
+Official references refreshed
+Xcode DocumentationSearch: TabView selection, NavigationStack and Understanding the navigation stack. Native tab binding/path APIs support focused routing; they do not mandate an app-wide router.
+https://developer.apple.com/documentation/swiftui/tabview
+https://developer.apple.com/documentation/swiftui/navigationstack
+https://developer.apple.com/design/human-interface-guidelines/navigation-and-search
+https://developer.apple.com/design/human-interface-guidelines/onboarding
+Read official HIG Markdown. Onboarding guidance supports brief optional interactive teaching, replay access and post-launch presentation. Specific sequencing/art/skip policy remains a project decision.
+
+Changes
+New discussion record and public-log snapshot; appended index/history pointers only. No edits to concurrent application/tests, original prompt collection, settings, assets or saved data. No tests/builds/diagnostics/deployment.

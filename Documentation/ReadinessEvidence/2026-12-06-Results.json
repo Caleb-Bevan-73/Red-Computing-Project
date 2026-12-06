@@ -1,0 +1,2876 @@
+{
+  "date": "2026-12-06",
+  "scope": "Readiness only; no app/test source edits.",
+  "sourceInventory": [
+    {
+      "file": "Red Computing/Red Computing/Models/BuildEditorDestination.swift",
+      "linesRead": 24,
+      "totalLines": 24,
+      "fileSize": 844
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+      "linesRead": 9,
+      "totalLines": 9,
+      "fileSize": 297
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+      "linesRead": 76,
+      "totalLines": 76,
+      "fileSize": 3081
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+      "linesRead": 77,
+      "totalLines": 77,
+      "fileSize": 4270
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+      "linesRead": 27,
+      "totalLines": 27,
+      "fileSize": 672
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+      "linesRead": 81,
+      "totalLines": 81,
+      "fileSize": 2097
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/DemoResult.swift",
+      "linesRead": 7,
+      "totalLines": 7,
+      "fileSize": 93
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/FilterAdapters.swift",
+      "linesRead": 73,
+      "totalLines": 73,
+      "fileSize": 4110
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/LocalSearch.swift",
+      "linesRead": 65,
+      "totalLines": 65,
+      "fileSize": 2325
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Part.swift",
+      "linesRead": 13,
+      "totalLines": 13,
+      "fileSize": 257
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartKind.swift",
+      "linesRead": 23,
+      "totalLines": 23,
+      "fileSize": 665
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartOption.swift",
+      "linesRead": 15,
+      "totalLines": 15,
+      "fileSize": 506
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PortableBuild.swift",
+      "linesRead": 62,
+      "totalLines": 62,
+      "fileSize": 2643
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SavedBuild.swift",
+      "linesRead": 8,
+      "totalLines": 8,
+      "fileSize": 177
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+      "linesRead": 55,
+      "totalLines": 55,
+      "fileSize": 1560
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "linesRead": 168,
+      "totalLines": 168,
+      "fileSize": 10202
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+      "linesRead": 85,
+      "totalLines": 85,
+      "fileSize": 9248
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Filters.swift",
+      "linesRead": 191,
+      "totalLines": 191,
+      "fileSize": 8049
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+      "linesRead": 90,
+      "totalLines": 90,
+      "fileSize": 5288
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GuideArticle.swift",
+      "linesRead": 41,
+      "totalLines": 41,
+      "fileSize": 4051
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Onboarding.swift",
+      "linesRead": 77,
+      "totalLines": 77,
+      "fileSize": 5466
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SearchAdapters.swift",
+      "linesRead": 72,
+      "totalLines": 72,
+      "fileSize": 3573
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "linesRead": 137,
+      "totalLines": 137,
+      "fileSize": 5677
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+      "linesRead": 58,
+      "totalLines": 58,
+      "fileSize": 2537
+    },
+    {
+      "file": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+      "linesRead": 169,
+      "totalLines": 169,
+      "fileSize": 12316
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+      "linesRead": 357,
+      "totalLines": 357,
+      "fileSize": 16031
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+      "linesRead": 73,
+      "totalLines": 73,
+      "fileSize": 3859
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/OnboardingSettings.swift",
+      "linesRead": 57,
+      "totalLines": 57,
+      "fileSize": 2348
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "linesRead": 20,
+      "totalLines": 20,
+      "fileSize": 560
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "linesRead": 128,
+      "totalLines": 128,
+      "fileSize": 5207
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+      "linesRead": 30,
+      "totalLines": 30,
+      "fileSize": 744
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "linesRead": 88,
+      "totalLines": 88,
+      "fileSize": 4024
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/FilterViewModel.swift",
+      "linesRead": 136,
+      "totalLines": 136,
+      "fileSize": 6127
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "linesRead": 70,
+      "totalLines": 70,
+      "fileSize": 2669
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "linesRead": 52,
+      "totalLines": 52,
+      "fileSize": 1846
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "linesRead": 86,
+      "totalLines": 86,
+      "fileSize": 3127
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingViewModel.swift",
+      "linesRead": 208,
+      "totalLines": 208,
+      "fileSize": 7448
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+      "linesRead": 23,
+      "totalLines": 23,
+      "fileSize": 771
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "linesRead": 29,
+      "totalLines": 29,
+      "fileSize": 1139
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "linesRead": 685,
+      "totalLines": 685,
+      "fileSize": 31020
+    },
+    {
+      "file": "Red Computing/Red Computing/Red_ComputingApp.swift",
+      "linesRead": 20,
+      "totalLines": 20,
+      "fileSize": 316
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+      "linesRead": 20,
+      "totalLines": 20,
+      "fileSize": 516
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+      "linesRead": 72,
+      "totalLines": 72,
+      "fileSize": 3148
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+      "linesRead": 44,
+      "totalLines": 44,
+      "fileSize": 1722
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+      "linesRead": 46,
+      "totalLines": 46,
+      "fileSize": 1938
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+      "linesRead": 19,
+      "totalLines": 19,
+      "fileSize": 652
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildNameView.swift",
+      "linesRead": 74,
+      "totalLines": 74,
+      "fileSize": 3339
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+      "linesRead": 139,
+      "totalLines": 139,
+      "fileSize": 7497
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+      "linesRead": 166,
+      "totalLines": 166,
+      "fileSize": 8517
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ComparisonView.swift",
+      "linesRead": 102,
+      "totalLines": 102,
+      "fileSize": 5368
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+      "linesRead": 18,
+      "totalLines": 18,
+      "fileSize": 753
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ContentView.swift",
+      "linesRead": 111,
+      "totalLines": 111,
+      "fileSize": 4656
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+      "linesRead": 212,
+      "totalLines": 212,
+      "fileSize": 11962
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/FilterViews.swift",
+      "linesRead": 182,
+      "totalLines": 182,
+      "fileSize": 7903
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+      "linesRead": 90,
+      "totalLines": 90,
+      "fileSize": 4658
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+      "linesRead": 149,
+      "totalLines": 149,
+      "fileSize": 7954
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingMediaView.swift",
+      "linesRead": 59,
+      "totalLines": 59,
+      "fileSize": 3050
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingViews.swift",
+      "linesRead": 226,
+      "totalLines": 226,
+      "fileSize": 12939
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PageIntroView.swift",
+      "linesRead": 28,
+      "totalLines": 28,
+      "fileSize": 890
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "linesRead": 74,
+      "totalLines": 74,
+      "fileSize": 4101
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartPickerView.swift",
+      "linesRead": 71,
+      "totalLines": 71,
+      "fileSize": 3477
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartResourceView.swift",
+      "linesRead": 49,
+      "totalLines": 49,
+      "fileSize": 2141
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "linesRead": 109,
+      "totalLines": 109,
+      "fileSize": 6274
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ScopedSearchField.swift",
+      "linesRead": 43,
+      "totalLines": 43,
+      "fileSize": 1685
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "linesRead": 270,
+      "totalLines": 270,
+      "fileSize": 12756
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "linesRead": 260,
+      "totalLines": 260,
+      "fileSize": 14453
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+      "linesRead": 449,
+      "totalLines": 449,
+      "fileSize": 23188
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "linesRead": 558,
+      "totalLines": 558,
+      "fileSize": 28074
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+      "linesRead": 461,
+      "totalLines": 461,
+      "fileSize": 26973
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ComponentBuildTests.swift",
+      "linesRead": 232,
+      "totalLines": 232,
+      "fileSize": 11877
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/FilterTests.swift",
+      "linesRead": 355,
+      "totalLines": 355,
+      "fileSize": 21483
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/OnboardingTests.swift",
+      "linesRead": 298,
+      "totalLines": 298,
+      "fileSize": 13279
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ReliableStateTests.swift",
+      "linesRead": 408,
+      "totalLines": 408,
+      "fileSize": 17392
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SavedBuildsTests.swift",
+      "linesRead": 265,
+      "totalLines": 265,
+      "fileSize": 10869
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SearchTests.swift",
+      "linesRead": 343,
+      "totalLines": 343,
+      "fileSize": 19360
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ViewModelTests.swift",
+      "linesRead": 65,
+      "totalLines": 65,
+      "fileSize": 2915
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceStorageTests.swift",
+      "linesRead": 333,
+      "totalLines": 333,
+      "fileSize": 16722
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceTestSupport.swift",
+      "linesRead": 118,
+      "totalLines": 118,
+      "fileSize": 4508
+    }
+  ],
+  "buildForTesting": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 11.824,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/BuildProject/BuildProject-Log-20261206-024329.txt"
+  },
+  "modelServiceResults": {
+    "activeTestPlanName": "Red ComputingTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 0,
+      "notRun": 0,
+      "passed": 127,
+      "skipped": 0,
+      "total": 127
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/RunAllTests/test-console-log-2026-12-06T02-43-31-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/RunAllTests/2E102C75-B50E-437A-BADA-66B3EC9BA0E3.txt",
+    "message": "Results truncated to 100 of 127 tests. Failed tests shown first. Full logs available at /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/RunAllTests/2E102C75-B50E-437A-BADA-66B3EC9BA0E3.txt.",
+    "results": [
+      {
+        "displayName": "snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "parserLimitsBytesDepthStringsAndNumericPrecision()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/parserLimitsBytesDepthStringsAndNumericPrecision()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "acceptedRetentionReservesRoomForKnownCategoryEdits()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/acceptedRetentionReservesRoomForKnownCategoryEdits()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "denseExtensionsLeaveRoomForNormalSelections()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "backupWarningStillReportsSuccessfulIndependentImport()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/backupWarningStillReportsSuccessfulIndependentImport()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "exactCPUAndBIOSSupportAreDistinguished()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/exactCPUAndBIOSSupportAreDistinguished()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "storageConnectionsAndPowerRequirementsAreChecked()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/storageConnectionsAndPowerRequirementsAreChecked()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "incompleteAndUnknownPartsDoNotPassChecks()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/incompleteAndUnknownPartsDoNotPassChecks()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "selectionReplacementRemovalAndConflictRecovery()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/selectionReplacementRemovalAndConflictRecovery()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "purePredicatesORANDInclusiveAndUnknown()",
+        "errorMessages": [],
+        "identifier": "FilterTests/purePredicatesORANDInclusiveAndUnknown()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "minimumParsingLocaleAndInvalidInput()",
+        "errorMessages": [],
+        "identifier": "FilterTests/minimumParsingLocaleAndInvalidInput()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unitsAndRealDescriptorsAreExplicit()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unitsAndRealDescriptorsAreExplicit()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()",
+        "errorMessages": [],
+        "identifier": "FilterTests/newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableChoiceRetainedWithUnitsUntilExplicitReset()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unavailableChoiceRetainedWithUnitsUntilExplicitReset()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()",
+        "errorMessages": [],
+        "identifier": "FilterTests/componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "buildRefreshUsesCachedChecksAndSelectionStillValidates()",
+        "errorMessages": [],
+        "identifier": "FilterTests/buildRefreshUsesCachedChecksAndSelectionStillValidates()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unknownValuesVisibleUntilSpecRequirementIsActive()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unknownValuesVisibleUntilSpecRequirementIsActive()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "psuMinimumIsInclusiveAndNotPlanningPower()",
+        "errorMessages": [],
+        "identifier": "FilterTests/psuMinimumIsInclusiveAndNotPlanningPower()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "benchmarkThresholdResolutionTiesChartAndHighlight()",
+        "errorMessages": [],
+        "identifier": "FilterTests/benchmarkThresholdResolutionTiesChartAndHighlight()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "benchmarkRefreshKeepsUnavailableMinimumAndHighlight()",
+        "errorMessages": [],
+        "identifier": "FilterTests/benchmarkRefreshKeepsUnavailableMinimumAndHighlight()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "learnCategorySearchResetAndSourceRefresh()",
+        "errorMessages": [],
+        "identifier": "FilterTests/learnCategorySearchResetAndSourceRefresh()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()",
+        "errorMessages": [],
+        "identifier": "FilterTests/indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()",
+        "errorMessages": [],
+        "identifier": "FilterTests/largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "largerCombinedFilterWorkload()",
+        "errorMessages": [],
+        "identifier": "FilterTests/largerCombinedFilterWorkload()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "returningEmptyAndFailedLoadingNeverAutoPresent()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/returningEmptyAndFailedLoadingNeverAutoPresent()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "independentCopyPreservesOriginalAndSelectionValidationStaysActive()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/independentCopyPreservesOriginalAndSelectionValidationStaysActive()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableLessonsAndSettingsFailureStayUsable()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/unavailableLessonsAndSettingsFailureStayUsable()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "bundledMediaAndArtworkArePresentAndPlayable()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/bundledMediaAndArtworkArePresentAndPlayable()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "missingCorruptMediaAndPlaybackCleanup()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/missingCorruptMediaAndPlaybackCleanup()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveAndContinueIsNotGuidedCompletion()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/saveAndContinueIsNotGuidedCompletion()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "settingsRoundTripAndCorruptionDoNotForceBranding()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/settingsRoundTripAndCorruptionDoNotForceBranding()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "retryWithoutScratchRestoresFullStoredWorkspace()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/retryWithoutScratchRestoresFullStoredWorkspace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedRecoveryCommitDoesNotDropEitherAlternative()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/failedRecoveryCommitDoesNotDropEitherAlternative()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "pendingModalDecisionsAreNotRestored()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/pendingModalDecisionsAreNotRestored()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "emptyLibraryIsDistinctFromNoSearchMatches()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/emptyLibraryIsDistinctFromNoSearchMatches()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "alternativesRemainUntilExplicitSuccessfulRemoval()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/alternativesRemainUntilExplicitSuccessfulRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "false",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "true",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "namingAndSwitchCancellationPreserveWork()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/namingAndSwitchCancellationPreserveWork()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveFailuresNeverSwitchOrMutateSavedBuilds()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/saveFailuresNeverSwitchOrMutateSavedBuilds()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unnamedSaveFailureAndLoadFailurePreserveWork()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/unnamedSaveFailureAndLoadFailurePreserveWork()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedOpenPreservesDraft()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/failedOpenPreservesDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "operationFeedbackReportsOnlyCompletedActions()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/operationFeedbackReportsOnlyCompletedActions()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "localStoreRoundTripMigrationAndCorruption()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/localStoreRoundTripMigrationAndCorruption()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "literalNormalizationAndPunctuationAcrossLocales()",
+        "errorMessages": [],
+        "identifier": "SearchTests/literalNormalizationAndPunctuationAcrossLocales()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "relevanceIsSmallStableAndRestoresSourceOrder()",
+        "errorMessages": [],
+        "identifier": "SearchTests/relevanceIsSmallStableAndRestoresSourceOrder()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "syntheticFutureDescriptorUsesTheSameMatcher()",
+        "errorMessages": [],
+        "identifier": "SearchTests/syntheticFutureDescriptorUsesTheSameMatcher()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+        "errorMessages": [],
+        "identifier": "SearchTests/componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+        "errorMessages": [],
+        "identifier": "SearchTests/textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "hiddenSelectionIsRetainedUntilExplicitRemoval()",
+        "errorMessages": [],
+        "identifier": "SearchTests/hiddenSelectionIsRetainedUntilExplicitRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+        "errorMessages": [],
+        "identifier": "SearchTests/deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+        "errorMessages": [],
+        "identifier": "SearchTests/unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "emptySourcesAreDistinctFromNoMatches()",
+        "errorMessages": [],
+        "identifier": "SearchTests/emptySourcesAreDistinctFromNoMatches()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+        "errorMessages": [],
+        "identifier": "SearchTests/savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()",
+        "errorMessages": [],
+        "identifier": "SearchTests/savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "retainedForeignReferencesRemainDiscoverableAsUnverified()",
+        "errorMessages": [],
+        "identifier": "SearchTests/retainedForeignReferencesRemainDiscoverableAsUnverified()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "learnCategoryTermsReplacementAndLocaleInvalidation()",
+        "errorMessages": [],
+        "identifier": "SearchTests/learnCategoryTermsReplacementAndLocaleInvalidation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "gpuPreservesFPSOrderQueryAndHiddenHighlight()",
+        "errorMessages": [],
+        "identifier": "SearchTests/gpuPreservesFPSOrderQueryAndHiddenHighlight()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()",
+        "errorMessages": [],
+        "identifier": "SearchTests/gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "representativeSearchWorkloads()",
+        "errorMessages": [],
+        "identifier": "SearchTests/representativeSearchWorkloads()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "comparisonKeepsGPUStateWhenSwitchingCategories()",
+        "errorMessages": [],
+        "identifier": "ViewModelTests/comparisonKeepsGPUStateWhenSwitchingCategories()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      }
+    ],
+    "schemeName": "Red ComputingTests",
+    "summary": "127 tests: 127 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 127,
+    "truncated": true,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/RunAllTests/Test-Red ComputingTests-2026.12.06_02-43-31--0500.xcresult"
+  },
+  "structuredBuildWarnings": {
+    "buildIsRunning": false,
+    "buildLogEntries": [],
+    "buildResult": "The build succeeded",
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/GetBuildLog/4877BB9B-41CD-4FCB-AA41-199D8F05EBD1.txt",
+    "totalFound": 0,
+    "truncated": false
+  },
+  "originalSchemeAndDestination": {
+    "scheme": "Red Computing",
+    "destination": "iPhone 18 Pro Max"
+  },
+  "pending": [],
+  "notes": [
+    "All 78 Swift files displayed/read through XcodeRead; MyBuildsViewModel retrieved in two contiguous chunks.",
+    "285 distinct public user/final messages across 21 Red Computing sessions reread; exact repeated fenced blocks referenced once. Raw tool events/nested historical attachments not exhaustively reread.",
+    "Existing strong visible-keyboard onboarding verification remains pending software-keyboard readiness; no UI test rerun here."
+  ],
+  "sourceIntegrity": {
+    "filesCompared": 78,
+    "changedFiles": [],
+    "sha256": {
+      "Red Computing/Compatibility/BuildCompatibility.swift": "5f05e4cc72a038fde71991cc3c485f45938155f04e991337954320230da70e52",
+      "Red Computing/Models/BuildConfiguration.swift": "d17da281baf89e8e7a1435450d1a1720a80f131c7a31c7e0e85c1870ab39961e",
+      "Red Computing/Models/BuildEditorDestination.swift": "ac2c62f96a9ed227642afe79cc9c845afae1c284b7f16beec4fd768fd8946bc5",
+      "Red Computing/Models/BuildShareSnapshot.swift": "6dec73804e23054bc843f1ffdd91f98ae7a31dcb054cd855dfdaaaaa58631bfd",
+      "Red Computing/Models/BuildTransferCodec.swift": "1fedbf7bfe0bd5102153a6286ced3d52dd4c8be8a72d6c7005a414bf67c95fac",
+      "Red Computing/Models/BuildWorkspace.swift": "cec38ea6154239cadd2c5b3e89982c9464530b0e6f3e53cb6594d4c5e64f3e7c",
+      "Red Computing/Models/CompatibilityCheck.swift": "384f204e7a474252a32f567965c852a6f1f4cf5f08ff3e84f08dd6ac92b3a327",
+      "Red Computing/Models/ComponentCatalog.swift": "84dd4747ceecf195b399c55b46c00e68c3562340fe9b6aae7e467effcc915e6a",
+      "Red Computing/Models/ComponentSpecifications.swift": "2cad26c98af84f142f28ff31b0d2b59142ff98c677c4318a9286c88be7fef12c",
+      "Red Computing/Models/DemoResult.swift": "4eadbff99a4a03ce727ead6d7a5eb15988f98c6bd2757809b796cda5b6ee14a4",
+      "Red Computing/Models/FilterAdapters.swift": "5e3c7060ae1f83f5a4e5e560fafe80f8a5d3e9a92e4589198f4e64d10c845a88",
+      "Red Computing/Models/Filters.swift": "be15b5df5e431ab1c8edb8afb7024aaf219ec91cccf7145d13b6e92bff1efbdd",
+      "Red Computing/Models/GPUBenchmark.swift": "17adae5080f670b523c1ac744cd1205e9d99371bbff3ae379325ec05c5f4bb63",
+      "Red Computing/Models/GuideArticle.swift": "a0a2c4b2d51679d9b0b787d2a9c801516d82654acf87b4d5dbca21958b66315f",
+      "Red Computing/Models/LocalSearch.swift": "163dac3101a02555b898ebfe66a3b9c7780afa22d2f5e79ec2444a30ad8c4a98",
+      "Red Computing/Models/Onboarding.swift": "b4f68062e484fdd22f008639cb305e4638e792f6e209a88c97b2bd474323335e",
+      "Red Computing/Models/Part.swift": "88f5a236cc0ee78db9f687b604edf49c67cd60c8d2b332099e6f2555537b0067",
+      "Red Computing/Models/PartKind.swift": "6397a0ba722f9eb444ce0fa0d9bb3cae65ed22181be700a4051c7e960508fedb",
+      "Red Computing/Models/PartOption.swift": "0e96ff92a5a08d70722c8c259222c34b8d57f65ff8e3ac0cfe208b0f110258f7",
+      "Red Computing/Models/PortableBuild.swift": "9323248ff0b9016533101b8e0967f0a33c6f51128caaa53783503a1fddd36511",
+      "Red Computing/Models/SavedBuild.swift": "1812f3ed3db4bd0597490950e0a0db3f5f4629767c2494e30f8a1678a600a102",
+      "Red Computing/Models/SearchAdapters.swift": "40a3d9771ba933983ae841db00e7efc04ef0ca3fa0f83a5336cac06fd1dcede8",
+      "Red Computing/Models/TransferJSON.swift": "db9918ae43701d5e8fd04ecb4a0b797d58961f26ea7c892d6199ade133bf300a",
+      "Red Computing/Models/WorkspaceStorageState.swift": "33d885a8b81f2a5c1a123f56c3f11480e4bb3a56696d6bc948a3dedd6de0b6f3",
+      "Red Computing/Persistence/BuildStore.swift": "43c88c9777c8e23f676a334ca410888c2117059709544a0876773d986395de4b",
+      "Red Computing/Persistence/BuildStoreFactory.swift": "0f33d8827c66457afdf778063d7e4eddf02fae41dd42a06eb7bf107c09641c83",
+      "Red Computing/Persistence/BuildTransferFiles.swift": "0075467c302ce82858f5edb9a8d01da7cd8c530dd86b093577d3740c8c47a48e",
+      "Red Computing/Persistence/OnboardingSettings.swift": "db634bed82b3cabc435545e2de6ef813325ae44d5b4055f49e7c236b237a9654",
+      "Red Computing/Red_ComputingApp.swift": "62927f569d8eeeeb374c04afdbfc5fbb6f0fbab897a4928b4d826ba9ce0dd9c6",
+      "Red Computing/Styling/WorkshopCardModifier.swift": "10f56e00c60f7280b3d7bae24a30cd6d2b60aecb64550c85742e64dd348c4414",
+      "Red Computing/Styling/WorkshopTheme.swift": "0d75b6327bc01e8c52ac296b8c3432569fa0684b21e460ce7c9109f7dd0aa46d",
+      "Red Computing/ViewModels/ArticleDetailViewModel.swift": "d5afa2e99367c0538e81449001e34929e4680ec4e483a179f38fa98a59b9175a",
+      "Red Computing/ViewModels/BuildTransferViewModel.swift": "66c68efb332ae90e5badd6dd470bec803ca111804df3cf7e3fe02000e552099c",
+      "Red Computing/ViewModels/ComparisonViewModel.swift": "1cd8963297c4362f4c4d964abd7013b4b62aa698dad9e1c206be14b8dbf78074",
+      "Red Computing/ViewModels/ComponentSearchViewModel.swift": "6bf1c4a5cd7f00a72cc730193e490da7e3115ff9ae23f6e7f04aaf4c510a2ae8",
+      "Red Computing/ViewModels/FilterViewModel.swift": "990a6a2f0bc659bd9613df1ecdd35ff52152c29ee1f6bdc4f0641b4fbd87f12d",
+      "Red Computing/ViewModels/GPUComparisonViewModel.swift": "471465239be1661e8115fd4d7d24ac5303bf639cac0b2ab1d7bd0e60ccba72eb",
+      "Red Computing/ViewModels/KnowledgeViewModel.swift": "6e3a4d8ea0e93e224ff67e0e0b170fc4976ab1f7c9f88c8cbe5ac0d9c53419ca",
+      "Red Computing/ViewModels/MyBuildsViewModel.swift": "617e4b4d71b9b8b8f6ce07ed2f85aa9d3a8aa5455c14c88db32cb0ca9f5853e4",
+      "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift": "61ff011c8f6131d67e118e973f8f934d68776cbb3b9d8cb97de263bf00897d6e",
+      "Red Computing/ViewModels/OnboardingViewModel.swift": "fbbb86ff5ccf7b3e35e257f5ef5a9556774dd1e51b91dc2ac02fc0e69e7074a9",
+      "Red Computing/ViewModels/PartResourceViewModel.swift": "64504f30c93b1cfe72b8883075874476315065cbc565f17d1602d3ed4251f319",
+      "Red Computing/ViewModels/SavedBuildSearchViewModel.swift": "40fec5784b1c3dd3260efd58d530f3606b1d6a3aa209e3df02ee113b63af3e42",
+      "Red Computing/Views/ArticleDetailView.swift": "0f7cb615798507c5482a064756701c6e4ded72c00bd5be24330594ad2d205ab5",
+      "Red Computing/Views/ArticleLinkView.swift": "98b62ec6a34f1629c6c6f445cf9a238d078288e2117721da761d2c5a3837bea8",
+      "Red Computing/Views/BuildCompatibilityView.swift": "648b52b36d7a5974905ae035f07e37d3a302fd4dbb5b0ddfc36a9de500fb5d8e",
+      "Red Computing/Views/BuildNameView.swift": "5e55097e5243a8c46cf1b3c6f6400574db4ef9ee892e8080ba3cd2b3247e4531",
+      "Red Computing/Views/BuildStorageStatusView.swift": "6d5458448d615e0d424096e86b55dded5a8a761dd6bf82336cb4755716cdb5fe",
+      "Red Computing/Views/BuildTransferViews.swift": "d65468b864bcf27e9772efe1cc7b07046ac0192acd70f17399da99a80616fd4f",
+      "Red Computing/Views/ComparisonView.swift": "67e2109b25dc869d038b562945bb6d7926eb8a09d00934db4d8375f7c1b68f35",
+      "Red Computing/Views/CompatibilityCheckView.swift": "8ad0f562eae43a46f66d18541982b7b603654716711607fdde32ed8703024971",
+      "Red Computing/Views/ContentView.swift": "6052347842b590b28c6f3d2af7e36f77c47a406c6d78edf082ac68b929ae3c18",
+      "Red Computing/Views/FilterViews.swift": "726dff2a23cd54f1d4feda1a067afd8d446ade22f46b936d07f174a880447cc9",
+      "Red Computing/Views/GPUComparisonChartView.swift": "c717c921af9a589e8f4ddb99f89e345541634888e5edc11c2af56e3a60a6f0fb",
+      "Red Computing/Views/KnowledgeView.swift": "ccd51311e1ca812a2e41d08a95f7343862356bcb020e193344b6f2e5645950e9",
+      "Red Computing/Views/MyBuildsView.swift": "1dac86c223486a8c4be944a116d62a57bbc2dba3e89d68919f284560b373499d",
+      "Red Computing/Views/OnboardingMediaView.swift": "54ec2cb5d36f6aa9c68a685ba59f7fca6e7724d9aecba1e852c88ccd30f8443f",
+      "Red Computing/Views/OnboardingViews.swift": "421e48b7e1fbb216b8b5c541e0f3c7fdc35a05c8f0a4c9b220b253b4a51538ee",
+      "Red Computing/Views/PageIntroView.swift": "080933199527d7265de7088c27e676e6caca93d4ba342e1bb62d9116179f9e69",
+      "Red Computing/Views/PartPickerView.swift": "fd68d29917161e5816f20f52ab33d44264901d5d90d6df68d3340201a72dad6c",
+      "Red Computing/Views/PartResourceView.swift": "633b847027c622b24845367f059652c76a48c3f172e10813d7fa841c71ca0aa0",
+      "Red Computing/Views/PartSelectionView.swift": "7bf01a45705d0381c1b2c4a184fc77df7728cd32161a90b4f9dde49d519265e3",
+      "Red Computing/Views/SavedBuildsView.swift": "532b0b0831d7cd51bdb929feb5ded17883f03b0b703bea8e9a4a33ac4271a042",
+      "Red Computing/Views/ScopedSearchField.swift": "f9458d61ca21afcca3239793aefa5ac2901bea8add7e66f88cc542b4323bb572",
+      "Red ComputingAccessibilityTests/BuildSharingUITests.swift": "3b8e9b00865fc28e51284761abeee0244d85aea29a1f90ba09dd9186d630ad05",
+      "Red ComputingAccessibilityTests/OnboardingUITests.swift": "f79a8ebd2939ba58dca5e54a6abbad1bcbb1d4713829cce050fe68980472172c",
+      "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift": "0c52a61e26c5e107e0a3a98bb90ca13c102d1343b4f8051f877d97646a1b87b9",
+      "Red ComputingAccessibilityTests/SearchUITests.swift": "b91733c150907a9b38fe92bfd5ec22ba90c9d877555e47b777fe439509f2edbb",
+      "Red ComputingTests/BuildSharingTests.swift": "bfbbe45657bbdf7db5b674a1bfc13ace92c2b8e7b3cad0de521afdf862ae5d83",
+      "Red ComputingTests/ComponentBuildTests.swift": "c9865b7ccdad56f5fb780538fa714ddc858f4f0e567d3967cdf00209ca3c275c",
+      "Red ComputingTests/FilterTests.swift": "ab3936825060c2744da18fc749d0120fcfe559ffb184e083d35c56e1a307c410",
+      "Red ComputingTests/OnboardingTests.swift": "b9defefe38b9c3a45cdcc99b55b57998bfecd1aa464d047822665457e85b0d23",
+      "Red ComputingTests/ReliableStateTests.swift": "c497f8fe7bc0daab4bf022243ab33c5c5d23ca4905a835545683afc80796ccad",
+      "Red ComputingTests/SavedBuildsTests.swift": "cfb80bb3a4a844fc983eea16acff05507097366c07dec6a2516626d2bc672464",
+      "Red ComputingTests/SearchTests.swift": "90086ac2a6881aef02186556609e6c2d5a0090edf382f65655786540b002c442",
+      "Red ComputingTests/ViewModelTests.swift": "1ae3bb3696a8a33010ffbfae7da00fecfbabe49507c40b306acfe158a94bd941",
+      "Red ComputingTests/WorkspaceStorageTests.swift": "866d59e51321e0743b5734cbb8226c2f6557a45b1fcdb5d6311b074a28f3a568",
+      "Red ComputingTests/WorkspaceTestSupport.swift": "0ffee1256ae9fda3668aaf32c5fdc43050cc3850d1d83586ba4f46d6f6cd47fb"
+    }
+  },
+  "closingBuild": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 9.96,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/924AD068-FEA0-4ACF-B911-CFE2C9411041/BuildProject/BuildProject-Log-20261206-024753.txt"
+  },
+  "closingNavigator": {
+    "issues": [],
+    "totalFound": 0
+  },
+  "restoredSelectionConfirmed": {
+    "scheme": "Red Computing",
+    "destination": "iPhone 18 Pro Max"
+  },
+  "rawLogFindings": {
+    "buildForTestingWarningLines": [
+      129,
+      690
+    ],
+    "closingBuildWarning": "App Intents metadata extraction skipped: no AppIntents.framework dependency found.",
+    "swiftTestingConsole": "124 tests in 9 suites passed after 2.933 seconds; MCP reports 127 passing executions.",
+    "independentXcresultInspection": false
+  },
+  "conversationReadScope": {
+    "sourceRoot": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026",
+    "sessions": [
+      {
+        "file": "11/06/rollout-2026-11-06T15-27-32-01a1b28b-8bd9-7181-8a54-8c1633882997.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Test",
+        "relevant": false
+      },
+      {
+        "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+        "cwd": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing",
+        "relevant": true
+      }
+    ],
+    "distinctPublicMessages": 285,
+    "exactRepeatedFencedBlocks": 16,
+    "excluded": "Unrelated Test session; injected instruction envelopes. Raw tool events and nested historical attachments not exhaustively reread."
+  },
+  "conversationMessageProvenance": [
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 10
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 13
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 24
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 77
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 86
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 89
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 96
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 142
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 152
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 168
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 178
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 326
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 334
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 407
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 414
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 457
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 464
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 781
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 789
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 994
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1001
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1004
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1013
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1016
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1023
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1066
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1073
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1408
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1416
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1481
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1488
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1526
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1533
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1775
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1783
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1809
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1816
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1819
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1826
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1829
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1836
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1942
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 10
+    },
+    {
+      "role": "user",
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 27
+    },
+    {
+      "role": "assistant",
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 30
+    },
+    {
+      "role": "user",
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 10
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 33
+    },
+    {
+      "role": "user",
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 42
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 247
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 365
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 226
+    },
+    {
+      "role": "assistant",
+      "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 340
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 14
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 22
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 25
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 33
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 36
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 43
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 65
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 72
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 75
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 82
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 85
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 93
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 96
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 103
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 121
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 128
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 131
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 138
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 143
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 150
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 162
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 169
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 181
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 188
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 294
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 301
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 306
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 313
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 325
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 332
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 379
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 386
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 398
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 405
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 408
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 415
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 433
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 440
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 443
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 450
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 463
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 470
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 510
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 517
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 537
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 544
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 561
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 591
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 598
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 601
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 612
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 626
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 633
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 636
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 643
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 646
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 653
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 656
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 663
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 666
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 673
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 676
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 683
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 686
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 695
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 712
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 719
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 735
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 738
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 745
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 785
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 792
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 923
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 930
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 962
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 971
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1086
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1094
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1140
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1151
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1237
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1244
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1287
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1294
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1297
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1304
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1382
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1389
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1408
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1415
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1475
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1482
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1511
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1518
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1521
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1528
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1593
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1600
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1651
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1658
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1661
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1668
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1726
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1734
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1764
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1771
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1824
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1839
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1903
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1910
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1915
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1924
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1983
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1990
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2016
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2023
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2026
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2033
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3008
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3016
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3583
+    },
+    {
+      "role": "user",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3593
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3631
+    },
+    {
+      "role": "assistant",
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3641
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 11
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 26
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 35
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 53
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 60
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 156
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 163
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 342
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 353
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 356
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 363
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 366
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 373
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1929
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1937
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2308
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2315
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2318
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2331
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2336
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2343
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2830
+    },
+    {
+      "role": "user",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2837
+    },
+    {
+      "role": "assistant",
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 5002
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1319
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1360
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 11
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 63
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 86
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 178
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 291
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 380
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 387
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 390
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 401
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 468
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 477
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 480
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 487
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 513
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 522
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 2052
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3028
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3035
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4326
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4744
+    },
+    {
+      "role": "user",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4751
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 6573
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 124
+    },
+    {
+      "role": "assistant",
+      "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 158
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 563
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 755
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 951
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 1147
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 71
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 174
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 555
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 562
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 565
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 3543
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4609
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4616
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4619
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 45
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 146
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 153
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 165
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 172
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 175
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 44
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 165
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 582
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 595
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4051
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4827
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4834
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4837
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 38
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 100
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 108
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 118
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 128
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 420
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 564
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 694
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 791
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 991
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 117
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 125
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 169
+    },
+    {
+      "role": "user",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 176
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 179
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 60
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 179
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "line": 49
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 842
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 934
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1114
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1184
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1269
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1316
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1383
+    },
+    {
+      "role": "assistant",
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1421
+    }
+  ],
+  "remainingProjectVerification": [
+    "Strong visible-keyboard onboarding phone/tablet verification awaits software-keyboard readiness.",
+    "Positive Filters iPad keyboard-menu recovery-branch exercise.",
+    "Human assistive technology, physical device/hardware keyboard, broader layouts and rendered performance/memory/energy checks."
+  ]
+}

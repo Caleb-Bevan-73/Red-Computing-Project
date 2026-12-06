@@ -1,0 +1,96 @@
+RED COMPUTING — ACCESSIBILITY FEATURE PLANNING
+Prepared: 2026-12-04
+Status: Research and proposal only. No implementation approved or performed.
+
+Request and interpretation
+The user requested a careful, researched explanation of how accessibility could work in this app, including current-code evidence, implementation within MVVM, a simple explanation, detail, tradeoffs, questions, and material for a future coding prompt. No app-code changes were requested.
+The existing FeaturePlanning.txt has candidates A-H but no detailed accessibility specification. Treat the scope below as a new proposal, not a previously approved design.
+An optional clarification was sent: improve existing accessibility versus adding an in-app settings screen versus another intended feature. No answer had been received when this document was prepared; recommendations remain provisional.
+
+Simple explanation
+Make existing PC-building, saving, comparison, and learning workflows usable with larger text, screen readers, alternative input, and readable colors. Follow system accessibility preferences automatically. People should not need to find an accessibility switch before they can use the app.
+Recommended first scope: VoiceOver, adaptive Dynamic Type layouts, contrast in light/dark appearances, clear status indicators, comfortable controls, and accessible chart/ranking information. Defer custom settings or narration unless they solve a distinct user need.
+
+Evidence inspected this turn
+Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt, FeaturePlanning.txt, all 15 view files, both shared styling files, MyBuildsViewModel, GPUComparisonViewModel, CompatibilityCheck and PartOption. Searched Swift source for accessibility configuration, fonts/layout constraints, animation, and tests.
+Applied VoiceOver, Dynamic Type, and contrast specialist skills. Consulted Apple documentation through Xcode DocumentationSearch and official web sources.
+No simulator interaction, preview render, runtime accessibility audit, build, test execution, or participant study occurred. Existing automated test results are historical relative to this planning inspection.
+
+Existing strengths
+- Standard Button, Menu, Picker, TextField, NavigationLink, Link and navigation containers provide a useful native foundation. Do not add redundant button/link traits and labels everywhere.
+- Text uses scalable system styles such as body, headline and caption. No font-size clamp or explicit fixed-point text font was found in the inspected app views.
+- PartPickerView:27-28 already exposes category and current selection.
+- CompatibilityCheckView:8-15 provides status words, symbols, and combined status/explanation; information is not conveyed by red alone.
+- SavedBuildsView:55-63 hides decorative icons, labels saved-build actions, and conveys selected state. Rows already have minHeight 44.
+- ArticleLinkView:11-22 hides decorative symbols.
+- GPUComparisonChartView:49-50 and 94-95 provides GPU/FPS labels and selected-row traits. Its text rankings are an existing alternative to inspecting chart dots.
+
+Source assessment and limits
+VoiceOver source verdict: FAIL for the reviewed heading semantics: PageIntroView:15-16, SavedBuildsView:8 and BuildCompatibilityView:8 style custom headings without a heading trait. Add accessibilityAddTraits(.isHeader) to actual section/page headings. This is a source-pattern finding, not a claim that the whole app is unusable with VoiceOver.
+Repeated resource actions in PartResourceView:15-27 use generic labels. Improve context, for example a manufacturer-resource link that identifies the associated part. Keep the visible action wording in spoken/input names for Voice Control. Do not combine a whole card in a way that hides its separate links or buttons.
+BuildNameView:10 uses an example as the TextField prompt. Give the field an explicit persistent semantic name such as Build name while retaining the helpful example.
+SavedBuildsView:14-18 renders errors and assigns an accessibilityIdentifier. An identifier aids test lookup; it is not a spoken announcement. No explicit announcement or accessibility-focus handling was found. Actual default announcements/focus must be tested before adding custom behavior.
+Dynamic Type font-style verdict: PASS for inspected text styles. This does not certify complete Larger Text support. GPUComparisonChartView:66-67 fixes chart minimum width to 720 and height to 440; ComparisonView:40 fixes the CPU chart height to 220. Fixed chart dimensions are review targets, not proof that all text clips. Ranking HStacks, article rows, segmented controls, and long product names require runtime checks and possibly stacked layouts.
+Contrast verdict: FAIL for normal accent text evaluated against the assumed system-default black dark background. WorkshopTheme:4 has fixed sRGB (0.82, 0.20, 0.16). Calculated WCAG ratios: 4.98:1 against white; 4.22:1 against black; approximately 4.00:1 against a white-at-3.5%-over-black card. Normal text target is 4.5:1. Large text has a different threshold, so these figures do not establish that every accent usage fails. Actual backgrounds, system control tint rendering, materials and secondary colors still need verification. Do not assign invented colors or ratios to them.
+No custom withAnimation or animation modifier was found. Reduced Motion should be evaluated, but there is no evidence for a large custom-animation rewrite.
+
+Recommended first implementation scope
+1. Semantics and navigation: headings, accurate control names/values, concise contextual resource actions, explicit field labels, sensible grouping and reading order. Preserve separate interactive descendants.
+2. Workflow feedback: verify default focus when naming sheets/dialogs open or close. Make save/open failures and meaningful completion outcomes discoverable. Use AccessibilityFocusState/accessibilityFocused and AccessibilityNotification.Announcement only where testing establishes a need. Avoid moving focus on ordinary selection updates or announcing every compatibility paragraph.
+3. Large text: retain Dynamic Type; adapt cramped rows to vertical layouts using dynamicTypeSize.isAccessibilitySize or ViewThatFits as appropriate. Do not shrink text or restrict accessibility sizes to preserve the old layout. Test all sizes through AX5; Apple's Larger Text declaration requires at least 200% or the system maximum with usable primary content.
+4. Visual presentation: use theme colors that work in light/dark/increased-contrast contexts. Preserve red branding. Keep status words/symbols and ensure selected chart data can be identified without color alone.
+5. Charts: inspect the accessibility Swift Charts already generates. Keep graph and textual ranking data consistent with the selected resolution and source snapshot. Consider clearer selection text/symbols, a short data-derived summary, and a less cramped layout. Do not assume a custom AXChartDescriptorRepresentable is required; add only if the generated experience lacks necessary semantics. Keep the CPU fictional-data disclosure accessible.
+6. Input: measure primary app-controlled hit regions, targeting 44 by 44 points with adequate spacing. contentShape alone does not enlarge a layout. Verify Voice Control names and workflows, Switch Control, and iPad keyboard access where in scope. These require separate testing and are not guaranteed by VoiceOver labels.
+
+MVVM responsibilities
+- Models/domain services: keep compatibility facts, benchmark values and saved data authoritative; no new accessibility copies of configurations.
+- Existing view models: prepare genuinely derived presentation information, such as selected benchmark/rank context or deliberate operation outcomes if needed. Do not add an accessibility-manager singleton or one view model per label.
+- Views: own accessibility labels/traits/grouping, environment-dependent layout, focus, and presentation of announcements. System UI preferences belong in the UI environment, not in BuildConfiguration.
+- Styling: centralize appearance-specific accessible brand colors and any small reusable visual treatment.
+- Persistence: unchanged for a first pass that follows system settings. If custom preferences are later requested, persist app-level preferences separately from saved builds.
+- Any chart descriptor adapter belongs beside chart presentation, not in the hardware compatibility evaluator.
+
+Optional expansions, not approved
+- Prefer chart versus list, a roomier reading layout, or a discoverable accessibility help/feedback page if users need them.
+- A separate settings screen can be useful for app-specific customization but introduces extra controls, persistence, and testing. An app should not implement its own replacement for VoiceOver or require a toggle for baseline accessibility.
+- A Read Aloud article player is a distinct feature requiring playback controls, speech/language behavior and conflict handling with VoiceOver; not necessary for the first pass.
+- Technical term explanations can help comprehension, but redesigning compatibility language/rules is a distinct scope. Never translate Unknown or Conditional into Safe.
+- Audio captions/descriptions become relevant if media is later added. There is currently no media experience requiring a new captions subsystem.
+
+Acceptance and verification proposal
+Define common tasks across My Builds, Compare and Learn on iPhone and iPad:
+- Select, replace and remove each category; understand rejected/conditional/unknown combinations without relying on color.
+- Save a partial build, copy it, reopen it, and handle each unsaved-change choice without sighted help.
+- Enter a name, cancel a sheet, and recover from an injected save/load failure with work preserved.
+- Inspect selected GPU/FPS/resolution and change categories without losing comparison settings.
+- Search Learn, read a guide, and identify the destination of each resource action.
+Test empty/populated states, long and duplicate build names, long part names, both comparison modes, light/dark appearance, Increase Contrast, Reduce Transparency, and all text sizes through AX5. Device state used for tests must be isolated from real saved builds.
+Use Accessibility Inspector and targeted XCUIApplication.performAccessibilityAudit checks in an appropriate UI test target for hit regions, descriptions, contrast and clipping. Current project tests are Swift Testing model/view-model tests, not a UI accessibility suite.
+Manual VoiceOver, Voice Control and other in-scope assistive-input checks remain necessary. Automated audits cannot certify real task completion. Testers who use these tools provide evidence automated tools cannot.
+Retain existing behavioral tests for compatibility, persistence and navigation state. Add unit tests only for new nontrivial presentation/outcome logic.
+Do not claim App Store Accessibility Nutrition Label support until common tasks meet Apple's criteria on each declared device family. This inspection does not authorize changing declarations.
+
+Tradeoffs and opinion
+Recommended as a focused product-quality improvement: dense technical names, compatibility explanations and charts make accessible presentation relevant to existing tasks. Native controls and existing semantic labels make incremental improvements plausible.
+A settings page by itself would have limited value if underlying workflows remain difficult. Excessively verbose spoken labels, needless announcements, forced layout changes and indiscriminate grouping can make the experience worse.
+No user-study evidence, demand estimate, implementation duration or accessibility-compliance certification is available from this inspection. Avoid claims about download/revenue effects.
+
+Decisions for the eventual implementation prompt
+- Confirm intended feature: baseline system accessibility improvements, optional app preferences, or a different idea.
+- Recommended breadth: all three tabs on iPhone and iPad; alternatively a first milestone explicitly scoped to My Builds without claiming app-wide support.
+- Decide whether chart summaries/list presentation and Voice Control/Switch Control/keyboard validation belong in the first milestone.
+- Define allowed visual adjustments and the manual verification available.
+- Preserve current catalog, benchmark data, compatibility rules, storage and release settings unless a specific accessibility change genuinely requires otherwise.
+
+Prompt outline, not authorization
+Goal: make agreed common tasks accessible using native platform features.
+Scope: selected screens, device families, accessibility features and excluded extras.
+Behavior: follow system preferences; expose understandable semantics; preserve independent snapshots and all existing app actions.
+Architecture: mandatory MVVM, presentation in views/existing view models, domain and storage unchanged.
+Acceptance: task-based cases above, including failure/cancel states.
+Validation: diagnostics/build, relevant existing tests, targeted UI audits and manual assistive-technology verification with honest limitations.
+Delivery: report changes and measured outcomes, update history/index, and leave unverified App Store support claims unchanged.
+
+References
+See DOCUMENTATION_INDEX.txt, accessibility research added 2026-12-04. These are selected official sources consulted for this task, not an exhaustive reading of Apple's accessibility documentation.
+

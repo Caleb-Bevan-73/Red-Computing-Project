@@ -1,0 +1,18 @@
+{
+  "format": "com.red-apps.red-computing.build",
+  "version": 1,
+  "sourceAppVersion": "1.0",
+  "exportedAt": "2026-12-05T00:00:00Z",
+  "name": "Example partial build",
+  "requiredFeatures": [],
+  "components": [
+    {
+      "category": "cpu",
+      "product": {
+        "namespace": "com.red-apps.red-computing.catalog",
+        "id": "7600"
+      },
+      "nameHint": "Ryzen 5 7600"
+    }
+  ]
+}

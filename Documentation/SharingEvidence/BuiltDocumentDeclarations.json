@@ -1,0 +1,30 @@
+{
+  "CFBundleIdentifier": "com.red-apps.red-computing",
+  "UTExportedTypeDeclarations": [
+    {
+      "UTTypeConformsTo": [
+        "public.json",
+        "public.content"
+      ],
+      "UTTypeDescription": "Red Computing Build",
+      "UTTypeIdentifier": "com.red-apps.red-computing.build",
+      "UTTypeTagSpecification": {
+        "public.filename-extension": [
+          "redbuild"
+        ],
+        "public.mime-type": "application/vnd.red-apps.redbuild+json"
+      }
+    }
+  ],
+  "CFBundleDocumentTypes": [
+    {
+      "CFBundleTypeName": "Red Computing Build",
+      "CFBundleTypeRole": "Viewer",
+      "LSHandlerRank": "Owner",
+      "LSItemContentTypes": [
+        "com.red-apps.red-computing.build"
+      ]
+    }
+  ],
+  "LSSupportsOpeningDocumentsInPlace": false
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"issues\":[],\"totalFound\":0,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "issues": [],
+        "totalFound": 0,
+        "truncated": false
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"buildIsRunning\":false,\"buildLogEntries\":[],\"buildResult\":\"The build succeeded\",\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/GetBuildLog\\/9EAE283D-E0D3-4D98-9C12-E5D41330D7F0.txt\",\"totalFound\":0,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "buildIsRunning": false,
+        "buildLogEntries": [],
+        "buildResult": "The build succeeded",
+        "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/GetBuildLog/9EAE283D-E0D3-4D98-9C12-E5D41330D7F0.txt",
+        "totalFound": 0,
+        "truncated": false
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift\",\"success\":true}"
+        }
+      ],
+      "structuredContent": {
+        "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+        "success": true
+      }
+    }
+  }
+]

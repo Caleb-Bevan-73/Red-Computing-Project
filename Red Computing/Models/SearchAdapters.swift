@@ -1,0 +1,71 @@
+import Foundation
+
+struct SavedBuildSearchRow: Identifiable {
+    let build: SavedBuild
+    let selectionSummary: String
+    var id: UUID { build.id }
+}
+
+/// Approved fields only: no inferred brands, aliases, URLs or compatibility prose.
+enum SearchAdapters {
+    static func component(_ part: Part, locale: Locale) -> SearchRecord<Part> {
+        SearchRecord(part, primary: [part.name, part.id],
+            fields: [part.kind.title, part.kind.transferID, part.detail, part.technology] + descriptors(part.specifications),
+            locale: locale)
+    }
+
+    static func article(_ article: GuideArticle, locale: Locale) -> SearchRecord<GuideArticle> {
+        SearchRecord(article, primary: [article.title],
+            fields: [article.category, article.summary, article.body], locale: locale)
+    }
+
+    static func benchmark(_ benchmark: GPUBenchmark, locale: Locale) -> SearchRecord<GPUBenchmark> {
+        SearchRecord(benchmark, primary: [benchmark.id], fields: [benchmark.architecture], locale: locale)
+    }
+
+    static func savedBuild(_ build: SavedBuild, catalog: [PartKind: [String: Part]], locale: Locale) -> SearchRecord<SavedBuildSearchRow> {
+        var fields: [String] = []
+        var descriptions: [String] = []
+        let retained = build.configuration.transferRetention?.entries ?? []
+        for kind in PartKind.allCases {
+            let id = build.configuration[kind]
+            if !id.isEmpty {
+                fields += [kind.title, kind.transferID, id]
+                if let part = catalog[kind]?[id] {
+                    fields.append(part.name)
+                    descriptions.append(part.name)
+                } else {
+                    descriptions.append(String(localized: "Unavailable component: \(id)"))
+                }
+            }
+        }
+        for entry in retained where entry.hasSelection {
+            let kind = PartKind.transferKind(entry.category)
+            // A resolved/local ordinary selection is authoritative over retained hints.
+            if let kind, !build.configuration[kind].isEmpty { continue }
+            fields += [entry.category, entry.namespace ?? "", entry.productID ?? "", entry.hint ?? ""]
+            descriptions.append(String(localized: "Unverified \(entry.category): \(entry.namespace ?? "") / \(entry.productID ?? "") · Sender hint: \(entry.hint ?? "—")"))
+        }
+        let summary = descriptions.isEmpty ? String(localized: "No components selected.") : descriptions.joined(separator: " · ")
+        return SearchRecord(SavedBuildSearchRow(build: build, selectionSummary: summary),
+                            primary: [build.name], fields: fields, locale: locale)
+    }
+
+    static func catalogLookup(_ catalog: [Part]) -> [PartKind: [String: Part]] {
+        var result: [PartKind: [String: Part]] = [:]
+        for part in catalog { result[part.kind, default: [:]][part.id] = part }
+        return result
+    }
+
+    private static func descriptors(_ specs: ComponentSpecifications) -> [String] {
+        switch specs {
+        case .unknown, .gpu, .psu: []
+        case .cpu(let value): [value.socket, value.memoryGeneration, value.powerBudgetNote]
+        case .motherboard(let value):
+            [value.socket, value.chipset, value.memoryGeneration, value.memoryProfile, value.storageInterface,
+             value.recommendedStorageSlot, value.installationNote, value.powerConnectionNote] + value.storageFormFactors
+        case .ram(let value): [value.generation, value.profile]
+        case .storage(let value): [value.interface, value.formFactor]
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunAllTests/test-console-log-2026-12-06T02-10-58-05-00.txt",
+  "conditions": "Single Debug iOS27.2 simulator samples during concurrent full Swift Testing. No rendering, CPU, memory, energy or production launch profiling. Repeated console copies deduplicated; no statistical comparison implied.",
+  "observations": [
+    "SEARCH_WORKLOAD current_items=64 preparation_ms=1.7847083217930049 queries=300 total_query_ms=17.238125001313165",
+    "SEARCH_WORKLOAD articles=5000 body_characters=240 preparation_ms=241.46554167964496 queries=25 total_query_ms=761.0639999911655",
+    "SEARCH_WORKLOAD saved_builds=1000 preparation_ms=32.131125015439466 queries=1 query_ms=2.2671250044368207",
+    "FILTER_WORKLOAD items=5000 queries=40 preparation_ms=83.87941666296683 combined_query_ms=723.2727083319332 checksum=50010",
+    "FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=60.006541665643454 queries=20 combined_query_ms=92.1293749997858 build_refresh_ms=17.187708319397643 compatibility_calls=2004"
+  ]
+}

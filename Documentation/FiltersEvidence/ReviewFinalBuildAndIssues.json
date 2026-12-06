@@ -1,0 +1,45 @@
+{
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 10.626,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/BuildProject/BuildProject-Log-20261205-232628.txt"
+  },
+  "checks": [
+    {
+      "check": "buildWarnings",
+      "result": {
+        "buildIsRunning": false,
+        "buildLogEntries": [],
+        "buildResult": "The build succeeded",
+        "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/GetBuildLog/82D9F22B-76C6-49A2-AD12-2AF43E0E9A2D.txt",
+        "totalFound": 0,
+        "truncated": false
+      }
+    },
+    {
+      "check": "navigator",
+      "result": {
+        "issues": [],
+        "totalFound": 0,
+        "truncated": false
+      }
+    },
+    {
+      "check": "changedTestDiagnostics",
+      "result": {
+        "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+        "success": true
+      }
+    }
+  ],
+  "restoredScheme": "Red Computing",
+  "restoredDestination": "iPhone 18 Pro Max",
+  "rawBuildWarning": {
+    "line": 532,
+    "message": "Metadata extraction skipped, no AppIntents.framework dependency found"
+  },
+  "applicationLaunchedOnOriginalDestination": false
+}

@@ -110,98 +110,122 @@ struct ComponentBuildTests {
         #expect(checks(build).contains { $0.id == "missing-RAM" && $0.status == .unknown })
     }
 
-    @Test func selectionReplacementRemovalAndConflictRecovery() {
-        let store = ComponentTestStore()
+    @Test func selectionReplacementRemovalAndConflictRecovery() async {
+        let store = MemoryBuildStore()
         let model = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        await model.waitForIdle()
         model.cpuID = "7600"
+        await model.waitForIdle()
         model.select("tuf-z790-plus-wifi", for: .motherboard)
+        await model.waitForIdle()
         #expect(model.configuration.motherboardID.isEmpty)
         #expect(model.errorMessage != nil)
         model.select("tuf-b650-plus-wifi", for: .motherboard)
+        await model.waitForIdle()
         model.gpuID = "4070s"
+        await model.waitForIdle()
         model.select("KF548C38BBK2-32", for: .ram)
+        await model.waitForIdle()
         model.select("MZ-V9P1T0BW", for: .storage)
+        await model.waitForIdle()
         model.select("CP-9020295", for: .psu)
+        await model.waitForIdle()
         #expect(model.selectedParts.count == model.componentKinds.count)
         #expect(model.selectedPart(for: .ram)?.id == "KF548C38BBK2-32")
         for (kind, replacement) in [(PartKind.ram, "KF548C38BBK2-64"), (.storage, "MZ-V9P2T0BW"), (.psu, "CP-9020296")] {
             model.select(replacement, for: kind)
+            await model.waitForIdle()
             #expect(model.configuration[kind] == replacement)
             #expect(model.selectedPart(for: kind)?.id == replacement)
             #expect(store.workspace.configuration == model.configuration)
             model.select("", for: kind)
+            await model.waitForIdle()
             #expect(model.configuration[kind].isEmpty)
             #expect(model.selectedPart(for: kind) == nil)
             model.select(replacement, for: kind)
+            await model.waitForIdle()
         }
         // A persisted conflict remains intact and visible; opening never silently repairs parts.
         store.workspace.configuration = fullBuild()
         store.workspace.configuration.cpuID = "14600k"
         let restored = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        await restored.waitForIdle()
         #expect(restored.configuration.motherboardID == "tuf-b650-plus-wifi")
         #expect(restored.compatibilityChecks.contains { $0.status == .incompatible })
         restored.select("", for: .motherboard)
+        await restored.waitForIdle()
         restored.select("tuf-z790-plus-wifi", for: .motherboard)
+        await restored.waitForIdle()
         #expect(!restored.compatibilityChecks.contains { $0.status == .incompatible })
     }
 
-    @Test func newSelectionsSurviveSaveCopyCancelAndRelaunch() throws {
-        let suite = "ComponentBuildTests-" + UUID().uuidString
-        let defaults = try #require(UserDefaults(suiteName: suite))
-        defer { defaults.removePersistentDomain(forName: suite) }
-        let store = BuildStore(defaults: defaults)
-        try store.save(BuildWorkspace(configuration: fullBuild()))
+    @Test func newSelectionsSurviveSaveCopyCancelAndRelaunch() async throws {
+        let fixture = try WorkspaceTestFixture()
+        defer { fixture.cleanup() }
+        let store = fixture.store()
+        let initial = try await store.load()
+        _ = try await store.save(BuildWorkspace(configuration: fullBuild()), replacing: initial.id)
         let model = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        await model.waitForIdle()
         model.save()
+        await model.waitForIdle()
         model.buildName = "Build A"
+        await model.waitForIdle()
         model.submitName()
+        await model.waitForIdle()
         let original = try #require(model.savedBuilds.first)
         model.select("KF548C38BBK2-64", for: .ram)
+        await model.waitForIdle()
         model.newBuild()
+        await model.waitForIdle()
         model.cancelSwitch()
+        await model.waitForIdle()
         #expect(model.configuration.ramID == "KF548C38BBK2-64" && model.hasUnsavedChanges)
         #expect(model.savedBuilds.first == original)
         model.saveAsNew()
+        await model.waitForIdle()
         model.buildName = "Build B"
+        await model.waitForIdle()
         model.submitName()
+        await model.waitForIdle()
         #expect(model.savedBuilds.count == 2 && model.savedBuilds[0] == original)
         #expect(model.activeBuildID != original.id)
         model.select("MZ-V9P2T0BW", for: .storage)
+        await model.waitForIdle()
         model.save()
-        let restored = MyBuildsViewModel(store: BuildStore(defaults: defaults), catalog: ComponentCatalog.parts)
+        await model.waitForIdle()
+        let restored = MyBuildsViewModel(store: fixture.store(), catalog: ComponentCatalog.parts)
+        await restored.waitForIdle()
         #expect(restored.savedBuilds == model.savedBuilds)
         #expect(restored.configuration == model.configuration)
         restored.newBuild()
+        await restored.waitForIdle()
         #expect(restored.configuration == BuildConfiguration())
         restored.openBuild(original.id)
+        await restored.waitForIdle()
         #expect(restored.configuration == original.configuration)
     }
 
-    @Test func versionOneSavedJSONLoadsWithNewSelectionsUnset() throws {
+    @Test func versionOneSavedJSONLoadsWithNewSelectionsUnset() async throws {
         let id = UUID()
         let legacy: [String: Any] = [
             "savedBuilds": [["id": id.uuidString, "name": "Old build", "configuration": ["cpuID": "7600", "gpuID": "4070s"]]],
             "configuration": ["cpuID": "7600", "gpuID": "4070s"],
             "activeBuildID": id.uuidString
         ]
-        let suite = "LegacyComponentTests-" + UUID().uuidString
-        let defaults = try #require(UserDefaults(suiteName: suite))
-        defer { defaults.removePersistentDomain(forName: suite) }
-        defaults.set(try JSONSerialization.data(withJSONObject: legacy), forKey: "buildWorkspace.v1")
-        let model = MyBuildsViewModel(store: BuildStore(defaults: defaults), catalog: ComponentCatalog.parts)
+        let fixture = try WorkspaceTestFixture()
+        defer { fixture.cleanup() }
+        fixture.defaults.set(try JSONSerialization.data(withJSONObject: legacy), forKey: "buildWorkspace.v1")
+        let model = MyBuildsViewModel(store: fixture.store(), catalog: ComponentCatalog.parts)
+        await model.waitForIdle()
         #expect(model.storageAvailable)
         #expect(model.configuration == BuildConfiguration(cpuID: "7600", gpuID: "4070s"))
         #expect(model.savedBuilds.first?.configuration == model.configuration)
         #expect(!model.hasUnsavedChanges)
         model.newBuild()
+        await model.waitForIdle()
         model.openBuild(id)
+        await model.waitForIdle()
         #expect(model.cpuID == "7600" && model.configuration.ramID.isEmpty)
     }
-}
-
-@MainActor
-private final class ComponentTestStore: BuildStoring {
-    var workspace = BuildWorkspace()
-    func load() throws -> BuildWorkspace { workspace }
-    func save(_ workspace: BuildWorkspace) throws { self.workspace = workspace }
 }

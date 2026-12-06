@@ -1,0 +1,62 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"buildIsRunning\":false,\"buildLogEntries\":[],\"buildResult\":\"The build succeeded\",\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/BBCB74D0-357B-4F56-9179-C1FF9084C728\\/GetBuildLog\\/BAF6C305-C74E-45E0-9740-8D2CB4F31C91.txt\",\"totalFound\":0,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "buildIsRunning": false,
+        "buildLogEntries": [],
+        "buildResult": "The build succeeded",
+        "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/GetBuildLog/BAF6C305-C74E-45E0-9740-8D2CB4F31C91.txt",
+        "totalFound": 0,
+        "truncated": false
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"issues\":[{\"category\":\"CommandInvocation(toolName: CompileSourceCode, path: \\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift, origin: live)\",\"line\":6,\"message\":\"Cannot find 'SavedBuildSearchViewModel' in scope\",\"path\":\"\\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift\",\"severity\":\"error\",\"vitality\":\"fresh\"},{\"category\":\"CommandInvocation(toolName: CompileSourceCode, path: \\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift, origin: live)\",\"line\":45,\"message\":\"Cannot find 'ScopedSearchField' in scope\",\"path\":\"\\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift\",\"severity\":\"error\",\"vitality\":\"fresh\"},{\"category\":\"CommandInvocation(toolName: CompileSourceCode, path: \\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift, origin: live)\",\"line\":9,\"message\":\"Failed to produce diagnostic for expression; please submit a bug report (https:\\/\\/swift.org\\/contributing\\/#reporting-bugs)\",\"path\":\"\\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift\",\"severity\":\"error\",\"vitality\":\"fresh\"}],\"totalFound\":3,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "issues": [
+          {
+            "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+            "line": 6,
+            "message": "Cannot find 'SavedBuildSearchViewModel' in scope",
+            "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+            "severity": "error",
+            "vitality": "fresh"
+          },
+          {
+            "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+            "line": 45,
+            "message": "Cannot find 'ScopedSearchField' in scope",
+            "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+            "severity": "error",
+            "vitality": "fresh"
+          },
+          {
+            "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift, origin: live)",
+            "line": 9,
+            "message": "Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)",
+            "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/SavedBuildsView.swift",
+            "severity": "error",
+            "vitality": "fresh"
+          }
+        ],
+        "totalFound": 3,
+        "truncated": false
+      }
+    }
+  }
+]

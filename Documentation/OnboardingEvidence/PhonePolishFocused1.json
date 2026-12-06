@@ -1,0 +1,51 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"activeTestPlanName\":\"Red ComputingAccessibilityTests\",\"counts\":{\"expectedFailures\":0,\"failed\":1,\"notRun\":0,\"passed\":2,\"skipped\":0,\"total\":3},\"fullConsoleLogsPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/test-console-log-2026-12-06T00-54-10-05-00.txt\",\"fullSummaryPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/338060A9-4A91-4B33-88C4-85302240EC24.txt\",\"results\":[{\"displayName\":\"testLargeTextTourAndKeyboardNaming()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:53 OnboardingUITests\\/testLargeTextTourAndKeyboardNaming(): failed - Could not expose Continue\"],\"identifier\":\"OnboardingUITests\\/testLargeTextTourAndKeyboardNaming()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testOnboardingTourAccessibilityAudit()\",\"errorMessages\":[],\"identifier\":\"RedComputingAccessibilityTests\\/testOnboardingTourAccessibilityAudit()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"}],\"schemeName\":\"Red ComputingAccessibilityTests\",\"summary\":\"3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run\",\"totalResults\":3,\"truncated\":false,\"xcresultBundlePath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/Test-Red ComputingAccessibilityTests-2026.12.06_00-54-10--0500.xcresult\"}"
+    }
+  ],
+  "structuredContent": {
+    "activeTestPlanName": "Red ComputingAccessibilityTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 1,
+      "notRun": 0,
+      "passed": 2,
+      "skipped": 0,
+      "total": 3
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/test-console-log-2026-12-06T00-54-10-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/338060A9-4A91-4B33-88C4-85302240EC24.txt",
+    "results": [
+      {
+        "displayName": "testLargeTextTourAndKeyboardNaming()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:53 OnboardingUITests/testLargeTextTourAndKeyboardNaming(): failed - Could not expose Continue"
+        ],
+        "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testOnboardingTourAccessibilityAudit()",
+        "errorMessages": [],
+        "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      }
+    ],
+    "schemeName": "Red ComputingAccessibilityTests",
+    "summary": "3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 3,
+    "truncated": false,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_00-54-10--0500.xcresult"
+  }
+}

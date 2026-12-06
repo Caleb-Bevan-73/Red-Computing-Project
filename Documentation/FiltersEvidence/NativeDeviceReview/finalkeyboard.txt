@@ -1,0 +1,70 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 21408, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Filters', hitPoint: {195.0, 90.0}
+         StaticText, {{165.3, 72.3}, {59.3, 25.3}}, label: 'Filters', hitPoint: {195.0, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, -1577.7}, {390.0, 2483.7}}, hitPoint: {195.0, 422.0}
+              StaticText, {{24.0, -486.0}, {342.0, 638.7}}, label: 'Choose any values within a group. Different groups and search must all match. Items with unspecified values may be excluded by active requirements.', hitPoint: {195.0, 76.3}
+              StaticText, {{44.0, 192.7}, {279.3, 187.3}}, label: 'Minimum benchmark FPS', hitPoint: {183.7, 286.3}
+              StaticText, {{44.0, 392.0}, {246.7, 174.7}}, label: 'Units: FPS · Inclusive minimum', hitPoint: {167.3, 479.3}
+              TextField, {{44.0, 578.7}, {302.0, 64.0}}, identifier: 'filterMinimum-minimum-fps', label: 'Minimum benchmark FPS, frames per second', placeholderValue: 'No minimum', Keyboard Focused, hitPoint: {195.0, 610.7}
+                 Other, {{36.8, 565.2}, {16.5, 16.5}}, hitPoint: {45.0, 573.4}
+                 Other, {{36.8, 565.2}, {16.5, 16.5}}, hitPoint: {45.0, 573.4}
+               Other, {{44.0, 609.7}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 624.7}
+                Other, {{47.0, 636.7}, {296.0, 3.0}}, hitPoint: {195.0, 638.2}
+              Button, {{44.0, 654.7}, {237.3, 207.3}}, label: 'Done Editing Minimum', hitPoint: {162.7, 749.3}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{357.0, 117.0}, {30.0, 301.7}}, label: 'Vertical scroll bar, 9 pages', value: 78%, hitPoint: {372.0, 267.8}
+              Other, {{384.0, 288.3}, {3.0, 79.0}}, hitPoint: {385.5, 327.8}
+             Other, {{357.0, 117.0}, {30.0, 301.7}}, label: 'Vertical scroll bar, 9 pages', value: 78%, hitPoint: {372.0, 267.8}
+              Other, {{384.0, 288.3}, {3.0, 79.0}}, hitPoint: {385.5, 327.8}
+            Button, {{225.3, 442.7}, {148.7, 83.3}}, identifier: 'filtersDone', label: 'Done', hitPoint: {299.7, 484.3}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 542.0}, {390.0, 302.0}}, hitPoint: {195.0, 693.0}
+    Other, {{0.0, 542.0}, {390.0, 302.0}}, identifier: 'inputView', hitPoint: {195.0, 693.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 542.0}, {390.0, 302.0}}, hitPoint: {195.0, 693.0}
+    Other, {{0.0, 542.0}, {390.0, 303.0}}, hitPoint: {195.0, 693.0}
+     Other, {{0.0, 542.0}, {390.0, 303.0}}, hitPoint: {195.0, 693.0}
+      Other, {{0.0, 542.0}, {390.0, 303.0}}, hitPoint: {195.0, 693.0}
+    Other, {{0.0, 559.0}, {390.0, 227.0}}, hitPoint: {195.0, 672.5}
+     Keyboard, {{0.0, 559.0}, {390.0, 227.0}}, hitPoint: {195.0, 672.5}
+      Other, {{0.0, 559.0}, {390.0, 227.0}}, hitPoint: {195.0, 672.5}
+       Other, {{0.0, 559.0}, {390.0, 227.0}}, identifier: 'UIKeyboardLayoutStar Preview', hitPoint: {195.0, 672.5}
+        Key, {{4.7, 566.0}, {128.3, 54.0}}, label: '1', hitPoint: {68.8, 593.0}
+        Key, {{133.0, 566.0}, {128.7, 54.0}}, label: '2', hitPoint: {197.3, 593.0}
+        Key, {{261.7, 566.0}, {128.3, 54.0}}, label: '3', hitPoint: {325.8, 593.0}
+        Key, {{4.7, 620.0}, {128.3, 54.0}}, label: '4', hitPoint: {68.8, 647.0}
+        Key, {{133.0, 620.0}, {128.7, 54.0}}, label: '5', hitPoint: {197.3, 647.0}
+        Key, {{261.7, 620.0}, {128.3, 54.0}}, label: '6', hitPoint: {325.8, 647.0}
+        Key, {{4.7, 674.0}, {128.3, 54.0}}, label: '7', hitPoint: {68.8, 701.0}
+        Key, {{133.0, 674.0}, {128.7, 54.0}}, label: '8', hitPoint: {197.3, 701.0}
+        Key, {{261.7, 674.0}, {128.3, 54.0}}, label: '9', hitPoint: {325.8, 701.0}
+        Key, {{4.7, 728.0}, {128.3, 54.0}}, label: '.', hitPoint: {68.8, 755.0}
+        Key, {{133.0, 728.0}, {128.7, 54.0}}, label: '0', hitPoint: {197.3, 755.0}
+        Key, {{261.7, 728.0}, {128.3, 54.0}}, label: 'Delete', hitPoint: {325.8, 755.0}
+    Other, {{0.0, 559.0}, {390.0, 285.0}}, hitPoint: {195.0, 701.5}
+     Button, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate', Disabled, hitPoint: {347.5, 809.7}

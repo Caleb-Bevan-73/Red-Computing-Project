@@ -10,13 +10,16 @@ struct PageIntroView: View {
         VStack(alignment: .leading, spacing: 16) {
             Label(eyebrow, systemImage: icon)
                 .font(.caption.weight(.bold))
-                .tracking(2)
+                .fixedSize(horizontal: false, vertical: true)
                 .foregroundStyle(WorkshopTheme.accent)
             Text(title)
                 .font(.largeTitle.bold())
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityAddTraits(.isHeader)
             Text(subtitle)
                 .font(.body)
-                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+                .foregroundStyle(WorkshopTheme.secondaryText)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.vertical, 12)

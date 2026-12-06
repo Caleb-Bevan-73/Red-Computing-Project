@@ -2,36 +2,72 @@ import SwiftUI
 
 struct BuildNameView: View {
     @Bindable var viewModel: MyBuildsViewModel
+    @FocusState private var nameFocused: Bool
+    @AccessibilityFocusState(for: .voiceOver) private var errorFocused: Bool
 
     var body: some View {
         NavigationStack {
-            Form {
-                Section("Build name") {
-                    TextField("For example, Gaming PC", text: $viewModel.buildName)
-                        .textInputAutocapitalization(.words)
-                        .submitLabel(.done)
-                        .onSubmit { viewModel.submitName() }
-                    Text("You can save a build before selecting all its components.")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                }
-                if let message = viewModel.errorMessage {
-                    Section {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 20) {
+                    VStack(alignment: .leading, spacing: 12) {
+                        Text("Build name").font(.headline)
+                            .accessibilityAddTraits(.isHeader)
+                        TextField("Build name", text: $viewModel.buildName,
+                                  prompt: Text("For example, Gaming PC").foregroundStyle(WorkshopTheme.secondaryText), axis: .vertical)
+                            .font(.body)
+                            .lineLimit(1...2)
+                            .frame(minHeight: 44)
+                            .contentShape(Rectangle())
+                            .onTapGesture { nameFocused = true }
+                            .focused($nameFocused)
+                            .accessibilityIdentifier("buildNameField")
+                            .accessibilityLabel("Build name")
+                            .textInputAutocapitalization(.words)
+                            .submitLabel(.done)
+                            .onSubmit { viewModel.submitName() }
+                            .disabled(viewModel.isCommitting)
+                        Text("You can save a build before selecting all its components.")
+                            .font(.subheadline)
+                            .foregroundStyle(.primary)
+                    }
+                    .workshopCard()
+                    if let message = viewModel.errorMessage {
                         Label(message, systemImage: "exclamationmark.triangle")
+                            .accessibilityElement(children: .combine)
+                            .accessibilityFocused($errorFocused)
                     }
                 }
+                .padding(24)
+                .frame(maxWidth: 650)
+                .frame(maxWidth: .infinity)
+            }
+            .onChange(of: viewModel.errorMessage) { _, message in
+                if message != nil { errorFocused = true }
             }
             .navigationTitle("Save Build")
             .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
-                    Button("Cancel", action: viewModel.cancelNaming)
+            .safeAreaInset(edge: .bottom) {
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 16) { namingActions }
+                    VStack(alignment: .leading, spacing: 12) { namingActions }
                 }
-                ToolbarItem(placement: .confirmationAction) {
-                    Button("Save", action: viewModel.submitName)
-                        .disabled(!viewModel.canSubmitName)
-                }
+                .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(WorkshopTheme.cardBackground)
             }
         }
+        .interactiveDismissDisabled(viewModel.isCommitting)
+    }
+
+    @ViewBuilder
+    private var namingActions: some View {
+        Button("Cancel", action: viewModel.cancelNaming)
+            .buttonStyle(WorkshopButtonStyle())
+            .accessibilityIdentifier("cancelBuildName")
+            .disabled(viewModel.isCommitting)
+        Button("Save", action: viewModel.submitName)
+            .buttonStyle(WorkshopButtonStyle(prominent: true))
+            .disabled(!viewModel.canSubmitName)
+            .accessibilityIdentifier("submitBuildName")
     }
 }

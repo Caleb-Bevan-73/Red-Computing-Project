@@ -1,0 +1,52 @@
+RED COMPUTING — SEARCH VERIFICATION AND EFFICIENCY REVIEW
+Date: 2026-12-05
+Status: Available verification complete. Compiler/model/native checks pass; live editor diagnostics remain unresolved. No next feature started.
+
+Request and scope
+Recheck persistent errors/warnings; verify correctness, practical efficiency and effectiveness; address “was this implemented efficiently”; prepare documented extension points and wait for user feedback before further features. Mandatory MVVM, no Combine/new dependencies or unrelated changes. Existing sharing, reliability and accessibility work is concurrent/uncommitted and preserved.
+
+Inspection and decisions
+Re-read AGENTS, current history/index and Search handoff. Reviewed LocalSearch, centralized SearchAdapters, component/saved/GPU/Knowledge VMs, category/browser/saved/GPU views and focused model/UI regressions. Applied Apple SwiftUI specialist data-flow guidance and consulted profiling guidance to distinguish model wall-clock samples from Instruments profiling. Refreshed official State initialization/ownership references with DocumentationSearch. No domain-rule, persistence, styling or architecture defect established by this review so far. No application logic/test changes made.
+
+Efficiency assessment
+Was this implemented efficiently? For the current datasets, the design is proportionate: normalized fields are prepared once per source/locale revision; query updates scan prepared fields using literal all-term matching; three stable relevance buckets avoid comparison sorting; GPU results reuse the cached FPS ordering. Component compatibility is separately invalidated by configuration/catalog and cannot be bypassed by a stale search result. Per-kind sessions defer preparation until browser opening and keep one authoritative workspace owner. No query persistence, debounce, unbounded task creation or speculative global index.
+Costs remain explicit: text matching is linear in records/terms/approved fields; source replacement prepares the complete source; saved snapshot/catalog equality checks and summary preparation scale with source size. The synthetic5000-guide cold preparation is around200–240ms in these Debug fixtures and query batches average around25ms; this is a future profiling trigger if real libraries approach that size, not a claim of production responsiveness at arbitrary scale. Full UI rendering, energy and allocations were not profiled. No async/index framework is justified for the real12 components/48 GPU benchmarks/4 guides by the present evidence.
+Minor source redundancy: LocalSearch's prefix check is also covered by its literal phrase contains check in the same relevance tier. This does not affect matching/order or correctness and is not a material current performance issue; no standalone code churn was introduced to remove it.
+
+Fresh model verification
+RunAllTests18:37:58 on isolated Red Computing Accessibility iPhone Disposable/iPhone17e/iOS27.2 arm64 simulator, Debug, macOS27.2.1 host:98/98 executions passed, no failures/skips/not-run;95 functions including parameterized executions and16 focused SearchTests. Existing sharing/recovery/storage/component/ViewModel regressions included. Current64 prepared records:1.524ms preparation/300 queries17.284ms total (~.058ms/query). Synthetic5000 guides with240-character bodies:221.065ms preparation/25 queries625.074ms (~25.003ms/query). Synthetic1000 saved snapshots:30.132ms preparation/one query2.180ms/500 matches. No hard thresholds, CPU/memory/energy or real-device claims. Tests use in-memory/isolated disposable data.
+
+Persistent editor-diagnostic investigation
+Initial current navigator still shows6 live missing-helper/expression errors while full BuildProject(buildForTesting:true) succeeds. New LocalSearch diagnostic retrieval still fails with SourceEditor error2 and other new helpers with error5. Verified LocalSearch is a member of app target with no additional per-file flags. Tested a reversible navigator rename LocalSearch -> LocalSearchIndexRefresh -> LocalSearch; restored original path and byte-equivalent XcodeRead content, but live diagnostics still fail. No temp helper left behind and no compiler flags changed.
+No source-index restart/open-file action exists among available Xcode tools. Tried opening the helper through the host application launcher; environment returns “Unable to find application named Xcode”, so no file/editor was opened by that fallback. Earlier process-list fallback was unavailable as documented in SearchImplementation; no IDE/service process terminated. Do not infer diagnostics are fixed from compiler success or silence them with code relocation/project-setting changes. Workspace reload/reindex and fresh live diagnostics remain necessary if final refresh still reports them. This is suspected index/source-service inconsistency, not an Apple-confirmed cause.
+
+Readiness for the next explicit feature
+1. Keep existing authoritative workspace/domain selection validation and MVVM ownership.
+2. Add searchable metadata in SearchAdapters; establish real domain/category support before exposing a new category. Another content source can reuse SearchRecord without modifying the matcher.
+3. Update source/locale synchronization and safety/order/invalidation tests with each real data-source change.
+4. Measure real larger content/row rendering before adding async search, broader indexes or extra caching.
+5. Resolve/recheck the outstanding IDE source diagnostics before calling the development environment fully clean. Human assistive-technology/physical keyboard/device checks remain distinct from automation.
+6. Await user feedback/next requirements. No unspecified next feature, publication or deployment is authorized.
+
+Official references
+https://developer.apple.com/documentation/swiftui/state/init(initialvalue:)
+https://developer.apple.com/documentation/swiftui/state/init(wrappedvalue:)
+https://developer.apple.com/documentation/swiftui/migrating-from-the-observable-object-protocol-to-the-observable-macro
+These support stable view-owned state and property-read Observation tracking. Existing language/search normalization references remain in SearchImplementation and DOCUMENTATION_INDEX. Research is scoped, not exhaustive.
+
+Fresh native checks and final build/diagnostics: pending; append exact outcomes below.
+
+Full live-diagnostic scan update
+Corrected full53-app-file scan:42 clean;5 source-service failures(LocalSearch/SearchAdapters/componentVM/savedVM/ScopedSearchField) and6 consumers with16 missing-helper/expression diagnostics. This reproduces the existing source-analysis discrepancy rather than a new proven application defect. The first batch used paths relative to Glob's search root instead of full workspace paths; its53 “file not found” responses are invalid diagnostic attempts, retained in ReviewRelativePathAttempt.json, not counted as app errors. ReviewAppDiagnostics.json contains the corrected scan. No exclusion or suppression added.
+Fresh native checks so far: component and GPU cases passed in the five-case iPhone batch; AX5, Learn and saved checks pending at this update. No iPad rerun has been performed for this review; previously passing same-source iPad results remain separately recorded in SearchImplementation.
+
+Final review results — 2026-12-05 18:47 EST
+- Fresh complete model/service suite98/98 passed at18:37:58.
+- Fresh single iPhone five-case native Search batch18:38:54 passed5/5, zero failures/skips/not-run. Includes components/validated restrictions/query retention, GPU FPS ordering/resolution/highlight, saved snapshot/protected opening/cancellation, Learn navigation/clearing and AX5 software-keyboard typing across all scopes. Source unchanged from previously recorded passing iPad workflows; iPad was not rerun for this no-logic-change review. Prior human accessibility/physical keyboard/device limits remain.
+- Final BuildProject18:46:55 succeeded8.100s; empty warning-or-higher build log. Restored original Red Computing / iPhone18ProMax; no normal-data launch or deployment. git diff --check clean; review evidence JSON validated.
+- Final Issue Navigator still reports3 live errors in SavedBuildsView (SavedBuildSearchViewModel/ScopedSearchField missing and expression diagnostic). Earlier full scan reports are retained; counts may differ by live source context, and none are declared resolved solely because a build succeeds. Five new-helper source-service failures also remain. No compiler-warning suppression, code relocation, signing/release/config changes or source logic changes were made.
+- Explicit /Applications/Xcode.app launcher fallback also failed with kLSNoExecutableErr; the selected SDK path exists but the execution environment cannot launch the GUI executable. Tools cannot reload the host workspace/source service. User action is needed: reopen the workspace/project in Xcode, then recheck its Issue Navigator and source diagnostics. Reload may resolve the suspected stale indexing, but that is a follow-up experiment, not a guaranteed fix. Do not mark the environment entirely clean before that check.
+- Readiness is documented, with stable adapter/VM/test entry points and current safe-workspace boundaries. No material MVVM conflict. Recommendation: retain the proportionate matcher now; profile real larger libraries before adding infrastructure. Application functionality has no newly demonstrated regression; unresolved IDE diagnostics and human checks are explicit gates/limits. Await user comments and explicit next-feature requirements.
+- Artifacts: ReviewModelResults.json, ReviewIPhoneResults.json, ReviewFinalBuild.json, ReviewFinalIssues.json and corrected ReviewAppDiagnostics.json. Earlier Search/Sharing/Reliability evidence remains unchanged.
+
+Runtime warning check: fresh UI-run console still emits Apple's duplicate UIAccessibilityLoaderWebShared implementation warning from WebCore.axbundle/WebKit.axbundle in the iOS27.2 simulator runtime. Compiler warning log is empty, but the complete simulator console is not warning-free. No OS framework was removed/renamed and no diagnostic filtered into a passing result. This known runtime finding is separate from live-source errors and app test outcomes.

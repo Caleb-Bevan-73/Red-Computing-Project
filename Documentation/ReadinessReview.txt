@@ -1,0 +1,51 @@
+RED COMPUTING — SOURCE, LOG AND TASK READINESS REVIEW
+Reviewed: 2026-12-04, following the renewed project-rule request.
+
+Later implementation update — 2026-12-04
+The user subsequently authorized and implemented Reliable App States. Documentation/ReliableAppStatesImplementation.txt supersedes the storage, workspace ownership, feature-status and verification claims in this historical record. Other proposed features remain unimplemented unless separately recorded. Preserve the earlier observations below as historical evidence.
+
+Scope and evidence
+Read all 42 current Swift files through XcodeRead: 38 app files, three Swift Testing files and one XCUIAutomation file. Filesystem splitlines count: 2,869 source lines; Xcode's displayed final blank line can produce a one-line difference per file. Reviewed project.xcproj, both shared schemes and app-icon asset configuration. No other source scripts were found in the project inventory.
+Enumerated ten supplied 2026 session files. Nine mention Red Computing, including the current conversation; one unrelated Test session was excluded. Reread 194 deduplicated public user messages and assistant final answers extracted from those nine sessions at the review snapshot. This is a public conversation review, not a claim to have read every serialized tool payload or internal reasoning. Historical nested attachments outside the supplied 2026 directory were not independently reopened.
+Read approved rules, project history, documentation index, feature-planning and coding-baseline records, final accessibility correction record, component research and icon prompt notes. Official Swift/SwiftUI/model-data entry points were refreshed earlier in this conversation using Xcode DocumentationSearch.
+
+Current implementation
+- Three native tabs: My Builds, Compare and Learn; each has a NavigationStack.
+- Six editor categories with two curated products each. Partial/empty configurations remain supported.
+- MyBuildsView owns one observable MyBuildsViewModel; child build controls share it. BuildWorkspace contains the editable draft, independent UUID snapshots and active snapshot reference.
+- BuildStore still uses UserDefaults and Codable behind BuildStoring, with legacy CPU/GPU migration and missing-field decoding. The planned versioned file store/backup recovery is not implemented.
+- BuildCompatibility owns domain checks. Known incompatible selection is rejected by the view model; unknown and conditional results retain their caveats. Physical fit/cooling are unverified.
+- ComparisonViewModel retains GPUComparisonViewModel across CPU/GPU switching. Forty-eight bundled benchmark entries remain separate from the two selectable editor GPUs; CPU chart values remain fictional examples.
+- Learn contains four articles and existing whole-query case-insensitive search. Article/resource view models prepare presentation data.
+- Accessibility semantics, adaptive controls, appearance-aware styling, operation feedback, naming safe-area actions, expanding Learn input and final presentation corrections are implemented. Test-side clipped-contrast handling and native iPad top-tab font-audit deferral remain explicit limitations.
+
+Historical questions and decisions carried forward
+- MVVM and services: dedicated persistence/compatibility services are compatible with the required responsibility boundaries; a separate view model for every small display view is unnecessary.
+- Saving: explicit Save updates the active snapshot; Save as New creates an independent UUID copy. Ordinary edits affect the working draft first. Cancellation/failure must preserve work.
+- Warnings: previous conversations included real concurrency issues, stale editor diagnostics, interrupted tests and an explicitly reverted fix. Check fresh evidence for each new report.
+- Platform: iPhone/iPad focus, minimum iOS 27.2; other-platform artwork planning does not authorize enabling targets.
+- Extensibility: the user and partner plan catalog growth. Favor concrete typed extension points and measured efficiency over speculative frameworks or unlimited future-proof claims.
+- Onboarding correction: the requested future guide uses real editor choices and completes with a genuinely named saved snapshot. Animated welcome and real screenshot/video tour are requested in the drafted prompt, not present app features.
+- Navigation proposal: the My Builds shortcut currently creates an independent ComparisonView. Reusing the Compare tab is proposed, not implemented.
+- Icon: the red tower without the giant front fan remains current. Later appearance/refinement/concept prompts were drafted; no such new artwork was executed here.
+- Release Q&A: previous subtitle/category/privacy/encryption/signing text does not establish current App Store Connect settings or approval. Benchmark-data permission remains unresolved in the supplied evidence; this review makes no new legal determination.
+
+Feature status and prompt preparation
+Implemented: existing build editor/snapshots/compatibility/Compare/Learn and scoped accessibility work.
+Drafted, awaiting a concrete implementation instruction: Reliable App States, Sharing Builds, broader Search, Filters, animated/media onboarding, navigation refinements and icon refinement.
+Other proposals remain unapproved: rename/delete, saved-configuration comparison, prices/budgets, cases/cooling and expanded performance data.
+For the next feature, define observable workflow, exact data source, cancellation/failure behavior, MVVM ownership, migration needs, exclusions and acceptance examples. Preserve current accessibility behavior and other developers' uncommitted work. Recheck current source before editing.
+
+Fresh verification in this review
+- Xcode BuildProject: succeeded, 0.835 seconds; errors array empty.
+- Latest build-log query at warning severity: zero entries, buildIsRunning false.
+- Issue Navigator at warning severity: zero issues.
+- Red ComputingTests on Red Computing Accessibility iPhone Disposable: 19 passed, zero failed/skipped/expected failures/not run. This run completed; it is not an outstanding background job.
+- Result bundle: /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/C4050173-8573-4072-983F-219AC1477D59/RunAllTests/Test-Red ComputingTests-2026.12.04_22-22-28--0500.xcresult
+- Restored Red Computing scheme and original iPhone 18 Pro Max destination.
+- No new UI audit, visual walkthrough, physical-device verification or performance capture was performed. Prior UI evidence remains in AccessibilityCorrections.txt with its exact full-run/affected-rerun distinction. Human assistive-technology checks remain open.
+
+Task completion and boundaries
+The organized rules, documentation reference refresh, supplied-log/Q&A review, all-source reread, current-versus-proposed feature reconciliation, fresh build/regressions and durable handoff are complete. No child agents were spawned; the live agent list contained only this root agent. Every tool job launched by this review has returned before handoff. This does not establish the runtime state of independent chats outside this thread.
+No app/test code, catalog, saved data, assets, release settings or staging state was intentionally changed. Only project documentation was updated; Xcode scheme/destination were temporarily switched and restored. Existing staged/unstaged changes were preserved. No feature implementation, commit, publishing or deployment performed.
+Ready for the user's next concrete coding prompt. No blocking MVVM conflict found. Historical implementation prompts are context, not fresh execution instructions.

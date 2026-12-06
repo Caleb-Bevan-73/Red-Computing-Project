@@ -1,0 +1,68 @@
+{
+  "status": "implementation_and_required_media_complete_keyboard_visible_verification_pending",
+  "model": {
+    "functions": 124,
+    "deviceExecutions": 127,
+    "failed": 0,
+    "skipped": 0,
+    "notRun": 0,
+    "newOnboardingFunctions": 14,
+    "actualBundleSummary": "FinalModelBundleSummary.json"
+  },
+  "phone": {
+    "distinctCasesWithRecordedPassingEvidence": 13,
+    "scope": "Across documented batches, not fresh full 41-case suite",
+    "keyboardVisibleProof": "Withdrawn for earlier AX5 naming pass; new visible-frame/value assertion requires rerun",
+    "strictTourAudit": "PhoneTourContrastFinal.json:1/1 passed; independent bundle summary confirms",
+    "fullRealSaveRelaunchReopenSecondBuild": "PhoneNavigationFollowUp.json passed"
+  },
+  "tablet": {
+    "mediaBackgroundWorkflow": "IPadFocusedFinal.json passed",
+    "strictTourAudit": "IPadTourContrastFinal.json:1/1 passed after actual bar contrast fix",
+    "largeTextNaming": "Prior actual named save passed, but zero-height keyboard invalidates keyboard-visible proof; strengthened rerun pending",
+    "nativeChecks": "Actual OS Reduce Motion plus restored Off; root guide start/resume/active Return; replay/query/selection retention"
+  },
+  "build": {
+    "scheme": "Red Computing",
+    "destination": "iPhone 18 Pro Max",
+    "seconds": 14.164,
+    "passed": true,
+    "developerWorkspaceLaunched": false,
+    "navigatorIssues": 0,
+    "structuredWarningEntries": 0,
+    "scopedSwiftFilesWithZeroDiagnostics": 19,
+    "rawWarning": "Pre-existing AppIntents metadata extraction skipped/no framework dependency at raw log line582"
+  },
+  "assets": {
+    "contentVersion": 1,
+    "totalSourceBytes": 2625111,
+    "screenshotCount": 5,
+    "screenshotsBytes": 473225,
+    "towerBytes": 1194895,
+    "videoBytes": 956991,
+    "videoSeconds": 14,
+    "videoDimensions": "592x1280",
+    "audioTracks": 0,
+    "allSevenHashesMatch": true
+  },
+  "pending": {
+    "keyboard": "User asked to disable Simulate Hardware Keyboard for two disposable destinations; host System Events blocked by macOS assistive access -1728. Do not assume readiness.",
+    "manual": [
+      "VoiceOver and other assistive technologies",
+      "Physical device/hardware keyboard",
+      "Real system audio interruption",
+      "Broader layouts/multitasking",
+      "Instrumented rendering/memory/energy",
+      "Prior Filters Keyboard→Show Keyboard positive recovery branch"
+    ]
+  },
+  "integrity": {
+    "mvvmException": false,
+    "secondWizardBuildOwner": false,
+    "tutorialWorkspace": false,
+    "published": false,
+    "deployed": false,
+    "committed": false,
+    "concurrentWorkPreserved": true
+  }
+}

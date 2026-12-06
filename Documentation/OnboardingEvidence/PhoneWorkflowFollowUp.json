@@ -1,0 +1,58 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"activeTestPlanName\":\"Red ComputingAccessibilityTests\",\"counts\":{\"expectedFailures\":0,\"failed\":1,\"notRun\":0,\"passed\":3,\"skipped\":0,\"total\":4},\"fullConsoleLogsPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/test-console-log-2026-12-06T01-11-32-05-00.txt\",\"fullSummaryPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/890D0B04-D3AD-4376-9715-C377BF91EA59.txt\",\"results\":[{\"displayName\":\"testCanceledNamingExitResumeAndDirtyStartNewProtection()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/OnboardingUITests.swift:23 OnboardingUITests\\/testCanceledNamingExitResumeAndDirtyStartNewProtection(): Failed to get matching snapshot: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x109e8e760>.\\nSparse tree of matches:\\n→Application, pid: 69647, label: 'Red Computing'\\n  ↳Window (Main)\\n    ↳Other\\n    ⋅ ↳Other\\n    ⋅   ↳Other\\n    ⋅     ↳Other\\n    ⋅       ↳Other\\n    ⋅         ↳Other\\n    ⋅           ↳Other\\n    ⋅             ↳Other\\n    ⋅               ↳Other\\n    ⋅                 ↳Other\\n    ⋅                   ↳ScrollView, identifier: 'onboardingScroll'\\n    ⋅                     ↳Other\\n    ⋅                       ↳Button, label: 'Start Guided Build'\\n    ↳Other\\n      ↳Other\\n        ↳Other\\n          ↳Other\\n            ↳Other\\n              ↳Other\\n                ↳Other\\n                  ↳Other\\n                    ↳Other\\n                      ↳Other\\n                        ↳Other\\n                          ↳Other\\n                            ↳Other\\n                              ↳Other\\n                                ↳Other\\n                                  ↳ScrollView\\n                                    ↳Other\\n                                      ↳Button, label: 'Start Guided Build'\"],\"identifier\":\"OnboardingUITests\\/testCanceledNamingExitResumeAndDirtyStartNewProtection()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testLargeTextTourAndKeyboardNaming()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testLargeTextTourAndKeyboardNaming()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"}],\"schemeName\":\"Red ComputingAccessibilityTests\",\"summary\":\"4 tests: 3 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run\",\"totalResults\":4,\"truncated\":false,\"xcresultBundlePath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/Test-Red ComputingAccessibilityTests-2026.12.06_01-11-32--0500.xcresult\"}"
+    }
+  ],
+  "structuredContent": {
+    "activeTestPlanName": "Red ComputingAccessibilityTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 1,
+      "notRun": 0,
+      "passed": 3,
+      "skipped": 0,
+      "total": 4
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/test-console-log-2026-12-06T01-11-32-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/890D0B04-D3AD-4376-9715-C377BF91EA59.txt",
+    "results": [
+      {
+        "displayName": "testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift:23 OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection(): Failed to get matching snapshot: Find single matching element. Multiple matching elements found for <XCUIElementQuery: 0x109e8e760>.\nSparse tree of matches:\n→Application, pid: 69647, label: 'Red Computing'\n  ↳Window (Main)\n    ↳Other\n    ⋅ ↳Other\n    ⋅   ↳Other\n    ⋅     ↳Other\n    ⋅       ↳Other\n    ⋅         ↳Other\n    ⋅           ↳Other\n    ⋅             ↳Other\n    ⋅               ↳Other\n    ⋅                 ↳Other\n    ⋅                   ↳ScrollView, identifier: 'onboardingScroll'\n    ⋅                     ↳Other\n    ⋅                       ↳Button, label: 'Start Guided Build'\n    ↳Other\n      ↳Other\n        ↳Other\n          ↳Other\n            ↳Other\n              ↳Other\n                ↳Other\n                  ↳Other\n                    ↳Other\n                      ↳Other\n                        ↳Other\n                          ↳Other\n                            ↳Other\n                              ↳Other\n                                ↳Other\n                                  ↳ScrollView\n                                    ↳Other\n                                      ↳Button, label: 'Start Guided Build'"
+        ],
+        "identifier": "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testLargeTextTourAndKeyboardNaming()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      }
+    ],
+    "schemeName": "Red ComputingAccessibilityTests",
+    "summary": "4 tests: 3 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 4,
+    "truncated": false,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_01-11-32--0500.xcresult"
+  }
+}

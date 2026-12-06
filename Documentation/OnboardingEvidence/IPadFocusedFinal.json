@@ -1,0 +1,51 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"activeTestPlanName\":\"Red ComputingAccessibilityTests\",\"counts\":{\"expectedFailures\":0,\"failed\":1,\"notRun\":0,\"passed\":2,\"skipped\":0,\"total\":3},\"fullConsoleLogsPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/test-console-log-2026-12-06T01-49-58-05-00.txt\",\"fullSummaryPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/1F5A84CA-56C6-464C-870D-504F787FF552.txt\",\"results\":[{\"displayName\":\"testOnboardingTourAccessibilityAudit()\",\"errorMessages\":[\"Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift:521 RedComputingAccessibilityTests\\/testOnboardingTourAccessibilityAudit(): Contrast nearly passed\"],\"identifier\":\"RedComputingAccessibilityTests\\/testOnboardingTourAccessibilityAudit()\",\"state\":\"Failed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testLargeTextTourAndKeyboardNaming()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testLargeTextTourAndKeyboardNaming()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"errorMessages\":[],\"identifier\":\"OnboardingUITests\\/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"}],\"schemeName\":\"Red ComputingAccessibilityTests\",\"summary\":\"3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run\",\"totalResults\":3,\"truncated\":false,\"xcresultBundlePath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/RunSomeTests\\/Test-Red ComputingAccessibilityTests-2026.12.06_01-49-58--0500.xcresult\"}"
+    }
+  ],
+  "structuredContent": {
+    "activeTestPlanName": "Red ComputingAccessibilityTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 1,
+      "notRun": 0,
+      "passed": 2,
+      "skipped": 0,
+      "total": 3
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/test-console-log-2026-12-06T01-49-58-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/1F5A84CA-56C6-464C-870D-504F787FF552.txt",
+    "results": [
+      {
+        "displayName": "testOnboardingTourAccessibilityAudit()",
+        "errorMessages": [
+          "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:521 RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit(): Contrast nearly passed"
+        ],
+        "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+        "state": "Failed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testLargeTextTourAndKeyboardNaming()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "errorMessages": [],
+        "identifier": "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      }
+    ],
+    "schemeName": "Red ComputingAccessibilityTests",
+    "summary": "3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 3,
+    "truncated": false,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_01-49-58--0500.xcresult"
+  }
+}

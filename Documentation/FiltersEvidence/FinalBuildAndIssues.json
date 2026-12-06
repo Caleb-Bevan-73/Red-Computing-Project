@@ -1,0 +1,63 @@
+{
+  "build": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"buildResult\":\"The project built successfully.\",\"elapsedTime\":10.691,\"errors\":[],\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/7CFF777E-548F-4A7C-8CF5-67777D7F7414\\/BuildProject\\/BuildProject-Log-20261205-224527.txt\"}"
+      }
+    ],
+    "structuredContent": {
+      "buildResult": "The project built successfully.",
+      "elapsedTime": 10.691,
+      "errors": [],
+      "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/BuildProject/BuildProject-Log-20261205-224527.txt"
+    }
+  },
+  "navigatorAndStructuredBuildWarnings": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"issues\":[],\"totalFound\":0,\"truncated\":false}"
+          }
+        ],
+        "structuredContent": {
+          "issues": [],
+          "totalFound": 0,
+          "truncated": false
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"buildIsRunning\":false,\"buildLogEntries\":[],\"buildResult\":\"The build succeeded\",\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/7CFF777E-548F-4A7C-8CF5-67777D7F7414\\/GetBuildLog\\/F6E90D7E-4C1B-43B1-88AC-60F3143A8A0C.txt\",\"totalFound\":0,\"truncated\":false}"
+          }
+        ],
+        "structuredContent": {
+          "buildIsRunning": false,
+          "buildLogEntries": [],
+          "buildResult": "The build succeeded",
+          "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7CFF777E-548F-4A7C-8CF5-67777D7F7414/GetBuildLog/F6E90D7E-4C1B-43B1-88AC-60F3143A8A0C.txt",
+          "totalFound": 0,
+          "truncated": false
+        }
+      }
+    }
+  ],
+  "rawBuildWarning": {
+    "line": 532,
+    "message": "Metadata extraction skipped, no AppIntents.framework dependency found"
+  },
+  "finalSearchUITestLiveDiagnostics": {
+    "diagnosticsCount": 0,
+    "success": true
+  },
+  "restoredScheme": "Red Computing",
+  "restoredDestination": "iPhone 18 Pro Max"
+}

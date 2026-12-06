@@ -3,10 +3,27 @@ import Foundation
 /// Evaluates the catalog's documented installation path, not a complete physical PC.
 /// No state is changed here; unknown information never becomes a passing check.
 enum BuildCompatibility {
+    /// Prepared once per catalog for candidate browsing. Preserve the original
+    /// first-match policy even if malformed source data repeats a category/ID.
+    struct CatalogIndex {
+        private var parts: [PartKind: [String: Part]] = [:]
+
+        init(_ catalog: [Part]) {
+            for part in catalog where parts[part.kind]?[part.id] == nil {
+                parts[part.kind, default: [:]][part.id] = part
+            }
+        }
+
+        func part(_ kind: PartKind, id: String) -> Part? { parts[kind]?[id] }
+    }
+
     static func evaluate(_ configuration: BuildConfiguration, catalog: [Part]) -> [CompatibilityCheck] {
-        func part(_ kind: PartKind) -> Part? {
+        evaluate(configuration) { kind in
             catalog.first { $0.kind == kind && $0.id == configuration[kind] }
         }
+    }
+
+    private static func evaluate(_ configuration: BuildConfiguration, part: (PartKind) -> Part?) -> [CompatibilityCheck] {
         var checks = PartKind.allCases.compactMap { kind -> CompatibilityCheck? in
             guard !configuration[kind].isEmpty, part(kind) == nil else { return nil }
             return check("missing-\(kind.rawValue)", [kind], .unknown, "\(kind.title): the saved component is unavailable in this catalog.")
@@ -25,6 +42,13 @@ enum BuildCompatibility {
         var proposed = configuration
         proposed[candidate.kind] = candidate.id
         return evaluate(proposed, catalog: catalog).filter { $0.kinds.contains(candidate.kind) }
+    }
+
+    static func checks(for candidate: Part, in configuration: BuildConfiguration, catalog: CatalogIndex) -> [CompatibilityCheck] {
+        var proposed = configuration
+        proposed[candidate.kind] = candidate.id
+        return evaluate(proposed) { kind in catalog.part(kind, id: proposed[kind]) }
+            .filter { $0.kinds.contains(candidate.kind) }
     }
 
     private static func check(_ id: String, _ kinds: Set<PartKind>, _ status: CompatibilityStatus, _ message: String) -> CompatibilityCheck {

@@ -1,0 +1,62 @@
+RED COMPUTING — ACCESSIBILITY FOLLOW-UP REVIEW / NEXT-FEATURE HANDOFF
+Date: 2026-12-04
+Status: Historical 18:00 follow-up review. Later user-authorized corrections supersede these results; see AccessibilityCorrections.txt and the latest PROJECT_HISTORY.txt entries. Do not treat this earlier five-failure result as the final correction outcome.
+
+User request
+Check persistent errors/warnings, run relevant tests, ask and answer “Was this implemented efficiently?”, provide comments, and prepare for further additions after the user responds. Maintain mandatory MVVM and all approved project rules. No unspecified next feature is authorized.
+
+Verification in this review
+- Fresh Xcode BuildProject(buildForTesting:true) succeeded, 3.334 seconds. Build log reported zero warnings/errors.
+- All 19 current Swift Testing tests passed again, zero skipped/not run. Includes compatibility, independent snapshots, legacy/corrupt data, cancellation, write/load failure preservation, ranking/search/resource behavior and operation feedback.
+- Live diagnostics requested for six central files: five SourceEditorCallableDiagnosticError 5 responses and one timeout. This is a diagnostic-tool limitation, not a compiler result or evidence those files are error-free. Full compiler build is the available reliable compile check.
+- Issue Navigator initially contained six accessibility-test issues from the preceding run. These were not compiler errors. The complete current eight-test UI suite was rerun on the disposable verification iPhone. Current results are recorded below; no audit issue is suppressed.
+- Scoped source/test/project diff whitespace check passed. Existing release-setting changes and unrelated planning work preserved.
+
+Was this implemented efficiently?
+Source-review judgment: reasonably, for the current fixed data size. This is not a measured frame-time, CPU, memory, energy or physical-device performance certification. No Instruments trace was captured, and no numerical speedup is claimed.
+Positive evidence:
+- Existing @MainActor @Observable view models, private @State ownership, stable saved-build IDs and retained comparison view-model identity remain. No duplicate editable build configuration introduced.
+- Semantic labels/heading traits are declarative. Focus, layout and announcements stay in views; presentation outcomes/selection lookup stay in existing view models; colors/button appearance stay in styling.
+- Theme colors are static shared values with dynamic providers, not rebuilt in every row body. GPU ranking rows remain lazy. Existing Charts infrastructure reused; no descriptor/narration subsystem, dependencies, timers, polling or background worker added.
+- Operation feedback is transient and emitted after successful actions; completion IDs allow repeated successes without polling and views guard duplicate announcements.
+
+Bounded costs / comments for future work
+1. GPUComparisonViewModel.rankedResults (line 24) sorts the 48-element immutable benchmark array each time the computed property is read. selectedBenchmark (line 22) searches it linearly. Sorting is O(n log n); being in a view model does not memoize it. Potential improvement if profiling/catalog growth warrants it: cache rankings per resolution in the existing view model, keeping one source of truth. No speculative cache added in this review.
+2. PartPickerView reads options(for:) both for menu contents and selected compatibility accessibility value (lines 15/34), plus repeated selectedPart lookups. With 12 catalog products this is bounded; accessibility added a useful status read but repeated compatibility computation is a concrete future profiling target. An input-invalidated presentation cache belongs in MyBuildsViewModel, not compatibility rules copied into views.
+3. BuildStore.save encodes the entire workspace synchronously and each selection calls it. Cost grows with saved snapshots. This predates the accessibility pass. The separate Reliable App States proposal is the right place to consider serialized revision-aware persistence and recovery; do not silently change file formats or introduce concurrency in an accessibility cleanup.
+4. Menus add a tap compared with segmented controls, in exchange for wrapping text and measured larger targets. Enlarged charts use more scroll area at AX sizes; textual rankings provide another access path. These are explicit accessibility/usability tradeoffs, not measured performance regressions.
+5. Native-control/translucent-bar reports and actual VoiceOver focus/speech remain separate from build correctness. Do not claim all accessibility issues are fixed merely because compilation and model tests pass.
+
+Next-feature preparation
+- Preserve the tested code as the baseline; do not refactor or add the user's unspecified next features before their response and concrete prompt.
+- Reuse existing Model/services, view models, views and shared styling boundaries. Keep one workspace/configuration, independent snapshots and existing catalog/benchmark rules.
+- Current release settings/App Store accessibility declarations remain unchanged by this review.
+- Resolve or explicitly prioritize outstanding accessibility findings/human checks before declaring complete support. Existing reliability planning remains a proposal awaiting an implementation instruction.
+- Repeat relevant tests after any approved change; use disposable data. Restore original app scheme/destination before final handoff.
+
+References reviewed
+AGENTS.md; PROJECT_HISTORY.txt; DOCUMENTATION_INDEX.txt; AccessibilityImplementation.txt; ReliableAppStatesPlanning.txt; current accessibility source, state owners and UI tests. Applied Apple-authored SwiftUI specialist dataflow/ForEach guidance and consulted the xctrace skill to distinguish inspection from measurement. Xcode DocumentationSearch verified current Observation/computed-property behavior and Swift sorting complexity.
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+https://developer.apple.com/documentation/swift/array/sorted(by:)
+
+CURRENT FULL UI RESULTS — 18:00:28 run
+8 tests: 3 passed, 5 failed, zero skipped/not run.
+Passed: Compare audit; processor selection/removal; partial build naming/save/copy/reopen/switch cancellation/discard.
+Failed: My Builds audit (2 contrast findings); Learn audit (search-field clipping and 1 contrast finding); Article audit (body clipping at larger sizes and 1 contrast finding); naming-sheet audit (2 native toolbar Dynamic Type reports, field clipping, 2 contrast reports); load-failure audit (3 disabled-action contrast reports).
+Article audit completed this time; do not carry forward the older timeout as the latest result. There are 14 current Issue Navigator errors, all accessibility-test reports emitted at the audit helper (line 154), not Swift compiler errors. Build log still has zero warnings/errors.
+
+Evidence assessment / remaining comments
+- My Builds reports Open saved build text at y763/820 under/near the floating tab bar; fixture snapshots from prior disposable runs now populate this viewport. Earlier empty-state My Builds audit passing was narrower evidence. The screenshots show the overlay condition; a report is not proof of unreadable fully exposed rows. Keep populated and empty states distinct in future test baselines.
+- Learn reports the native collapsed search field (11pt frame) and summary text at y769 under the tab bar. Native scaling/search activation and fully scrolled content need targeted human review.
+- Article body appears complete in the captured default-size viewport; the larger-size clipping report remains unresolved. Keep learning sits beneath the floating bar in the captured contrast report. Further scrolling/largest-size/VoiceOver checks are necessary before classifying these as harmless.
+- Load-failure reports specifically name disabled Save, Save as New and New Build actions. These are inactive controls (normal WCAG contrast requirements exempt inactive UI); the load error and available Retry remain visible. Reports were not suppressed.
+- Naming reports native toolbar Cancel/disabled Save (36pt) and the native field’s text bounds (22pt at default size), despite the surrounding 44pt layout. AX5 field bounds were previously measured at 64pt, but that does not establish every native rendering/input case. The header/example contrast reports from before the last styling fixes are absent in the latest run.
+- Sampled latest Cancel glyph RGB #AD1912 against local background #F3F3F8 gives 6.49:1, exceeding the normal-text target despite the native-material audit warning. This supports investigating the audit/rendering discrepancy rather than blindly changing the brand color. One screenshot pair is not a complete native-control contrast certification.
+- No matches for common runtime-warning patterns (warning:, publishing changes, modifying state, AttributeGraph, fatal error) in the fresh unit/UI console logs. This is a bounded log check, not proof that every runtime/device path is warning-free.
+
+Artifacts and restoration
+AccessibilityEvidence/FollowUpRegressionResults.txt; FollowUpUIResults.txt; FollowUpAuditDetails.txt; FollowUp-MyBuilds-overlay.png; FollowUp-article.png; FollowUp-naming.png. Representative screenshots inspected and audit attachments exported from the actual DerivedData xcresult. The tool-returned copied xcresult path may not exist; textual result files are saved durably.
+Restored original Red Computing scheme and iPhone 18 Pro Max destination. No application source, test code, data format, release setting or App Store declaration changed during this review; documentation/evidence only. Diagnostic-service failures remain a tool limitation.
+
+Recommended next decision
+Review remaining accessibility findings with real assistive-technology/scroll/input checks before declaring complete support. For future catalog or saved-build expansion, retain the existing Reliable App States proposal as a separate scoped implementation decision. Cache/precompute derived collections in existing view models if profiling or growth justifies it; do not add storage/concurrency/caching machinery without that scope. The code baseline, tests, architecture boundaries, evidence and open issues are ready for the user's response and next concrete feature prompt.

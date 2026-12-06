@@ -1,0 +1,18 @@
+Onboarding navigation-title contrast review — 2026-12-06
+Verdict: PASS — scoped navigation-title correction verified in rendered phone/tablet checks and both strict tour audits.
+
+Scope: the Getting Started native inline navigation title while bright portrait video scrolls beneath it. This is a focused correction, not an app-wide Sufficient Contrast nutrition-label certification.
+Skill: /Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/skills/__xcode/accessibility-sufficient-contrast-specialist/SKILL.md
+
+Observed failure: IPadFocusedFinal.json and its retained app/element captures show the real white title against bright video blurred through the translucent bar. The automatic strict contrast audit fails. That background varies with media/scroll position, so no exact source-only ratio is asserted for the old rendered material. It is not dismissed as clipping or added to an exclusion list.
+
+Correction: Red Computing/Views/OnboardingViews.swift lines72–74 applies toolbarBackground(WorkshopTheme.cardBackground, for: .navigationBar) and toolbarBackgroundVisibility(.visible, for: .navigationBar). Existing native title/font, global theme and editor presentation remain. WorkshopTheme.swift resolves cardBackground to opaque sRGB grayscale0.08 in Dark Mode and0.96 in Light Mode, including increased-contrast appearances.
+
+Source-derived passing pairs (normal-text threshold4.5:1 used conservatively):
+- Native white label (#FFFFFF) against dark card (grayscale0.08, approximately#141414):18.36:1.
+- Native black label (#000000) against light card (grayscale0.96, approximately#F5F5F5):19.23:1.
+Ratios linearize unrounded source sRGB channels before relative-luminance calculation. These are source-color calculations, not sampled rendered pixel ratios.
+
+Assumptions requiring runtime confirmation: native default navigation-title label uses the expected semantic label color; the navigation bar honors its opaque background preference. Apple documents background style/visibility as preferences, so source colors/compilation alone do not establish a rendered pass. Existing screenshots/media are supplemental instructional images; no claim that every raster glyph passes native text contrast auditing.
+
+Verification: IPadTourContrastFinal.json1/1 and PhoneTourContrastFinal.json1/1 pass the unchanged strict first-page/media-controls/navigation audit. Final native light-phone screenshots show a stable opaque title background while bright media scrolls underneath; final iPad audit screenshot shows the same in Dark Mode. Evidence: tour-iphone-opaque-title-scrolled.png, tour-iphone-opaque-title-video.png and IPadTourContrastFinal/1F9241E9-E9E4-4F8D-B2B6-3223F67D6E37.png. All original audit categories/exclusions remain; no new exception. Human assistive-technology and physical-device checks remain pending. This scoped verdict does not certify every app state or raster-media glyph.

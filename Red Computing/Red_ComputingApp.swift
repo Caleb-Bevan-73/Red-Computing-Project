@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct Red_ComputingApp: App {
+    @State private var viewModel = MyBuildsViewModel()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: viewModel)
         }
     }
 }

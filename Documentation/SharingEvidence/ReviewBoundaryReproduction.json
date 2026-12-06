@@ -1,0 +1,29 @@
+{
+  "activeTestPlanName": "Red ComputingTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 0,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/test-console-log-2026-12-05T01-39-06-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/A22A02FD-0F92-41D4-9350-FC02262DAE25.txt",
+  "results": [
+    {
+      "displayName": "denseExtensionsLeaveRoomForNormalSelections()",
+      "errorMessages": [
+        "Red Computing/Red ComputingTests/BuildSharingTests.swift:11 BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections(): Caught error: .limit"
+      ],
+      "identifier": "BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections()",
+      "state": "Failed",
+      "targetName": "Red ComputingTests"
+    }
+  ],
+  "schemeName": "Red ComputingTests",
+  "summary": "1 tests: 0 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunSomeTests/Test-Red ComputingTests-2026.12.05_01-39-06--0500.xcresult"
+}

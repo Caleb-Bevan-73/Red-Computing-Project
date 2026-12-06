@@ -1,0 +1,32 @@
+Red Computing — integration branch handoff
+2026-12-05
+
+Purpose and authorization
+This conversation integrates the user’s and partner’s separately developed clones. User reports divergence immediately before accessibility work. User owns quality-of-life additions; partner owns more components, charts and other core features. This is a collaboration split, not exclusive file ownership. Latest user direction replaces this conversation’s prior feature-planning role.
+User authorizes inspecting both versions, implementing compatible additions, resolving routine integration details and verifying results. Ask before affected work when combining changes could overwrite intended behavior, requirements conflict, a substantive product choice is missing, or MVVM cannot be preserved after attempting a conforming design. Continue independent compatible work while decisions remain pending. No blanket preference for either clone, no wholesale conflict-side selection. No publishing/pushing/deployment inferred.
+
+Current inspected state
+Local main HEAD e4efed5; locally recorded origin/main and origin/HEAD also e4efed5. No fetch performed; this does not establish live remote state. Commit title is Alpha Build V3, component additions/MVVM/icon revision. Origin URL https://github.com/Caleb-Bevan-73/Red-Computing.git . Only main and its remote-tracking refs visible locally. User-reported split is not yet verified with partner history; e4efed5 is a candidate baseline, not a confirmed common ancestor.
+Working tree contains extensive staged, unstaged and untracked source/tests/docs/assets/evidence. Read-only diff HEAD --stat for app/tests/project showed60 tracked files changed at this snapshot; untracked files are excluded and counts may change with active agents. Preserve the index and all working changes. Active Filters conversation may edit shared files; recheck content before edits and do not compete for build/test/simulator ownership.
+Targeted local diffs inspected: BuildConfiguration now retains opaque transfer metadata and updates retained entries on selection edits; workspace/snapshot models are Sendable/nonisolated; PartKind titles localized. Source snapshots are evidence only; no app code edited in this integration setup.
+Partner clone/path/branch/commit/patch not supplied. Requested location asynchronously. No actual pairwise conflict determination or integration possible until incoming code is available.
+
+Integration procedure
+1. Identify partner source, exact revision and any uncommitted/untracked additions. Inspect applicable guidance. Compare ancestry for Git sources; for archives request/locate a trustworthy baseline and disclose limits.
+2. Record immutable revisions and complete local working-state scope, including new files. Prepare isolated integration work where practical without stashing/resetting or altering active agents’ checkout/index. Include intended uncommitted changes deliberately; do not mistake HEAD for current local work.
+3. Compare each side against the common ancestor. Classify straightforward combinations, technical conflicts with clear intent, and decisions needing feedback. A clean textual merge is not proof of semantic compatibility; sharing one file is not automatically a blocker.
+4. Integrate compatible changes in coherent batches, retain both intended behaviors and mandatory MVVM. Keep model/service domain responsibilities, presentation logic in focused view models, and UI composition in views.
+5. For unresolved decisions record exact files/symbols, each side’s behavior, practical consequences, recommendation and precise question. Leave dependent behavior pending while continuing independent work. Never silently drop features, data, tests or accessibility coverage to obtain a build.
+6. Validate appropriate model/service and UI behavior with Xcode diagnostics/BuildProject and meaningful tests. Report actual revision/run results, original failures, warning categories and manual limitations. Verify Apple APIs with official documentation when relevant. No new tests/build were run for this setup.
+7. Keep this handoff/history/index current with integrated batches, source revisions, decisions/Q&A, verification and outstanding work for later chats.
+
+Potential overlap map — not confirmed conflicts
+- Part/PartKind/ComponentSpecifications/ComponentCatalog/BuildConfiguration: new categories, stable product IDs, supported selections and typed metadata.
+- BuildStore/BuildWorkspace/SavedBuild/transfer codec: old-save migration, independent snapshots, retained unfamiliar transfer fields and public-versus-private schema contracts.
+- BuildCompatibility: new constraints combined with prepared CatalogIndex lookup; preserve detailed status/message/order semantics or deliberately document changed domain requirements.
+- GPU models/charts/comparison VM/views: data identity/units/resolution, search/filter/count/highlight ordering, accessible chart alternatives and Dynamic Type layout.
+- Component and Learn views/VMs/adapters: data-derived filters, search source invalidation, authoritative validated selection, contextual labels and retained criteria.
+- App entry/project settings/resources/tests: target membership, supported platforms, bundled resources, signing-specific changes and test fixture assumptions.
+
+Decision ledger
+No confirmed code conflict yet. Pending input: partner code location/reference. No merge applied, commits created, staging changed, tests/builds run, saved data modified, deployment performed or other agents contacted.

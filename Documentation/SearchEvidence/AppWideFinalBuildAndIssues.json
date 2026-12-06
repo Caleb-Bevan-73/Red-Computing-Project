@@ -1,0 +1,66 @@
+{
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 8.951,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/BuildProject/BuildProject-Log-20261205-194624.txt"
+  },
+  "changedDiagnostics": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"Current issues in 'Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift' (3 total):\\n\\n1. [Error] [Line: 6] Cannot find 'SavedBuildSearchViewModel' in scope\\n2. [Error] [Line: 9] Failed to produce diagnostic for expression; please submit a bug report (https:\\/\\/swift.org\\/contributing\\/#reporting-bugs)\\n3. [Error] [Line: 45] Cannot find 'ScopedSearchField' in scope\\n\",\"diagnosticsCount\":3,\"filePath\":\"Red Computing\\/Red Computing\\/Views\\/SavedBuildsView.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "Current issues in 'Red Computing/Red Computing/Views/SavedBuildsView.swift' (3 total):\n\n1. [Error] [Line: 6] Cannot find 'SavedBuildSearchViewModel' in scope\n2. [Error] [Line: 9] Failed to produce diagnostic for expression; please submit a bug report (https://swift.org/contributing/#reporting-bugs)\n3. [Error] [Line: 45] Cannot find 'ScopedSearchField' in scope\n",
+          "diagnosticsCount": 3,
+          "filePath": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+          "success": true
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/BuildSharingUITests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/BuildSharingUITests.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+          "success": true
+        }
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/Red_ComputingAccessibilityTests.swift\",\"success\":true}"
+          }
+        ],
+        "structuredContent": {
+          "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift'.",
+          "diagnosticsCount": 0,
+          "filePath": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+          "success": true
+        }
+      }
+    }
+  ],
+  "navigator": {
+    "issues": [],
+    "totalFound": 0,
+    "truncated": false
+  }
+}

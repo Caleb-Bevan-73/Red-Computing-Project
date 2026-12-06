@@ -1,17 +1,62 @@
 import SwiftUI
 
 struct KnowledgeView: View {
+    var onboarding: OnboardingViewModel? = nil
+    var revealBuilds: () -> Void = {}
     @State private var viewModel = KnowledgeViewModel()
+    @FocusState private var searchFocused: Bool
+    @Environment(\.locale) private var locale
 
     var body: some View {
         @Bindable var viewModel = viewModel
 
+        // Separate the reading viewport from translucent navigation and tab bars.
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 PageIntroView(eyebrow: "THE KNOWLEDGE LIBRARY", title: "Know what goes\ninto your build.",
                           subtitle: "A little context makes every component choice clearer.", icon: "books.vertical")
-                if viewModel.articles.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Search articles").font(.headline)
+                    TextField("Search articles", text: $viewModel.query,
+                              prompt: Text("Search guides").foregroundStyle(WorkshopTheme.secondaryText), axis: .vertical)
+                        .font(.body)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .frame(minHeight: 44)
+                        .contentShape(Rectangle())
+                        .onTapGesture { searchFocused = true }
+                        .accessibilityIdentifier("articleSearchField")
+                        .accessibilityLabel("Search articles")
+                        .accessibilityAddTraits(.isSearchField)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                        .submitLabel(.search)
+                        .focused($searchFocused)
+                        .onSubmit { searchFocused = false }
+                    if !viewModel.query.isEmpty {
+                        Button("Clear Search") { viewModel.query = "" }
+                            .buttonStyle(WorkshopButtonStyle())
+                            .accessibilityIdentifier("articleSearchClear")
+                    }
+                    if searchFocused {
+                        Button("Done Editing Search") { searchFocused = false }
+                            .font(.body)
+                            .buttonStyle(WorkshopButtonStyle())
+                            .accessibilityIdentifier("articleSearchFieldKeyboardDone")
+                    }
+                    Text("Search titles, categories, summaries and article text.").font(.subheadline)
+                    Text("Results: \(viewModel.articles.count) of \(viewModel.totalCount) articles")
+                        .font(.subheadline).accessibilityIdentifier("articleSearchCount")
+                }
+                .workshopCard()
+                FilterBarView(filters: viewModel.filters, scope: String(localized: "Learn articles"), identifier: "articleFilters",
+                              resultCount: viewModel.articles.count, totalCount: viewModel.totalCount)
+                if viewModel.libraryIsEmpty {
+                    ContentUnavailableView("No guides available", systemImage: "books.vertical",
+                                           description: Text("The bundled guide library is empty."))
+                } else if viewModel.textMatchCount == 0 {
                     ContentUnavailableView.search(text: viewModel.query)
+                } else if viewModel.articles.isEmpty {
+                    Text("Text matches are excluded by active category filters. Reset Filters to see these articles.")
                 }
                 ForEach(viewModel.articles) { article in
                     ArticleLinkView(article: article)
@@ -21,7 +66,24 @@ struct KnowledgeView: View {
             .frame(maxWidth: 850)
             .frame(maxWidth: .infinity)
         }
-        .searchable(text: $viewModel.query, prompt: "Search building, graphics, memory…")
+        .padding(.vertical, 16)
         .navigationTitle("Learn")
+        .toolbar {
+            if let onboarding {
+                ToolbarItem(placement: .primaryAction) {
+                    NavigationLink {
+                        ScrollView {
+                            GettingStartedView(onboarding: onboarding, revealBuilds: revealBuilds)
+                                .padding(24).frame(maxWidth: 760).frame(maxWidth: .infinity)
+                        }
+                        .navigationTitle("Getting Started")
+                    } label: {
+                        Label("Getting Started", systemImage: "questionmark.circle")
+                    }
+                    .accessibilityLabel("Getting Started")
+                }
+            }
+        }
+        .onChange(of: locale.identifier, initial: true) { viewModel.updateLocale(locale) }
     }
 }

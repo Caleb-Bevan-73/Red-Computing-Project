@@ -1,0 +1,706 @@
+{
+  "activeTestPlanName": "Red ComputingTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 98,
+    "skipped": 0,
+    "total": 98
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunAllTests/test-console-log-2026-12-05T18-33-49-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunAllTests/3B2D20C1-31C4-419A-9E77-92D6500F61BD.txt",
+  "results": [
+    {
+      "displayName": "snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "parserLimitsBytesDepthStringsAndNumericPrecision()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/parserLimitsBytesDepthStringsAndNumericPrecision()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "acceptedRetentionReservesRoomForKnownCategoryEdits()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/acceptedRetentionReservesRoomForKnownCategoryEdits()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "denseExtensionsLeaveRoomForNormalSelections()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "backupWarningStillReportsSuccessfulIndependentImport()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/backupWarningStillReportsSuccessfulIndependentImport()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+      "errorMessages": [],
+      "identifier": "BuildSharingTests/preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "exactCPUAndBIOSSupportAreDistinguished()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/exactCPUAndBIOSSupportAreDistinguished()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "storageConnectionsAndPowerRequirementsAreChecked()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/storageConnectionsAndPowerRequirementsAreChecked()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "incompleteAndUnknownPartsDoNotPassChecks()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/incompleteAndUnknownPartsDoNotPassChecks()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "selectionReplacementRemovalAndConflictRecovery()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/selectionReplacementRemovalAndConflictRecovery()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "retryWithoutScratchRestoresFullStoredWorkspace()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/retryWithoutScratchRestoresFullStoredWorkspace()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "failedRecoveryCommitDoesNotDropEitherAlternative()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/failedRecoveryCommitDoesNotDropEitherAlternative()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "pendingModalDecisionsAreNotRestored()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/pendingModalDecisionsAreNotRestored()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "emptyLibraryIsDistinctFromNoSearchMatches()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/emptyLibraryIsDistinctFromNoSearchMatches()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "alternativesRemainUntilExplicitSuccessfulRemoval()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/alternativesRemainUntilExplicitSuccessfulRemoval()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "false",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "true",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+      "errorMessages": [],
+      "identifier": "ReliableStateTests/interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "namingAndSwitchCancellationPreserveWork()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/namingAndSwitchCancellationPreserveWork()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "saveFailuresNeverSwitchOrMutateSavedBuilds()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/saveFailuresNeverSwitchOrMutateSavedBuilds()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unnamedSaveFailureAndLoadFailurePreserveWork()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/unnamedSaveFailureAndLoadFailurePreserveWork()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "failedOpenPreservesDraft()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/failedOpenPreservesDraft()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "operationFeedbackReportsOnlyCompletedActions()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/operationFeedbackReportsOnlyCompletedActions()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "localStoreRoundTripMigrationAndCorruption()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/localStoreRoundTripMigrationAndCorruption()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "literalNormalizationAndPunctuationAcrossLocales()",
+      "errorMessages": [],
+      "identifier": "SearchTests/literalNormalizationAndPunctuationAcrossLocales()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "relevanceIsSmallStableAndRestoresSourceOrder()",
+      "errorMessages": [],
+      "identifier": "SearchTests/relevanceIsSmallStableAndRestoresSourceOrder()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "syntheticFutureDescriptorUsesTheSameMatcher()",
+      "errorMessages": [],
+      "identifier": "SearchTests/syntheticFutureDescriptorUsesTheSameMatcher()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+      "errorMessages": [],
+      "identifier": "SearchTests/componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+      "errorMessages": [],
+      "identifier": "SearchTests/textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "hiddenSelectionIsRetainedUntilExplicitRemoval()",
+      "errorMessages": [],
+      "identifier": "SearchTests/hiddenSelectionIsRetainedUntilExplicitRemoval()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+      "errorMessages": [],
+      "identifier": "SearchTests/deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+      "errorMessages": [],
+      "identifier": "SearchTests/unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "emptySourcesAreDistinctFromNoMatches()",
+      "errorMessages": [],
+      "identifier": "SearchTests/emptySourcesAreDistinctFromNoMatches()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+      "errorMessages": [],
+      "identifier": "SearchTests/savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()",
+      "errorMessages": [],
+      "identifier": "SearchTests/savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "retainedForeignReferencesRemainDiscoverableAsUnverified()",
+      "errorMessages": [],
+      "identifier": "SearchTests/retainedForeignReferencesRemainDiscoverableAsUnverified()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "learnCategoryTermsReplacementAndLocaleInvalidation()",
+      "errorMessages": [],
+      "identifier": "SearchTests/learnCategoryTermsReplacementAndLocaleInvalidation()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "gpuPreservesFPSOrderQueryAndHiddenHighlight()",
+      "errorMessages": [],
+      "identifier": "SearchTests/gpuPreservesFPSOrderQueryAndHiddenHighlight()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()",
+      "errorMessages": [],
+      "identifier": "SearchTests/gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "representativeSearchWorkloads()",
+      "errorMessages": [],
+      "identifier": "SearchTests/representativeSearchWorkloads()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "comparisonKeepsGPUStateWhenSwitchingCategories()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/comparisonKeepsGPUStateWhenSwitchingCategories()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "rankingsFollowResolutionAndHandleEmptyData()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/rankingsFollowResolutionAndHandleEmptyData()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "knowledgeSearchAndArticleNavigationRemainConsistent()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/knowledgeSearchAndArticleNavigationRemainConsistent()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "componentResourcesPreserveManufacturerAndGuideDestinations()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/componentResourcesPreserveManufacturerAndGuideDestinations()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "\"migration.json\"",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "\"workspace.json\"",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "\"manifest.json\"",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "pendingJournalWinsOverChangedLegacyData()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/pendingJournalWinsOverChangedLegacyData()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "establishedMissingPrimaryNeverReimportsLegacy()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/establishedMissingPrimaryNeverReimportsLegacy()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "primaryReadFailureIsNotANewInstallation()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/primaryReadFailureIsNotANewInstallation()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "futurePrimaryBlocksLoadingSavingAndBackupRestoration()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/futurePrimaryBlocksLoadingSavingAndBackupRestoration()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "futureManifestAndRecoveryAreNeverOverwritten()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/futureManifestAndRecoveryAreNeverOverwritten()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "primaryWriteFailureLeavesPrimaryAndBackupUnchanged()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/primaryWriteFailureLeavesPrimaryAndBackupUnchanged()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "committedWorkspaceSurvivesBackupFailureAndRepair()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/committedWorkspaceSurvivesBackupFailureAndRepair()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "missingBackupWarningSurvivesReloadAndFutureBackupIsProtected()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/missingBackupWarningSurvivesReloadAndFutureBackupIsProtected()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "staleIndependentOwnerCannotOverwriteCommittedWorkspace()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/staleIndependentOwnerCannotOverwriteCommittedWorkspace()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "preservationFailurePreventsBackupRestoreFromReplacingPrimary()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/preservationFailurePreventsBackupRestoreFromReplacingPrimary()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "invalidRecoveryStructureCannotReplaceGoodRecovery()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/invalidRecoveryStructureCannotReplaceGoodRecovery()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "backupWarningForAnOlderValidBackupSurvivesReload()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/backupWarningForAnOlderValidBackupSurvivesReload()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "completedJournalCannotResurrectStaleInitialWorkspace()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/completedJournalCannotResurrectStaleInitialWorkspace()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "interruptedJournalFinalizationResumesWithoutReimportingDefaults()",
+      "errorMessages": [],
+      "identifier": "WorkspaceStorageTests/interruptedJournalFinalizationResumesWithoutReimportingDefaults()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    }
+  ],
+  "schemeName": "Red ComputingTests",
+  "summary": "98 tests: 98 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 98,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/BBCB74D0-357B-4F56-9179-C1FF9084C728/RunAllTests/Test-Red ComputingTests-2026.12.05_18-33-49--0500.xcresult"
+}

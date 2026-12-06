@@ -1,0 +1,75 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 19964, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup', hitPoint: {195.0, 422.0}
+   Popover, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+    Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+     Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+      Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+       Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+        Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+          Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+           Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+            Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+             Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+              Other, {{9.0, 110.3}, {372.0, 724.7}}, identifier: 'ActivityListView', hitPoint: {195.0, 472.7}
+               Other, {{9.0, 110.3}, {372.0, 724.7}}, identifier: 'ShareSheet.RemoteContainerView', hitPoint: {195.0, 472.7}
+                Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                 Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                  Other, {{0.0, 0.0}, {372.0, 724.7}}, hitPoint: {186.0, 362.3}
+                   Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                    Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                     Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                      Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                       NavigationBar, {{9.0, 110.3}, {372.0, 105.3}}, identifier: 'My PC Build', hitPoint: {195.0, 163.0}
+                        Image, {{34.3, 135.7}, {64.0, 64.0}}, hitPoint: {66.3, 167.7}
+                        Other, {{113.3, 149.7}, {242.3, 36.0}}, identifier: 'LP.CaptionBar.TopCaption', label: 'My PC Build', hitPoint: {234.5, 167.7}
+                       Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                        Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                         Other, {{9.0, 110.3}, {372.0, 724.7}}, identifier: 'shareSheet.activity.contentView', hitPoint: {195.0, 472.7}
+                          CollectionView, {{9.0, 110.3}, {372.0, 724.7}}, identifier: 'activityCollectionView', hitPoint: {195.0, 472.7}
+                           Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                            Other, {{9.0, 110.3}, {372.0, 145.3}}, hitPoint: {195.0, 183.0}
+                           Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+                           ScrollView, {{26.3, 215.7}, {337.3, 310.0}}, hitPoint: {195.0, 370.7}
+                            Cell, {{26.3, 215.7}, {82.0, 309.3}}, identifier: 'shareCell', label: 'Red Computing', hitPoint: {67.3, 370.3}
+                             Other, {{26.3, 215.7}, {82.0, 309.3}}, hitPoint: {67.3, 370.3}
+                              Other, {{26.3, 304.7}, {82.0, 204.3}}, hitPoint: {67.3, 406.8}
+                               StaticText, {{26.3, 304.7}, {82.0, 204.3}}, identifier: 'cellTitleLabel', label: 'Red Computing', hitPoint: {67.3, 406.8}
+                               StaticText, {{26.3, 304.7}, {107.3, 102.3}}, identifier: 'cellTitleLabel', label: 'Apple Inc', hitPoint: {80.0, 355.8}
+                               Other, {{26.3, 304.7}, {82.0, 204.3}}, hitPoint: {67.3, 406.8}
+                              Image, {{35.0, 231.7}, {65.0, 65.0}}, identifier: 'activityImageView', hitPoint: {67.5, 264.2}
+                            Cell, {{111.7, 215.7}, {82.0, 207.3}}, identifier: 'shareCell', label: 'More', hitPoint: {152.7, 319.3}
+                             Other, {{111.7, 215.7}, {82.0, 207.3}}, hitPoint: {152.7, 319.3}
+                              Other, {{111.7, 304.7}, {82.0, 102.3}}, hitPoint: {152.7, 355.8}
+                               StaticText, {{111.7, 304.7}, {82.0, 102.3}}, identifier: 'cellTitleLabel', label: 'More', hitPoint: {152.7, 355.8}
+                               StaticText, {{111.7, 304.7}, {107.3, 102.3}}, identifier: 'cellTitleLabel', label: 'Apple Inc', hitPoint: {165.3, 355.8}
+                               Other, {{111.7, 304.7}, {82.0, 102.3}}, hitPoint: {152.7, 355.8}
+                              Image, {{120.3, 231.7}, {65.0, 65.0}}, identifier: 'activityImageView', hitPoint: {152.8, 264.2}
+                           Cell, {{26.3, 526.7}, {82.0, 206.3}}, identifier: 'actionGroupCell', label: 'Copy', hitPoint: {67.3, 629.8}
+                            Other, {{26.3, 526.7}, {82.0, 206.3}}, hitPoint: {67.3, 629.8}
+                             Other, {{34.3, 542.7}, {66.0, 66.0}}, hitPoint: {67.3, 575.7}
+                             Image, {{51.3, 556.7}, {32.0, 38.0}}, identifier: 'activityImageView', label: 'copy', hitPoint: {67.3, 575.7}
+                             Other, {{26.3, 614.7}, {82.0, 102.3}}, hitPoint: {67.3, 665.8}
+                              StaticText, {{26.3, 614.7}, {82.0, 102.3}}, identifier: 'cellTitleLabel', label: 'Copy', hitPoint: {67.3, 665.8}
+                              StaticText, {{26.3, 614.7}, {107.3, 102.3}}, identifier: 'cellTitleLabel', label: 'Apple Inc', hitPoint: {80.0, 665.8}
+                              Other, {{26.3, 614.7}, {82.0, 102.3}}, hitPoint: {67.3, 665.8}
+                           Other, {{34.3, 525.7}, {321.3, 1.0}}, identifier: 'collectionView.footerView', hitPoint: {195.0, 526.2}
+                           Cell, {{111.7, 526.7}, {82.0, 308.3}}, identifier: 'actionGroupCell', label: 'Save to Files', hitPoint: {152.7, 680.8}
+                            Other, {{111.7, 526.7}, {82.0, 308.3}}, hitPoint: {152.7, 680.8}
+                             Other, {{119.7, 542.7}, {66.0, 66.0}}, hitPoint: {152.7, 575.7}
+                             Image, {{131.0, 554.0}, {43.3, 43.3}}, identifier: 'activityImageView', hitPoint: {152.7, 575.7}
+                             Other, {{111.7, 614.7}, {82.0, 204.3}}, hitPoint: {152.7, 716.8}
+                              StaticText, {{111.7, 614.7}, {82.0, 204.3}}, identifier: 'cellTitleLabel', label: 'Save to Files', hitPoint: {152.7, 716.8}
+                              StaticText, {{111.7, 614.7}, {107.3, 204.3}}, identifier: 'cellTitleLabel', label: 'Apple Inc', hitPoint: {165.3, 716.8}
+                              Other, {{111.7, 614.7}, {82.0, 204.3}}, hitPoint: {152.7, 716.8}
+                          Other, {{34.3, 215.7}, {321.3, 1.0}}, hitPoint: {195.0, 216.2}
+                       Toolbar, {{9.0, 110.3}, {372.0, 724.7}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 472.7}
+                        Other, {{9.0, 110.3}, {372.0, 724.7}}, hitPoint: {195.0, 472.7}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}

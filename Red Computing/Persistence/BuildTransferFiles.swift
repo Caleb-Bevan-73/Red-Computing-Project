@@ -1,0 +1,72 @@
+import Foundation
+import CoreTransferable
+import UniformTypeIdentifiers
+
+extension UTType {
+    nonisolated static let redBuild = UTType(exportedAs: PortableBuild.format, conformingTo: .json)
+}
+
+nonisolated struct BuildTransferAttachment: Transferable, Sendable {
+    let url: URL
+
+    static var transferRepresentation: some TransferRepresentation {
+        FileRepresentation(exportedContentType: .redBuild) { item in
+            SentTransferredFile(item.url, allowAccessingOriginalFile: false)
+        }
+    }
+}
+
+/// File coordination, bounded reads and export staging never run on MainActor.
+actor BuildTransferFiles {
+    static let shared = BuildTransferFiles()
+
+    func read(_ url: URL) throws -> PortableBuild {
+        guard url.isFileURL else { throw BuildTransferError.unavailable }
+        let scoped = url.startAccessingSecurityScopedResource()
+        defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+        var result: Result<Data, any Error> = .failure(BuildTransferError.unavailable)
+        var coordinationError: NSError?
+        NSFileCoordinator().coordinate(readingItemAt: url, options: [], error: &coordinationError) { coordinated in
+            result = Result {
+                guard try coordinated.resourceValues(forKeys: [.isRegularFileKey]).isRegularFile == true else {
+                    throw BuildTransferError.unavailable
+                }
+                let handle = try FileHandle(forReadingFrom: coordinated)
+                defer { try? handle.close() }
+                let data = try handle.read(upToCount: TransferJSONGuard.maximumBytes + 1) ?? Data()
+                guard data.count <= TransferJSONGuard.maximumBytes else { throw BuildTransferError.limit }
+                return data
+            }
+        }
+        if coordinationError != nil { throw BuildTransferError.unavailable }
+        return try BuildTransferCodec.decode(result.get())
+    }
+
+    func prepare(configuration: BuildConfiguration, title: String, sourceVersion: String, date: Date,
+                 names: [String: String]) throws -> BuildTransferAttachment {
+        let data = try BuildTransferCodec.data(configuration: configuration, title: title,
+                                               sourceVersion: sourceVersion, date: date, names: names)
+        // Unique exports are immutable. Retain for seven days, including after a
+        // preview closes, so asynchronous destinations can finish reading.
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent("RedBuildExports", isDirectory: true)
+        try FileManager.default.createDirectory(at: root, withIntermediateDirectories: true)
+        let old = try FileManager.default.contentsOfDirectory(at: root, includingPropertiesForKeys: [.contentModificationDateKey])
+        for url in old {
+            if let modified = try? url.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate,
+               modified < Date.now.addingTimeInterval(-7 * 86_400) { try? FileManager.default.removeItem(at: url) }
+        }
+        let folder = root.appendingPathComponent(UUID().uuidString, isDirectory: true)
+        try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let filename = Self.filename(title)
+        let url = folder.appendingPathComponent(filename).appendingPathExtension("redbuild")
+        try data.write(to: url, options: .atomic)
+        return BuildTransferAttachment(url: url)
+    }
+
+    nonisolated static func filename(_ title: String) -> String {
+        let allowed = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: "-_ "))
+        let safe = String(title.unicodeScalars.filter { allowed.contains($0) }.prefix(60))
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        return safe.isEmpty ? "Red Computing Build" : safe
+    }
+}

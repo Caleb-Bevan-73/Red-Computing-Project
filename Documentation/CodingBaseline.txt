@@ -1,0 +1,97 @@
+RED COMPUTING — CODING BASELINE
+Reviewed: 2026-12-04
+
+Later implementation update — 2026-12-04
+The user subsequently authorized and implemented Reliable App States. Documentation/ReliableAppStatesImplementation.txt supersedes the storage, workspace ownership, feature-status and verification claims in this historical record. Other proposed features remain unimplemented unless separately recorded. Preserve the earlier observations below as historical evidence.
+
+Later review: Documentation/ReadinessReview.txt supersedes the file counts, verification counts and feature status below. The current source has 42 Swift files, including the added UI-test target; fresh regression verification is 19/19. This original baseline remains as historical evidence.
+
+Scope
+Read all 41 Swift files (38 application files and 3 test files; 2,158 lines total), using XcodeRead, plus the project configuration, shared schemes, component research, icon notes, and existing context records. No additional non-Swift source scripts were found in the workspace inventory.
+Reread the original six prior Red Computing session files supplied by the user: 186 distinct public user/assistant messages including progress commentary, with overlapping history accounted for. User messages and final answers remain indexed in ConversationReference.txt. No unrelated Test project conversation or internal reasoning is treated as project requirements.
+
+Architecture and data flow
+- Red_ComputingApp -> ContentView -> independent navigation stacks for My Builds, Compare, and Learn.
+- MyBuildsView owns its observable MyBuildsViewModel in State. Child build controls share this instance; binding-capable views use Bindable.
+- BuildConfiguration is the six-ID editable value. BuildWorkspace contains the draft, named SavedBuild snapshots, and active snapshot UUID.
+- MyBuildsViewModel coordinates selection, save/copy, name entry, pending navigation, cancellation, errors, and load retry. BuildStoring permits injected storage for tests.
+- BuildStore encodes the workspace under buildWorkspace.v1 in UserDefaults, validates loaded snapshot IDs/names/references, and migrates legacy selectedCPU/selectedGPU preferences.
+- New category fields decode as empty if absent. Changes to the draft do not change saved snapshots until explicit save.
+- BuildCompatibility is a stateless domain evaluator, with typed component specifications and explicit compatible/incompatible/conditional/unknown results. PartOption prepares candidate status and selection availability.
+- ComparisonViewModel owns a GPUComparisonViewModel to retain its settings across CPU/GPU switches. GPU results are fixed; CPU results are fictional.
+- KnowledgeViewModel filters guide content. ArticleDetailViewModel and PartResourceViewModel prepare immutable article/resource presentation data.
+- Views handle layouts, charts, navigation, binding, status presentation, and user input. Styling is shared through WorkshopTheme and WorkshopCardModifier.
+No architectural exception is needed to continue within the approved MVVM approach.
+
+Configuration baseline
+iPhone/iPad; iOS deployment target 27.2. Supported platforms: iphoneos and iphonesimulator; Mac Catalyst and designed-for-Mac/visionOS support disabled.
+Swift language mode 5.0, approachable concurrency enabled, app default actor isolation MainActor. Do not confuse the language-mode setting with the installed compiler version.
+App version 1.0/build 1. Generated Info.plist includes ITSAppUsesNonExemptEncryption = NO.
+Existing uncommitted project-setting changes include signing identity/team, bundle identifier, and encryption declaration. These predate this readiness review and were preserved.
+
+Behavior to preserve
+- One authoritative editor configuration per MyBuildsViewModel; independent saved snapshots with UUID identity.
+- Empty/partial builds, explicit save/copy, canceled switches, and failure paths that preserve open work.
+- Six categories/two curated products each and current resource destinations, unless a future task explicitly changes catalog scope.
+- Known incompatible candidates rejected in the view model as well as disabled in controls.
+- Unknown information must never become a confirmed passing hardware check.
+- GPU chart settings survive temporary CPU-tab navigation. Comparison screens reached through different navigation routes currently own separate view models.
+- Red workshop styling and revised icon direction.
+
+Implementation cautions from source reading (not changes or newly reproduced runtime defects)
+- Compatibility messages and some cable/speed assumptions are specific to the current products. Generalize and revalidate them if the catalog expands.
+- The power-budget status checks GPU guidance; a separate computed planning target is described in the text. Revisit how a below-target future PSU should be classified before expanding the data.
+- Startup sanitizes unavailable draft IDs, and opening a saved snapshot containing unavailable IDs is refused. A future catalog-removal/import feature needs an explicit recovery policy before implementation.
+- A physical fit/cooling check is intentionally absent. GPU IDs describe reference designs rather than exact partner cards.
+- GPU data redistribution permission remained unresolved in historical conversations; no legal determination was made here.
+- The app scheme has zero tests in its active test plan. The separate Red ComputingTests scheme exposes all 18 existing Swift Testing tests.
+- Reading and compiling do not constitute a complete accessibility, visual, performance, or release audit.
+
+Verification
+Fresh app build succeeded via Xcode BuildProject; GetBuildLog at warning severity returned no issues.
+Fresh test execution on the iPhone 18 Pro Max simulator under Red ComputingTests: all 18 passed; zero failed, skipped, or not run. Restored the Red Computing app scheme afterward. No interactive UI walkthrough was performed.
+No app source changes or saved-build edits were made for this review.
+
+Source inventory (Xcode-relative paths under the workspace's Red Computing project)
+Red Computing/Compatibility/BuildCompatibility.swift — 145 lines
+Red Computing/Models/BuildConfiguration.swift — 59 lines
+Red Computing/Models/BuildWorkspace.swift — 9 lines
+Red Computing/Models/CompatibilityCheck.swift — 16 lines
+Red Computing/Models/ComponentCatalog.swift — 85 lines
+Red Computing/Models/ComponentSpecifications.swift — 81 lines
+Red Computing/Models/DemoResult.swift — 7 lines
+Red Computing/Models/GPUBenchmark.swift — 90 lines
+Red Computing/Models/GuideArticle.swift — 41 lines
+Red Computing/Models/Part.swift — 13 lines
+Red Computing/Models/PartKind.swift — 23 lines
+Red Computing/Models/PartOption.swift — 15 lines
+Red Computing/Models/SavedBuild.swift — 8 lines
+Red Computing/Persistence/BuildStore.swift — 49 lines
+Red Computing/Red_ComputingApp.swift — 18 lines
+Red Computing/Styling/WorkshopCardModifier.swift — 20 lines
+Red Computing/Styling/WorkshopTheme.swift — 6 lines
+Red Computing/ViewModels/ArticleDetailViewModel.swift — 18 lines
+Red Computing/ViewModels/ComparisonViewModel.swift — 30 lines
+Red Computing/ViewModels/GPUComparisonViewModel.swift — 30 lines
+Red Computing/ViewModels/KnowledgeViewModel.swift — 24 lines
+Red Computing/ViewModels/MyBuildsViewModel.swift — 273 lines
+Red Computing/ViewModels/PartResourceViewModel.swift — 23 lines
+Red Computing/Views/ArticleDetailView.swift — 34 lines
+Red Computing/Views/ArticleLinkView.swift — 30 lines
+Red Computing/Views/BuildCompatibilityView.swift — 18 lines
+Red Computing/Views/BuildNameView.swift — 38 lines
+Red Computing/Views/ComparisonView.swift — 65 lines
+Red Computing/Views/CompatibilityCheckView.swift — 18 lines
+Red Computing/Views/ContentView.swift — 28 lines
+Red Computing/Views/GPUComparisonChartView.swift — 120 lines
+Red Computing/Views/KnowledgeView.swift — 28 lines
+Red Computing/Views/MyBuildsView.swift — 70 lines
+Red Computing/Views/PageIntroView.swift — 25 lines
+Red Computing/Views/PartPickerView.swift — 38 lines
+Red Computing/Views/PartResourceView.swift — 35 lines
+Red Computing/Views/PartSelectionView.swift — 38 lines
+Red Computing/Views/SavedBuildsView.swift — 70 lines
+Red ComputingTests/ComponentBuildTests.swift — 208 lines
+Red ComputingTests/SavedBuildsTests.swift — 192 lines
+Red ComputingTests/ViewModelTests.swift — 61 lines
+

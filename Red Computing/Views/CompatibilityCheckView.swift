@@ -9,8 +9,8 @@ struct CompatibilityCheckView: View {
                     check.status == .compatible ? "checkmark.circle" :
                     check.status == .conditional ? "exclamationmark.triangle" : "questionmark.circle")
                 .font(.subheadline.bold())
-                .foregroundStyle(check.status == .incompatible ? Color.red : Color.primary)
-            Text(check.message).font(.subheadline).foregroundStyle(.secondary)
+                .foregroundStyle(check.status == .incompatible ? WorkshopTheme.accent : Color.primary)
+            Text(check.message).font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
         }
         .accessibilityElement(children: .combine)
     }

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-05",
+  "scope": "Post-Filters context readiness; no application changes or test execution",
+  "sourceFiles": 69,
+  "appFiles": 57,
+  "unitServiceFiles": 9,
+  "uiFiles": 3,
+  "filesystemLines": 8749,
+  "redComputingSessions": 20,
+  "selectedDistinctUserAndFinalMessages": 269,
+  "readMethod": "All Swift source via XcodeRead plus pagination/output-gap recovery; supplied session user/final-answer text deduplicated, exact repeated fenced blocks referenced once. Commentary, raw tool payloads and nested historical attachments not exhaustively reread.",
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 0.526,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/BuildProject/BuildProject-Log-20261205-234207.txt"
+  },
+  "structuredBuildLog": {
+    "buildIsRunning": false,
+    "buildLogEntries": [],
+    "buildResult": "The build succeeded",
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/GetBuildLog/F6C8B124-5139-446F-B795-FA92803F2B40.txt",
+    "totalFound": 0,
+    "truncated": false
+  },
+  "navigator": {
+    "issues": [],
+    "totalFound": 0,
+    "truncated": false
+  },
+  "savedBuildsLiveDiagnostics": {
+    "content": "No issues found in 'Red Computing/Red Computing/Views/SavedBuildsView.swift'.",
+    "diagnosticsCount": 0,
+    "filePath": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+    "success": true
+  },
+  "rawLogFinding": "Build log retains appintentsmetadataprocessor warning at line512 timestamp2026-12-05 23:26:28.277. New incremental build duration0.526s; do not classify entire detailed log as warning-free or old task timestamp as a fresh extraction.",
+  "tests": "Not rerun. Prior113 passing executions/110 functions and native batches remain historical FiltersReview evidence."
+}

@@ -1,0 +1,448 @@
+import XCTest
+import XCUIAutomation
+
+@MainActor
+final class SearchUITests: XCTestCase {
+    private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+
+    override func setUpWithError() throws {
+        continueAfterFailure = false
+        let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
+        try XCTSkipUnless(device.contains("Red Computing Accessibility "), "Disposable simulators only.")
+        app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+    }
+
+    override func tearDownWithError() throws { app.terminate() }
+
+    private func reveal(_ element: XCUIElement) {
+        XCTAssertTrue(element.waitForExistence(timeout: 8))
+        for _ in 0..<40 {
+            // Native vertical text inputs can expose an inner scroll view.
+            // Use the largest clipped viewport and exclude the software keyboard.
+            let screen = app.frame
+            var visibleArea = screen
+            var viewport = CGRect.null
+            for scroll in app.scrollViews.allElementsBoundByIndex {
+                let candidate = scroll.frame.intersection(screen)
+                if !candidate.isNull && (viewport.isNull || candidate.width * candidate.height > viewport.width * viewport.height) {
+                    viewport = candidate
+                }
+            }
+            if viewport.isNull { viewport = screen }
+            if app.keyboards.firstMatch.exists {
+                let top = app.keyboards.firstMatch.frame.minY
+                visibleArea = CGRect(x: screen.minX, y: screen.minY, width: screen.width, height: top - screen.minY)
+                viewport = viewport.intersection(visibleArea)
+            }
+            let filterDone = app.buttons["filtersDone"]
+            if filterDone.exists {
+                // SwiftUI exposes the sheet scroll frame behind safe-area
+                // chrome. Keep targets above the adaptive footer; native
+                // isHittable alone can accept a field under its background.
+                let navigationFrame = app.navigationBars["Filters"].frame
+                let top = navigationFrame.maxY
+                let bottom = min(visibleArea.maxY, filterDone.frame.minY - 16)
+                viewport = viewport.intersection(CGRect(x: navigationFrame.minX, y: top,
+                    width: navigationFrame.width, height: max(0, bottom - top)))
+            }
+            let frame = element.frame
+            if viewport.contains(frame) && (element.isHittable || !element.isEnabled) { return }
+            // Pinned native headers/footers sit outside the scrolling viewport.
+            // Require the full control to be visible above the keyboard.
+            if element.isHittable && visibleArea.contains(frame)
+                && (!filterDone.exists || element.identifier == "filtersDone")
+                && (frame.maxY <= viewport.minY || frame.minY >= viewport.maxY) { return }
+            let distance = min(max(frame.midY - viewport.midY, -viewport.height * 0.45), viewport.height * 0.45)
+            let origin = app.coordinate(withNormalizedOffset: .zero)
+            // Pan in the outer gutter rather than dragging a focused native
+            // text editor, which consumes the gesture for editing/selection.
+            let panX = viewport.minX + min(12, viewport.width * 0.05)
+            origin.withOffset(CGVector(dx: panX, dy: viewport.midY + distance / 2))
+                // Settle modal drags before releasing so momentum cannot
+                // oscillate past large controls above the keyboard.
+                .press(forDuration: 0.05,
+                       thenDragTo: origin.withOffset(CGVector(dx: panX, dy: viewport.midY - distance / 2)),
+                       withVelocity: filterDone.exists ? .slow : .default,
+                       thenHoldForDuration: 0.2)
+        }
+        let hierarchy = XCTAttachment(string: app.debugDescription)
+        hierarchy.name = "Unexposed control hierarchy"
+        hierarchy.lifetime = .keepAlways
+        add(hierarchy)
+        capture("Unexposed control: \(element.label)")
+        XCTFail("Could not expose \(element.label)")
+    }
+
+    private func field(_ id: String) -> XCUIElement { app.descendants(matching: .any)[id].firstMatch }
+
+    private func enter(_ query: String, in id: String) {
+        let input = field(id)
+        reveal(input)
+        input.tap()
+        let keyboard = app.keyboards.firstMatch
+        var keyboardReady = keyboard.waitForExistence(timeout: 5)
+        let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
+        if !keyboardReady, device.contains("iPad"), id == "filterMinimum-minimum-fps" {
+            // iPad can retain focus with only its native input assistant after
+            // reopening/clearing this field. Explicitly request onscreen input;
+            // a focused field alone must not satisfy this keyboard test.
+            let keyboardButton = app.buttons["Keyboard"]
+            if keyboardButton.exists {
+                capture("Native iPad input assistant before showing keyboard")
+                keyboardButton.tap()
+                let showKeyboard = app.buttons["Show Keyboard"]
+                if showKeyboard.waitForExistence(timeout: 2) {
+                    showKeyboard.tap()
+                }
+                keyboardReady = keyboard.waitForExistence(timeout: 5)
+            }
+        }
+        if !keyboardReady {
+            let hierarchy = XCTAttachment(string: app.debugDescription)
+            hierarchy.name = "Input presentation failure: " + id
+            hierarchy.lifetime = .keepAlways
+            add(hierarchy)
+            capture("Missing onscreen keyboard: " + id)
+        }
+        XCTAssertTrue(keyboardReady, "Expected onscreen keyboard for " + id)
+        input.typeText(query)
+    }
+
+    private func finishSearchEditing(_ id: String) {
+        let done = app.buttons[id + "KeyboardDone"]
+        reveal(done)
+        done.tap()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 5))
+    }
+
+    private func finishMinimumEditing() {
+        let input = field("filterMinimum-minimum-fps")
+        let originalValue = input.value as? String
+        // iPadOS can present its numeric keypad in a blocking popover even
+        // while the regular keyboard is also exposed in the native hierarchy.
+        let keypad = app.popovers.containing(.key, identifier: "1").firstMatch
+        if keypad.exists {
+            let navigation = app.navigationBars["Filters"].frame
+            let point = CGPoint(x: navigation.midX, y: navigation.midY)
+            XCTAssertFalse(keypad.frame.contains(point))
+            let screen = app.frame
+            app.coordinate(withNormalizedOffset: .zero)
+                .withOffset(CGVector(dx: point.x - screen.minX, dy: point.y - screen.minY)).tap()
+            XCTAssertTrue(keypad.waitForNonExistence(timeout: 5))
+            XCTAssertTrue(app.buttons["filtersDone"].exists, "Dismiss only the native keypad popover")
+        }
+        let done = app.buttons["Done Editing Minimum"]
+        clear("Done Editing Minimum")
+        // Native iPad input can consume the first tap to dismiss/reposition
+        // input while retaining focus. Reacquire the still-visible action at
+        // its new position once; both editing and keyboard must then end.
+        let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
+        if device.contains("iPad"), !done.waitForNonExistence(timeout: 2) {
+            capture("Native iPad input dismissed before ending editing")
+            clear("Done Editing Minimum")
+        }
+        XCTAssertTrue(done.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 5))
+        XCTAssertEqual(input.value as? String, originalValue)
+    }
+
+    private func toggle(_ id: String) {
+        let control = app.switches[id]
+        reveal(control)
+        control.tap()
+    }
+
+    private func clear(_ id: String) {
+        let button = app.buttons[id]
+        reveal(button)
+        button.tap()
+    }
+
+    private func capture(_ name: String) {
+        let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        shot.name = name
+        shot.lifetime = .keepAlways
+        add(shot)
+    }
+
+    private func chooseCPU(_ prefix: String = "Ryzen 5 7600") {
+        let choose = app.buttons.matching(NSPredicate(format: "label == %@ OR label == %@ OR label == %@",
+            "Choose Processor", "Ryzen 5 7600", "Core i5-14600K")).firstMatch
+        reveal(choose)
+        choose.tap()
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", prefix)).firstMatch.tap()
+    }
+
+    private func browse(_ rawCategory: String) {
+        let button = app.buttons["Browse \(rawCategory) options and compatibility"]
+        reveal(button)
+        button.tap()
+        XCTAssertTrue(field("componentSearchField").waitForExistence(timeout: 5))
+    }
+
+    func testComponentScopeFilteringValidationAndHiddenSelection() {
+        app.launch()
+        chooseCPU()
+        browse("Motherboard")
+        enter("Z790", in: "componentSearchField")
+        let blocked = app.buttons["Select ASUS TUF GAMING Z790-PLUS WIFI"]
+        reveal(blocked)
+        XCTAssertFalse(blocked.isEnabled)
+        clear("componentFilters")
+        let filter = app.switches["hideKnownIncompatible"]
+        reveal(filter)
+        filter.tap()
+        app.buttons["filtersDone"].tap()
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Text matches are excluded")).firstMatch.waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("0 of 2"))
+        clear("Reset Filters")
+        XCTAssertTrue(blocked.waitForExistence(timeout: 5))
+        XCTAssertFalse(blocked.isEnabled)
+        XCTAssertTrue((field("componentSearchField").value as? String)?.contains("Z790") == true)
+        app.navigationBars.buttons.firstMatch.tap()
+        chooseCPU("Core i5-14600K")
+        browse("Motherboard")
+        XCTAssertTrue((field("componentSearchField").value as? String)?.contains("Z790") == true)
+        reveal(blocked)
+        XCTAssertTrue(blocked.isEnabled)
+        app.navigationBars.buttons.firstMatch.tap()
+        chooseCPU()
+        browse("CPU")
+        enter("Core", in: "componentSearchField")
+        XCTAssertTrue(app.staticTexts["hiddenComponentSelection"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["hiddenComponentSelection"].label.contains("Ryzen 5 7600"))
+        let guide = app.buttons.matching(NSPredicate(format: "label CONTAINS %@ AND label CONTAINS %@", "Core i5-14600K", "Understand")).firstMatch
+        // Resource links remain independent from selection.
+        reveal(guide)
+        guide.tap()
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue((field("componentSearchField").value as? String)?.contains("Core") == true)
+        clear("componentSearchFieldClear")
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 2"))
+        capture("Component search clear preserves selection")
+    }
+
+    func testGPURankingsKeepChartHighlightAndQueryAcrossResolution() {
+        app.launch()
+        app.buttons["Compare"].firstMatch.tap()
+        enter("5090", in: "gpuSearchField")
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("1 of 48"))
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].exists)
+        XCTAssertTrue(app.descendants(matching: .any)["completeGPUChart"].firstMatch.exists)
+        let resolution = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Resolution:")).firstMatch
+        reveal(resolution)
+        resolution.tap()
+        app.buttons["4K"].firstMatch.tap()
+        XCTAssertTrue((field("gpuSearchField").value as? String)?.contains("5090") == true)
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("1 of 48"))
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 Super"))
+        clear("gpuSearchFieldClear")
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("48 of 48"))
+        XCTAssertFalse(app.staticTexts["hiddenGPUHighlight"].exists)
+        capture("GPU cleared rankings full chart preserved")
+    }
+
+    func testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor() {
+        app.launch()
+        chooseCPU()
+        let save = app.buttons["Save as New"]
+        reveal(save)
+        save.tap()
+        let name = field("buildNameField")
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Search Snapshot")
+        app.buttons["submitBuildName"].tap()
+        XCTAssertTrue(name.waitForNonExistence(timeout: 5))
+        chooseCPU("Core i5-14600K")
+        enter("Core", in: "savedBuildSearchField")
+        XCTAssertTrue(app.staticTexts["savedBuildSearchCount"].label.contains("0 of 1"))
+        XCTAssertTrue(app.buttons["Save as New"].exists)
+        clear("savedBuildSearchFieldClear")
+        enter("Ryzen", in: "savedBuildSearchField")
+        XCTAssertTrue(app.staticTexts["savedBuildSearchCount"].label.contains("1 of 1"))
+        let result = app.buttons["Open saved build Search Snapshot"]
+        reveal(result)
+        result.tap()
+        XCTAssertTrue(app.buttons["Save and Continue"].waitForExistence(timeout: 5))
+        if app.buttons["Cancel"].exists { app.buttons["Cancel"].tap() }
+        else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.1, dy: 0.15)).tap() }
+        XCTAssertTrue(app.buttons["Save and Continue"].waitForNonExistence(timeout: 5))
+        XCTAssertTrue((field("savedBuildSearchField").value as? String)?.contains("Ryzen") == true)
+        app.buttons["Learn"].firstMatch.tap()
+        app.buttons["My Builds"].firstMatch.tap()
+        XCTAssertTrue((field("savedBuildSearchField").value as? String)?.contains("Ryzen") == true)
+        let current = app.buttons["Core i5-14600K"].firstMatch
+        reveal(current)
+        XCTAssertTrue(current.exists)
+        capture("Snapshot search retains dirty current CPU after cancellation")
+    }
+
+    func testLearnCategoryMultiwordNavigationAndClear() {
+        app.launch()
+        app.buttons["Learn"].firstMatch.tap()
+        enter("DDR5 essentials", in: "articleSearchField")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
+        reveal(match)
+        match.tap()
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue((field("articleSearchField").value as? String)?.contains("DDR5 essentials") == true)
+        clear("articleSearchClear")
+        enter("no-such-guide", in: "articleSearchField")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 4"))
+        clear("articleSearchClear")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("4 of 4"))
+        capture("Learn search clear restores library")
+    }
+
+    func testLargestTextInputsClearAndKeyboardAcrossScopes() {
+        app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        app.launch()
+        enter("Long cafe build 7600", in: "savedBuildSearchField")
+        XCTAssertGreaterThanOrEqual(field("savedBuildSearchField").frame.height, 44)
+        capture("AX5 saved search keyboard")
+        clear("savedBuildSearchFieldClear")
+        // Finish parent editing before navigation; otherwise Back restores its
+        // keyboard and covers the native tab bar on the following transition.
+        finishSearchEditing("savedBuildSearchField")
+        browse("CPU")
+        enter("Ryzen long model name", in: "componentSearchField")
+        XCTAssertLessThanOrEqual(field("componentSearchField").frame.maxX, app.frame.maxX)
+        capture("AX5 component search keyboard")
+        clear("componentSearchFieldClear")
+        finishSearchEditing("componentSearchField")
+        app.navigationBars.buttons.firstMatch.tap()
+        app.buttons["Compare"].firstMatch.tap()
+        enter("5090", in: "gpuSearchField")
+        capture("AX5 GPU search keyboard")
+        clear("gpuSearchFieldClear")
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("48 of 48"))
+        finishSearchEditing("gpuSearchField")
+        app.buttons["Learn"].firstMatch.tap()
+        enter("essentials DDR5", in: "articleSearchField")
+        capture("AX5 Learn search keyboard")
+        clear("articleSearchClear")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("4 of 4"))
+    }
+
+    func testRAMFiltersLiveORANDDismissalAndReset() {
+        app.launch()
+        browse("RAM")
+        clear("componentFilters")
+        toggle("filterChoice-capacity-integer-64")
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("1 of 2"))
+        toggle("filterChoice-capacity-integer-32")
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 2"))
+        toggle("filterChoice-memory-generation-text-DDR5")
+        clear("filtersDone")
+        XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("2"))
+        enter("64", in: "componentSearchField")
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 2"))
+        clear("componentSearchFieldClear")
+        XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("2"))
+        app.navigationBars.buttons.firstMatch.tap()
+        browse("Motherboard")
+        XCTAssertFalse(app.staticTexts["componentFiltersCount"].exists)
+        app.navigationBars.buttons.firstMatch.tap()
+        browse("RAM")
+        XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("2"))
+        clear("removeFilter-capacity")
+        XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("1"))
+        enter("64", in: "componentSearchField")
+        clear("componentFiltersReset")
+        XCTAssertTrue((field("componentSearchField").value as? String)?.contains("64") == true)
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 2"))
+        capture("RAM filters reset preserves search")
+    }
+
+    func testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight() {
+        app.launch()
+        app.buttons["Compare"].firstMatch.tap()
+        clear("gpuFilters")
+        enter("150", in: "filterMinimum-minimum-fps")
+        finishMinimumEditing()
+        XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 5))
+        capture("Benchmark minimum live results")
+        clear("filtersDone")
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].exists)
+        XCTAssertTrue(app.descendants(matching: .any)["completeGPUChart"].firstMatch.exists)
+        let countBefore = app.staticTexts["gpuSearchCount"].label
+        let resolution = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Resolution:")).firstMatch
+        reveal(resolution)
+        resolution.tap()
+        app.buttons["4K"].firstMatch.tap()
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("0 of 48"))
+        XCTAssertNotEqual(app.staticTexts["gpuSearchCount"].label, countBefore)
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 Super"))
+        clear("gpuFilters")
+        XCTAssertTrue((field("filterMinimum-minimum-fps").value as? String)?.contains("150") == true)
+        clear("clearFilter-minimum-fps")
+        enter("-1", in: "filterMinimum-minimum-fps")
+        finishMinimumEditing()
+        XCTAssertTrue(app.staticTexts["filterValidation-minimum-fps"].exists)
+        clear("filtersDone")
+        clear("gpuFiltersReset")
+        XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("48 of 48"))
+        XCTAssertFalse(app.staticTexts["hiddenGPUHighlight"].exists)
+        capture("Benchmark filter reset restores rankings and highlight")
+    }
+
+    func testLearnFiltersSearchNavigationAndInteractiveDismissal() {
+        app.launch()
+        app.buttons["Learn"].firstMatch.tap()
+        clear("articleFilters")
+        toggle("filterChoice-article-category-text-BUILD ESSENTIALS")
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 4"))
+        // Dismissing the live sheet must preserve criteria.
+        let sheetBar = app.navigationBars["Filters"]
+        sheetBar.swipeDown()
+        XCTAssertTrue(app.buttons["filtersDone"].waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
+        enter("DDR5", in: "articleSearchField")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
+        reveal(match)
+        match.tap()
+        app.navigationBars.buttons.firstMatch.tap()
+        XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
+        clear("articleSearchClear")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 4"))
+        enter("raster", in: "articleSearchField")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 4"))
+        finishSearchEditing("articleSearchField")
+        clear("articleFiltersReset")
+        XCTAssertTrue((field("articleSearchField").value as? String)?.contains("raster") == true)
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        capture("Learn reset preserves search")
+    }
+
+    func testLargestTextFilterSheetWrapsAndKeyboardWorks() throws {
+        app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        app.launch()
+        app.buttons["Compare"].firstMatch.tap()
+        clear("gpuFilters")
+        let input = field("filterMinimum-minimum-fps")
+        enter("999", in: "filterMinimum-minimum-fps")
+        XCTAssertGreaterThanOrEqual(input.frame.height, 44)
+        XCTAssertLessThanOrEqual(input.frame.maxX, app.frame.maxX)
+        finishMinimumEditing()
+        let notice = app.staticTexts["filterValidation-minimum-fps"]
+        reveal(notice)
+        XCTAssertLessThanOrEqual(notice.frame.maxX, app.frame.maxX)
+        capture("AX5 minimum field and wrapping validation")
+        clear("filtersDone")
+        XCTAssertTrue(app.staticTexts["gpuFiltersCount"].label.contains("1"))
+        clear("gpuFiltersReset")
+        app.buttons["Learn"].firstMatch.tap()
+        clear("articleFilters")
+        let category = app.switches["filterChoice-article-category-text-BUILD ESSENTIALS"]
+        reveal(category)
+        XCTAssertLessThanOrEqual(category.frame.maxX, app.frame.maxX)
+        category.tap()
+        capture("AX5 article choices")
+        clear("filtersDone")
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 4"))
+    }
+}

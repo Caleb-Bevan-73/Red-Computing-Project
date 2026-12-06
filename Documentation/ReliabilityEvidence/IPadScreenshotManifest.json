@@ -1,0 +1,71 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "exportedFileName" : "8067A2CC-FCF8-4248-B456-97F77D936433.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Successful workspace commit with backup warning_0_3A9DAC33-31A1-45C3-8E6B-29AD30F51017.png",
+        "timestamp" : 1796444363.403
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "exportedFileName" : "5E66BC73-3F13-4093-BC56-6735E3F073AA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Failed named save retains name and draft_0_8E209E9C-4980-4ED9-9C00-60190571CD99.png",
+        "timestamp" : 1796444427.008
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "exportedFileName" : "49B16FFC-533C-42B1-BB74-68C4E0D12A22.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Largest text long name and keyboard actions_0_3CDAF5DB-769B-4D4D-B9E3-8402A595D043.png",
+        "timestamp" : 1796444490.871
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "exportedFileName" : "6C980D45-5BD9-416D-9D92-ADDCBE00C4AB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Other workspace retained after selection and relaunch_0_D3F88A79-C8BC-4DB8-8BBE-C290CA9D45D9.png",
+        "timestamp" : 1796444594.176
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "exportedFileName" : "1063F67B-D926-4BAF-B8FD-E31BD34C41CD.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "Both recovery alternatives before selection_0_007F79E8-6EB6-4713-AB60-2010D8B2B959.png",
+        "timestamp" : 1796444575.911
+      }
+    ],
+    "testIdentifier" : "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+    "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch"
+  }
+]

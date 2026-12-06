@@ -1,0 +1,21 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"buildResult\":\"The build failed; errors are summarized in the `errors` field of the output.\",\"elapsedTime\":22.928,\"errors\":[{\"classification\":\"error\",\"filePath\":\"\\/Users\\/caleb.iinedibleendd\\/Documents\\/Hobbie Life\\/Tech\\/Programming projects\\/Xcode\\/Developer\\/Red Computing\\/Red Computing\\/Views\\/MyBuildsView.swift\",\"lineNumber\":47,\"message\":\"The compiler is unable to type-check this expression in reasonable time; try breaking up the expression into distinct sub-expressions\"}],\"fullLogPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/B3CB0803-91D2-4252-8017-B9308592A1E1\\/BuildProject\\/BuildProject-Log-20261206-012901.txt\"}"
+    }
+  ],
+  "structuredContent": {
+    "buildResult": "The build failed; errors are summarized in the `errors` field of the output.",
+    "elapsedTime": 22.928,
+    "errors": [
+      {
+        "classification": "error",
+        "filePath": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/MyBuildsView.swift",
+        "lineNumber": 47,
+        "message": "The compiler is unable to type-check this expression in reasonable time; try breaking up the expression into distinct sub-expressions"
+      }
+    ],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B3CB0803-91D2-4252-8017-B9308592A1E1/BuildProject/BuildProject-Log-20261206-012901.txt"
+  }
+}

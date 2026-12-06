@@ -1,0 +1,999 @@
+RED COMPUTING — COLLECTED CODEX IMPLEMENTATION PROMPTS
+Collected 2026-12-04
+
+Purpose: Preserve the eight original implementation prompts requested in this conversation. Prompt bodies below are extracted verbatim from their original fenced blocks; surrounding explanatory answers and feature summaries are not reproduced. Numbering and collection notes are new. These are historical instructions, not authorization to execute every feature. Status refreshed 2026-12-05: Accessibility and Reliable App States are implemented; see AccessibilityCorrections.txt and ReliabilityReview.txt. The original prompt bodies remain unchanged, including their historical assumptions. Recheck current project rules and code before using a prompt. Accessibility has subsequently been implemented and corrected; consult AccessibilityCorrections.txt rather than rerunning its original prompt blindly. Other feature status may change after this collection.
+
+Contents
+1. Accessibility
+2. Reliable App States
+3. Sharing Builds
+4. Search
+5. Filters
+6. Guided App Onboarding Wizard
+7. Clear Navigation
+8. App Icon Refinement and Apple Appearance Support
+
+Appendix A. Standalone ChatGPT/Figma/Adobe icon concepts — latest revised prompt
+Appendix B. Earlier attached-reference concept prompt — superseded by Appendix A
+
+Source transcript: /Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl
+
+========================================================================
+1. ACCESSIBILITY
+Source transcript line: 962
+BEGIN ORIGINAL PROMPT
+
+Implement a focused first accessibility pass for Red Computing across My Builds, Compare, and Learn on iPhone and iPad.
+
+First read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt, and Documentation/AccessibilityPlanning.txt. Inspect current code; treat planning findings as leads to verify. Use relevant accessibility skills, Xcode tools, and official Apple documentation.
+
+Required improvements:
+1. VoiceOver: Add meaningful heading traits, contextual names for repeated resource links, explicit field labels, and accurate control values/selected states. Preserve independently actionable buttons and links when grouping content.
+2. Feedback: Verify naming-sheet and confirmation-dialog focus. Make important save/load failures and completion outcomes discoverable. Add focused announcements or focus changes only where needed; avoid duplicate speech and unnecessary focus movement.
+3. Larger text: Follow system Dynamic Type through the largest accessibility size. Adapt cramped rows, segmented controls, long names, and chart layouts without shrinking text or limiting accessibility sizes.
+4. Visual accessibility: Preserve red branding while providing sufficient contrast in light/dark appearances and increased-contrast settings. Convey compatibility and selection through text or symbols as well as color. Measure important rendered color pairs.
+5. Controls and comparisons: Target comfortable 44×44-point hit regions for app-controlled actions. Preserve visible wording in accessible names for Voice Control. Verify Swift Charts’ existing accessibility and improve the textual rankings so GPU, resolution, FPS, and selection are clear. Add custom chart descriptors only if a demonstrated gap requires them.
+
+Preserve mandatory MVVM: interface semantics, focus, and adaptive layout belong in views; derived presentation logic belongs in existing view models; shared colors belong in styling. Keep one authoritative build configuration. Preserve catalog data, compatibility rules, saved-build formats, independent snapshots, benchmark values/disclosures, and release settings.
+
+Do not add an accessibility settings screen, custom narration, dependencies, unrelated features, or architectural refactors.
+
+Acceptance:
+- Users can select/remove parts, understand compatibility, save/copy/reopen partial builds, and complete or cancel switches without losing work.
+- GPU controls/rankings and Learn search/articles remain usable with VoiceOver and large text.
+- Long names, empty states, naming sheets, and save/load failures remain understandable and operable.
+
+Verify with Xcode diagnostics/build, existing regression tests, and focused UI accessibility audits using isolated test data. Perform manual VoiceOver and large-text checks where tooling permits; explicitly list checks requiring human verification. Do not treat automated audits as proof of complete accessibility.
+
+Proceed through implementation and available verification. Ask only about material conflicts or blocking decisions. Update project history/reference documentation and report changes, actual results, and remaining limitations. Do not change App Store accessibility declarations.
+
+END ORIGINAL PROMPT
+
+========================================================================
+2. RELIABLE APP STATES
+Source transcript line: 1140
+BEGIN ORIGINAL PROMPT
+
+Implement a strong, maintainable “Reliable App States” foundation for Red Computing. Prioritize protecting user work, predictable recovery, truthful feedback, and safe extension as both developers add features. Complete the implementation and appropriate verification; do not stop at a proposal.
+
+Before editing
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt, and Documentation/ReliableAppStatesPlanning.txt.
+- Inspect current models, persistence, view models, views, tests, and application ownership. Treat planning notes as historical evidence; verify against current code.
+- Preserve concurrent/uncommitted work, including accessibility improvements and operation feedback. Coordinate overlapping edits; do not overwrite another task’s changes.
+- Give a brief implementation plan, then proceed. Ask only about material conflicts or requirements that remain unresolved after inspection.
+- Follow mandatory MVVM, modern Swift, and the project’s supported platforms. Verify changing/unfamiliar APIs using official Apple documentation and Xcode DocumentationSearch.
+
+1. Establish reliable local persistence
+- Replace workspace persistence in UserDefaults with a versioned Codable file store in Application Support, behind an injectable service boundary.
+- Preserve independent named snapshots, stable IDs, the active-build reference, and the working draft. Empty and partial builds remain valid.
+- Use atomic replacement and structural validation. Separate malformed data, unsupported schema versions, read failures, and write failures.
+- Maintain a validated last-known-good backup with a documented rotation policy. Never replace a good backup with unreadable or invalid data.
+- Define the commit point. If the workspace commits but backup maintenance fails, report the actual outcome rather than claiming the save did not occur.
+- Preserve damaged originals for recovery. Offer an explicit, understandable restore action when a valid backup exists. Do not silently reset, discard data, or overwrite an unsupported newer schema.
+- Document that local backup and atomic writes reduce specific risks; they do not guarantee recovery from every failure or device loss.
+
+2. Migrate existing users safely
+- Support the current buildWorkspace.v1 payload and older selectedCPU/selectedGPU migration, including missing newer component fields.
+- Preserve names, IDs, configurations, active selection, and draft-versus-snapshot differences.
+- Make migration idempotent and safe to interrupt. Validate the new persisted representation before considering migration complete.
+- Retain legacy data as a migration safeguard without continuing dual writes.
+- Establish precedence so missing/damaged new storage cannot silently reimport stale legacy data after migration.
+- Distinguish a genuinely new installation from missing or unreadable existing storage.
+- Never fall back from an unsupported future schema to an older backup or legacy payload automatically.
+
+3. Model clear, independent states
+- Distinguish storage availability, working-draft persistence, differences from the named snapshot, recovery decisions, and modal workflow.
+- Use small typed states/errors where they prevent invalid combinations. Avoid one enormous app-wide enum, excessive booleans, or a generic state-management framework.
+- Keep domain data/rules in models and supporting services; persistence in the storage layer; workflow/presentation logic in view models; interface composition and focus in views.
+- Retain appropriate @MainActor/@Observable ownership. Use async/await where needed; do not introduce Combine.
+- Maintain one authoritative workspace owner. Prevent independent screen/view-model instances from overwriting each other with stale workspace copies.
+- Serialize complete persistence operations and associate outcomes with revisions. Older writes or completions must not overwrite newer edits or mark them saved.
+- Keep file I/O off the main actor where appropriate. Do not rely on actor isolation alone to prevent interleaving across suspension points.
+- Persist changes during normal use; lifecycle handling may supplement this but must not be the only saving mechanism.
+
+4. Make recovery preserve work
+- If initial loading fails, block writes to the unresolved primary workspace and preserve its original data.
+- If retry succeeds without new edits, restore the full stored workspace, including its working draft and active-build reference.
+- If edits were made after loading failed, do not silently choose between scratch work and stored work or merge component IDs.
+- Retain both recoverable alternatives and explicitly ask which to resume. Keep the other separately accessible through a small recovery interface until the user explicitly resolves it.
+- Persist scratch/recovery work independently of the blocked primary workspace where possible, so it can survive relaunch. Handle interrupted recovery and repeated retries without duplicate records or unintended overwrites.
+- If storage failure prevents protecting scratch work, clearly explain that the edits currently exist only in memory.
+- Delete or replace recovery material only after the relevant action commits successfully and any required user choice is explicit.
+- Do not add an automatic destructive reset as a recovery shortcut.
+
+5. Make editing and switching predictable
+- Preserve Save, Save as New, New Build, open-build, naming, and independent snapshot behavior.
+- Cancel and sheet dismissal must leave the configuration intact and clear pending actions safely.
+- Never replay pending discard/switch confirmations automatically after relaunch.
+- Failed saves must preserve edits and entered names; retries must not create duplicate saved builds.
+- Handle Save and Continue consistently. Prefer a single committed workspace transition when practical; otherwise accurately report partial success if saving succeeds but switching fails.
+- Prevent conflicting/repeated operations while a commit is in progress without unnecessarily blocking unrelated usable content.
+- Preserve compatibility rules and allow partial builds.
+- Preserve unavailable component IDs rather than silently clearing them. Show an understandable unavailable-selection warning and permit explicit replacement/removal. Unavailable components must not appear as verified compatible. Saving/copying must preserve unresolved selections until the user changes them.
+
+6. Provide truthful, accessible interface feedback
+- Clearly distinguish no saved builds, failed loading, pending/failed draft persistence, changes not saved to a named build, successful operations, and available recovery.
+- Derive status from actual operation outcomes. Do not use “All changes saved” merely because the draft matches a named snapshot.
+- Provide operation-specific retry actions. A retry should resolve its own operation without silently performing unrelated pending actions.
+- Keep storage errors visible until relevant recovery succeeds; unrelated selections or opening a naming sheet must not clear them.
+- Keep validation feedback local and actionable. Avoid exposing raw technical errors as the only explanation.
+- Use existing visual styles and accessibility improvements. New feedback must support VoiceOver, Dynamic Type, meaningful labels, and appropriate focus without repetitive announcements.
+- Keep failures localized to the affected section when other content remains usable.
+- Give Learn distinct library-empty and search-no-results presentations. Give GPU comparison an appropriate unavailable presentation when its dataset is empty.
+- Show progress only during actual work. Do not add artificial delays, network loading, or offline banners for bundled content.
+
+7. Verify behavior, migration, and recovery
+- Extend existing tests and injectable fixtures; preserve current regression coverage.
+- Use Swift Testing for unit/service tests and XCUIAutomation for focused UI tests.
+- Use temporary directories, isolated defaults, and disposable test data. Never damage or reset the developer’s real builds.
+- Cover successful migration and interrupted/repeated migration; malformed and future-version data; primary/backup failures; backup restoration; draft-write retry; retry with and without scratch edits; recovery across relaunch; unavailable IDs; cancel/dismiss behavior; repeated submissions; save/switch failures; and out-of-order asynchronous completion.
+- Exercise relevant interruption points and confirm that the documented commit/recovery policy holds.
+- Verify operation feedback remains accurate when primary and backup outcomes differ.
+- Run Xcode diagnostics, BuildProject, existing regressions, and the new focused tests. Fix failures introduced by this work.
+- Check iPhone/iPad layouts and accessible new states. Distinguish real process relaunch checks from constructing another view model in the same process.
+- Report precisely what ran and passed, what failed, and what still requires manual testing. Do not claim power-loss durability or device validation from unit tests.
+
+Scope and completion
+- No accounts, cloud sync, backend, analytics, external dependencies, full version-history browser, broad UI redesign, or unrelated product features.
+- Do not change signing, distribution settings, minimum deployment targets, catalog/benchmark content, or App Store declarations.
+- Avoid speculative infrastructure. Add only abstractions needed for these requirements and their tests.
+- Make routine implementation choices autonomously. Explain and ask before an unresolved architectural exception or a material change to the behavior specified here.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt. Document storage format/versioning, migration precedence, backup policy, recovery transitions, concurrency ownership, extension points, and verification.
+- Finish with a concise summary of changes, meaningful tradeoffs, verification results, limitations, and remaining manual checks. Do not publish or deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+3. SHARING BUILDS
+Source transcript line: 1287
+BEGIN ORIGINAL PROMPT
+
+Implement Sharing Builds in Red Computing: readable summaries, editable build-file export, and safe import of independent copies. Build a maintainable foundation for future component categories and format evolution while preserving current app behavior and mandatory MVVM.
+
+Complete implementation and verification, not just a proposal.
+
+Preparation and project rules
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt, and Documentation/BuildSharingPlanning.txt.
+- Inspect current source/tests before choosing implementation details. Historical plans are context, not proof that proposed infrastructure exists.
+- Preserve concurrent/uncommitted changes, especially accessibility corrections. Coordinate overlapping edits without overwriting another task’s work.
+- Explain a brief implementation plan and meaningful choices, then proceed autonomously. Ask before material unresolved conflicts or deviations from MVVM.
+- Use official Apple/Swift documentation and relevant skills. Prefer Xcode tools, DocumentationSearch, and BuildProject.
+- Make only changes necessary for sharing, importing, preserving transferred information, and testing those behaviors.
+
+1. Sharing workflow
+- Support Share Current Configuration and Share Saved Build.
+- Current sharing includes current edits without saving them. Saved-build sharing uses that exact saved snapshot, even when the editor differs.
+- Capture an immutable source snapshot when the preview opens. Later editor changes must not silently change the prepared export.
+- Provide an accessible content preview with a share-title override that does not rename the local build.
+- Offer separate Share Summary, Copy Summary, and Share Editable Build actions.
+- Manufacturer resource links are optional and initially off. Use only trusted local catalog URLs.
+- Cancellation/export must not save, switch, rename, or otherwise mutate local builds.
+- Explain an entirely empty configuration rather than adding an empty-template feature.
+- Preserve partial configurations and clearly distinguish Not selected from Unavailable.
+- Share preparation failures remain retryable. Do not announce successful delivery merely because the share sheet opened or closed.
+
+2. Readable summary
+- Include title, categories, readable selected component names, and meaningful outstanding compatibility notes.
+- Use consistent ordering and localized labels. Do not duplicate the current six categories across separate formatting/view switches.
+- Enumerate category selections rather than using compactMap in a way that hides unresolved IDs.
+- Evaluate compatibility for the configuration being shared; do not reuse editor results for another saved build.
+- Clearly retain conditional, unknown, unavailable, and incompatible findings. Explain that the app does not fully verify a complete physical PC.
+- Do not export unrelated builds, storage paths, internal workspace state, benchmark datasets, fictional CPU results, or fabricated prices/FPS.
+- Keep generated-at time distinct from specification-verification dates.
+
+3. Extensible portable build format
+- Define a documented, versioned JSON-based public transfer format separate from BuildWorkspace/private persistence.
+- Use an ordered collection of component entries, not six fixed public fields.
+- Include a format identifier/version, source app version, export timestamp, suggested build name, and component references.
+- Use stable machine category identifiers and namespaced product identifiers. Do not derive identity from localized labels, array positions, or mutable product names.
+- Centralize conversion between transfer identifiers and current domain types.
+- Readable sender names are hints/provenance, not authoritative product specifications.
+- Separate transport, parsing, validation, catalog resolution, formatting, and persistence responsibilities without unnecessary frameworks or protocol proliferation.
+- Keep current one-component-per-category editing. Design the format to accommodate later collections/slots without implementing future quantity or multi-selection behavior now.
+- Reject ambiguous or unsupported repeated selections; never silently collapse entries with a last-wins dictionary conversion.
+- Define version compatibility, defaults, required fields, additive extensions, and migration rules. Unsupported versions or required semantics must produce an actionable error and leave existing work unchanged.
+
+4. Preserve unfamiliar information
+- Within supported formats, retain unknown component categories, unresolved product references, and unknown optional fields at supported extension points.
+- Preserve this information semantically through import, local save, reopen/relaunch, editing known selections, Save as New, and re-export.
+- Unknown entries remain visibly unverified and read-only where editing is unsupported. They must not become catalog entries, selectable trusted products, or passing compatibility results.
+- Use an explicit bounded preservation strategy; ordinary fixed CodingKeys decode/re-encode must not silently erase unfamiliar content.
+- Known edited fields take precedence during re-export; retained metadata must not resurrect an explicitly replaced selection.
+- Keep one authoritative representation of editable selections. Preserved opaque information must not become a competing mutable editor configuration.
+- Include retained information in appropriate snapshot/copy/dirty-state semantics.
+- Change existing stale-ID sanitization/opening behavior only as necessary to preserve imported/unavailable selections safely.
+- Make necessary local persistence additions backward compatible. Test existing CPU/GPU legacy records and current six-category saves; retain IDs, names, drafts and active references.
+- Validate migrations and preserve original data on failure. Never interpret corrupt storage as a new empty workspace.
+- Reuse the current persistence abstraction. Do not assume the separately proposed Reliable App States file-store migration is implemented, or perform that entire migration under this feature.
+- Document which additive changes are preserved and which incompatible changes require an app update.
+
+5. Native transfer and incoming files
+- Use native ShareLink/CoreTransferable for sharing where appropriate.
+- Declare an app-owned custom UTType and a suitable extension, preferably .redbuild after checking for project conflicts. Configure JSON/data/content conformance and document associations correctly.
+- Use a file representation where appropriate for editable attachments. Do not assume alternative representations guarantee recipients receive both summary and file.
+- Export a copy, never the live workspace file. Sanitize filenames and manage temporary-file lifetime so destinations can finish reading.
+- Add an explicit Import Build action and supported native file-opening integration.
+- Route file-picker and externally opened files through the same validator, preview flow, and commit path.
+- Handle cold/warm launches, cancellation, security-scoped access and temporary received-file lifetime correctly.
+- Keep only bounded pending import work. Repeated callbacks must not duplicate a confirmed import or overwrite another pending preview.
+- No separate share-extension target or conversion of the whole app into a document-based architecture is required.
+
+6. Safe import behavior
+- Treat external files and all sender metadata as untrusted.
+- Enforce documented limits for file bytes, nesting, string lengths and entry counts before/during processing. Reject malformed structure, invalid identifiers, and ambiguous selections.
+- Do not automatically fetch/open imported URLs or trust embedded specifications, compatibility statuses or executable content.
+- Resolve known products using the recipient’s catalog and recompute compatibility locally.
+- Preview known, unavailable, unsupported and conflicting selections before any workspace mutation.
+- Let the user adjust the suggested name, then explicitly confirm Add as New Build.
+- Allocate a fresh local UUID. Never replace a local build because a sender supplied a matching identifier/name.
+- Import into the saved list without switching or modifying the current editor. Offer Open separately through existing unsaved-change protection.
+- Cancel changes nothing. Failed commits retain a retryable preview and do not report success.
+- Prevent double submissions and stale asynchronous results. A deliberate later import may create another independent copy.
+- Use the existing authoritative workspace owner and latest state for commits; do not save an old workspace copy captured when file parsing began.
+- Report outcomes according to actual storage capabilities; current UserDefaults acceptance is not a disk-completion acknowledgement.
+
+7. Architecture and accessibility
+- Models carry build/transfer data and domain rules.
+- Supporting services handle encoding, validation, catalog resolution, formatting, file access and persistence.
+- View models coordinate presentation state and user actions without becoming containers for every responsibility.
+- Views compose UI, native presentation and focus.
+- Follow existing Observation ownership and Swift concurrency conventions. Use async/await instead of introducing Combine.
+- Keep expensive file work off the main actor where appropriate; avoid races, unbounded work and speculative caching.
+- Preserve existing accessibility styling, semantics, operation feedback and layouts.
+- Verify new previews/actions with Dynamic Type, VoiceOver labels, long names, iPhone/iPad layouts and cancellation. Do not nest share controls inside another button.
+- Keep persistent build data separate from transient share/import presentation state.
+
+8. Verification
+- Extend existing regression coverage using Swift Testing and focused XCUIAutomation.
+- Use isolated defaults, temporary directories and disposable test fixtures; never alter real developer builds.
+- Test current-versus-saved source correctness, deterministic formatting, partial/unavailable configurations, source-matched compatibility, Unicode/long names and export privacy.
+- Test immutable preview capture, preparation failure and cancellation without mutation.
+- Test portable-format round trips, malformed/oversized input, unsupported versions, duplicate entries, foreign namespaces and failed imports.
+- Add synthetic future-category and unknown-field fixtures. Prove preservation through persistence, relaunch, known-part edits, copying and re-export.
+- Prove unsupported multiplicity is handled explicitly rather than silently reduced.
+- Test backward-compatible local decoding/migration, new imported UUIDs, preserving the active dirty draft, repeated callbacks/submissions and retry after failure.
+- Run Xcode diagnostics, BuildProject, existing regressions and focused new tests; fix regressions introduced by this work.
+- Exercise native sharing/import UI and available destination apps on isolated iPhone/iPad environments. Test attachment lifetime and cold/warm file opening.
+- Distinguish simulator checks, real process relaunch, unit tests and physical-device/delivery verification. Report unavailable manual checks honestly.
+
+Scope and handoff
+- No backend, accounts, cloud sync, live collaboration, browser links, image/PDF export, new product categories, prices, performance estimates, analytics or external dependencies.
+- No unrelated app-wide refactor, compatibility-rule rewrite, signing/deployment-target changes, release-setting changes or App Store declarations.
+- Necessary file-type/document declarations and backward-compatible retention changes are in scope.
+- Document the format with sample fixtures and an extension guide explaining how to add a category, preserve identifiers, evolve schemas and update tests.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt with decisions, migrations, verification and limitations.
+- Finish with implemented features, meaningful tradeoffs, test results, remaining manual checks and concrete extension points. Do not claim perfect future compatibility or publish/deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+4. SEARCH
+Source transcript line: 1408
+BEGIN ORIGINAL PROMPT
+
+Implement practical, maintainable Search in Red Computing. Prioritize correctness, usability and efficiency now, while making future component categories and content straightforward to support. Avoid speculative infrastructure.
+
+Implement and verify the feature; do not stop at a proposal.
+
+Preparation
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt and Documentation/SearchPlanning.txt.
+- Inspect current source/tests. Preserve concurrent/uncommitted work, especially the latest accessibility corrections.
+- Do not assume the proposed sharing or reliability features have been implemented.
+- Follow mandatory MVVM, existing Swift/Observation conventions and supported platforms. Verify unfamiliar/changing APIs using official Apple documentation and Xcode DocumentationSearch.
+- Give a brief plan, then proceed autonomously. Ask before material requirement conflicts or architectural exceptions.
+- When goals conflict, prioritize data safety and correct behavior, then practical usability/efficiency, then future flexibility.
+
+1. Implement contextual search
+Cover these existing areas without adding a new global Search tab:
+
+Components:
+- Add search to the component category browser, with its scope clearly labeled.
+- Search product names, model/SKU identifiers, category labels and relevant existing catalog descriptors.
+- Keep the quick-selection menus functional; avoid duplicating full search interfaces unnecessarily.
+- Preserve selection indicators, compatibility explanations and selection restrictions.
+- Include an optional “Hide known incompatible” filter, off by default.
+- Do not label selectable conditional/unknown choices as fully compatible.
+- Searching/filtering must not select, remove or replace components.
+- If filters hide the current selection, retain it and provide a clear indication and access to removal.
+- Continue routing selection through the existing validated selection action.
+
+GPU comparisons:
+- Search the benchmark ranking list by model name/identifier and appropriate existing metadata.
+- Preserve FPS ordering for the selected resolution and existing deterministic ties.
+- Keep the complete chart visible as context, and explain that search filters the ranking list.
+- Preserve the highlighted GPU when it is filtered out; provide a clear indication/reset action.
+- Changing resolution retains the query and updates ranking values/order.
+- Do not treat benchmark entries as selectable editor products or silently map between these datasets.
+- Do not present filtered positions as absolute performance ranks.
+
+Saved builds:
+- Search saved names and the selected product names/identifiers in each saved snapshot.
+- Resolve each saved build’s configuration, not the current editor’s selections.
+- Keep duplicate names as separate results using their stable UUIDs.
+- Preserve discoverable unavailable component IDs without inventing product names.
+- Opening a result must use existing unsaved-change protection.
+- Searching must never save, switch, rename or modify builds.
+
+Learn:
+- Improve existing search rather than introducing a second competing implementation.
+- Search title, category, summary and body.
+- Preserve the latest accessible search-field implementation unless a verified improvement requires changing it.
+- Keep existing article navigation and related-content behavior intact.
+
+2. Define predictable matching and ordering
+- Share normalization/token-matching behavior across these screens through small reusable helpers/services and domain-specific field adapters.
+- Trim/collapse whitespace. Empty or whitespace-only input restores the full scoped dataset.
+- Use case-insensitive matching and tested diacritic/width handling appropriate to supported locales. Preserve original display strings.
+- Treat entered text literally, not as regular expressions or query syntax.
+- Match all query terms across an item’s approved fields, allowing different word order.
+- Do not aggressively strip model-number punctuation or conflate different SKUs. Document and test the policy.
+- Use actual source metadata. Do not infer manufacturers/specifications or invent synonyms from model names.
+- For components, saved builds and articles, use a small deterministic relevance policy: exact primary name/SKU, then primary-field prefix/phrase, then broader matches. Break ties stably.
+- Preserve existing source order when the query is empty. GPU results retain FPS ordering instead of relevance ordering.
+- Avoid fuzzy matching, automatic typo correction, numeric query syntax and AI interpretation in this implementation.
+
+3. Clear, accessible interface states
+- Provide descriptive labels/placeholders, Clear Search and a useful result count.
+- Distinguish empty datasets, unavailable saved data, no text matches and matches excluded by active filters.
+- Offer relevant Clear Search/Reset Filters actions without changing selected components or build data.
+- Keep save/recovery controls accessible when the saved-build list is filtered.
+- Preserve query/filter state during relevant drill-down/back navigation; keep state scoped to its screen.
+- Do not persist search history or write queries into build records.
+- Maintain Dynamic Type, VoiceOver labels, keyboard usability, readable long names and existing styling.
+- Avoid focus jumps, text shrinking, excessive result-count announcements and nested interactive controls.
+- Display stable results without artificial loading indicators or delays.
+
+4. MVVM and efficient growth
+- Keep domain data/compatibility rules in models and supporting services.
+- Keep query, filters, result ordering and presentation coordination in focused view models.
+- Views compose inputs/results and handle interface focus/navigation.
+- Retain one authoritative editable workspace. A component-search view model may reference that owner but must not copy editable selections into a second source of truth.
+- Keep text matching separate from compatibility computation.
+- Avoid rerunning unchanged compatibility work merely because query text changes. Re-evaluate it correctly when the build/catalog changes.
+- Use in-memory search initially. Prepare normalized searchable fields where that avoids repeated work, with explicit invalidation for source/catalog/snapshot/locale changes.
+- Do not rebuild large search documents or perform filtering/sorting inside each result row.
+- Use stable entity IDs, never filtered array indices or new UUIDs generated during rendering.
+- Obtain searchable component data through centralized adapters/metadata rather than copying six-category switches across screens.
+- Keep extension points small and concrete. Future categories should generally extend data/adapters without rewriting the matcher.
+- Do not introduce a plugin system, database, backend, generic global state framework or new dependencies.
+- Do not add debounce/background work unless actual measurements justify it. If asynchronous search is necessary, cancel superseded work and reject stale query/data revisions.
+- Preserve current persistence, compatibility, catalog contents and one-selection-per-category behavior.
+
+5. Verification
+- Extend existing tests using Swift Testing and focused XCUIAutomation.
+- Use isolated fixtures/defaults and disposable data; never alter real developer builds.
+- Cover empty/whitespace queries, clearing, case/diacritics, supported locales, multiword order, SKU punctuation, deterministic relevance and stable ties.
+- Cover category/filter combinations, incompatible restrictions and conditional/unknown wording.
+- Prove that filtering cannot bypass selection validation or clear a hidden selection.
+- Verify compatibility updates after build changes while the query stays unchanged.
+- Test saved-snapshot matching independently of the dirty editor, duplicate names and protected opening/cancellation.
+- Test GPU query retention across resolution changes, FPS ordering, hidden highlight preservation and clear-to-full results.
+- Preserve existing Learn search/navigation regressions and add category/multiword/no-result cases.
+- Test invalidation after relevant source changes and demonstrate the shared matcher can support an additional synthetic content/category descriptor without unrelated UI changes.
+- Check current datasets and a representative larger synthetic dataset. Report workload, environment and observations; do not claim unlimited scalability or production performance from a small fixture.
+- Run Xcode diagnostics, BuildProject, existing regressions and focused new tests. Fix regressions introduced by this work.
+- Verify iPhone/iPad search, clearing, navigation, keyboard and largest-text layouts where available.
+- Report actual results and remaining manual checks. Separate pre-existing accessibility findings/documented audit exceptions from new regressions; do not suppress failures merely to obtain a passing result.
+
+Scope and completion
+- No global Search tab, Spotlight integration, web search, shopping recommendations, accounts, analytics or cloud services.
+- No fuzzy/AI search, stored search history, advanced specification/price filters, new products/categories or unrelated catalog/persistence rewrites.
+- Preserve signing, deployment targets, release settings and App Store declarations.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt.
+- Document searchable fields, matching/order rules, cache invalidation if used, and how to add a category or content source.
+- Finish with implemented behavior, meaningful tradeoffs, verification results and limitations.
+- Do not publish or deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+5. FILTERS
+Source transcript line: 1511
+BEGIN ORIGINAL PROMPT
+
+Implement extensible, efficient Filters in Red Computing. My partner is adding components, so build a reusable foundation rather than designing only around today’s small catalog. Prioritize correctness, usability, maintainability and measured efficiency without speculative infrastructure.
+
+Complete implementation and verification, not just a proposal.
+
+Preparation and rules
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt, Documentation/FiltersPlanning.txt and Documentation/SearchPlanning.txt.
+- Inspect current source/tests. Preserve concurrent/uncommitted catalog work and accessibility corrections.
+- Do not assume the separately proposed Search, Sharing or Reliable App States features are implemented.
+- Follow mandatory MVVM and existing Swift/Observation/concurrency conventions. Verify unfamiliar/changing APIs using official Apple documentation and Xcode DocumentationSearch.
+- Give a brief plan, then proceed. Ask before material requirement conflicts or architectural exceptions.
+- Limit changes to filtering, necessary integration, documentation and verification.
+
+1. Build a reusable filtering foundation
+- Use small, strongly typed filter criteria, attribute extractors and pure predicates.
+- Centralize category/screen capabilities through lightweight descriptors/adapters: stable filter identity, localized label, value type, units, supported operations and source extraction.
+- Support categorical choices, numeric minimums and Boolean conditions where required below.
+- Derive available choices from actual scoped data; do not hard-code product-specific value lists.
+- Separate machine identifiers from localized labels.
+- Do not duplicate category switches across controls, matching, summaries and reset logic.
+- Adding a supported category/facet should require a focused adapter/metadata addition and tests, rather than rewriting unrelated views.
+- Preserve strong domain types. Do not replace the catalog with untyped dictionaries, create a plugin platform, or build a general-purpose query language.
+- Do not omit underlying support for a useful typed attribute just because current products share one value. The UI may collapse redundant inactive controls, while keeping active criteria visible and resettable.
+
+2. Apply filters where useful
+
+Component category browser:
+- Include “Hide known incompatible,” off by default, using existing compatibility rules.
+- Support these existing typed attributes:
+  - CPU: socket and supported memory generation.
+  - Motherboard: socket, chipset and memory generation.
+  - RAM: total kit capacity, generation and speed.
+  - Storage: capacity, interface and form factor.
+  - PSU: minimum rated wattage.
+- Editor GPUs initially use the common incompatibility filter; do not add weakly labeled electrical filters merely to fill the screen.
+- Present only attributes relevant to the current category.
+- Retain detailed incompatibility, conditional and unknown explanations.
+- “Selectable” must not be presented as “fully compatible.”
+- Keep current selection/removal access available even when filters hide that product.
+- Continue routing actual selections through the existing validated selection action.
+
+GPU benchmark rankings:
+- Add an optional minimum-FPS criterion using the selected resolution’s bundled benchmark value.
+- Empty criterion means unrestricted; validate finite, nonnegative input.
+- Preserve FPS ordering and deterministic ties.
+- Keep the complete chart as context and clearly state that filtering affects the ranking list.
+- Preserve the highlighted GPU when excluded, with an indication/reset action.
+- Changing resolution recomputes results using that resolution without changing the criterion or highlighting another GPU automatically.
+- Keep benchmark products separate from selectable editor components.
+- Do not imply these measurements predict arbitrary games or complete builds.
+
+Learn:
+- Add category filtering using existing article metadata.
+- Combine it with current article search.
+- Preserve the latest accessible search input and article navigation.
+- Keep category choices data-derived.
+
+Do not invent saved-build filters without useful defined criteria. Leave dates, tags, “complete build” and whole-build compatibility filtering for a separately specified task.
+
+3. Define consistent behavior
+- OR within a multi-select categorical facet; AND across different facets and the current search query.
+- An empty categorical selection means no restriction.
+- Numeric minimums are inclusive. Keep unit conversions explicit and correct.
+- RAM capacity means total kit capacity. Memory transfer rate must use appropriate units. Storage GB/TB must follow the catalog’s advertised decimal convention.
+- Missing/unknown values remain visible when unrestricted but do not satisfy an active requirement. Explain that unspecified values may be excluded.
+- Never substitute zero for missing information.
+- Derive available options from the category’s base data so selecting a filter does not make its own selected option disappear.
+- After data refresh, retain and identify an unavailable active criterion until explicitly cleared; do not silently broaden or clamp it.
+- Isolate criteria per category/screen. Preserve them during relevant navigation, without leaking RAM criteria into motherboard browsing.
+- Filtering must never select/remove components, switch builds, save snapshots or alter catalog data.
+- Never automatically select the sole result or change criteria to avoid zero matches.
+- Preserve existing sorting unless this prompt explicitly changes it.
+
+4. Integrate Search without duplication
+- Use one result pipeline for source/category, search, specification predicates, compatibility-dependent predicates and established ordering.
+- Reuse Search state/helpers if present, including the existing Hide known incompatible condition. There must not be two independent versions of the same filter.
+- If broader Search is not implemented, keep the pipeline ready to accept its query predicate; do not silently implement the entire separate Search proposal.
+- Reset Filters clears criteria for the current context but preserves search text.
+- Clear Search preserves filters.
+- If Clear All is provided, label that it clears both.
+- Distinguish no underlying data, unavailable saved data, no search matches and matches excluded by filters.
+
+5. Accessible, understandable presentation
+- Show result count and a concise active-filter summary.
+- Count active filter groups consistently; search text is not a filter group.
+- Offer individual removal and Reset Filters.
+- Prefer native labeled controls with existing app styling.
+- For multiple controls, use a grouped Filters presentation with live updates and Done. Dismissing retains filter choices; do not label dismissal Cancel when changes already apply.
+- Keep active summaries visible outside the sheet.
+- Support wrapping, large Dynamic Type, VoiceOver names/values/units, keyboard input and iPhone/iPad layouts.
+- Avoid color-only states, nested interactive controls, clipped labels, repeated announcements or unexpected focus changes.
+- Preserve current accessibility improvements and documented verification policies.
+- Filters are browsing state, not saved build data. Do not persist them across launches or introduce saved presets in this implementation.
+
+6. MVVM and efficiency
+- Models/supporting services own typed values, extraction, units and predicate logic.
+- Keep compatibility rules in the existing compatibility service.
+- Focused view models coordinate filter/query state, results, counts and presentation.
+- Views render controls/results and own interface focus/presentation.
+- Maintain one authoritative editable workspace; do not copy selections into a competing filter model.
+- Separate static attribute extraction from build-dependent compatibility.
+- Apply inexpensive text/specification predicates before expensive contextual work where semantics permit.
+- Avoid recomputing unchanged compatibility for every keystroke, control or row.
+- Refresh contextual results when the build/catalog changes, including when the filter itself is unchanged.
+- Use stable result identities; never filtered indices or UUIDs regenerated during rendering.
+- Use straightforward in-memory filtering first. Cache only useful derived work with explicit source/build/locale invalidation.
+- Do not add polling, artificial loading delays, a database, backend or dependencies.
+- Introduce asynchronous evaluation only if measurements justify it. If used, reject stale query/filter/build results and handle cancellation correctly.
+
+7. Verification and extension proof
+- Extend regression coverage with Swift Testing and focused XCUIAutomation.
+- Use temporary/disposable fixtures and isolated defaults; never modify real developer builds.
+- Test OR/AND combinations, empty criteria, inclusive boundaries, units, unknown values, reset behavior, category isolation and unavailable active values.
+- Test query/filter combinations, stable sorting/identity and result counts.
+- Prove changing the CPU updates filtered motherboard availability.
+- Prove conditional/unknown results are not misrepresented as verified compatible.
+- Prove hidden selections stay selected and filter UI cannot bypass selection validation.
+- Test benchmark thresholds across resolution changes and preservation of highlight/chart data.
+- Test Learn category plus search and clear/reset behavior.
+- Demonstrate an added synthetic attribute/category adapter and new catalog values without editing unrelated matcher/control logic.
+- Check representative larger synthetic data and report workload/environment/results. Do not claim unlimited scalability or device efficiency from source inspection alone.
+- Run Xcode diagnostics, BuildProject, existing regressions and focused new tests; fix regressions introduced by this work.
+- Verify relevant iPhone/iPad layouts, largest text, keyboard, filter dismissal and accessibility behavior where available.
+- Report actual checks, failures and pending manual work. Distinguish existing findings from new regressions; do not suppress failures simply to get green results.
+
+Scope and completion
+- No new products/categories/specifications, compatibility-rule rewrite, generic query framework, catalog/storage migration or unrelated redesign.
+- No price, VRAM, CPU-core-count, inferred manufacturer or precise architecture filters without verified structured data.
+- Do not label CPU planning power as TDP or matching socket as full compatibility.
+- No accounts, cloud services, analytics, external dependencies, release-setting changes or App Store declarations.
+- Document filter semantics and exactly how to add an attribute, category and another filterable screen, including missing-value policy and tests.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt.
+- Finish with implemented features, meaningful tradeoffs, verification results and limitations.
+- Do not publish or deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+6. GUIDED APP ONBOARDING WIZARD
+Source transcript line: 1651
+BEGIN ORIGINAL PROMPT
+
+Implement a polished onboarding experience for Red Computing:
+
+Animated welcome → visual feature tour using genuine videos/screenshots → guided real build → named saved build that the user can reopen normally.
+
+This must introduce the broader app, teach through real interactions, remain optional, and preserve the same editor/saving experience users encounter when making their second build.
+
+Complete implementation and appropriate verification. Do not stop at a plan or scaffold.
+
+Preparation and integrity
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt and Documentation/OnboardingPlanning.txt.
+- Inspect current code, assets and tests. Preserve concurrent/uncommitted work, including accessibility corrections and my partner’s component additions.
+- Follow mandatory MVVM, current platform support, existing Swift/Observation conventions and async/await where appropriate.
+- Verify unfamiliar/changing APIs through official Apple documentation and Xcode DocumentationSearch.
+- Do not assume separately proposed Search, Filters, Sharing or Reliable App States features exist.
+- Present a brief implementation plan and visual storyboard, then proceed with the direction below. Ask before material unresolved conflicts or architectural exceptions.
+
+1. Creative welcome
+- Use the current red PC tower icon as visual inspiration.
+- Proposed direction: a brief power-on moment—the power-button area illuminates, restrained red light reveals the tower, and the Red Computing title appears before transitioning into the feature tour.
+- Aim for approximately 2–3 seconds, with no mandatory viewing delay.
+- Prefer lightweight native SwiftUI animation and existing artwork over a 3D engine, external animation dependency or large rendered movie.
+- Make it elegant and purposeful: no flashing, rapid pulses, fake operating-system boot sequence or endless animation.
+- Use a dedicated runtime artwork resource derived from the existing asset where appropriate. Do not change the shipping app icon or rely on loading the AppIcon asset by name at runtime.
+- Implement this after the app is ready. Do not put animated content or an artificial delay in the system launch screen.
+- Provide Skip Intro immediately. After the intro, prominently offer Skip tour / Explore the app.
+- First eligible use presents onboarding automatically; ordinary subsequent launches do not replay branding.
+- Reduce Motion presents an equivalent static welcome or restrained fade without simulated depth or large movement.
+- Treat this as an initial reviewable creative direction; include screenshots or a recording of the result for feedback.
+
+2. Media feature tour
+- Transition from welcome into a concise, user-controlled tour.
+- Introduce:
+  1. My Builds and selecting components.
+  2. Working drafts versus named saved snapshots.
+  3. Compatible, conditional, unknown and incompatible findings.
+  4. Compare and the meaning/limitations of its data.
+  5. Learn and manufacturer resources.
+- Use brief text, genuine current-app screenshots and at least one short demonstration video showing actual interactions.
+- Capture media from isolated demonstration fixtures after the relevant interface is stable. Never expose personal/developer build data.
+- Use screenshots for static explanations and video only where motion teaches something useful.
+- Do not use fabricated UI, external-app screenshots, fake video thumbnails or placeholder media as the completed deliverable.
+- Only describe implemented features. Do not advertise drafted search/filter/sharing features.
+- Accurately distinguish selectable catalog products from benchmark entries, and fictional CPU examples from measured results.
+- Respect existing content-source restrictions; do not add third-party promotional footage, external-page recordings, music or other assets without established permission.
+- Use locally bundled, appropriately compressed media. No network download is required to complete onboarding.
+- Record asset provenance, supported layouts, content version and instructions for refreshing captures when the interface changes.
+- If capture tools cannot produce required media, report the exact missing deliverables and request what is needed; do not silently replace the requested video with slides and claim completion.
+
+3. Playback and presentation
+- Use AVKit/AVFoundation native playback where appropriate, with accessible play/pause/replay controls.
+- Default demonstrations to silent playback; essential information must not depend on sound.
+- If narration is added, provide captions and a transcript.
+- Provide readable text equivalents for visual demonstrations and useful descriptions of instructional screenshots.
+- Do not require video completion before Continue, Skip or access to the app.
+- Keep feature pages user-paced; do not advance instructional text on a timer.
+- Avoid uncontrolled looping or simultaneous playback.
+- Create players only when needed, retain them appropriately, and pause/clean up on navigation, backgrounding, dismissal or interruption.
+- Missing/corrupt media must have a useful text/poster fallback and must not trap the user.
+- Use adaptive layouts on iPhone/iPad; do not depend on tiny screenshot text as the only instruction.
+- Preserve Dynamic Type, VoiceOver focus/headings, readable contrast, keyboard access and existing accessibility improvements.
+- Avoid fixed-coordinate coach marks or overlays that break when layout, text size or component categories change.
+
+4. Transition into a real guided build
+- End the tour with Start Guided Build and Explore on My Own.
+- The guide uses the normal editor, component browsing, compatibility explanations and naming/saving interface.
+- Do not create a sandbox, hidden sample configuration, second mutable workspace or separate tutorial persistence path.
+- Do not preselect products. Users make real choices.
+- Keep guidance as a concise card/checklist near the relevant task, with Back, Skip step and Exit guide.
+- Suggested lessons:
+  - Select a component.
+  - Inspect a related component and its checks.
+  - Understand unresolved compatibility/manual checks.
+  - Name and save the build.
+- CPU/platform-first can be suggested without imposing a new selection-order restriction.
+- Allow partial builds; do not require every category, all-green checks or external website visits.
+- Explain that exiting retains real edits under the app’s normal draft behavior.
+- Use Exit guide rather than wording that implies edits will be rolled back.
+
+5. Protect existing work
+- If the user already has work, offer Continue Current Draft or an explicitly protected Start New Build.
+- Starting new must use the existing save/discard/cancel workflow.
+- Do not advance as though a new configuration opened when that action was canceled or failed.
+- Never reset a build merely because onboarding starts, resumes or replays.
+- If guiding an existing named build, explain updating it versus saving an independent copy. Preserve the original unless the user explicitly chooses to update it.
+- Replaying the tour must not create builds or modify selections.
+- Storage recovery and existing save/confirmation flows take priority over onboarding presentation.
+
+6. Finish with a genuinely saved build
+- Successful guided-build completion requires the intended configuration to be saved as an ordinary named snapshot through the app’s actual persistence action.
+- Opening the naming sheet, pressing Save, or writing onboarding progress is not proof that the build saved.
+- Obtain a structured operation result/event; do not parse localized feedback strings.
+- On save failure, retain selections and entered name, show the real error and allow retry. Do not mark the guide complete.
+- On naming cancellation, return to guidance without claiming success.
+- Prevent duplicate saves/copies from repeated taps or callbacks.
+- After success, show a confirmation with the saved name and View My Build.
+- Verify that the saved snapshot appears in the ordinary saved-build list and reopens after a real process relaunch.
+- The second build must use the same component controls, compatibility rules, saved model and persistence behavior.
+- Completing onboarding does not certify a physically complete or fully compatible PC.
+- Users may exit before saving, but that session remains unfinished rather than falsely completed.
+
+7. MVVM, progress and extensibility
+- Models describe stable phase/lesson identifiers, content/capability references and progress.
+- Supporting services own small local progress/settings persistence.
+- An onboarding view model coordinates eligibility, phases, transitions and structured build outcomes.
+- Existing domain services retain compatibility, catalog and build-persistence responsibilities.
+- Views own composition, playback presentation, navigation and accessibility focus.
+- Reuse one authoritative build owner. Lift/inject existing ownership only where necessary; do not instantiate a second default MyBuildsViewModel for the wizard.
+- Keep welcome/tour disposition separate from guided-build completion and actual build data.
+- Persist small nonsensitive progress separately from workspace records.
+- Preserve skipped/completed state and provide permanent Getting Started / Replay Tour / Resume Guide access in an appropriate existing help or Learn location.
+- Replaying introduction and starting a new guided build are separate actions.
+- Returning installations without new flags must not be assumed empty/new. Account for existing drafts, legacy data and failed loading.
+- Resume by checking current workspace/capabilities; do not automatically replay pending saves, destructive confirmations or navigation actions.
+- Use stable content versions; routine app updates or added products must not force the entire tour again.
+- Make lessons/media descriptors extensible. New products in an existing category require no guide rewrite; new categories may add optional capability-specific lessons.
+- Do not hard-code product IDs, six mandatory lessons or fixed component totals.
+- Use app-owned workflow state. TipKit may support independent hints later; do not use it as the wizard engine.
+
+8. Efficiency and verification
+- No polling, unnecessary timers, remote CMS, heavy media preloading or work repeatedly started from view body evaluation.
+- Cancel obsolete animation/playback tasks so skipped content cannot later advance the current phase.
+- Measure asset sizes and representative first-use/returning-launch behavior. Report observations without unsupported performance claims.
+- Extend Swift Testing and focused XCUIAutomation using isolated settings, temporary stores and disposable fixtures.
+- Cover eligibility, skip/replay/resume, content-version changes, unavailable steps, media failure, Reduce Motion and background/foreground handling.
+- Prove guide start/replay/exit preserves existing work, selection validation remains active, and failed/canceled/repeated saves do not incorrectly complete or duplicate builds.
+- Test the full path from welcome through real selection and named save, then terminate/relaunch and reopen that saved build.
+- Include returning-user, existing-dirty-draft and failed-storage cases.
+- Keep existing functional tests deterministic with appropriate onboarding fixtures, while explicitly testing onboarding itself.
+- Use Xcode diagnostics, BuildProject, existing regressions and focused new tests. Fix regressions introduced by this work.
+- Check iPhone/iPad layouts, large text, keyboard-visible naming actions, media controls and accessible navigation.
+- Distinguish automated results, visual inspection, actual VoiceOver checks and pending physical-device work. Preserve/disclose existing audit limitations.
+
+Scope and completion
+- No accounts, analytics, rating prompts, purchases, recommendations, new component data, third-party animation dependencies or unrelated storage/catalog/navigation overhaul.
+- Preserve signing, deployment targets, release settings and App Store declarations.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt.
+- Document phase/state rules, progress persistence, media refresh workflow, creative choices, extension points and verification.
+- Finish with a concise feature summary, screenshots/recording for design feedback, test results, asset sizes, limitations and pending work.
+- Do not publish or deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+7. CLEAR NAVIGATION
+Source transcript line: 1764
+BEGIN ORIGINAL PROMPT
+
+Implement Clear Navigation in Red Computing. Make moving through the app understandable, familiar, efficient and consistent while preserving user work and providing straightforward extension points.
+
+Implement and verify the feature; do not stop at a proposal.
+
+Preparation and project rules
+- Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt and Documentation/NavigationPlanning.txt.
+- Inspect current navigation, state ownership, labels/icons and tests. Treat historical findings as evidence to recheck, not assumptions.
+- Preserve existing accessibility corrections, concurrent changes, catalog work and unrelated staged/unstaged edits.
+- Follow mandatory MVVM, existing Swift/Observation conventions and supported platforms.
+- Consult official Apple documentation and relevant skills for changing APIs, navigation, SF Symbols and accessibility.
+- Give a brief implementation plan identifying current issues and intended behavior, then proceed.
+
+Authorized cleanup and approval boundary
+- Focused extraction, renaming, file moves, dependency injection and navigation-state cleanup necessary for this feature are authorized.
+- Keep changes cohesive and explain meaningful moves.
+- Before major changes—such as replacing the top-level structure, adding/removing tabs, adopting a sidebar/custom navigation system, broad domain/storage rewrites, dependencies or an MVVM exception—present the concrete problem, proposed change, affected behavior and smaller alternative, then ask for direction before the affected action.
+- Do not request approval for routine choices within this scope or stop unrelated authorized work while awaiting a major decision.
+
+1. Preserve a clear top-level structure
+- Keep My Builds, Compare and Learn as native, consistently labeled top-level tabs.
+- Use explicit typed tab selection and current supported SwiftUI APIs where appropriate.
+- Retain an independent native navigation hierarchy for each tab.
+- Preserve each tab’s path and relevant task state when moving between sections.
+- Do not rebuild view models, clear queries/filters or reset comparison controls merely because a tab changes.
+- Keep native iPhone/iPad adaptation. Do not force bottom tabs or introduce custom navigation to work around documented audit limitations.
+
+2. Correct duplicate top-level navigation
+- Recheck the My Builds “Explore performance comparisons” shortcut.
+- Route it to the existing Compare tab rather than constructing another ComparisonView and independent comparison state inside My Builds.
+- Preserve Compare’s selected component type, GPU resolution and highlight.
+- Show the comparison surface when explicitly requested without resetting its controls.
+- Preserve the originating My Builds draft and navigation context.
+- Clearly label this as opening Compare. Do not imply that a stack Back button will appear after a tab switch.
+- Avoid adding a separate global back-history system.
+
+3. Preserve contextual detail navigation
+- Component browsing remains within My Builds and shares the authoritative editable configuration.
+- Guides opened from a component or build stay contextual: native Back returns to the originating task.
+- Guides opened from Learn retain Learn’s navigation/search context.
+- Reuse destination rendering and models without forcing every article opening to switch tabs.
+- Preserve meaningful related-article history. Do not arbitrarily truncate it or push an immediate duplicate of the currently displayed destination.
+- Keep native Back and swipe-back behavior. Do not replace them with custom controls unnecessarily.
+- Improve generic or ambiguous titles where a concise specific title provides useful context; verify long titles and large text.
+- Preserve reasonable scroll position during detail/tab round trips and fix demonstrated unnecessary resets.
+
+4. Improve wayfinding within My Builds
+- Add a compact, clearly labeled section-jump control for:
+  - Saved Builds
+  - Components
+  - Compatibility
+  - Resources
+- Navigate to stable logical section identifiers, not product indices, fixed coordinates or assumptions about six categories.
+- Expose the intended section accessibly after a jump; respect Reduce Motion.
+- Keep section labels aligned with visible headings.
+- Do not split the editor into multiple new screens or add tabs under this task.
+- Keep current build identity and draft/snapshot status understandable without changing persistence semantics.
+
+5. Establish consistent words and icons
+- Review navigation/action labels and symbols in affected app flows.
+- Prefer SF Symbols and established platform meanings; verify glyph availability and actual rendered appearance.
+- Use consistent symbols for consistent actions, with appropriate weight, sizing, contrast and directionality.
+- Icon-only controls are acceptable when the action is familiar and unambiguous. Give them meaningful accessibility labels and help where appropriate.
+- Keep visible text for top-level tabs and ambiguous or consequential actions, including build saving/copying/discard decisions.
+- Do not assume any icon is universally understood or replace useful labels merely to reduce text.
+- Distinguish internal detail navigation, cross-tab shortcuts, external resources, disclosure menus and actions.
+- Avoid misleading download/share/external-link imagery for unrelated behavior.
+- Retain native disclosure/back affordances rather than manually duplicating chevrons.
+- Clearly identify manufacturer/source destinations as external resources through useful labels/context; avoid unnecessary confirmation dialogs.
+- Distinguish Save, Save as New, New Build, Cancel, Done and dismissal according to their actual behavior.
+- Do not introduce controls for features that do not exist.
+
+6. Preserve data and modal behavior
+- Separate navigation exploration from configuration replacement.
+- Switching tabs, reading guides and returning from component browsing must not save, discard or replace the current configuration.
+- Do not demand a save for every navigation action when work remains intact.
+- New Build and reopening a saved snapshot must retain existing Save and Continue / Discard Changes / Cancel protection.
+- Never proceed after a failed save or canceled naming/switch decision.
+- Coordinate necessary navigation with structured operation outcomes, not localized feedback strings or assumptions that a tap succeeded.
+- Keep naming as a focused modal task with clear completion/cancellation.
+- Prevent competing presentations, duplicate route requests and stale pending actions.
+- Do not dismiss or discard an active task automatically to satisfy another navigation request.
+- Canceling a dependent operation must clear its pending navigation rather than unexpectedly executing it later.
+- Keep errors and recovery actions reachable.
+- Invalid or removed destination IDs must produce a safe unavailable/back outcome, not a crash or silently substituted build.
+
+7. MVVM and extension design
+- Use small typed tab/route/section values with stable identifiers.
+- Add explicit per-tab paths only where programmatic navigation needs them.
+- Keep presentation coordination in a focused navigation view model/coordinator; do not put catalog, compatibility or storage responsibilities there.
+- Keep domain data/rules and persistence in existing models/services.
+- Views compose native containers, destinations, focus and scrolling.
+- Maintain one authoritative editable workspace and appropriately retained comparison state.
+- Lift/inject ownership only where needed. Do not introduce singletons, a service locator or a second mutable build.
+- Register destinations at reliable hierarchy locations rather than inside disappearing lazy rows.
+- Keep route resolution centralized enough to avoid scattered string-based destination construction, without building a general-purpose router framework.
+- Navigation state must not carry competing mutable copies of builds.
+- New products should require no navigation changes; new categories should use existing domain metadata where possible.
+- Document how future onboarding/search/import features can request existing destinations without constructing duplicate editors or bypassing guards.
+- Do not implement those separate features under this task.
+- Preserve in-session state; cross-launch navigation restoration and external deep links remain separate work.
+
+8. Efficiency and verification
+- Use local observable presentation state and native navigation. No polling, timers, unnecessary caches, routing dependencies or redundant view-model construction.
+- Verify behavior before claiming an issue is fixed.
+- Extend Swift Testing and focused XCUIAutomation using isolated fixtures/defaults and disposable data.
+- Cover:
+  - Compare shortcut selects the existing tab and retains resolution/highlight.
+  - My Builds retains dirty configuration and context across navigation.
+  - Contextual guides and related articles return correctly.
+  - Learn query survives article navigation.
+  - Native Back/swipe and modal dismissal preserve expected state.
+  - Section jumps expose the intended destination.
+  - New/open-build cancel, naming cancel and save failure prevent replacement.
+  - Repeated requests and missing destination IDs are handled safely.
+  - Icon-only actions have meaningful accessible names.
+- Check iPhone/iPad, largest Dynamic Type, keyboard-visible actions, VoiceOver focus/labels and relevant supported layout changes.
+- Run Xcode diagnostics, BuildProject, existing regressions and appropriate navigation/UI checks. Fix regressions introduced here.
+- Update affected tests for intentional labels/structure without weakening behavioral assertions.
+- Preserve and disclose existing audit policies/limitations. Separate pre-existing findings from new regressions.
+- Report exactly what ran, results and remaining manual checks. Do not claim universal usability or measured performance gains without evidence.
+
+Scope and handoff
+- Preserve catalog content, compatibility rules, snapshots, persistence format, signing, deployment targets, release settings and App Store declarations.
+- No new tabs, custom navigation bar, sidebar redesign, backend, analytics, global search, onboarding implementation, sharing implementation or external deep-link feature without separately approved scope.
+- Update PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt.
+- Document navigation intents, ownership, back/dismiss rules, icon conventions and steps for adding a destination.
+- Finish with implemented features, meaningful code moves/tradeoffs, screenshots where useful, verification results, limitations and any proposals awaiting approval.
+- Do not publish or deploy.
+
+END ORIGINAL PROMPT
+
+========================================================================
+8. APP ICON REFINEMENT AND APPLE APPEARANCE SUPPORT
+Source transcript line: 1903
+BEGIN ORIGINAL PROMPT
+
+Refine and implement the existing Red Computing app icon. Preserve its recognizable red PC tower identity while improving visual quality and compatibility with Apple’s current app-icon system.
+
+Read AGENTS.md, PROJECT_HISTORY.txt, DOCUMENTATION_INDEX.txt and Documentation/AppIconToolResearch.txt first. Follow the project rules, preserve other agents’ work, and limit changes to icon artwork, required asset/project configuration, and documentation. Preserve MVVM; icon assets should not require new runtime architecture.
+
+Inspect the current icon:
+Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon.png
+Inspect its asset configuration and the app’s actual supported platforms using Xcode tools. Verify current official Apple icon requirements against the installed Xcode version before choosing formats.
+
+ART DIRECTION
+Refine the current three-quarter red tower rather than replacing its identity:
+- Preserve the red case, recognizable silhouette, perspective and side-window concept.
+- Improve separation between the tower, internal components and background.
+- Simplify tiny vents, screws, ports and textures where they become visual noise.
+- Balance highlights and shadows; avoid crushed blacks, excessive glow and an overly glossy or artificial finish.
+- Make the tower feel centered and balanced, with enough breathing room.
+- Keep it recognizable at small sizes and without its red color.
+- Add no lettering, badges, third-party logos or unrelated objects.
+
+Use available image-generation/editing tools with the original image as a reference. Inspect generated results and correct visible artifacts. Preserve the original separately so the change is reversible.
+
+APPLE APPEARANCES
+Provide a coherent light/default treatment with a light or white background, a dark treatment, and strong clear/tinted treatments supported by the current system. Retain the same core geometry across appearances. Design tonal separation deliberately so user-selected colors do not turn the tower into an indistinct block.
+
+Prefer meaningful separated artwork layers assembled through Apple Icon Composer where supported. Separate the case, interior and accents only where this improves the result. A flattened image placed on one layer is not equivalent to a thoughtfully layered icon. Avoid baking in effects that conflict with system rendering. Follow Apple’s current masking, background, transparency, color-space and export requirements for each delivery format.
+
+Let the system handle Home Screen appearance selection, masking and supported lighting effects. Do not build a custom appearance switch or alternate-icon settings screen.
+
+DEVICE SCOPE
+Complete integration for the app’s existing supported platforms first. Prepare reusable master artwork and document how it adapts to Mac, Apple Watch, Apple TV and Apple Vision Pro, using each platform’s actual shape, safe area and layer requirements. Produce useful platform previews where tools permit.
+
+Do not enable new platforms, targets, extensions or distribution compatibility. Artwork compatibility does not establish that the app runs on another device. Ask before any such scope expansion.
+
+DELIVERY AND VERIFICATION
+- Save editable source artwork and clearly named exports in an organized location; keep exploratory files out of bundled app resources.
+- Integrate a valid icon document/asset configuration using supported tooling. Do not fabricate .icon document structures or claim a renamed image is a valid layered icon.
+- If a required graphical tool cannot be controlled, finish the source assets and provide exact remaining manual steps. Clearly identify the integration gap.
+- Compare before/after at large and small sizes, including Home Screen-sized previews.
+- Check default/light, dark, clear light/dark and tinted light/dark wherever supported. Try red, blue, green, purple and neutral tints, plus light and dark wallpapers.
+- Check normal and large Home Screen icon sizes, cropping and relevant system surfaces.
+- Build with Xcode’s BuildProject tool and inspect asset/compiler warnings after integration. Use simulator/device checks when available; distinguish them from design mockups.
+- Add no artificial unit tests for image assets. Run relevant existing checks if configuration changes warrant them.
+- Update project history and documentation with source files, decisions, integration details, verification and remaining manual checks.
+
+Proceed with routine scoped work. Ask only for material ambiguity, conflicting instructions, major identity changes or platform expansion. Report what changed, show before/after previews, and state exactly what was verified and what remains.
+
+END ORIGINAL PROMPT
+
+========================================================================
+APPENDIX A. STANDALONE CHATGPT ICON CONCEPTS — LATEST REVISION
+This is a ChatGPT design prompt, not a Codex implementation prompt.
+Source transcript line: 1915
+BEGIN ORIGINAL PROMPT
+
+Help me explore and generate improved app-icon concepts for my app, Red Computing. This is a fresh ChatGPT conversation outside Xcode. I am providing conversation logs for background, but you do not have access to my project, local files, or existing artwork unless I attach them here.
+
+Read the supplied logs for relevant context. Distinguish historical ideas from completed features. Follow this prompt for the current task, and ask if the logs reveal a material conflict.
+
+APP CONTEXT
+Red Computing is an educational PC-building app. Users can choose computer components, save builds, review compatibility information, compare GPU benchmark data, and read educational guides. Its visual identity centers on red and computer hardware.
+
+EXISTING ICON — DESCRIPTION, NOT AN ATTACHED REFERENCE
+The current icon is a square, detailed illustration of a red desktop PC tower against a nearly black, deep burgundy background.
+
+The tower fills most of the image and is shown from a three-quarter perspective. You can see its broad front panel on the right and its windowed side panel on the left, with a narrow view of the top. It stands upright on small feet.
+
+The front is a mostly uninterrupted red metal panel with rounded edges and subtle brushed texture. Near the top are a circular power button and two small rectangular USB ports. Narrow black ventilation slots run along the front panel’s side edges.
+
+The left side has a large, dark, glass-like window framed in red, with small visible corner screws. Simplified internal computer components appear through it: a CPU-cooler-like block, upright memory sticks, a horizontal graphics-card-like component, and darker equipment near the bottom. These details are predominantly dark red and black.
+
+Bright red highlights trace the tower’s upper edges and front contours. The side window and interior are substantially darker than the front. A restrained red glow and shadow beneath the case ground it against the background.
+
+The overall impression is a realistic, slightly stylized red metal computer tower. It contains no app name, lettering, manufacturer logos, or badges.
+
+Because you have only this description unless I provide an image, treat your work as an interpretation of the existing design. Do not claim an exact visual match.
+
+GOAL
+Explore the “refine the current tower” direction. Preserve the recognizable red PC tower identity while improving clarity, balance, craftsmanship and adaptability to Apple’s icon appearances.
+
+Potential weaknesses to address are the very dark interior, numerous tiny details, and limited separation between the case and background. These are design concerns to explore, not measured usability findings.
+
+CREATE FOUR VISUALLY DISTINCT CONCEPTS
+1. Faithful refinement: a rendered red tower closely following the description, with clearer lighting and cleaner details.
+2. Simplified tower: fewer internal details, stronger silhouette and excellent small-size readability.
+3. Sculpted tower: restrained metal/glass materials, deliberate depth and balanced highlights.
+4. Your strongest creative tower-based interpretation, clearly related to the same app and brand.
+
+Keep all four within the red computer-tower family. Avoid unrelated abstract logos, generic circuit-board backgrounds, excessive neon glow, text, badges, third-party branding, and imitation of another app’s icon.
+
+APPLE APPEARANCES AND DEVICE ADAPTATION
+Research current official Apple app-icon and Icon Composer guidance before giving production recommendations. Cite the relevant sources and state any uncertainty.
+
+For each concept, show:
+- A default/light treatment using a white or light background while retaining the red tower.
+- A complementary dark treatment.
+- A representative monochrome or tinted study.
+
+For the strongest concept, also explore clear light/dark and several tint colors. Preserve recognizable geometry and tonal separation when the red color is replaced.
+
+Label these as design studies unless they have actually been rendered and verified through Apple’s tools. Do not fake transparency with a checkerboard baked into the artwork or claim that a drawn glass effect is native Liquid Glass.
+
+Prioritize iPhone and iPad presentation. Show how the recommended design could adapt to Mac, Apple Watch, Apple TV and Apple Vision Pro using appropriate compositions rather than stretching a square image. Distinguish preparing artwork from making the app run on those platforms. Do not imply identical appearance options or asset formats apply everywhere.
+
+Plan for meaningful separated artwork layers, clean foreground edges, safe space for system masking, and high-resolution editable masters. Follow current platform-specific requirements instead of assuming one flattened PNG is a complete production solution.
+
+TOOLS
+Use the image-generation tools and connected Figma or Adobe plugin capabilities available in this chat. Check their actual capabilities first.
+
+Use image generation or Adobe editing for rendered artwork where appropriate, and Figma for layout, comparison or editable construction where supported. Choose tools by suitability, not brand preference.
+
+Generate actual visual concepts rather than only describing them. If image generation or a requested plugin action is unavailable, explain the limitation clearly and complete the useful work you can.
+
+Do not claim:
+- Access to Xcode, local project files or previous chats beyond what I supplied.
+- That Figma or Adobe is connected without checking.
+- That a raster image becomes editable vector artwork merely by being placed in an SVG or design file.
+- That files, layers, exports or links exist unless you actually created them.
+
+DELIVERABLES
+Provide:
+1. A labeled comparison board with the four concepts, keeping labels outside the icons.
+2. Individual high-resolution concept images and small-size previews.
+3. A concise assessment of each concept’s recognizability, small-size clarity, relationship to the existing identity, appearance adaptability and production effort.
+4. Your recommended direction, with reasons and an honest account of subjective tradeoffs.
+5. Genuine editable source files and separated exports where tools permit; otherwise, clearly identify what remains to be recreated or assembled in Icon Composer.
+
+Keep source artwork separate from preview mockups. Do not describe concepts as App Store-ready, system-validated or integrated into the app without that verification.
+
+Do not modify app code, publish anything, purchase assets or install software. Ask clarifying questions only where the answer materially affects the design; otherwise proceed with reasonable stated assumptions.
+
+Finish with a short summary of what you produced and what remains. Let me choose a concept before further refinement.
+
+END ORIGINAL PROMPT
+
+========================================================================
+APPENDIX B. ATTACHED-REFERENCE CHATGPT ICON CONCEPTS — SUPERSEDED
+This is a ChatGPT design prompt, not a Codex implementation prompt.
+Source transcript line: 1903
+BEGIN ORIGINAL PROMPT
+
+Create visual app-icon concepts for Red Computing using the attached current icon as the identity reference. Use available image-generation tools and the connected Figma or Adobe tools where they improve the result. Generate actual visual concepts, not only descriptions.
+
+CONTEXT
+Red Computing helps people plan PC builds, save builds, review compatibility information, compare GPU benchmark data, and read educational guides. Its current icon is a rendered red PC tower in three-quarter perspective, with a side window and a dark background.
+
+The preferred direction is “refine the current tower.” Preserve the red computer identity while exploring stronger execution.
+
+CREATE FOUR DISTINCT CONCEPTS
+1. A close refinement of the existing rendered tower.
+2. A cleaner tower with simplified interior components and stronger silhouette.
+3. A sculpted tower using restrained materials and clearer light/dark separation.
+4. Your strongest original tower-based interpretation for a recognizable app icon.
+
+Keep these within the same brand family. Avoid generic circuit-board patterns, unrelated abstract marks, text, badges, third-party logos and imitation of another app’s icon.
+
+DESIGN REQUIREMENTS
+Make the tower clear at small sizes. Improve the dark interior, reduce excessive microdetail, balance framing, and use controlled highlights rather than heavy glow. Ensure recognition depends on shape and tonal hierarchy as well as red.
+
+For each concept, show a default/light treatment with a white or light background and a dark treatment. Show representative monochrome/tinted and clear-appearance design studies. Keep the silhouette consistent across treatments.
+
+Research Apple’s current app-icon and Icon Composer guidance before preparing production recommendations. Clearly label appearance mockups as design studies; do not claim they reproduce actual system rendering.
+
+Prepare the designs for eventual layered Apple icon production: clear foreground edges, sensible layer separation, room for system masking, and reusable master artwork. Show how the strongest concept could adapt to square, circular and landscape platform compositions without merely stretching or cropping it.
+
+TOOL WORKFLOW
+First check what the connected tools can actually do.
+- Use image generation or Adobe editing capabilities for rendered concepts.
+- Use Figma for composition, comparison and editable construction where supported.
+- Favor iterative refinement of promising concepts over generating many superficial variations.
+- Preserve separate objects/layers where genuinely available.
+- Never claim a raster image is editable vector artwork simply because it is placed in an SVG or Figma file.
+- If the connector cannot perform a requested action, explain that specific limitation and continue with available tools. Do not invent files, links or completed edits.
+
+DELIVERABLES
+Provide a labeled comparison board, individual full-resolution concept images, and small-size previews. Keep labels outside the icon artwork.
+
+Give a short, candid assessment of each concept: recognizability, relationship to the existing icon, small-size clarity, appearance adaptability and production difficulty. Recommend one direction with reasons and acknowledge subjective judgments.
+
+Where tools permit, provide an editable Figma/Adobe source and genuine separated exports suitable for later Icon Composer assembly. Otherwise provide the best available images and a precise handoff describing what still needs to be recreated or separated.
+
+Do not claim these concepts are validated App Store assets or integrated into the app. Do not modify project code, publish, purchase assets or install additional software. Finish with a short included/not-included summary, then let me choose a concept before further refinement.
+
+END ORIGINAL PROMPT

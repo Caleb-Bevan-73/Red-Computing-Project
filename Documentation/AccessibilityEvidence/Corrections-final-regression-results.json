@@ -1,0 +1,153 @@
+{
+  "activeTestPlanName": "Red ComputingTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 19,
+    "skipped": 0,
+    "total": 19
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/3E4BC58D-C74B-4F71-BF8D-6CB7984B8567/RunAllTests/test-console-log-2026-12-04T20-16-37-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/3E4BC58D-C74B-4F71-BF8D-6CB7984B8567/RunAllTests/6011CF52-A803-4B3F-963E-9C3766DF0BA1.txt",
+  "results": [
+    {
+      "displayName": "catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "exactCPUAndBIOSSupportAreDistinguished()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/exactCPUAndBIOSSupportAreDistinguished()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "storageConnectionsAndPowerRequirementsAreChecked()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/storageConnectionsAndPowerRequirementsAreChecked()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "incompleteAndUnknownPartsDoNotPassChecks()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/incompleteAndUnknownPartsDoNotPassChecks()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "selectionReplacementRemovalAndConflictRecovery()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/selectionReplacementRemovalAndConflictRecovery()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+      "errorMessages": [],
+      "identifier": "ComponentBuildTests/versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "namingAndSwitchCancellationPreserveWork()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/namingAndSwitchCancellationPreserveWork()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "saveFailuresNeverSwitchOrMutateSavedBuilds()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/saveFailuresNeverSwitchOrMutateSavedBuilds()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "unnamedSaveFailureAndLoadFailurePreserveWork()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/unnamedSaveFailureAndLoadFailurePreserveWork()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "failedOpenPreservesDraft()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/failedOpenPreservesDraft()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "operationFeedbackReportsOnlyCompletedActions()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/operationFeedbackReportsOnlyCompletedActions()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "localStoreRoundTripMigrationAndCorruption()",
+      "errorMessages": [],
+      "identifier": "SavedBuildsTests/localStoreRoundTripMigrationAndCorruption()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "comparisonKeepsGPUStateWhenSwitchingCategories()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/comparisonKeepsGPUStateWhenSwitchingCategories()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "rankingsFollowResolutionAndHandleEmptyData()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/rankingsFollowResolutionAndHandleEmptyData()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "knowledgeSearchAndArticleNavigationRemainConsistent()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/knowledgeSearchAndArticleNavigationRemainConsistent()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    },
+    {
+      "displayName": "componentResourcesPreserveManufacturerAndGuideDestinations()",
+      "errorMessages": [],
+      "identifier": "ViewModelTests/componentResourcesPreserveManufacturerAndGuideDestinations()",
+      "state": "Passed",
+      "targetName": "Red ComputingTests"
+    }
+  ],
+  "schemeName": "Red ComputingTests",
+  "summary": "19 tests: 19 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 19,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/3E4BC58D-C74B-4F71-BF8D-6CB7984B8567/RunAllTests/Test-Red ComputingTests-2026.12.04_20-16-37--0500.xcresult"
+}

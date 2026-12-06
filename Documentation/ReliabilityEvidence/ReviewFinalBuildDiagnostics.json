@@ -1,0 +1,39 @@
+{
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 13.356,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/BuildProject/BuildProject-Log-20261204-235249.txt"
+  },
+  "checks": [
+    {
+      "check": "buildWarnings",
+      "result": {
+        "buildIsRunning": false,
+        "buildLogEntries": [],
+        "buildResult": "The build succeeded",
+        "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/55D9143B-F9E6-4CC8-A58D-23BE06FD2365/GetBuildLog/9B153C13-056F-44EC-9688-4F6245A9BFC3.txt",
+        "totalFound": 0,
+        "truncated": false
+      }
+    },
+    {
+      "check": "issueNavigator",
+      "result": {
+        "issues": [],
+        "totalFound": 0,
+        "truncated": false
+      }
+    },
+    {
+      "check": "diffCheck",
+      "result": {
+        "chunk_id": "21798b",
+        "wall_time_seconds": 0.000014625,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    }
+  ]
+}

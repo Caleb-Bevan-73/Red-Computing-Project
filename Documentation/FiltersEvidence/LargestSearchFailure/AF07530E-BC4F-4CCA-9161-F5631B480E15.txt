@@ -1,0 +1,249 @@
+Application, 0x1120b1680, pid: 3887, label: 'Red Computing' <App element pid: 3887>
+  Window (Main), 0x1120b1900, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372922368.4>
+    Other, 0x1120b1a40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4374028800.5>
+    Other, 0x1120b1b80, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4416621056.6>
+      Other, 0x1120b1cc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417474944.7>
+        Other, 0x1120b3700, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372956416.8>
+          Other, 0x1120b1f40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4568553248.9>
+            Other, 0x1120b2080, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4373349376.10>
+              Other, 0x1120b21c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4420404480.11>
+                Other, 0x1120b2300, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417652736.13>
+                  Other, 0x1120b2440, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372960256.15>
+                    Other, 0x1120b2580, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4568552608.18>
+                      Other, 0x1120b26c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4568552928.21>
+                        Other, 0x1120b1540, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417556992.24>
+                          NavigationBar, 0x1120b0a00, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'My Builds' <AX element pid: 3887, elementOrHash.elementID: 4417498368.31>
+                            StaticText, 0x1120b0b40, {{16.0, 28.0}, {267.0, 71.7}}, label: 'My Builds' <AX element pid: 3887, elementOrHash.elementID: 4417252352.405>
+                            StaticText, 0x1120b0c80, {{148.3, 56.3}, {93.3, 25.3}}, label: 'My Builds' <AX element pid: 3887, elementOrHash.elementID: 4417246720.406>
+                          Other, 0x1120b0dc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4374643136.32>
+                            Other, 0x1120b0f00, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417564160.41>
+                              Other, 0x1120b1040, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372932608.49>
+                                Other, 0x1120b1180, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4665825536.52>
+                                  ScrollView, 0x1120b12c0, {{0.0, 117.0}, {390.3, 383.0}} <AX element pid: 3887, elementOrHash.elementID: 4372876288.55>
+                                    Other, 0x1120b1400, {{0.0, -2369.7}, {390.3, 14708.7}} <AX element pid: 3887, elementOrHash.elementID: 4565193728.57>
+                                      StaticText, 0x1120b1e00, {{25.7, -2330.0}, {332.0, 155.1}}, label: 'RED COMPUTING / WORKSHOP' <AX element pid: 3887, elementOrHash.elementID: 4568555328.59>
+                                      StaticText, 0x1120b0640, {{24.0, -2158.9}, {312.0, 211.7}}, label: 'Your next build
+starts here.' <AX element pid: 3887, elementOrHash.elementID: 4568555488.60>
+                                      StaticText, 0x1120b0780, {{24.0, -1931.3}, {297.0, 373.3}}, label: 'Choose your parts. Understand your options. Build with confidence.' <AX element pid: 3887, elementOrHash.elementID: 4568555648.61>
+                                      StaticText, 0x1120b08c0, {{51.0, -1499.9}, {250.7, 133.0}}, label: 'Saved Builds' <AX element pid: 3887, elementOrHash.elementID: 4568555968.62>
+                                      StaticText, 0x1120b2800, {{44.0, -1350.9}, {237.7, 63.3}}, label: 'New Build' <AX element pid: 3887, elementOrHash.elementID: 4568556128.63>
+                                      StaticText, 0x1120b2940, {{44.0, -1271.6}, {302.3, 348.7}}, identifier: 'draftPersistenceStatus', label: 'Draft kept on this device · Choose components, then save your build.' <AX element pid: 3887, elementOrHash.elementID: 4568556288.64>
+                                      Button, 0x1120b2a80, {{44.0, -907.0}, {206.3, 90.0}}, label: 'Save' <AX element pid: 3887, elementOrHash.elementID: 4568556768.65>
+                                        StaticText, 0x1120b2bc0, {{64.7, -892.3}, {171.7, 65.4}}, label: 'Save' <AX element pid: 3887, elementOrHash.elementID: 4568556608.110>
+                                        Image, 0x1120b2d00, {{64.7, -892.3}, {46.0, 60.3}}, identifier: 'square.and.arrow.down', label: 'Download' <AX element pid: 3887, elementOrHash.elementID: 4568556448.111>
+                                      Button, 0x1120b2e40, {{44.0, -807.0}, {268.7, 151.3}}, label: 'Save as New' <AX element pid: 3887, elementOrHash.elementID: 4568557248.66>
+                                        StaticText, 0x1120b2f80, {{64.7, -792.3}, {234.0, 126.7}}, label: 'Save as New' <AX element pid: 3887, elementOrHash.elementID: 4568557088.112>
+                                        Image, 0x1120b30c0, {{64.7, -792.3}, {53.0, 65.3}}, identifier: 'doc.on.doc', label: 'Copy' <AX element pid: 3887, elementOrHash.elementID: 4568556928.113>
+                                      Button, 0x1120b3200, {{44.0, -645.7}, {206.7, 145.3}}, label: 'New Build' <AX element pid: 3887, elementOrHash.elementID: 4568557728.67>
+                                        StaticText, 0x1120b3340, {{64.7, -635.6}, {172.0, 125.3}}, label: 'New Build' <AX element pid: 3887, elementOrHash.elementID: 4568557568.114>
+                                        Image, 0x1120b3480, {{64.7, -625.7}, {43.0, 43.0}}, identifier: 'plus', label: 'Add' <AX element pid: 3887, elementOrHash.elementID: 4568557408.115>
+                                      Button, 0x1120b35c0, {{44.0, -484.3}, {297.0, 278.0}}, label: 'Share Current Configuration' <AX element pid: 3887, elementOrHash.elementID: 4568558208.68>
+                                        StaticText, 0x1120b3840, {{64.7, -469.7}, {262.3, 253.4}}, label: 'Share Current Configuration' <AX element pid: 3887, elementOrHash.elementID: 4568558048.116>
+                                        Image, 0x1120b3980, {{64.7, -469.7}, {46.0, 62.3}}, identifier: 'square.and.arrow.up', label: 'Share' <AX element pid: 3887, elementOrHash.elementID: 4568557888.117>
+                                      Button, 0x1120b3ac0, {{44.0, -196.3}, {254.0, 152.0}}, label: 'Import Build' <AX element pid: 3887, elementOrHash.elementID: 4568558688.69>
+                                        StaticText, 0x1120b3c00, {{64.7, -181.7}, {219.3, 127.4}}, label: 'Import Build' <AX element pid: 3887, elementOrHash.elementID: 4568558528.118>
+                                        Image, 0x1120b3d40, {{64.7, -181.7}, {46.0, 60.3}}, identifier: 'square.and.arrow.down', label: 'Download' <AX element pid: 3887, elementOrHash.elementID: 4568558368.119>
+                                      StaticText, 0x1120b3e80, {{44.0, -11.2}, {296.0, 125.3}}, label: 'Search saved builds' <AX element pid: 3887, elementOrHash.elementID: 4568558848.70>
+                                      SearchField, 0x1120bea80, {{44.0, 122.0}, {302.3, 64.0}}, identifier: 'savedBuildSearchField', label: 'Search saved builds', placeholderValue: 'Saved name or selected component', Keyboard Focused <AX element pid: 3887, elementOrHash.elementID: 4565172224.71>
+                                        Other, 0x1120bd2c0, {{44.0, 122.0}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView' <AX element pid: 3887, elementOrHash.elementID: 4571005568.252>
+                                          Other, 0x1120bd400, {{44.0, 122.0}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading' <AX element pid: 3887, elementOrHash.elementID: 4417515008.253>
+                                            Other, 0x1120bd540, {{36.8, 108.5}, {16.5, 16.5}} <AX element pid: 3887, elementOrHash.elementID: 4374653440.255>
+                                            Other, 0x1120bd680, {{44.0, 122.0}, {2.0, 0.0}} <AX element pid: 3887, elementOrHash.elementID: 4374653888.256>
+                                          Other, 0x1120bd7c0, {{44.0, 122.0}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading' <AX element pid: 3887, elementOrHash.elementID: 4417515520.254>
+                                            Other, 0x1120bd900, {{36.8, 108.5}, {16.5, 16.5}} <AX element pid: 3887, elementOrHash.elementID: 4374654336.257>
+                                            Other, 0x1120bda40, {{44.0, 122.0}, {2.0, 0.0}} <AX element pid: 3887, elementOrHash.elementID: 4374652992.258>
+                                        Other, 0x1120bdb80, {{44.0, 153.0}, {302.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 3887, elementOrHash.elementID: 4417503744.120>
+                                          Other, 0x1120bdcc0, {{47.0, 180.0}, {296.3, 3.0}} <AX element pid: 3887, elementOrHash.elementID: 4374648512.156>
+                                      StaticText, 0x1120bde00, {{44.0, 202.1}, {302.3, 116.7}}, identifier: 'savedBuildSearchCount', label: 'Results: 0 of 0 saved builds' <AX element pid: 3887, elementOrHash.elementID: 4568559008.72>
+                                      StaticText, 0x1120bdf40, {{44.0, 334.8}, {287.0, 580.7}}, label: 'No saved builds yet. Save a name for your current configuration—even if you haven’t chosen every part.' <AX element pid: 3887, elementOrHash.elementID: 4568559488.73>
+                                      StaticText, 0x1120be080, {{51.0, 981.4}, {265.3, 260.7}}, identifier: 'coreComponentsHeading', label: 'Your core components' <AX element pid: 3887, elementOrHash.elementID: 4568559808.74>
+                                      StaticText, 0x1120be1c0, {{44.0, 1260.1}, {302.3, 348.7}}, label: 'Choose one component in each category. Incomplete builds can be saved.' <AX element pid: 3887, elementOrHash.elementID: 4568559968.75>
+                                      StaticText, 0x1120be300, {{44.0, 1626.8}, {238.7, 63.3}}, label: 'Processor' <AX element pid: 3887, elementOrHash.elementID: 4568560128.76>
+                                      Button, 0x1120be440, {{44.0, 1698.0}, {280.3, 125.3}}, label: 'Choose Processor', value: Processor, No sele... <AX element pid: 3887, elementOrHash.elementID: 4568560768.77>
+                                        Button, 0x1120be580, {{44.0, 1698.0}, {280.3, 125.3}} <AX element pid: 3887, elementOrHash.elementID: 4419059712.121>
+                                          StaticText, 0x1120be6c0, {{44.0, 1698.0}, {280.3, 125.3}}, label: 'Choose Processor' <AX element pid: 3887, elementOrHash.elementID: 4568560448.158>
+                                          Image, 0x1120be800, {{50.7, 1704.7}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4568560288.159>
+                                      Button, 0x1120be940, {{44.0, 1831.3}, {274.7, 174.7}}, label: 'Browse CPU options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4568561088.78>
+                                      StaticText, 0x111248000, {{44.0, 2043.1}, {224.7, 125.3}}, label: 'Graphics card' <AX element pid: 3887, elementOrHash.elementID: 4568561248.79>
+                                      Button, 0x111248140, {{44.0, 2176.3}, {269.7, 187.3}}, label: 'Choose Graphics card', value: Graphics card, No ... <AX element pid: 3887, elementOrHash.elementID: 4568561888.80>
+                                        Button, 0x111248280, {{44.0, 2176.3}, {269.7, 187.3}} <AX element pid: 3887, elementOrHash.elementID: 4419060608.122>
+                                          StaticText, 0x1112483c0, {{44.0, 2176.3}, {269.7, 187.3}}, label: 'Choose Graphics card' <AX element pid: 3887, elementOrHash.elementID: 4568561568.161>
+                                          Image, 0x111248500, {{50.7, 2183.0}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4568561408.162>
+                                      Button, 0x111248640, {{44.0, 2371.7}, {275.3, 174.7}}, label: 'Browse GPU options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4568562048.81>
+                                      StaticText, 0x111248780, {{44.0, 2583.4}, {194.0, 125.3}}, label: 'Motherboard' <AX element pid: 3887, elementOrHash.elementID: 4568562208.82>
+                                      Button, 0x1112488c0, {{44.0, 2716.7}, {242.3, 187.3}}, label: 'Choose Motherboard', value: Motherboard, No se... <AX element pid: 3887, elementOrHash.elementID: 4568562848.83>
+                                        Button, 0x111248a00, {{44.0, 2716.7}, {242.3, 187.3}} <AX element pid: 3887, elementOrHash.elementID: 4419061504.123>
+                                          StaticText, 0x111248b40, {{44.0, 2716.7}, {242.3, 187.3}}, label: 'Choose Motherboard' <AX element pid: 3887, elementOrHash.elementID: 4568562528.164>
+                                          Image, 0x111248c80, {{50.7, 2723.3}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4568562368.165>
+                                      Button, 0x111248dc0, {{44.0, 2912.0}, {281.0, 232.7}}, label: 'Browse Motherboard options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4568563008.84>
+                                      StaticText, 0x111248f00, {{44.0, 3181.8}, {265.7, 63.3}}, label: 'Memory kit' <AX element pid: 3887, elementOrHash.elementID: 4568563168.85>
+                                      Button, 0x111249040, {{44.0, 3253.0}, {254.0, 187.3}}, label: 'Choose Memory kit', value: Memory kit, No sel... <AX element pid: 3887, elementOrHash.elementID: 4420354528.86>
+                                        Button, 0x111249180, {{44.0, 3253.0}, {254.0, 187.3}} <AX element pid: 3887, elementOrHash.elementID: 4419062400.124>
+                                          StaticText, 0x1112492c0, {{44.0, 3253.0}, {254.0, 187.3}}, label: 'Choose Memory kit' <AX element pid: 3887, elementOrHash.elementID: 4568563488.167>
+                                          Image, 0x111249400, {{50.7, 3259.7}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4568563328.168>
+                                      Button, 0x111249540, {{44.0, 3448.3}, {277.7, 174.7}}, label: 'Browse RAM options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4420360928.87>
+                                      StaticText, 0x111249680, {{44.0, 3660.1}, {197.7, 125.3}}, label: 'Storage drive' <AX element pid: 3887, elementOrHash.elementID: 4420362048.88>
+                                      Button, 0x1112497c0, {{44.0, 3793.3}, {243.0, 187.3}}, label: 'Choose Storage drive', value: Storage drive, No ... <AX element pid: 3887, elementOrHash.elementID: 4420363808.89>
+                                        Button, 0x111249900, {{44.0, 3793.3}, {243.0, 187.3}} <AX element pid: 3887, elementOrHash.elementID: 4419063296.125>
+                                          StaticText, 0x111249a40, {{44.0, 3793.3}, {243.0, 187.3}}, label: 'Choose Storage drive' <AX element pid: 3887, elementOrHash.elementID: 4420362368.170>
+                                          Image, 0x111249b80, {{50.7, 3800.0}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4420362208.171>
+                                      Button, 0x111249cc0, {{44.0, 3988.7}, {266.7, 232.7}}, label: 'Browse Storage options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4420363968.90>
+                                      StaticText, 0x111249e00, {{44.0, 4258.4}, {160.0, 125.3}}, label: 'Power supply' <AX element pid: 3887, elementOrHash.elementID: 4420364128.91>
+                                      Button, 0x111249f40, {{44.0, 4391.7}, {242.3, 187.3}}, label: 'Choose Power supply', value: Power supply, No s... <AX element pid: 3887, elementOrHash.elementID: 4420365088.92>
+                                        Button, 0x11124a080, {{44.0, 4391.7}, {242.3, 187.3}} <AX element pid: 3887, elementOrHash.elementID: 4419064192.126>
+                                          StaticText, 0x11124a1c0, {{44.0, 4391.7}, {242.3, 187.3}}, label: 'Choose Power supply' <AX element pid: 3887, elementOrHash.elementID: 4420364768.173>
+                                          Image, 0x11124a300, {{50.7, 4398.3}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 3887, elementOrHash.elementID: 4420364448.174>
+                                      Button, 0x11124a440, {{44.0, 4587.0}, {272.7, 174.7}}, label: 'Browse PSU options and compatibility' <AX element pid: 3887, elementOrHash.elementID: 4432520576.93>
+                                      StaticText, 0x11124a580, {{44.0, 4798.8}, {238.7, 153.3}}, label: '0 of 6 components selected' <AX element pid: 3887, elementOrHash.elementID: 4432513856.94>
+                                      StaticText, 0x11124a6c0, {{51.0, 5018.1}, {295.3, 195.7}}, label: 'Compatibility checks' <AX element pid: 3887, elementOrHash.elementID: 4432518656.95>
+                                      StaticText, 0x11124a800, {{44.0, 5229.8}, {292.3, 522.7}}, label: 'Checks cover documented parts and installation assumptions. Unknown does not mean compatible.' <AX element pid: 3887, elementOrHash.elementID: 4432518976.96>
+                                      StaticText, 0x11124a940, {{44.0, 5768.4}, {298.7, 411.4}}, label: 'Unknown, CPU/motherboard: select both parts with documented specifications.' <AX element pid: 3887, elementOrHash.elementID: 4665819136.97>
+                                        StaticText, 0x11124aa80, {{48.3, 5768.4}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4432524576.127>
+                                        Image, 0x11124abc0, {{48.3, 5772.7}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4432519296.128>
+                                        StaticText, 0x11124ad00, {{44.0, 5831.2}, {298.7, 348.7}}, label: 'CPU/motherboard: select both parts with documented specifications.' <AX element pid: 3887, elementOrHash.elementID: 4432523936.129>
+                                      StaticText, 0x11124ae40, {{44.0, 6195.8}, {293.7, 527.4}}, label: 'Unknown, RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.' <AX element pid: 3887, elementOrHash.elementID: 4665819776.98>
+                                        StaticText, 0x11124af80, {{48.3, 6195.8}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665819456.130>
+                                        Image, 0x11124b0c0, {{48.3, 6200.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665819296.131>
+                                        StaticText, 0x11124b200, {{44.0, 6258.6}, {293.7, 464.7}}, label: 'RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.' <AX element pid: 3887, elementOrHash.elementID: 4665819616.132>
+                                      StaticText, 0x11124b340, {{44.0, 6739.2}, {280.3, 469.4}}, label: 'Unknown, Storage: select a motherboard and drive to check interface and slot size.' <AX element pid: 3887, elementOrHash.elementID: 4665820416.99>
+                                        StaticText, 0x11124b480, {{48.3, 6739.2}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665820096.133>
+                                        Image, 0x11124b5c0, {{48.3, 6743.7}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665819936.134>
+                                        StaticText, 0x11124b700, {{44.0, 6802.0}, {280.3, 406.7}}, label: 'Storage: select a motherboard and drive to check interface and slot size.' <AX element pid: 3887, elementOrHash.elementID: 4665820256.135>
+                                      StaticText, 0x11124b840, {{44.0, 7224.6}, {302.3, 527.4}}, label: 'Unknown, GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.' <AX element pid: 3887, elementOrHash.elementID: 4665821056.100>
+                                        StaticText, 0x11124b980, {{48.3, 7224.6}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665820736.136>
+                                        Image, 0x11124bac0, {{48.3, 7229.0}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665820576.137>
+                                        StaticText, 0x11124bc00, {{44.0, 7287.4}, {302.3, 464.7}}, label: 'GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.' <AX element pid: 3887, elementOrHash.elementID: 4665820896.138>
+                                      StaticText, 0x11124bd40, {{44.0, 7768.0}, {302.3, 817.4}}, label: 'Unknown, Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation.' <AX element pid: 3887, elementOrHash.elementID: 4665821696.101>
+                                        StaticText, 0x11124be80, {{48.3, 7768.0}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665821376.139>
+                                        Image, 0x112158000, {{48.3, 7772.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665821216.140>
+                                        StaticText, 0x112158140, {{44.0, 7830.8}, {302.3, 754.7}}, label: 'Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation.' <AX element pid: 3887, elementOrHash.elementID: 4665821536.141>
+                                      StaticText, 0x112158280, {{44.0, 8601.4}, {290.7, 411.4}}, label: 'Unknown, Motherboard power: select a board and PSU to check ATX and EPS connections.' <AX element pid: 3887, elementOrHash.elementID: 4665822336.102>
+                                        StaticText, 0x1121583c0, {{48.3, 8601.4}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665822016.142>
+                                        Image, 0x112158500, {{48.3, 8606.0}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665821856.143>
+                                        StaticText, 0x112158640, {{44.0, 8664.2}, {290.7, 348.7}}, label: 'Motherboard power: select a board and PSU to check ATX and EPS connections.' <AX element pid: 3887, elementOrHash.elementID: 4665822176.144>
+                                      StaticText, 0x112158780, {{44.0, 9028.8}, {296.3, 1049.4}}, label: 'Unknown, Case dimensions, ATX motherboard/PSU mounting, GPU and cable clearance, CPU cooling, and front-panel connections are not checked. This is not a fully verified PC.' <AX element pid: 3887, elementOrHash.elementID: 4665822976.103>
+                                        StaticText, 0x1121588c0, {{48.3, 9028.8}, {271.3, 58.7}}, label: 'Unknown' <AX element pid: 3887, elementOrHash.elementID: 4665822656.145>
+                                        Image, 0x112158a00, {{48.3, 9033.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle' <AX element pid: 3887, elementOrHash.elementID: 4665822496.146>
+                                        StaticText, 0x112158b40, {{44.0, 9091.6}, {296.3, 986.7}}, label: 'Case dimensions, ATX motherboard/PSU mounting, GPU and cable clearance, CPU cooling, and front-panel connections are not checked. This is not a fully verified PC.' <AX element pid: 3887, elementOrHash.elementID: 4665822816.147>
+                                      StaticText, 0x112158c80, {{24.0, 10124.2}, {254.0, 133.0}}, label: 'Made for your build' <AX element pid: 3887, elementOrHash.elementID: 4665823136.104>
+                                      StaticText, 0x112158dc0, {{48.3, 10293.6}, {292.0, 559.3}}, label: 'Select components to unlock matching manufacturer resources.' <AX element pid: 3887, elementOrHash.elementID: 4665823456.105>
+                                      Button, 0x112158f00, {{24.0, 10887.0}, {342.3, 512.3}}, label: 'BUILD ESSENTIALS, Start with the platform, Sockets, motherboards, memory, and BIOS.' <AX element pid: 3887, elementOrHash.elementID: 4665824096.106>
+                                        StaticText, 0x112159040, {{44.0, 10906.9}, {250.7, 102.3}}, label: 'BUILD ESSENTIALS' <AX element pid: 3887, elementOrHash.elementID: 4665823616.148>
+                                        StaticText, 0x112159180, {{44.0, 11015.3}, {287.7, 125.3}}, label: 'Start with the platform' <AX element pid: 3887, elementOrHash.elementID: 4665823776.149>
+                                        StaticText, 0x1121592c0, {{44.0, 11146.6}, {302.3, 232.7}}, label: 'Sockets, motherboards, memory, and BIOS.' <AX element pid: 3887, elementOrHash.elementID: 4665823936.150>
+                                      Button, 0x112159400, {{24.0, 11413.3}, {342.3, 512.3}}, label: 'BUILD ESSENTIALS, Before you order, The physical checks a parts list cannot skip.' <AX element pid: 3887, elementOrHash.elementID: 4665824736.107>
+                                        StaticText, 0x112159540, {{44.0, 11433.3}, {250.7, 102.3}}, label: 'BUILD ESSENTIALS' <AX element pid: 3887, elementOrHash.elementID: 4665824256.151>
+                                        StaticText, 0x112159680, {{44.0, 11541.6}, {223.3, 125.3}}, label: 'Before you order' <AX element pid: 3887, elementOrHash.elementID: 4665824416.152>
+                                        StaticText, 0x1121597c0, {{44.0, 11672.9}, {302.3, 232.7}}, label: 'The physical checks a parts list cannot skip.' <AX element pid: 3887, elementOrHash.elementID: 4665824576.153>
+                                      Button, 0x112159900, {{24.0, 11951.7}, {342.3, 363.3}}, label: 'Explore performance comparisons' <AX element pid: 3887, elementOrHash.elementID: 4665825216.108>
+                                        StaticText, 0x112159a40, {{69.0, 11977.6}, {258.5, 311.3}}, label: 'Explore performance comparisons' <AX element pid: 3887, elementOrHash.elementID: 4665825056.154>
+                                        Image, 0x112159b80, {{69.0, 11989.3}, {40.3, 40.0}}, identifier: 'arrow.up.right', label: 'Up-Right Diagonal Arrow' <AX element pid: 3887, elementOrHash.elementID: 4665824896.155>
+                                    Other, 0x112159cc0, {{357.3, 117.0}, {30.0, 383.0}}, label: 'Vertical scroll bar, 39 pages', value: 17% <AX element pid: 3887, elementOrHash.elementID: 4417567744.58>
+                                      Other, 0x112159e00, {{384.3, 179.3}, {3.0, 36.0}} <AX element pid: 3887, elementOrHash.elementID: 4374648064.109>
+                                    Other, 0x112159f40, {{357.3, 117.0}, {30.0, 383.0}}, label: 'Vertical scroll bar, 39 pages', value: 17% <AX element pid: 3887, elementOrHash.elementID: 4417567744.58>
+                                      Other, 0x11215a080, {{384.3, 179.3}, {3.0, 36.0}} <AX element pid: 3887, elementOrHash.elementID: 4374648064.109>
+                          Toolbar, 0x11215a1c0, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar' <AX element pid: 3887, elementOrHash.elementID: 4417557504.33>
+                            Other, 0x11215a300, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4565196288.42>
+              Other, 0x11215a440, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372923392.12>
+                Other, 0x11215a580, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4374027776.14>
+                  Other, 0x11215a6c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4373370560.16>
+                    TabBar, 0x11215a800, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar' <AX element pid: 3887, elementOrHash.elementID: 4417493760.19>
+                      Other, 0x11215a940, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 3887, elementOrHash.elementID: 4373353984.22>
+                        Other, 0x11215aa80, {{58.0, 761.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4417653248.25>
+                        Other, 0x11215abc0, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 3887, elementOrHash.elementID: 4373365632.26>
+                          Button, 0x11215ad00, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected <AX element pid: 3887, elementOrHash.elementID: 4372926464.34>
+                            Image, 0x11215ae40, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer' <AX element pid: 3887, elementOrHash.elementID: 4420405120.43>
+                          Button, 0x11215af80, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare' <AX element pid: 3887, elementOrHash.elementID: 4372928512.35>
+                            Image, 0x11215b0c0, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis' <AX element pid: 3887, elementOrHash.elementID: 4420406400.44>
+                          Button, 0x11215b200, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn' <AX element pid: 3887, elementOrHash.elementID: 4372930560.36>
+                            Image, 0x11215b340, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf' <AX element pid: 3887, elementOrHash.elementID: 4420407680.45>
+                        Other, 0x11215b480, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 3887, elementOrHash.elementID: 4373366080.27>
+                        Other, 0x11215b5c0, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4420403200.28>
+                          Other, 0x11215b700, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373366976.37>
+                            Other, 0x11215b840, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373356032.46>
+                            Other, 0x11215b980, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373358080.47>
+                              Other, 0x11215bac0, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373367872.50>
+                                Other, 0x11215bc00, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373368320.53>
+                                  Other, 0x11215bd40, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373368768.56>
+                                Other, 0x11215be80, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373359104.54>
+                              Other, 0x11110c000, {{62.0, 765.0}, {94.0, 54.0}} <AX element pid: 3887, elementOrHash.elementID: 4373367424.51>
+                  Other, 0x11110c140, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4374028288.17>
+                    Other, 0x11110c280, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4372843520.20>
+                      Other, 0x11110c3c0, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4417653760.23>
+                        Other, 0x11110c500, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4417654272.29>
+                          Other, 0x11110c640, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4420408960.38>
+                            Other, 0x11110c780, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4373375936.48>
+                        Other, 0x11110c8c0, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4420409600.30>
+                          Other, 0x11110ca00, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 3887, elementOrHash.elementID: 4417655296.39>
+  Window, 0x11110cb40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4667179008.182>
+    Other, 0x11110cc80, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4374343168.184>
+      Other, 0x11110cdc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417651200.186>
+      Other, 0x11110cf00, {{0.0, 516.0}, {390.0, 328.0}} <AX element pid: 3887, elementOrHash.elementID: 4374346240.187>
+        Other, 0x11110d040, {{0.0, 516.0}, {390.0, 328.0}}, identifier: 'inputView' <AX element pid: 3887, elementOrHash.elementID: 4417184768.403>
+  Window, 0x11110d180, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4372849664.330>
+    Other, 0x11110d2c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 3887, elementOrHash.elementID: 4417202688.331>
+      Other, 0x11110d400, {{0.0, 516.0}, {390.0, 328.0}} <AX element pid: 3887, elementOrHash.elementID: 4682391424.332>
+        Other, 0x11110d540, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView' <AX element pid: 3887, elementOrHash.elementID: 4567013376.190>
+          Other, 0x11110d680, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4374656576.194>
+            Other, 0x11110d7c0, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'CenterPageView' <AX element pid: 3887, elementOrHash.elementID: 4571019008.199>
+              Other, 0x11110d900, {{0.0, -84.0}, {390.0, 1244.0}} <AX element pid: 3887, elementOrHash.elementID: 4374658368.204>
+                ScrollView, 0x11110da40, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4372337664.207>
+              Other, 0x11110db80, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4667212224.205>
+                Other, 0x11110dcc0, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4417555456.208>
+                  Other, 0x11110de00, {{0.0, 516.0}, {390.0, 44.0}}, label: 'Typing Predictions' <AX element pid: 3887, elementOrHash.elementID: 4420417920.246>
+                    Other, 0x11110df40, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4417560576.247>
+                      Other, 0x11110e080, {{0.0, 516.0}, {390.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4667213120.248>
+                        Button, 0x11110e1c0, {{0.0, 516.0}, {130.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4680902400.249>
+                        Button, 0x11110e300, {{130.0, 516.0}, {130.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4680903168.250>
+                        Button, 0x11110e440, {{260.0, 516.0}, {130.0, 44.0}} <AX element pid: 3887, elementOrHash.elementID: 4680903936.251>
+        Other, 0x11110e580, {{0.0, 516.0}, {390.0, 329.0}} <AX element pid: 3887, elementOrHash.elementID: 4682385600.334>
+          Other, 0x11110e6c0, {{0.0, 516.0}, {390.0, 329.0}} <AX element pid: 3887, elementOrHash.elementID: 4685810688.336>
+            Other, 0x11110e800, {{0.0, 516.0}, {390.0, 329.0}} <AX element pid: 3887, elementOrHash.elementID: 4667455872.339>
+        Other, 0x11110e940, {{0.0, 560.0}, {390.0, 226.0}} <AX element pid: 3887, elementOrHash.elementID: 4417559040.192>
+          Keyboard, 0x11110ea80, {{0.0, 560.0}, {390.0, 226.0}} <AX element pid: 3887, elementOrHash.elementID: 4567016448.196>
+            Other, 0x11110ebc0, {{0.0, 560.0}, {390.0, 226.0}} <AX element pid: 3887, elementOrHash.elementID: 4372937728.201>
+              Other, 0x11110ed00, {{0.0, 560.0}, {390.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview' <AX element pid: 3887, elementOrHash.elementID: 4372971520.206>
+                Key, 0x11110ee40, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 3887, elementOrHash.elementID: 4564837520.209>
+                Key, 0x11110ef80, {{4.7, 567.0}, {38.0, 54.0}}, label: 'q' <AX element pid: 3887, elementOrHash.elementID: 4564837280.210>
+                Key, 0x11110f0c0, {{42.7, 567.0}, {38.3, 54.0}}, label: 'w' <AX element pid: 3887, elementOrHash.elementID: 4564837360.211>
+                Key, 0x11110f200, {{81.0, 567.0}, {38.3, 54.0}}, label: 'e' <AX element pid: 3887, elementOrHash.elementID: 4564837440.212>
+                Key, 0x11110f340, {{119.3, 567.0}, {38.3, 54.0}}, label: 'r' <AX element pid: 3887, elementOrHash.elementID: 4564837760.213>
+                Key, 0x11110f480, {{157.7, 567.0}, {38.3, 54.0}}, label: 't' <AX element pid: 3887, elementOrHash.elementID: 4564838480.214>
+                Key, 0x11110f5c0, {{196.0, 567.0}, {38.3, 54.0}}, label: 'y' <AX element pid: 3887, elementOrHash.elementID: 4564837840.215>
+                Key, 0x11110f700, {{234.3, 567.0}, {38.3, 54.0}}, label: 'u' <AX element pid: 3887, elementOrHash.elementID: 4564837920.216>
+                Key, 0x11110f840, {{272.7, 567.0}, {38.3, 54.0}}, label: 'i' <AX element pid: 3887, elementOrHash.elementID: 4564838320.217>
+                Key, 0x11110f980, {{311.0, 567.0}, {38.3, 54.0}}, label: 'o' <AX element pid: 3887, elementOrHash.elementID: 4564838400.218>
+                Key, 0x11110fac0, {{349.3, 567.0}, {38.3, 54.0}}, label: 'p' <AX element pid: 3887, elementOrHash.elementID: 4564838000.219>
+                Key, 0x11110fc00, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 3887, elementOrHash.elementID: 4564838080.220>
+                Key, 0x11110fd40, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 3887, elementOrHash.elementID: 4564838160.221>
+                Key, 0x11110fe80, {{23.7, 621.0}, {38.3, 54.0}}, label: 'a' <AX element pid: 3887, elementOrHash.elementID: 4564838240.222>
+                Key, 0x111198000, {{62.0, 621.0}, {38.3, 54.0}}, label: 's' <AX element pid: 3887, elementOrHash.elementID: 4564838560.223>
+                Key, 0x111198140, {{100.3, 621.0}, {38.3, 54.0}}, label: 'd' <AX element pid: 3887, elementOrHash.elementID: 4564839280.224>
+                Key, 0x111198280, {{138.7, 621.0}, {38.3, 54.0}}, label: 'f' <AX element pid: 3887, elementOrHash.elementID: 4564838640.225>
+                Key, 0x1111983c0, {{177.0, 621.0}, {38.0, 54.0}}, label: 'g' <AX element pid: 3887, elementOrHash.elementID: 4564838720.226>
+                Key, 0x111198500, {{215.0, 621.0}, {38.3, 54.0}}, label: 'h' <AX element pid: 3887, elementOrHash.elementID: 4564839120.227>
+                Key, 0x111198640, {{253.3, 621.0}, {38.3, 54.0}}, label: 'j' <AX element pid: 3887, elementOrHash.elementID: 4564839200.228>
+                Key, 0x111198780, {{291.7, 621.0}, {38.3, 54.0}}, label: 'k' <AX element pid: 3887, elementOrHash.elementID: 4564838800.229>
+                Key, 0x1111988c0, {{330.0, 621.0}, {38.3, 54.0}}, label: 'l' <AX element pid: 3887, elementOrHash.elementID: 4564838880.230>
+                Key, 0x111198a00, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 3887, elementOrHash.elementID: 4564838960.231>
+                Button, 0x111198b40, {{4.7, 675.0}, {49.7, 54.0}}, identifier: 'shift', label: 'shift' <AX element pid: 3887, elementOrHash.elementID: 4564839040.232>
+                Key, 0x111198c80, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left' <AX element pid: 3887, elementOrHash.elementID: 4564839440.233>
+                Key, 0x111198dc0, {{62.0, 675.0}, {38.3, 54.0}}, label: 'z' <AX element pid: 3887, elementOrHash.elementID: 4564843680.234>
+                Key, 0x111198f00, {{100.3, 675.0}, {38.3, 54.0}}, label: 'x' <AX element pid: 3887, elementOrHash.elementID: 4564843280.235>
+                Key, 0x111199040, {{138.7, 675.0}, {38.3, 54.0}}, label: 'c' <AX element pid: 3887, elementOrHash.elementID: 4564843360.236>
+                Key, 0x111199180, {{177.0, 675.0}, {38.0, 54.0}}, label: 'v' <AX element pid: 3887, elementOrHash.elementID: 4564843600.237>
+                Key, 0x1111992c0, {{215.0, 675.0}, {38.3, 54.0}}, label: 'b' <AX element pid: 3887, elementOrHash.elementID: 4564843440.238>
+                Key, 0x111199400, {{253.3, 675.0}, {38.3, 54.0}}, label: 'n' <AX element pid: 3887, elementOrHash.elementID: 4564843520.239>
+                Key, 0x111199540, {{291.7, 675.0}, {38.3, 54.0}}, label: 'm' <AX element pid: 3887, elementOrHash.elementID: 4564843760.240>
+                Key, 0x111199680, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right' <AX element pid: 3887, elementOrHash.elementID: 4564844240.241>
+                Key, 0x1111997c0, {{337.7, 675.0}, {50.0, 54.0}}, identifier: 'delete', label: 'delete' <AX element pid: 3887, elementOrHash.elementID: 4564843840.242>
+                Key, 0x111199900, {{4.7, 729.0}, {95.7, 54.0}}, identifier: 'more', label: 'numbers' <AX element pid: 3887, elementOrHash.elementID: 4564843920.243>
+                Key, 0x111199a40, {{100.3, 729.0}, {191.3, 54.0}}, identifier: 'space', label: 'space' <AX element pid: 3887, elementOrHash.elementID: 4564844000.244>
+                Button, 0x111199b80, {{291.7, 729.0}, {96.0, 54.0}}, identifier: 'Search', label: 'search' <AX element pid: 3887, elementOrHash.elementID: 4564844080.245>
+        Other, 0x111199cc0, {{0.0, 560.0}, {390.0, 284.0}} <AX element pid: 3887, elementOrHash.elementID: 4417207808.335>
+          Button, 0x111199e00, {{8.5, 775.7}, {68.1, 68.7}}, label: 'Emoji' <AX element pid: 3887, elementOrHash.elementID: 4683223424.337>
+            StaticText, 0x111199f40, {{8.5, 775.7}, {0.0, 0.0}} <AX element pid: 3887, elementOrHash.elementID: 4417562624.340>
+          Button, 0x11119a080, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate' <AX element pid: 3887, elementOrHash.elementID: 4683224320.338>
+            StaticText, 0x11119a1c0, {{313.4, 775.4}, {0.0, 0.0}} <AX element pid: 3887, elementOrHash.elementID: 4417362432.341>
+          Button, 0x11119a300, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate' <AX element pid: 3887, elementOrHash.elementID: 4683224320.338>
+            StaticText, 0x11119a440, {{313.4, 775.4}, {0.0, 0.0}} <AX element pid: 3887, elementOrHash.elementID: 4417362432.341>
