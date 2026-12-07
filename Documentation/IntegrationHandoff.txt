@@ -1,3 +1,10 @@
+Current execution — 2026-12-07
+Merge is authorized into main ONLY; prior hold revoked. Current checkout main includes finished Caleb tip a45de1f via fast-forward. All three contributor branch tips remain unchanged. Independent David data/model/database/notice/tools are added and build successfully; full comparison UI/VM/test integration awaits explicit D1-D3 answers. Read MergeStatus.txt and IntegrationPlan.txt. Earlier no-start and isolated-integration-branch statements below are historical and superseded.
+
+Current update — 2026-12-07
+Explicit user clarification: do not start the merge yet. Save planning records only and await a later explicit instruction to begin integration/merge work.
+Caleb approved the recommended staged integration strategy. Read IntegrationPlan.txt for the saved plan and open behavior decisions; IntegrationReviewEvidence2026-12-06.json contains actual reviewed revisions/results. Finished branch a45de1f includes CalebsWork3236aa3; incoming comparisondavid5c21a66; shared ancestor e4efed5 verified. Five textual conflict files plus semantic API/behavior conflicts identified. No merge yet. Earlier initial-state/partner-location/no-confirmed-conflict statements below are historical and superseded by that review. Current checkout remains CalebsWorkFinished-PendingApproval; uncommitted review/planning documentation preserved.
+
 Red Computing — integration branch handoff
 2026-12-05
 

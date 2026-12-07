@@ -1,0 +1,82 @@
+Red Computing — staged integration plan
+Saved: 2026-12-07
+Status: Merge explicitly authorized on 2026-12-07, into main ONLY. Prior hold revoked. Contributor branch tips must remain unchanged. Caleb foundation is now on main; independent David data layer added. Comparison behavior decisions D1-D3 remain open, so the full David merge is not complete.
+
+Approval and scope
+Caleb selected the recommended route after the three-branch review, conditional on it making sense and following established software-development practice. This approves the strategy: use CalebsWorkFinished-PendingApproval as the integration foundation and reconcile David’s comparison changes in dependency order in a separate integration branch/worktree. It does not answer the unresolved comparison/link behavior questions or establish David’s individual approval of pending product changes. The preceding request was to save the plan after feedback for use when merging; this turn saves it without starting a merge.
+Mandatory MVVM, preservation of both contributors’ work, truthful verification and clarification of material conflicts remain in force. Resolve routine implementation details autonomously within the agreed behavior; ask only where intent conflicts, work may be lost, or a necessary requirement is unresolved.
+
+Reviewed inputs
+Shared ancestor/main: e4efed58c5a398dc59baecbfbed1f4b8f94e51dd
+CalebsWork: 3236aa336e6a533e565eac9b6ca39cc9955d695c
+CalebsWorkFinished-PendingApproval: a45de1fc124deac2877f77aa61cd04b6927e1ace
+comparisondavid: 5c21a668e58b6c1223bf26a5e035163272a4888c
+Finished includes CalebsWork. Do not independently replay the earlier Caleb branch.
+These local tips still match at this turn’s inspection; live origin was not refreshed this turn. Recheck tips, incoming uncommitted changes and active workspace ownership before implementation. If branches move, update the comparison and evidence instead of treating this plan as a patch against arbitrary newer code.
+Evidence: IntegrationReviewEvidence2026-12-06.json. Historical temporary source copies under /tmp are disposable; immutable Git commits are the recoverable source.
+
+Why this route
+David’s reviewed branch changes the GPU comparison system, learning entry and resource link behavior, while its component catalog, specifications, editable build configuration, storage, compatibility rules and editor owner remain identical to the shared ancestor. Caleb’s finished branch contains newer connected storage/sharing/onboarding/search/filter/accessibility/navigation contracts. Keeping that foundation narrows integration work without discarding David’s richer comparison model. This is a project-specific judgment, not a universal claim that every project should use this branching strategy.
+Alternatives considered: one large merge-and-repair pass (harder to isolate regressions); David as base and re-port Caleb’s features (unnecessarily broad integration surface); permanent parallel old/new comparison systems (duplicated behavior/state/maintenance). A temporary side-by-side demonstration remains an option if requested, not the chosen production architecture.
+
+Published practice checked 2026-12-07
+Pro Git, Maintaining a Project:
+https://git-scm.com/book/en/v2/Distributed-Git-Maintaining-a-Project
+Describes evaluating contributions in topic branches, comparing against the common ancestor, and testing integration before promoting it to stable branches. It describes several valid workflows; this plan does not require adopting Gitflow or extra permanent release branches.
+Git worktree:
+https://git-scm.com/docs/git-worktree
+Supports a separate working directory/index for an integration branch while retaining the original checkout. Worktrees share the repository/object database and refs; they are not an independent backup.
+GitHub, Resolving reviews:
+https://docs.github.com/en/pull-requests/concepts/resolving-reviews
+Supports reviewing changes, reproducing issues locally, addressing feedback and validating fixes before merge. No repository branch-protection setting or CI system was inspected/configured here; no claim that one already exists.
+
+Execution sequence
+1. Refresh inputs and preserve work.
+   Read current AGENTS/history/index and this plan. Inspect local and shared revisions, working trees, index, active agents and any new partner commits. Record exact reviewed tips and complete uncommitted/untracked scope. Preserve existing documentation changes too. No destructive clean/reset, blind stash, force push or shared-history rewrite.
+2. Prepare isolated integration and baseline evidence.
+   Latest instruction supersedes the original integration-branch proposal: perform integration only on main in the existing Xcode checkout. Keep all contributor branches unchanged. The finished Caleb tip was brought into main by fast-forward; no new integration branch was created. Verify supported target/SDK/resources and appropriate baseline builds/tests, using Xcode BuildProject for project builds and isolated fixtures/disposable simulator data for runtime checks. Baseline failures remain explicitly attributed, not hidden or automatically blamed on integration.
+3. Settle only behavior choices that block their implementation.
+   Use the decision ledger below. Continue independent data/resource inspection and compatible work while questions remain open. Do not assume choosing the overall strategy resolves contradictory product behavior.
+4. Combine the comparison data foundation.
+   Integrate GPU dataset/models, validation, SQLite resource/notice and offline import tools. Check resource membership in the built app, missing/corrupt resource behavior, unique IDs, study/unit/configuration validity and intentional multiple-system measurements. Do not run network import/regeneration merely to build the app. Do not silently replace saved editor IDs with GPU-database IDs or migrate unrelated saved formats.
+5. Reconcile the presentation pipeline.
+   Update the GPU view model and shared search/filter adapters/tests together when retiring GPUBenchmark/GPUResolution. Keep unit-aware study/measurement semantics, optional/missing values, approved matching/reset/highlight rules, distinct GPU versus measurement identity, and the authoritative editable workspace owner. Separate data loading/validation/domain rules from presentation coordination and view composition. No duplicate editable build or speculative generic framework.
+6. Integrate chart, learning, navigation and media.
+   Preserve one canonical Compare session where required. Introduce explicit typed destinations for new learning/catalog routes where programmatic reveal must control them; retain meaningful native Back/history and modal guards. Reconcile Learn search/category/count/empty-state behavior through models/view models. Apply the decided manufacturer-link policy. Retain accessible controls, large-text layout, readable chart alternatives and optional provenance explanations. Review existing onboarding screenshots/text against final screens; update only material inaccuracies within integration scope.
+7. Verify the dependency-complete result.
+   Resolve textual conflicts and semantic API dependencies before declaring the code buildable. Git cannot create a normal merge commit with unresolved index entries; staging logical resolutions is not the same as independently passing commits. Once the initial combined tree compiles, keep follow-up corrections reviewable and use small coherent commits when authorized. Do not record fake merge ancestry using a blanket ours/theirs strategy.
+   Run appropriate model/service suites covering both contributors’ intended contracts: study/unit/resolution changes, estimates, missing results, deterministic ordering, multiple contexts per GPU, selection/highlight, query/reset/locale handling and resource loading. Retain saved snapshot/draft, migration/recovery, sharing/import/unknown-field, component compatibility and guided-save protections.
+   Run focused iPhone/iPad native navigation/search/filter/chart/keyboard/large-text/contrast workflows and applicable regressions. Do not weaken assertions, add audit exclusions or remove tests solely to obtain green results. Human assistive-technology/physical-device limitations remain distinct.
+   Measure realistic cold data preparation and larger chart/query/workload refreshes before asserting efficiency or adding background-loading/caching infrastructure. Source reasoning and test duration are not responsiveness/energy measurements.
+8. Review and promote only the verified result.
+   Inspect the complete combined diff against both inputs, confirm accepted changes/features and original IDs remain accounted for, inspect raw warnings as well as structured diagnostics, and document actual revisions/results/remaining limits. Preserve both histories in a genuine merge where consistent with the agreed repository workflow. Do not rebase/force-push contributors’ published work. Final main-branch promotion, remote publication or deployment requires the applicable user instruction; this saved plan does not perform those actions.
+
+Confirmed review concerns to carry forward
+- Five textual-conflict files/ten regions in the prior temporary per-file simulation: GPUComparisonViewModel, GPUComparisonChartView, ComparisonView, KnowledgeView, PartResourceView.
+- ViewModelTests auto-merges textually but has a source-inferred incompatible legacy display-ID/selection assertion. Search/Filter/Navigation model/UI tests reference retired types and existing behavior too; preserve the coverage while adapting to approved semantics.
+- Deleted GPUBenchmark/GPUResolution still referenced by otherwise nonconflicting Caleb adapters/tests.
+- FPS thresholds cannot be reinterpreted as relative Index, CAD score or tokens/s. Retain study-specific units and criteria semantics.
+- Chart/list scope, hidden selection, reset and matching rules differ. David’s default raster-average is an Index with estimates, not native measured FPS.
+- Direct GPU learning/catalog links need deliberate integration with the finished branch’s typed Compare route/reveal logic; source-based risk still needs native verification.
+- David’s ad hoc Learn matching must not contradict shared search/category counts or onboarding access.
+- Manufacturer links are present on Caleb’s finished side and removed on David’s side.
+- Editor product IDs, comparison GPU IDs, aggregate families and measurement/system IDs are separate concepts.
+- SQLite checks confirm local integrity, not published-source accuracy, distribution permissions or universal performance accuracy. Preserve source notices/provenance; unresolved prior source questions remain unresolved.
+- Personal Xcode UI state is not feature behavior; do not accidentally use it to change another developer’s environment or signing/settings. Avoid unrelated cleanup.
+
+Decision ledger
+Approved: staged integration on the finished Caleb foundation in an isolated branch/worktree; retain MVVM and both contributors’ intended functionality/history.
+Open D1: Which study opens by default (native measured FPS versus relative index), and are estimates initially enabled? Keep FPS studies available and estimates clearly distinguished; exact default not inferred.
+Open D2: Does search/filtering affect the complete chart, only rankings, or explicitly separate scopes? Decide hidden highlight/selection retention, reset/search independence and handling thresholds across unit changes together. Existing Caleb behavior remains the reference until a change is agreed, not a license to silently discard David’s behavior.
+Open D3: Keep manufacturer links, remove them, or limit them by context? Recommendation is to retain accessible external links unless removal is confirmed as intended.
+Open coordination item: confirm whether there are newer unpublished component/core changes and record David’s review of pending changes. No new approval ritual is imposed on routine compatible implementation.
+
+Verification attribution
+2026-12-06 review: current finished Xcode build-for-testing passed0.958s; structured warning query0/Navigator0, raw log retained earlier AppIntents metadata warning. All78Caleb/84finished-target/43DavidSwift files passed syntax-only parsing; standalone icon script separately passed;5Python ASTs passed. Database integrity/references passed. No complete David iOS build, merged build or runtime suites performed in that review. Standalone Observation macro probe was blocked by environment sandbox and is not branch failure/pass evidence.
+2026-12-07 plan save: read-only local branch/status checks and official web research; documentation changes/whitespace validation only. No fresh app build/test/diagnostic/native run, code merge, branch/index change, commit, push or deployment.
+
+Handoff
+This is the selected strategy saved after Caleb’s feedback. Record answers under D1-D3 and update execution status as implementation proceeds. Do not ask Caleb to select the overall strategy again. Ask about actual unresolved choices before dependent code changes; record concrete questions/answers, accepted adaptations, checks and remaining work for the next chat.
+
+2026-12-07 execution update
+User explicitly started the merge and required main as the only destination. Read MergeStatus.txt for completed stages, exact verification and pending behavior decisions. Do not treat the older hold or integration-branch wording as current instructions. No remote push is inferred.

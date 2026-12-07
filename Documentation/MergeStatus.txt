@@ -1,0 +1,35 @@
+Red Computing — main integration status
+2026-12-07
+Status: In progress. Full merge NOT complete. Awaiting specific comparison behavior answers, not renewed permission for routine integration.
+
+Current authorization
+User explicitly started the merge, all code/resources/tests in scope, main ONLY as destination, contributor branches unchanged. The original integration-branch plan is superseded. No remote push/deployment requested. Do not ask the user to approve the overall route again.
+
+Completed
+- Confirmed local/live origin tips match reviewed revisions: Caleb3236aa3, finisheda45de1f, David5c21a66, maine4efed5 initially.
+- Preserved all five pending planning documents byte-for-byte to/tmp/red-main-merge-2026-12-07 and scoped stash950279f9b931843972b2ba0fbc859ee4ec6af492. Switched to main, fast-forwarded it to finisheda45de1f, then applied the exact stash and verified document hashes and all contributor tips. Kept the backup stash for recovery.
+- Caleb assets/media/design tooling/source/tests/docs are now included in main’s history through a45de1f; CalebsWork is its ancestor.
+- Imported eight independent incoming files exactly from David: GPUComparisonData.swift, GPUData.sqlite, GPUDataNotice.txt and five Tools/gpu_*/import_gpu_data.py scripts. No data regeneration/download. Models/services remain separate from presentation; new data is not yet wired into comparison UI.
+- Checked SQLite integrity/FKs/counts (1913GPUs,22studies,6416measurements), parsed five Python tools and verified SQLite/notice built app resources match source hashes.
+
+Actual verification
+- Xcode baseline build-for-testing on main’s unchanged Caleb foundation:10.934s pass.
+- Fresh full model/service suite:135passing executions/132functions,0failures/skips. Public xcresult independent summary agrees132functions, runtimeWarnings[]. Isolated tests run on existing disposable phone; hosted app may initialize its disposable store. Developer device/workspace not launched.
+- Incoming independent data/model compilation: BuildProject(buildForTesting:true)9.693s pass/errors[]. Both resources copied and hash-verified in built app. A prior1.544s incremental build happened after a failed scripted restore and is only baseline evidence; the corrected direct restore and9.693s build establish actual imported-source compilation.
+- RunCodeSnippet for runtime Bundle load timed out60s without output; not a passed runtime check or established app defect. SourceDB integrity and packaged-resource checks are separate positive evidence. No UI/device verification of integrated comparison performed yet.
+- Raw build log retains App Intents metadata-extraction/no-framework tool warning. Existing IntegrityReview records earlier supported-setting attempt rejected as unknown; do not add unused frameworks/private settings or suppressions to pretend it is fixed. Distinguish Apple tool/runtime warnings from Swift compiler/test failures.
+
+Pending — required before dependent comparison reconciliation
+D1: Default native measured FPS or David’s relative index with labeled estimates enabled? Both available in final design; default not inferred.
+D2: Proposed split: study/category/vendor/year define chart scope; text/minimum narrow rankings only; hidden highlights retained and Reset Filters preserves search. Alternative: David’s search/filters change chart and may replace hidden selection. Need explicit choice because existing tests/contracts conflict.
+D3: Retain accessible manufacturer links (recommended) or remove as David’s change does?
+Asynchronous questions sent; no reply received at this checkpoint. Continue independent compatible work, but do not pick answers merely because time passes.
+
+Remaining implementation
+Perform genuine comparisondavid merge on main, resolve GPU VM/chart/Comparison/Learn/resource integration and API-adapter/test migration consistently with answers; retain all intended features and both histories. Review default units/estimate provenance, measurement IDs, canonical routes, Learn counts/search/categories, accessibility and onboarding media. Adapt conflicting tests without deleting coverage; import/run incoming GPU tests and full relevant model/UI regressions. Preserve component catalog/storage/sharing/editor contracts.
+All incoming UI/VM/test files remain PENDING, not deliberately excluded. Personal Xcode UI state is not functional application code; decide/document preserving local versus importing that binary state rather than blindly overwriting it. No source branch is to be changed. Recheck current status and continuation commits before resuming.
+
+Evidence
+MergeEvidence/BaselineModels.json, BaselineModelsIndependentSummary.json, BaselineModelConsole.txt, BaselineModelSummary.txt, PreservationAndData.json. Input review: IntegrationReviewEvidence2026-12-06.json. Build/closing evidence recorded separately as available.
+
+Closing compatible-data stage: restored original Red Computing/iPhone18ProMax selection without launch; BuildProject(buildForTesting:true)13.182s passes/errors[], structured warning query0 and Navigator0. DataStageClosingChecks.json retains these and runtime snippet timeout. No comparison UI/model behavior decision inferred; actual incoming UI merge is still pending.

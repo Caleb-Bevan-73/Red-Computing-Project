@@ -1,0 +1,1657 @@
+{
+  "purpose": "Pre-merge inspection; recommendation awaits user feedback; no merge performed",
+  "branches": {
+    "CalebsWork": "3236aa336e6a533e565eac9b6ca39cc9955d695c",
+    "CalebsWorkFinished-PendingApproval": "a45de1fc124deac2877f77aa61cd04b6927e1ace",
+    "comparisondavid": "5c21a668e58b6c1223bf26a5e035163272a4888c"
+  },
+  "commonAncestor": "e4efed58c5a398dc59baecbfbed1f4b8f94e51dd",
+  "sourceInventory": {
+    "main": {
+      "sha": "e4efed58c5a398dc59baecbfbed1f4b8f94e51dd",
+      "code": [
+        {
+          "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+          "lines": 144,
+          "bytes": 11297,
+          "blob": "01deaeccb12c1f5093e3664ef251c4e21853b78d"
+        },
+        {
+          "path": "Red Computing/Models/BuildConfiguration.swift",
+          "lines": 58,
+          "bytes": 2000,
+          "blob": "ba4af89745ce28a9fdb06bdae5af2d3aacfade61"
+        },
+        {
+          "path": "Red Computing/Models/BuildWorkspace.swift",
+          "lines": 8,
+          "bytes": 275,
+          "blob": "76a92571582a0014f40e34c57714a2ca23fe808b"
+        },
+        {
+          "path": "Red Computing/Models/CompatibilityCheck.swift",
+          "lines": 15,
+          "bytes": 349,
+          "blob": "cb3ff0a666ba1b5e0effc188851858fe5d72ec73"
+        },
+        {
+          "path": "Red Computing/Models/ComponentCatalog.swift",
+          "lines": 84,
+          "bytes": 9248,
+          "blob": "932970135a9422bffe2143baf5d3e37625904f0a"
+        },
+        {
+          "path": "Red Computing/Models/ComponentSpecifications.swift",
+          "lines": 80,
+          "bytes": 2097,
+          "blob": "cfdd392c01f01dd615aa2cdfcc4aff4da8f9aca3"
+        },
+        {
+          "path": "Red Computing/Models/DemoResult.swift",
+          "lines": 6,
+          "bytes": 93,
+          "blob": "9f78c1cfdd10e79886eec0bbe26329c5e49dff9d"
+        },
+        {
+          "path": "Red Computing/Models/GPUBenchmark.swift",
+          "lines": 89,
+          "bytes": 5288,
+          "blob": "7a1fd3bf202cc3da5f7899cf72803012308e514f"
+        },
+        {
+          "path": "Red Computing/Models/GuideArticle.swift",
+          "lines": 40,
+          "bytes": 4051,
+          "blob": "90e319d320cddb43cce4ed87c522cbd6a2b90bb5"
+        },
+        {
+          "path": "Red Computing/Models/Part.swift",
+          "lines": 12,
+          "bytes": 257,
+          "blob": "c584da76d79696220942d6c2a77ad487e9a1c367"
+        },
+        {
+          "path": "Red Computing/Models/PartKind.swift",
+          "lines": 22,
+          "bytes": 539,
+          "blob": "2cfc547c0bf3df728a078e83508e5df44ac355ff"
+        },
+        {
+          "path": "Red Computing/Models/PartOption.swift",
+          "lines": 14,
+          "bytes": 506,
+          "blob": "8978211f6257189b737448213ba93a7bd94490bc"
+        },
+        {
+          "path": "Red Computing/Models/SavedBuild.swift",
+          "lines": 7,
+          "bytes": 155,
+          "blob": "3036a9b8b2c8272656616469148d13a3a8519b52"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStore.swift",
+          "lines": 48,
+          "bytes": 1800,
+          "blob": "5c01e666be5cdeb4ada0c0a23a4a45f8c9588067"
+        },
+        {
+          "path": "Red Computing/Red_ComputingApp.swift",
+          "lines": 17,
+          "bytes": 240,
+          "blob": "a44784457b45dedd55e7a6d59db10214b745b490"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+          "lines": 19,
+          "bytes": 511,
+          "blob": "a3188d32bf0e4c693ac66ae57ab80ffc647d1733"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopTheme.swift",
+          "lines": 5,
+          "bytes": 105,
+          "blob": "adf11594b75eecbecbffcd3cd95b42b239127779"
+        },
+        {
+          "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+          "lines": 17,
+          "bytes": 465,
+          "blob": "639762fe56b5a5af5aeb678980c3680f5a5cc839"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+          "lines": 29,
+          "bytes": 744,
+          "blob": "78807f239e4f78da13be1d21167c9555c7fc7deb"
+        },
+        {
+          "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+          "lines": 29,
+          "bytes": 789,
+          "blob": "88af6162da3ca4c7563f8b7c89984315da6490c6"
+        },
+        {
+          "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+          "lines": 23,
+          "bytes": 495,
+          "blob": "fdfa3f72e89fdbf4a6efa5638a6f726b818dbab4"
+        },
+        {
+          "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+          "lines": 272,
+          "bytes": 8808,
+          "blob": "6bd5259c376f32f2c4430ec9c3c2790e05364ab9"
+        },
+        {
+          "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+          "lines": 22,
+          "bytes": 771,
+          "blob": "f28c6a0cec0ec9cc89da755bb18037990925131e"
+        },
+        {
+          "path": "Red Computing/Views/ArticleDetailView.swift",
+          "lines": 33,
+          "bytes": 1212,
+          "blob": "91f6adadc1b37046a03ede0c6f54e61aedba860d"
+        },
+        {
+          "path": "Red Computing/Views/ArticleLinkView.swift",
+          "lines": 29,
+          "bytes": 1134,
+          "blob": "275ed1f5b6334b9d41ac50c2f46e101fc4f8dd8f"
+        },
+        {
+          "path": "Red Computing/Views/BuildCompatibilityView.swift",
+          "lines": 17,
+          "bytes": 584,
+          "blob": "d300106b2a8a53976f85940358f660c146588564"
+        },
+        {
+          "path": "Red Computing/Views/BuildNameView.swift",
+          "lines": 37,
+          "bytes": 1377,
+          "blob": "7b2faf8bfdfbd7742c9cff18693cb09a6e76f14e"
+        },
+        {
+          "path": "Red Computing/Views/ComparisonView.swift",
+          "lines": 64,
+          "bytes": 3236,
+          "blob": "7a8e6a74c34a4ea36fd45f0ede9daa68075ec9ef"
+        },
+        {
+          "path": "Red Computing/Views/CompatibilityCheckView.swift",
+          "lines": 17,
+          "bytes": 725,
+          "blob": "3ce5739e783bed864221c121066c7131045916d1"
+        },
+        {
+          "path": "Red Computing/Views/ContentView.swift",
+          "lines": 27,
+          "bytes": 611,
+          "blob": "2cf95a3aa2b08a84380e0cba91eba6b0d55ab9f9"
+        },
+        {
+          "path": "Red Computing/Views/GPUComparisonChartView.swift",
+          "lines": 119,
+          "bytes": 5732,
+          "blob": "b7e2e0de3f991f787282147ef5f1554be5bf6a61"
+        },
+        {
+          "path": "Red Computing/Views/KnowledgeView.swift",
+          "lines": 27,
+          "bytes": 999,
+          "blob": "82e52810c0fac6f3be0a7ddce4cf8414d6465a25"
+        },
+        {
+          "path": "Red Computing/Views/MyBuildsView.swift",
+          "lines": 69,
+          "bytes": 3270,
+          "blob": "5c658134240d2bd3cabe6e763bd36475ae6d4163"
+        },
+        {
+          "path": "Red Computing/Views/PageIntroView.swift",
+          "lines": 24,
+          "bytes": 665,
+          "blob": "bdad73e35e699a0c44265b7d1a4d4a477ad9e5ee"
+        },
+        {
+          "path": "Red Computing/Views/PartPickerView.swift",
+          "lines": 37,
+          "bytes": 1364,
+          "blob": "f0a27bda8e458b460710189c23c285366478239c"
+        },
+        {
+          "path": "Red Computing/Views/PartResourceView.swift",
+          "lines": 34,
+          "bytes": 1203,
+          "blob": "684ce5fc691457ccdc0bd5ec572e542cd62047c9"
+        },
+        {
+          "path": "Red Computing/Views/PartSelectionView.swift",
+          "lines": 37,
+          "bytes": 1623,
+          "blob": "0f0dab017de3cea5c4960317693a45aa8e4f7875"
+        },
+        {
+          "path": "Red Computing/Views/SavedBuildsView.swift",
+          "lines": 69,
+          "bytes": 3323,
+          "blob": "5e2e39fda9f1bbe827315abff0e4e0e705b52155"
+        },
+        {
+          "path": "Red ComputingTests/ComponentBuildTests.swift",
+          "lines": 207,
+          "bytes": 11169,
+          "blob": "461a1156e5fcfd852cb77cf52221bc3dba41b2ea"
+        },
+        {
+          "path": "Red ComputingTests/SavedBuildsTests.swift",
+          "lines": 191,
+          "bytes": 7672,
+          "blob": "4cd3fbb70f2c3561c85e9b5fa2321c7e55ee5d90"
+        },
+        {
+          "path": "Red ComputingTests/ViewModelTests.swift",
+          "lines": 60,
+          "bytes": 2693,
+          "blob": "7602db9df82917d1cad7094da18e769c21fb5afe"
+        }
+      ]
+    },
+    "CalebsWork": {
+      "sha": "3236aa336e6a533e565eac9b6ca39cc9955d695c",
+      "code": [
+        {
+          "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+          "lines": 168,
+          "bytes": 12316,
+          "blob": "80c770cfe631ae3e596cf75719d9fd158f3b6516"
+        },
+        {
+          "path": "Red Computing/Models/BuildConfiguration.swift",
+          "lines": 75,
+          "bytes": 3081,
+          "blob": "da6b5e0dea4ecf33dec900b49450682ef16e189e"
+        },
+        {
+          "path": "Red Computing/Models/BuildEditorDestination.swift",
+          "lines": 23,
+          "bytes": 844,
+          "blob": "6e14c0ad1efdfdc1d96d822e66162035ef0f02ce"
+        },
+        {
+          "path": "Red Computing/Models/BuildShareSnapshot.swift",
+          "lines": 76,
+          "bytes": 4270,
+          "blob": "c98be36e7fdbcdf8eb360e236278f7a844b1eb97"
+        },
+        {
+          "path": "Red Computing/Models/BuildTransferCodec.swift",
+          "lines": 167,
+          "bytes": 10202,
+          "blob": "2b989536d0cdd283f7ce4a13e8fc12b0a861ade0"
+        },
+        {
+          "path": "Red Computing/Models/BuildWorkspace.swift",
+          "lines": 8,
+          "bytes": 297,
+          "blob": "20ff3bafd05f792cf8657d88d6b751e938b50b07"
+        },
+        {
+          "path": "Red Computing/Models/CompatibilityCheck.swift",
+          "lines": 26,
+          "bytes": 672,
+          "blob": "b382828e24fd45731c8585d3aac7ea15a59c59d7"
+        },
+        {
+          "path": "Red Computing/Models/ComponentCatalog.swift",
+          "lines": 84,
+          "bytes": 9248,
+          "blob": "932970135a9422bffe2143baf5d3e37625904f0a"
+        },
+        {
+          "path": "Red Computing/Models/ComponentSpecifications.swift",
+          "lines": 80,
+          "bytes": 2097,
+          "blob": "cfdd392c01f01dd615aa2cdfcc4aff4da8f9aca3"
+        },
+        {
+          "path": "Red Computing/Models/DemoResult.swift",
+          "lines": 6,
+          "bytes": 93,
+          "blob": "9f78c1cfdd10e79886eec0bbe26329c5e49dff9d"
+        },
+        {
+          "path": "Red Computing/Models/FilterAdapters.swift",
+          "lines": 72,
+          "bytes": 4110,
+          "blob": "ee5f4516ab57e5a16988b3241335a47a33353b86"
+        },
+        {
+          "path": "Red Computing/Models/Filters.swift",
+          "lines": 190,
+          "bytes": 8049,
+          "blob": "89305143b4505bf95c483505cb6c1ba9e0454570"
+        },
+        {
+          "path": "Red Computing/Models/GPUBenchmark.swift",
+          "lines": 89,
+          "bytes": 5288,
+          "blob": "7a1fd3bf202cc3da5f7899cf72803012308e514f"
+        },
+        {
+          "path": "Red Computing/Models/GuideArticle.swift",
+          "lines": 40,
+          "bytes": 4051,
+          "blob": "90e319d320cddb43cce4ed87c522cbd6a2b90bb5"
+        },
+        {
+          "path": "Red Computing/Models/LocalSearch.swift",
+          "lines": 64,
+          "bytes": 2325,
+          "blob": "5081f1e411d968ce56efb3b604455eadd64c25bc"
+        },
+        {
+          "path": "Red Computing/Models/Onboarding.swift",
+          "lines": 76,
+          "bytes": 5466,
+          "blob": "6d87134f4fd86f64f4071c49d8d39f1d139d5b6e"
+        },
+        {
+          "path": "Red Computing/Models/Part.swift",
+          "lines": 12,
+          "bytes": 257,
+          "blob": "c584da76d79696220942d6c2a77ad487e9a1c367"
+        },
+        {
+          "path": "Red Computing/Models/PartKind.swift",
+          "lines": 22,
+          "bytes": 665,
+          "blob": "1a40402b42a75f6eb007e07530825709dad84f61"
+        },
+        {
+          "path": "Red Computing/Models/PartOption.swift",
+          "lines": 14,
+          "bytes": 506,
+          "blob": "8978211f6257189b737448213ba93a7bd94490bc"
+        },
+        {
+          "path": "Red Computing/Models/PortableBuild.swift",
+          "lines": 61,
+          "bytes": 2643,
+          "blob": "9ea26c528d90854520720b80bfd3800a283e6162"
+        },
+        {
+          "path": "Red Computing/Models/SavedBuild.swift",
+          "lines": 7,
+          "bytes": 177,
+          "blob": "ba2b763517fa82e4e3f8c375956890b12301e909"
+        },
+        {
+          "path": "Red Computing/Models/SearchAdapters.swift",
+          "lines": 71,
+          "bytes": 3573,
+          "blob": "77730c6c8d708ca94223df91fadf0a91e63e31ef"
+        },
+        {
+          "path": "Red Computing/Models/TransferJSON.swift",
+          "lines": 136,
+          "bytes": 5677,
+          "blob": "ec9ff511221603e31bdfe9fee8996a62e28fd345"
+        },
+        {
+          "path": "Red Computing/Models/WorkspaceStorageState.swift",
+          "lines": 54,
+          "bytes": 1560,
+          "blob": "8d2c9933a61d85ad0e59e42cb41c3df408825f01"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStore.swift",
+          "lines": 356,
+          "bytes": 16031,
+          "blob": "4baa330596e3d7d08646a70ce355a50ef22753cf"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+          "lines": 57,
+          "bytes": 2537,
+          "blob": "782b3a669d352736566503fe2b3609dfdcb5fad6"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+          "lines": 72,
+          "bytes": 3859,
+          "blob": "60e5305f7d4d48c539d5848775cd6c3c5fe06438"
+        },
+        {
+          "path": "Red Computing/Persistence/OnboardingSettings.swift",
+          "lines": 56,
+          "bytes": 2348,
+          "blob": "a6e1a04cd529030467fc87cfeed0b44bf63fd5bd"
+        },
+        {
+          "path": "Red Computing/Red_ComputingApp.swift",
+          "lines": 19,
+          "bytes": 316,
+          "blob": "fccdc8019e580a713b801bfa9ded39578bf594a1"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+          "lines": 19,
+          "bytes": 516,
+          "blob": "59f07da6e6e92523e95da13fc0bff89405371e2b"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopTheme.swift",
+          "lines": 71,
+          "bytes": 3148,
+          "blob": "0d22b119547606f8542609698324a9161f913e98"
+        },
+        {
+          "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+          "lines": 19,
+          "bytes": 560,
+          "blob": "34d6ba9d05f8d524f148e34852b07652aeb98ebb"
+        },
+        {
+          "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+          "lines": 127,
+          "bytes": 5207,
+          "blob": "90c713260cb0c36380132bed88058cabdb8bb339"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+          "lines": 29,
+          "bytes": 744,
+          "blob": "78807f239e4f78da13be1d21167c9555c7fc7deb"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+          "lines": 87,
+          "bytes": 4024,
+          "blob": "7ae787a6264ed874285c65cdef7ad88bb5568f26"
+        },
+        {
+          "path": "Red Computing/ViewModels/FilterViewModel.swift",
+          "lines": 135,
+          "bytes": 6127,
+          "blob": "46a50542aa3fab3ba1d083c107f6a6636d543897"
+        },
+        {
+          "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+          "lines": 69,
+          "bytes": 2669,
+          "blob": "5f80b96cab9530d079e174dee15582a2955b6146"
+        },
+        {
+          "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+          "lines": 51,
+          "bytes": 1846,
+          "blob": "563ad4f8239255b1058ad8e7c96917575e5bffa1"
+        },
+        {
+          "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+          "lines": 684,
+          "bytes": 31020,
+          "blob": "5e3d0b4a6673eb96f5f7815fe14c748c043fd707"
+        },
+        {
+          "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+          "lines": 85,
+          "bytes": 3127,
+          "blob": "e03c20764d799d62e272b3fcbf2deccf69b66f8d"
+        },
+        {
+          "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+          "lines": 207,
+          "bytes": 7448,
+          "blob": "afd94ea40696521e9d5f4444b9fc294e1786955d"
+        },
+        {
+          "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+          "lines": 22,
+          "bytes": 771,
+          "blob": "f28c6a0cec0ec9cc89da755bb18037990925131e"
+        },
+        {
+          "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+          "lines": 28,
+          "bytes": 1139,
+          "blob": "c619ff2cfe93f9fb0b0933a8b30416a60971dfe3"
+        },
+        {
+          "path": "Red Computing/Views/ArticleDetailView.swift",
+          "lines": 43,
+          "bytes": 1722,
+          "blob": "f477b226511ba67eb531b1b5ce300deb78c224a3"
+        },
+        {
+          "path": "Red Computing/Views/ArticleLinkView.swift",
+          "lines": 45,
+          "bytes": 1938,
+          "blob": "370762781f0f5bc5e58fe19eca737c0e40b7a32a"
+        },
+        {
+          "path": "Red Computing/Views/BuildCompatibilityView.swift",
+          "lines": 18,
+          "bytes": 652,
+          "blob": "456454126fb07d60a6ab279ed642d033bd2fd467"
+        },
+        {
+          "path": "Red Computing/Views/BuildNameView.swift",
+          "lines": 73,
+          "bytes": 3339,
+          "blob": "d1f9f35485657618713ac0ef86f47f0e09f1efec"
+        },
+        {
+          "path": "Red Computing/Views/BuildStorageStatusView.swift",
+          "lines": 138,
+          "bytes": 7497,
+          "blob": "0c418b0f1a878c752b8d323605823ea6c9fcbfcf"
+        },
+        {
+          "path": "Red Computing/Views/BuildTransferViews.swift",
+          "lines": 165,
+          "bytes": 8517,
+          "blob": "e69a49dce5ea40c14ffecdd344d7d440d06d4d37"
+        },
+        {
+          "path": "Red Computing/Views/ComparisonView.swift",
+          "lines": 101,
+          "bytes": 5368,
+          "blob": "5a81807614ed42488152b79df92d003a8caa9808"
+        },
+        {
+          "path": "Red Computing/Views/CompatibilityCheckView.swift",
+          "lines": 17,
+          "bytes": 753,
+          "blob": "922c1101a60c1f70f4e11a3980606e8026715c01"
+        },
+        {
+          "path": "Red Computing/Views/ContentView.swift",
+          "lines": 110,
+          "bytes": 4656,
+          "blob": "117dd9aed967d20a6a6a491e19d2b5388dc6e9e0"
+        },
+        {
+          "path": "Red Computing/Views/FilterViews.swift",
+          "lines": 181,
+          "bytes": 7903,
+          "blob": "bc70b2ab47db5542c010f9368acb3e6c91b06f7e"
+        },
+        {
+          "path": "Red Computing/Views/GPUComparisonChartView.swift",
+          "lines": 211,
+          "bytes": 11962,
+          "blob": "cea003af22b4abf35282a41d2a39c1a5ec6129f9"
+        },
+        {
+          "path": "Red Computing/Views/KnowledgeView.swift",
+          "lines": 89,
+          "bytes": 4658,
+          "blob": "25c38e65154ed49b2707bce1836fdc5ce168bf90"
+        },
+        {
+          "path": "Red Computing/Views/MyBuildsView.swift",
+          "lines": 148,
+          "bytes": 7954,
+          "blob": "ecd3d2491a444366a48a805cd4ed0118cc62c401"
+        },
+        {
+          "path": "Red Computing/Views/OnboardingMediaView.swift",
+          "lines": 58,
+          "bytes": 3050,
+          "blob": "0a122918206172c6dcf8d7f0bf9c1e6dbc937e92"
+        },
+        {
+          "path": "Red Computing/Views/OnboardingViews.swift",
+          "lines": 225,
+          "bytes": 12939,
+          "blob": "87e53929ccb8966838cc42713aa3ec736ddd63a5"
+        },
+        {
+          "path": "Red Computing/Views/PageIntroView.swift",
+          "lines": 27,
+          "bytes": 890,
+          "blob": "2e578259b1c2c2fb8e28d7e06655789af841cd32"
+        },
+        {
+          "path": "Red Computing/Views/PartPickerView.swift",
+          "lines": 70,
+          "bytes": 3477,
+          "blob": "6de83519c3fe8e5754bd1c081f59bf63a1332fba"
+        },
+        {
+          "path": "Red Computing/Views/PartResourceView.swift",
+          "lines": 48,
+          "bytes": 2141,
+          "blob": "9db2fad8fc007e366041e308be8f7a82661a1e22"
+        },
+        {
+          "path": "Red Computing/Views/PartSelectionView.swift",
+          "lines": 73,
+          "bytes": 4101,
+          "blob": "0ba8b1d16588851cbd4ca2f01abdca517b3f7687"
+        },
+        {
+          "path": "Red Computing/Views/SavedBuildsView.swift",
+          "lines": 108,
+          "bytes": 6274,
+          "blob": "485b47ca3fdbfda017adf4f086d558bdfc069fa6"
+        },
+        {
+          "path": "Red Computing/Views/ScopedSearchField.swift",
+          "lines": 42,
+          "bytes": 1685,
+          "blob": "71b4961c2d9416ffe43366c062d12cd729e9e810"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+          "lines": 269,
+          "bytes": 12756,
+          "blob": "35b0f8a6634050635d480ac60830175401cd028e"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+          "lines": 259,
+          "bytes": 14453,
+          "blob": "8f50db21549873e0aea7be1d48ba1706812379e7"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+          "lines": 557,
+          "bytes": 28074,
+          "blob": "289c28f8de2fa4cfa13d1c00a78d3cfe3813bd1c"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+          "lines": 448,
+          "bytes": 23188,
+          "blob": "71a26d88fdbfd6030681e45ef24d00e06ae268fa"
+        },
+        {
+          "path": "Red ComputingTests/BuildSharingTests.swift",
+          "lines": 460,
+          "bytes": 26973,
+          "blob": "ec54371a87640420820d3d5a7f590aec52d4a884"
+        },
+        {
+          "path": "Red ComputingTests/ComponentBuildTests.swift",
+          "lines": 231,
+          "bytes": 11877,
+          "blob": "6a7b95e7d4c3bc35a6bf96da1958f1a92653a0a2"
+        },
+        {
+          "path": "Red ComputingTests/FilterTests.swift",
+          "lines": 354,
+          "bytes": 21483,
+          "blob": "834bb78e8882747feaca2eb608e2ec237320ea39"
+        },
+        {
+          "path": "Red ComputingTests/OnboardingTests.swift",
+          "lines": 297,
+          "bytes": 13279,
+          "blob": "20005343da67c7f4405d66e40be15c2988ae2680"
+        },
+        {
+          "path": "Red ComputingTests/ReliableStateTests.swift",
+          "lines": 407,
+          "bytes": 17392,
+          "blob": "140fd0c5c0789c0903d0ef3272205c3e26c59408"
+        },
+        {
+          "path": "Red ComputingTests/SavedBuildsTests.swift",
+          "lines": 264,
+          "bytes": 10869,
+          "blob": "88f3d2f4b7c726895aea7cd48d5d589cab199fa8"
+        },
+        {
+          "path": "Red ComputingTests/SearchTests.swift",
+          "lines": 342,
+          "bytes": 19360,
+          "blob": "34b2c9f7fdeddda13b8da1033a59feb060603894"
+        },
+        {
+          "path": "Red ComputingTests/ViewModelTests.swift",
+          "lines": 64,
+          "bytes": 2915,
+          "blob": "dde8ae59e629cbdec62c110763295f7aa64a30be"
+        },
+        {
+          "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+          "lines": 332,
+          "bytes": 16722,
+          "blob": "3be46139b78f83471571fa47c4d83563c47bb776"
+        },
+        {
+          "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+          "lines": 117,
+          "bytes": 4508,
+          "blob": "bc0bb7889a5944187f9181cf9775638bb98fb4bb"
+        }
+      ]
+    },
+    "CalebsWorkFinished-PendingApproval": {
+      "sha": "a45de1fc124deac2877f77aa61cd04b6927e1ace",
+      "code": [
+        {
+          "path": "Design/AppIcon/Source/PrepareExports.swift",
+          "lines": 366,
+          "bytes": 19082,
+          "blob": "5227c4c9127100e387c9db8d627e778e5ec3e965"
+        },
+        {
+          "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+          "lines": 168,
+          "bytes": 12316,
+          "blob": "80c770cfe631ae3e596cf75719d9fd158f3b6516"
+        },
+        {
+          "path": "Red Computing/Models/BuildConfiguration.swift",
+          "lines": 75,
+          "bytes": 3081,
+          "blob": "da6b5e0dea4ecf33dec900b49450682ef16e189e"
+        },
+        {
+          "path": "Red Computing/Models/BuildEditorDestination.swift",
+          "lines": 24,
+          "bytes": 1044,
+          "blob": "03c4980afe205b0b63ca096f66ddc7c4cbe55011"
+        },
+        {
+          "path": "Red Computing/Models/BuildShareSnapshot.swift",
+          "lines": 76,
+          "bytes": 4270,
+          "blob": "c98be36e7fdbcdf8eb360e236278f7a844b1eb97"
+        },
+        {
+          "path": "Red Computing/Models/BuildTransferCodec.swift",
+          "lines": 167,
+          "bytes": 10202,
+          "blob": "2b989536d0cdd283f7ce4a13e8fc12b0a861ade0"
+        },
+        {
+          "path": "Red Computing/Models/BuildWorkspace.swift",
+          "lines": 8,
+          "bytes": 297,
+          "blob": "20ff3bafd05f792cf8657d88d6b751e938b50b07"
+        },
+        {
+          "path": "Red Computing/Models/CompatibilityCheck.swift",
+          "lines": 26,
+          "bytes": 672,
+          "blob": "b382828e24fd45731c8585d3aac7ea15a59c59d7"
+        },
+        {
+          "path": "Red Computing/Models/ComponentCatalog.swift",
+          "lines": 84,
+          "bytes": 9248,
+          "blob": "932970135a9422bffe2143baf5d3e37625904f0a"
+        },
+        {
+          "path": "Red Computing/Models/ComponentSpecifications.swift",
+          "lines": 80,
+          "bytes": 2097,
+          "blob": "cfdd392c01f01dd615aa2cdfcc4aff4da8f9aca3"
+        },
+        {
+          "path": "Red Computing/Models/DemoResult.swift",
+          "lines": 6,
+          "bytes": 93,
+          "blob": "9f78c1cfdd10e79886eec0bbe26329c5e49dff9d"
+        },
+        {
+          "path": "Red Computing/Models/FilterAdapters.swift",
+          "lines": 72,
+          "bytes": 4110,
+          "blob": "ee5f4516ab57e5a16988b3241335a47a33353b86"
+        },
+        {
+          "path": "Red Computing/Models/Filters.swift",
+          "lines": 190,
+          "bytes": 8049,
+          "blob": "89305143b4505bf95c483505cb6c1ba9e0454570"
+        },
+        {
+          "path": "Red Computing/Models/GPUBenchmark.swift",
+          "lines": 89,
+          "bytes": 5288,
+          "blob": "7a1fd3bf202cc3da5f7899cf72803012308e514f"
+        },
+        {
+          "path": "Red Computing/Models/GuideArticle.swift",
+          "lines": 47,
+          "bytes": 3941,
+          "blob": "b28a0f51b229031aca29a18bb0cb40451aa55a2a"
+        },
+        {
+          "path": "Red Computing/Models/LocalSearch.swift",
+          "lines": 64,
+          "bytes": 2325,
+          "blob": "5081f1e411d968ce56efb3b604455eadd64c25bc"
+        },
+        {
+          "path": "Red Computing/Models/Onboarding.swift",
+          "lines": 76,
+          "bytes": 5466,
+          "blob": "6d87134f4fd86f64f4071c49d8d39f1d139d5b6e"
+        },
+        {
+          "path": "Red Computing/Models/Part.swift",
+          "lines": 12,
+          "bytes": 257,
+          "blob": "c584da76d79696220942d6c2a77ad487e9a1c367"
+        },
+        {
+          "path": "Red Computing/Models/PartKind.swift",
+          "lines": 22,
+          "bytes": 665,
+          "blob": "1a40402b42a75f6eb007e07530825709dad84f61"
+        },
+        {
+          "path": "Red Computing/Models/PartOption.swift",
+          "lines": 14,
+          "bytes": 506,
+          "blob": "8978211f6257189b737448213ba93a7bd94490bc"
+        },
+        {
+          "path": "Red Computing/Models/PortableBuild.swift",
+          "lines": 61,
+          "bytes": 2643,
+          "blob": "9ea26c528d90854520720b80bfd3800a283e6162"
+        },
+        {
+          "path": "Red Computing/Models/SavedBuild.swift",
+          "lines": 7,
+          "bytes": 177,
+          "blob": "ba2b763517fa82e4e3f8c375956890b12301e909"
+        },
+        {
+          "path": "Red Computing/Models/SearchAdapters.swift",
+          "lines": 71,
+          "bytes": 3573,
+          "blob": "77730c6c8d708ca94223df91fadf0a91e63e31ef"
+        },
+        {
+          "path": "Red Computing/Models/TransferJSON.swift",
+          "lines": 136,
+          "bytes": 5677,
+          "blob": "ec9ff511221603e31bdfe9fee8996a62e28fd345"
+        },
+        {
+          "path": "Red Computing/Models/WorkspaceNavigation.swift",
+          "lines": 34,
+          "bytes": 930,
+          "blob": "96d9c02efbe53e4bb68b45dc14d203428bdcb9df"
+        },
+        {
+          "path": "Red Computing/Models/WorkspaceStorageState.swift",
+          "lines": 54,
+          "bytes": 1560,
+          "blob": "8d2c9933a61d85ad0e59e42cb41c3df408825f01"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStore.swift",
+          "lines": 356,
+          "bytes": 16031,
+          "blob": "4baa330596e3d7d08646a70ce355a50ef22753cf"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+          "lines": 57,
+          "bytes": 2537,
+          "blob": "782b3a669d352736566503fe2b3609dfdcb5fad6"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+          "lines": 72,
+          "bytes": 3859,
+          "blob": "60e5305f7d4d48c539d5848775cd6c3c5fe06438"
+        },
+        {
+          "path": "Red Computing/Persistence/OnboardingSettings.swift",
+          "lines": 56,
+          "bytes": 2348,
+          "blob": "a6e1a04cd529030467fc87cfeed0b44bf63fd5bd"
+        },
+        {
+          "path": "Red Computing/Red_ComputingApp.swift",
+          "lines": 19,
+          "bytes": 316,
+          "blob": "fccdc8019e580a713b801bfa9ded39578bf594a1"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+          "lines": 19,
+          "bytes": 516,
+          "blob": "59f07da6e6e92523e95da13fc0bff89405371e2b"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopTheme.swift",
+          "lines": 71,
+          "bytes": 3148,
+          "blob": "0d22b119547606f8542609698324a9161f913e98"
+        },
+        {
+          "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+          "lines": 23,
+          "bytes": 741,
+          "blob": "1fc52cd004ca59ccebdf707375c50d083dc4ecd7"
+        },
+        {
+          "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+          "lines": 127,
+          "bytes": 5207,
+          "blob": "c5d8ed5ae00f450f27b1a597f71fb166c38019e1"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+          "lines": 29,
+          "bytes": 744,
+          "blob": "78807f239e4f78da13be1d21167c9555c7fc7deb"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+          "lines": 87,
+          "bytes": 4024,
+          "blob": "7ae787a6264ed874285c65cdef7ad88bb5568f26"
+        },
+        {
+          "path": "Red Computing/ViewModels/FilterViewModel.swift",
+          "lines": 135,
+          "bytes": 6127,
+          "blob": "46a50542aa3fab3ba1d083c107f6a6636d543897"
+        },
+        {
+          "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+          "lines": 69,
+          "bytes": 2669,
+          "blob": "5f80b96cab9530d079e174dee15582a2955b6146"
+        },
+        {
+          "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+          "lines": 51,
+          "bytes": 1846,
+          "blob": "563ad4f8239255b1058ad8e7c96917575e5bffa1"
+        },
+        {
+          "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+          "lines": 684,
+          "bytes": 31020,
+          "blob": "5e3d0b4a6673eb96f5f7815fe14c748c043fd707"
+        },
+        {
+          "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+          "lines": 85,
+          "bytes": 3127,
+          "blob": "e03c20764d799d62e272b3fcbf2deccf69b66f8d"
+        },
+        {
+          "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+          "lines": 207,
+          "bytes": 7448,
+          "blob": "afd94ea40696521e9d5f4444b9fc294e1786955d"
+        },
+        {
+          "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+          "lines": 22,
+          "bytes": 771,
+          "blob": "f28c6a0cec0ec9cc89da755bb18037990925131e"
+        },
+        {
+          "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+          "lines": 28,
+          "bytes": 1139,
+          "blob": "c619ff2cfe93f9fb0b0933a8b30416a60971dfe3"
+        },
+        {
+          "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+          "lines": 30,
+          "bytes": 1120,
+          "blob": "585ab2f1ac848e8c68e42513c22c505848e9f2ee"
+        },
+        {
+          "path": "Red Computing/Views/ArticleDetailView.swift",
+          "lines": 44,
+          "bytes": 1803,
+          "blob": "ca9b3d8cd6a997c5f0bf10e03382d7780aa41504"
+        },
+        {
+          "path": "Red Computing/Views/ArticleLinkView.swift",
+          "lines": 40,
+          "bytes": 1702,
+          "blob": "c230d0f332e4f44970f5922698a400f2409ea027"
+        },
+        {
+          "path": "Red Computing/Views/BuildCompatibilityView.swift",
+          "lines": 18,
+          "bytes": 659,
+          "blob": "4389524856a23a7ceaebdb724517ec7c738605f5"
+        },
+        {
+          "path": "Red Computing/Views/BuildNameView.swift",
+          "lines": 73,
+          "bytes": 3339,
+          "blob": "d1f9f35485657618713ac0ef86f47f0e09f1efec"
+        },
+        {
+          "path": "Red Computing/Views/BuildSectionHeading.swift",
+          "lines": 38,
+          "bytes": 1383,
+          "blob": "0d17dca98e8326108732302f48ad94bf93ffb56d"
+        },
+        {
+          "path": "Red Computing/Views/BuildStorageStatusView.swift",
+          "lines": 138,
+          "bytes": 7497,
+          "blob": "0c418b0f1a878c752b8d323605823ea6c9fcbfcf"
+        },
+        {
+          "path": "Red Computing/Views/BuildTransferViews.swift",
+          "lines": 166,
+          "bytes": 8578,
+          "blob": "8f03c194f28af9462cbdc9fa7ab9832baee32b4e"
+        },
+        {
+          "path": "Red Computing/Views/ComparisonView.swift",
+          "lines": 113,
+          "bytes": 6339,
+          "blob": "aa4bfc8a8709076f6bc84ce951fd5d92ee3b34ae"
+        },
+        {
+          "path": "Red Computing/Views/CompatibilityCheckView.swift",
+          "lines": 17,
+          "bytes": 753,
+          "blob": "922c1101a60c1f70f4e11a3980606e8026715c01"
+        },
+        {
+          "path": "Red Computing/Views/ContentView.swift",
+          "lines": 114,
+          "bytes": 5218,
+          "blob": "6f6949720dd247c487cddecd4ea1ad52812b5094"
+        },
+        {
+          "path": "Red Computing/Views/FilterViews.swift",
+          "lines": 181,
+          "bytes": 7903,
+          "blob": "bc70b2ab47db5542c010f9368acb3e6c91b06f7e"
+        },
+        {
+          "path": "Red Computing/Views/GPUComparisonChartView.swift",
+          "lines": 211,
+          "bytes": 11962,
+          "blob": "cea003af22b4abf35282a41d2a39c1a5ec6129f9"
+        },
+        {
+          "path": "Red Computing/Views/GuideDestinationView.swift",
+          "lines": 43,
+          "bytes": 1576,
+          "blob": "8e196118fb621d66d03a536916cd4280239bf0b7"
+        },
+        {
+          "path": "Red Computing/Views/KnowledgeView.swift",
+          "lines": 90,
+          "bytes": 4714,
+          "blob": "85f003f289b8ac58e97ce64f4937846a14ccf1cb"
+        },
+        {
+          "path": "Red Computing/Views/MyBuildsView.swift",
+          "lines": 152,
+          "bytes": 8456,
+          "blob": "d6428ae36bdc9d6ce2c37e11cc0b1f269746a052"
+        },
+        {
+          "path": "Red Computing/Views/OnboardingMediaView.swift",
+          "lines": 58,
+          "bytes": 3050,
+          "blob": "0a122918206172c6dcf8d7f0bf9c1e6dbc937e92"
+        },
+        {
+          "path": "Red Computing/Views/OnboardingViews.swift",
+          "lines": 225,
+          "bytes": 12938,
+          "blob": "c185802af64ffc88d866538dd7d52945c2631d1c"
+        },
+        {
+          "path": "Red Computing/Views/PageIntroView.swift",
+          "lines": 27,
+          "bytes": 890,
+          "blob": "2e578259b1c2c2fb8e28d7e06655789af841cd32"
+        },
+        {
+          "path": "Red Computing/Views/PartPickerView.swift",
+          "lines": 70,
+          "bytes": 3477,
+          "blob": "6de83519c3fe8e5754bd1c081f59bf63a1332fba"
+        },
+        {
+          "path": "Red Computing/Views/PartResourceView.swift",
+          "lines": 46,
+          "bytes": 2212,
+          "blob": "51cfb891d60d50100e9ec4fd6a0ef2de1f0d2dc7"
+        },
+        {
+          "path": "Red Computing/Views/PartSelectionView.swift",
+          "lines": 73,
+          "bytes": 4101,
+          "blob": "0ba8b1d16588851cbd4ca2f01abdca517b3f7687"
+        },
+        {
+          "path": "Red Computing/Views/SavedBuildsView.swift",
+          "lines": 109,
+          "bytes": 6285,
+          "blob": "6d04ed63852823454e53ad0aba1b7edaa099a37b"
+        },
+        {
+          "path": "Red Computing/Views/ScopedSearchField.swift",
+          "lines": 43,
+          "bytes": 1733,
+          "blob": "e7897507d0c301a2185a8d8dc77c53f165ea44f1"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+          "lines": 345,
+          "bytes": 17013,
+          "blob": "8637749e787a9a657e5243c2a4058b08646fc6a9"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/NavigationUITests.swift",
+          "lines": 317,
+          "bytes": 15991,
+          "blob": "3759956b8fd8abd3cc6945228cf7170084880dea"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+          "lines": 264,
+          "bytes": 14580,
+          "blob": "e7b1e581c695499c0622347dd5020d44c7389079"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+          "lines": 615,
+          "bytes": 31870,
+          "blob": "5fa117c0e72374a3ea32e3aedf450a229032e9a0"
+        },
+        {
+          "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+          "lines": 483,
+          "bytes": 24874,
+          "blob": "5c985ca759430e7e999f3bbd2a839be05dd60617"
+        },
+        {
+          "path": "Red ComputingTests/BuildSharingTests.swift",
+          "lines": 493,
+          "bytes": 29112,
+          "blob": "01a14d055c6c7360ac61d3c5f15baf64a349cada"
+        },
+        {
+          "path": "Red ComputingTests/ComponentBuildTests.swift",
+          "lines": 231,
+          "bytes": 11877,
+          "blob": "6a7b95e7d4c3bc35a6bf96da1958f1a92653a0a2"
+        },
+        {
+          "path": "Red ComputingTests/FilterTests.swift",
+          "lines": 354,
+          "bytes": 21483,
+          "blob": "834bb78e8882747feaca2eb608e2ec237320ea39"
+        },
+        {
+          "path": "Red ComputingTests/NavigationTests.swift",
+          "lines": 144,
+          "bytes": 7154,
+          "blob": "fe63963217aed701b8b34fb4f76c08547fa41f14"
+        },
+        {
+          "path": "Red ComputingTests/OnboardingTests.swift",
+          "lines": 297,
+          "bytes": 13279,
+          "blob": "20005343da67c7f4405d66e40be15c2988ae2680"
+        },
+        {
+          "path": "Red ComputingTests/ReliableStateTests.swift",
+          "lines": 407,
+          "bytes": 17392,
+          "blob": "140fd0c5c0789c0903d0ef3272205c3e26c59408"
+        },
+        {
+          "path": "Red ComputingTests/SavedBuildsTests.swift",
+          "lines": 264,
+          "bytes": 10869,
+          "blob": "88f3d2f4b7c726895aea7cd48d5d589cab199fa8"
+        },
+        {
+          "path": "Red ComputingTests/SearchTests.swift",
+          "lines": 342,
+          "bytes": 19360,
+          "blob": "34b2c9f7fdeddda13b8da1033a59feb060603894"
+        },
+        {
+          "path": "Red ComputingTests/ViewModelTests.swift",
+          "lines": 64,
+          "bytes": 2915,
+          "blob": "dde8ae59e629cbdec62c110763295f7aa64a30be"
+        },
+        {
+          "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+          "lines": 332,
+          "bytes": 16722,
+          "blob": "3be46139b78f83471571fa47c4d83563c47bb776"
+        },
+        {
+          "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+          "lines": 117,
+          "bytes": 4508,
+          "blob": "bc0bb7889a5944187f9181cf9775638bb98fb4bb"
+        }
+      ]
+    },
+    "comparisondavid": {
+      "sha": "5c21a668e58b6c1223bf26a5e035163272a4888c",
+      "code": [
+        {
+          "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+          "lines": 144,
+          "bytes": 11297,
+          "blob": "01deaeccb12c1f5093e3664ef251c4e21853b78d"
+        },
+        {
+          "path": "Red Computing/Models/BuildConfiguration.swift",
+          "lines": 58,
+          "bytes": 2000,
+          "blob": "ba4af89745ce28a9fdb06bdae5af2d3aacfade61"
+        },
+        {
+          "path": "Red Computing/Models/BuildWorkspace.swift",
+          "lines": 8,
+          "bytes": 275,
+          "blob": "76a92571582a0014f40e34c57714a2ca23fe808b"
+        },
+        {
+          "path": "Red Computing/Models/CompatibilityCheck.swift",
+          "lines": 15,
+          "bytes": 349,
+          "blob": "cb3ff0a666ba1b5e0effc188851858fe5d72ec73"
+        },
+        {
+          "path": "Red Computing/Models/ComponentCatalog.swift",
+          "lines": 84,
+          "bytes": 9248,
+          "blob": "932970135a9422bffe2143baf5d3e37625904f0a"
+        },
+        {
+          "path": "Red Computing/Models/ComponentSpecifications.swift",
+          "lines": 80,
+          "bytes": 2097,
+          "blob": "cfdd392c01f01dd615aa2cdfcc4aff4da8f9aca3"
+        },
+        {
+          "path": "Red Computing/Models/DemoResult.swift",
+          "lines": 6,
+          "bytes": 93,
+          "blob": "9f78c1cfdd10e79886eec0bbe26329c5e49dff9d"
+        },
+        {
+          "path": "Red Computing/Models/GPUComparisonData.swift",
+          "lines": 196,
+          "bytes": 7413,
+          "blob": "02b0ea2235ed2d98c1c69105c3aaa2e9c1b3a0c2"
+        },
+        {
+          "path": "Red Computing/Models/GuideArticle.swift",
+          "lines": 40,
+          "bytes": 4051,
+          "blob": "90e319d320cddb43cce4ed87c522cbd6a2b90bb5"
+        },
+        {
+          "path": "Red Computing/Models/Part.swift",
+          "lines": 12,
+          "bytes": 257,
+          "blob": "c584da76d79696220942d6c2a77ad487e9a1c367"
+        },
+        {
+          "path": "Red Computing/Models/PartKind.swift",
+          "lines": 22,
+          "bytes": 539,
+          "blob": "2cfc547c0bf3df728a078e83508e5df44ac355ff"
+        },
+        {
+          "path": "Red Computing/Models/PartOption.swift",
+          "lines": 14,
+          "bytes": 506,
+          "blob": "8978211f6257189b737448213ba93a7bd94490bc"
+        },
+        {
+          "path": "Red Computing/Models/SavedBuild.swift",
+          "lines": 7,
+          "bytes": 155,
+          "blob": "3036a9b8b2c8272656616469148d13a3a8519b52"
+        },
+        {
+          "path": "Red Computing/Persistence/BuildStore.swift",
+          "lines": 48,
+          "bytes": 1800,
+          "blob": "5c01e666be5cdeb4ada0c0a23a4a45f8c9588067"
+        },
+        {
+          "path": "Red Computing/Red_ComputingApp.swift",
+          "lines": 17,
+          "bytes": 240,
+          "blob": "a44784457b45dedd55e7a6d59db10214b745b490"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+          "lines": 19,
+          "bytes": 511,
+          "blob": "a3188d32bf0e4c693ac66ae57ab80ffc647d1733"
+        },
+        {
+          "path": "Red Computing/Styling/WorkshopTheme.swift",
+          "lines": 5,
+          "bytes": 105,
+          "blob": "adf11594b75eecbecbffcd3cd95b42b239127779"
+        },
+        {
+          "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+          "lines": 17,
+          "bytes": 465,
+          "blob": "639762fe56b5a5af5aeb678980c3680f5a5cc839"
+        },
+        {
+          "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+          "lines": 29,
+          "bytes": 744,
+          "blob": "78807f239e4f78da13be1d21167c9555c7fc7deb"
+        },
+        {
+          "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+          "lines": 246,
+          "bytes": 10917,
+          "blob": "fe1e4bca172ad2321ac50fc00e7f6b53c297a2a9"
+        },
+        {
+          "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+          "lines": 23,
+          "bytes": 495,
+          "blob": "fdfa3f72e89fdbf4a6efa5638a6f726b818dbab4"
+        },
+        {
+          "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+          "lines": 272,
+          "bytes": 8808,
+          "blob": "6bd5259c376f32f2c4430ec9c3c2790e05364ab9"
+        },
+        {
+          "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+          "lines": 22,
+          "bytes": 771,
+          "blob": "f28c6a0cec0ec9cc89da755bb18037990925131e"
+        },
+        {
+          "path": "Red Computing/Views/ArticleDetailView.swift",
+          "lines": 33,
+          "bytes": 1212,
+          "blob": "91f6adadc1b37046a03ede0c6f54e61aedba860d"
+        },
+        {
+          "path": "Red Computing/Views/ArticleLinkView.swift",
+          "lines": 29,
+          "bytes": 1134,
+          "blob": "275ed1f5b6334b9d41ac50c2f46e101fc4f8dd8f"
+        },
+        {
+          "path": "Red Computing/Views/BuildCompatibilityView.swift",
+          "lines": 17,
+          "bytes": 584,
+          "blob": "d300106b2a8a53976f85940358f660c146588564"
+        },
+        {
+          "path": "Red Computing/Views/BuildNameView.swift",
+          "lines": 37,
+          "bytes": 1377,
+          "blob": "7b2faf8bfdfbd7742c9cff18693cb09a6e76f14e"
+        },
+        {
+          "path": "Red Computing/Views/ComparisonView.swift",
+          "lines": 73,
+          "bytes": 4048,
+          "blob": "6332b686bcae459146c5ca3e2bf918d41034491c"
+        },
+        {
+          "path": "Red Computing/Views/CompatibilityCheckView.swift",
+          "lines": 17,
+          "bytes": 725,
+          "blob": "3ce5739e783bed864221c121066c7131045916d1"
+        },
+        {
+          "path": "Red Computing/Views/ContentView.swift",
+          "lines": 27,
+          "bytes": 611,
+          "blob": "2cf95a3aa2b08a84380e0cba91eba6b0d55ab9f9"
+        },
+        {
+          "path": "Red Computing/Views/GPUComparisonChartView.swift",
+          "lines": 419,
+          "bytes": 21306,
+          "blob": "a4ec0f09c10d13f694e8412e80c234c5271b0b54"
+        },
+        {
+          "path": "Red Computing/Views/GPULearningView.swift",
+          "lines": 81,
+          "bytes": 9938,
+          "blob": "0c316101cd29faa757340fcce9bfad4acb1ab9f0"
+        },
+        {
+          "path": "Red Computing/Views/KnowledgeView.swift",
+          "lines": 34,
+          "bytes": 1449,
+          "blob": "83e0f2a602ce47d9b8bcee754c4436b77182429c"
+        },
+        {
+          "path": "Red Computing/Views/MyBuildsView.swift",
+          "lines": 69,
+          "bytes": 3270,
+          "blob": "5c658134240d2bd3cabe6e763bd36475ae6d4163"
+        },
+        {
+          "path": "Red Computing/Views/PageIntroView.swift",
+          "lines": 24,
+          "bytes": 665,
+          "blob": "bdad73e35e699a0c44265b7d1a4d4a477ad9e5ee"
+        },
+        {
+          "path": "Red Computing/Views/PartPickerView.swift",
+          "lines": 37,
+          "bytes": 1364,
+          "blob": "f0a27bda8e458b460710189c23c285366478239c"
+        },
+        {
+          "path": "Red Computing/Views/PartResourceView.swift",
+          "lines": 29,
+          "bytes": 995,
+          "blob": "0559f0ba7d723d1b180f2cb61aa9ff2766915936"
+        },
+        {
+          "path": "Red Computing/Views/PartSelectionView.swift",
+          "lines": 37,
+          "bytes": 1623,
+          "blob": "0f0dab017de3cea5c4960317693a45aa8e4f7875"
+        },
+        {
+          "path": "Red Computing/Views/SavedBuildsView.swift",
+          "lines": 69,
+          "bytes": 3323,
+          "blob": "5e2e39fda9f1bbe827315abff0e4e0e705b52155"
+        },
+        {
+          "path": "Red ComputingTests/ComponentBuildTests.swift",
+          "lines": 207,
+          "bytes": 11169,
+          "blob": "461a1156e5fcfd852cb77cf52221bc3dba41b2ea"
+        },
+        {
+          "path": "Red ComputingTests/GPUComparisonTests.swift",
+          "lines": 382,
+          "bytes": 20985,
+          "blob": "50f4c219a97326968e0c26edfdad1f29b3916c0f"
+        },
+        {
+          "path": "Red ComputingTests/SavedBuildsTests.swift",
+          "lines": 191,
+          "bytes": 7672,
+          "blob": "4cd3fbb70f2c3561c85e9b5fa2321c7e55ee5d90"
+        },
+        {
+          "path": "Red ComputingTests/ViewModelTests.swift",
+          "lines": 47,
+          "bytes": 2072,
+          "blob": "7e2ab3c3b7857bb81107b9ad9fe22c3b8f35b6c9"
+        },
+        {
+          "path": "Tools/gpu_average.py",
+          "lines": 30,
+          "bytes": 2536,
+          "blob": "40bdc7c55a2da643df57d15f1db58a9335c4e7cc"
+        },
+        {
+          "path": "Tools/gpu_estimates.py",
+          "lines": 134,
+          "bytes": 9768,
+          "blob": "13dda19c7c84604c07b3cf1c2b2f7d41a9f0d56d"
+        },
+        {
+          "path": "Tools/gpu_mobile_workstation.py",
+          "lines": 67,
+          "bytes": 4713,
+          "blob": "c3b7619147011539bee80753000e22114038854e"
+        },
+        {
+          "path": "Tools/gpu_sqlite.py",
+          "lines": 41,
+          "bytes": 2476,
+          "blob": "c9dd577365605590a39c22f262d47a273fa1a9b3"
+        },
+        {
+          "path": "Tools/import_gpu_data.py",
+          "lines": 415,
+          "bytes": 24471,
+          "blob": "643e2d7e7b3b5080d59fed02bf0ff19a689e03c4"
+        }
+      ]
+    }
+  },
+  "syntaxOnlyChecks": {
+    "CalebsWork": {
+      "exitCode": 0,
+      "targetSwiftFiles": 78,
+      "diagnosticCharacters": 0
+    },
+    "CalebsWorkFinished-PendingApproval": {
+      "exitCode": 0,
+      "targetSwiftFiles": 84,
+      "diagnosticCharacters": 0
+    },
+    "comparisondavid": {
+      "exitCode": 0,
+      "targetSwiftFiles": 43,
+      "diagnosticCharacters": 0
+    },
+    "icon-script": {
+      "exitCode": 0,
+      "diagnosticCharacters": 0
+    }
+  },
+  "temporaryTextMergeSimulations": {
+    "CalebsWork": [
+      {
+        "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/ComparisonView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/GPUComparisonChartView.swift",
+        "conflictRegions": 6
+      },
+      {
+        "path": "Red Computing/Views/KnowledgeView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/PartResourceView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red ComputingTests/ViewModelTests.swift",
+        "conflictRegions": 0
+      }
+    ],
+    "CalebsWorkFinished-PendingApproval": [
+      {
+        "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/ComparisonView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/GPUComparisonChartView.swift",
+        "conflictRegions": 6
+      },
+      {
+        "path": "Red Computing/Views/KnowledgeView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red Computing/Views/PartResourceView.swift",
+        "conflictRegions": 1
+      },
+      {
+        "path": "Red ComputingTests/ViewModelTests.swift",
+        "conflictRegions": 0
+      }
+    ]
+  },
+  "database": {
+    "sha256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+    "bytes": 6656000,
+    "gpus": 1913,
+    "studies": 22,
+    "measurements": 6416,
+    "estimatedRows": 5250,
+    "integrityCheck": "ok",
+    "foreignKeyViolations": 0,
+    "invalidStudyOptionReferences": 0,
+    "defaultDesktop1440IndexPoints": 215,
+    "defaultDesktop1440EstimatedPoints": 129
+  },
+  "freshXcodeBaseline": {
+    "branch": "a45de1fc124deac2877f77aa61cd04b6927e1ace",
+    "buildForTesting": true,
+    "success": true,
+    "elapsedSeconds": 0.958,
+    "structuredWarningCount": 0,
+    "navigatorIssues": 0,
+    "testsExecuted": false,
+    "rawLogRetainsAppIntentsMetadataWarning": true,
+    "rawLogWarningNote": "Incremental build log retains Metadata extraction skipped, no AppIntents.framework dependency found, from an earlier task timestamp; no new Swift warning in structured query."
+  },
+  "limits": [
+    "Every file inventoried and syntax/reference scanned; manual inspection focused on all overlapping changes and connected domain/storage/sharing/onboarding/navigation/search/filter/chart contracts, rather than claiming every test body or historical attachment was read verbatim.",
+    "David full iOS app build and tests not run; no merged app built.",
+    "Temporary original-source command-line model probe blocked by Observation macro sandbox; not counted as branch compilation failure or runtime verification.",
+    "Initial syntax batch incorrectly combined standalone icon script with app sources; corrected by parsing standalone script separately, all final syntax checks pass.",
+    "Initial trivial merge-tree stdout contained SQLite binary and failed UTF-8 decoding; raw-byte handling corrected.",
+    "Published benchmark sources and data-rights/account settings not independently reverified; database checks establish local integrity only."
+  ],
+  "officialReferences": [
+    "https://git-scm.com/docs/git-merge",
+    "https://git-scm.com/docs/git-worktree",
+    "https://developer.apple.com/documentation/swiftui/understanding-the-navigation-stack",
+    "https://developer.apple.com/documentation/charts",
+    "https://developer.apple.com/documentation/swiftui/view/accessibilitychartdescriptor(_:)"
+  ]
+}

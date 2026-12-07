@@ -1,0 +1,77 @@
+{
+  "originalBranchTips": {
+    "main": "e4efed58c5a398dc59baecbfbed1f4b8f94e51dd",
+    "CalebsWork": "3236aa336e6a533e565eac9b6ca39cc9955d695c",
+    "CalebsWorkFinished-PendingApproval": "a45de1fc124deac2877f77aa61cd04b6927e1ace",
+    "comparisondavid": "5c21a668e58b6c1223bf26a5e035163272a4888c"
+  },
+  "unchangedContributorBranches": true,
+  "planningBackupStash": "950279f9b931843972b2ba0fbc859ee4ec6af492",
+  "incomingData": {
+    "files": [
+      {
+        "path": "Red Computing/Models/GPUComparisonData.swift",
+        "sha256": "bcbc46a3a9138b9908b9d659eb790efbca2ec8be082f2891291f78910539db9e",
+        "bytes": 7413
+      },
+      {
+        "path": "Red Computing/Models/GPUData.sqlite",
+        "sha256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+        "bytes": 6656000
+      },
+      {
+        "path": "Red Computing/Models/GPUDataNotice.txt",
+        "sha256": "eee9ac2a4d7d36171f3f89c7e1ee9563cdb883b82d2763c0097a4d7ad98ae0fe",
+        "bytes": 14851
+      },
+      {
+        "path": "Tools/gpu_average.py",
+        "sha256": "81fa04cce8801453a39c5bf8c594d8511f93cc274a0b01051b298298056f4dee",
+        "bytes": 2536
+      },
+      {
+        "path": "Tools/gpu_estimates.py",
+        "sha256": "a56565c1c4357214d40ac04eb7764982cab09b714e880c826565e952ec98a984",
+        "bytes": 9768
+      },
+      {
+        "path": "Tools/gpu_mobile_workstation.py",
+        "sha256": "840f5520051412812aaa4546df5ab18bea66c73a318ea8b77df74c18af8bee4b",
+        "bytes": 4713
+      },
+      {
+        "path": "Tools/gpu_sqlite.py",
+        "sha256": "cf34acdd4ba16d06c828ee4693ef9ca003f2aa0a0a09b3d732e5273f895a09d6",
+        "bytes": 2476
+      },
+      {
+        "path": "Tools/import_gpu_data.py",
+        "sha256": "0ab8b9143de234f6d5cd0bb490fe85dd6dbbebf3070532d6baa850cd8199fdaa",
+        "bytes": 24471
+      }
+    ],
+    "checks": {
+      "integrity": [
+        [
+          "ok"
+        ]
+      ],
+      "foreignKeys": [],
+      "counts": {
+        "gpu": 1913,
+        "study": 22,
+        "measurement": 6416
+      }
+    }
+  },
+  "builtResources": [
+    {
+      "resource": "GPUData.sqlite",
+      "builtCopyMatches": true
+    },
+    {
+      "resource": "GPUDataNotice.txt",
+      "builtCopyMatches": true
+    }
+  ]
+}
