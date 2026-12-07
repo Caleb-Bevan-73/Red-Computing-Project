@@ -1,0 +1,30 @@
+{
+  "device": "Red Computing Accessibility iPhone Disposable",
+  "udid": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+  "initialFailure": "NavigationUITests/testKeyboardVisibleNamingActions(): software keyboard not hittable despite exact delivered text",
+  "nativeWindowSelection": "Window menu selected Red Computing Accessibility iPhone Disposable (iOS 27.2); other listed entry has same device name and is unchecked",
+  "hardwareBefore": "checked (AXMenuItemMarkChar U+2713)",
+  "intervention": "Clicked only checked Device > Keyboard > Simulate Hardware Keyboard in DeviceHub via macOS accessibility scripting",
+  "immediateMenuRead": "checked (stale same-transaction read)",
+  "independentFreshRead": "missing value / unchecked",
+  "scope": "Native disposable-device test setting only. No private preference/global defaults edits, no app code change, no rendered-keyboard pass inferred; rerun strict tests pending.",
+  "toolLimits": "Restricted simctl and osascript could not access host services; authorized executions succeeded. Several background/dynamic menu retrievals failed before single-transaction foreground menu inspection.",
+  "subsequentPositiveEvidence": {
+    "test": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+    "durationSeconds": 350.314,
+    "state": "passed",
+    "keyboardFrame": [
+      0,
+      560,
+      390,
+      226
+    ],
+    "visibleIntersection": [
+      0,
+      560,
+      390,
+      226
+    ],
+    "checks": "Exact entered name, visible area >=100 in both dimensions, actual hittable actions above keyboard with >=44-point height, successful save. Original Navigation keyboard case still needs rerun."
+  }
+}

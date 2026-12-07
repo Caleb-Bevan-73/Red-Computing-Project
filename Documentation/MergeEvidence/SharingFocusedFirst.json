@@ -1,0 +1,27 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 1,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/test-console-log-2026-12-07T12-45-59-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/A51E7FC8-241F-49DA-95D9-61DB1E2B89DB.txt",
+  "results": [
+    {
+      "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "1 tests: 1 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.07_12-45-59--0500.xcresult"
+}

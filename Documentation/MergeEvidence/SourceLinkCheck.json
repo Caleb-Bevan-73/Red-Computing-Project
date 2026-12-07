@@ -1,0 +1,249 @@
+{
+  "scope": "Literal HTTP URLs in current Swift sources; not external links in the unwired GPU database, nor human browser rendering verification.",
+  "client": "System curl with certificate verification enabled. Python client failed local issuer validation; preserved separately. HTTP 403/429 or timeouts do not establish broken links.",
+  "results": [
+    {
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "references": [
+        "Red Computing/Models/GPUBenchmark.swift",
+        "Red Computing/Views/GPUComparisonChartView.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "contentType": "text/html; charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000092149/processors.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.intel.com/content/www/us/en/support/articles/000092149/processors.html",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/technologies/dlss/",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.nvidia.com/en-us/geforce/technologies/dlss/",
+      "contentType": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "curlExit": 92,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "contentType": null,
+      "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
+    },
+    {
+      "url": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "curlExit": 92,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "contentType": null,
+      "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
+    },
+    {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 92,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "contentType": null,
+      "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 92,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "contentType": null,
+      "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+      "contentType": "text/html; charset=UTF-8",
+      "error": null
+    },
+    {
+      "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/techspec/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/techspec/",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/helpdesk_cpu?model2Name=TUF-GAMING-B650-PLUS-WIFI",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/helpdesk_cpu?model2Name=TUF-GAMING-B650-PLUS-WIFI",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.asus.com/in/supportonly/tuf%20gaming%20z790-plus%20wifi/helpdesk_qvl_cpu/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.asus.com/in/supportonly/tuf%20gaming%20z790-plus%20wifi/helpdesk_qvl_cpu/",
+      "contentType": "text/html;charset=utf-8",
+      "error": null
+    },
+    {
+      "url": "https://www.kingston.com/datasheets/KF548C38BBK2-32.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.kingston.com/datasheets/KF548C38BBK2-32.pdf",
+      "contentType": "application/pdf",
+      "error": null
+    },
+    {
+      "url": "https://www.kingston.com/datasheets/KF548C38BBK2-64.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.kingston.com/datasheets/KF548C38BBK2-64.pdf",
+      "contentType": "application/pdf",
+      "error": null
+    },
+    {
+      "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift",
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "contentType": "application/pdf",
+      "error": null
+    },
+    {
+      "url": "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift",
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "curlExit": 0,
+      "status": 200,
+      "finalURL": "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+      "contentType": "text/html; charset=utf-8",
+      "error": null
+    }
+  ],
+  "http1Retry": [
+    {
+      "url": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "curlExit": 28,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "error": "curl: (28) Operation timed out after 15005 milliseconds with 0 bytes received"
+    },
+    {
+      "url": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "curlExit": 28,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "error": "curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received"
+    },
+    {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "curlExit": 28,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "error": "curl: (28) Operation timed out after 15007 milliseconds with 0 bytes received"
+    },
+    {
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "curlExit": 28,
+      "status": 0,
+      "finalURL": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "error": "curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received"
+    }
+  ],
+  "webRetrieval": [
+    {
+      "url": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "pageTitle": "AMD FSR Technologies",
+      "result": "Web open returned matching HTML documentation/page text (reported crawled today or yesterday); not a physical-device Safari check or direct origin HTTP200 claim."
+    },
+    {
+      "url": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "pageTitle": "Ryzen and Radeon Gaming Desktop",
+      "result": "Web open returned matching HTML documentation/page text (reported crawled today or yesterday); not a physical-device Safari check or direct origin HTTP200 claim."
+    },
+    {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "pageTitle": "AMD Ryzen 5 7600",
+      "result": "Web open returned matching HTML documentation/page text (reported crawled today or yesterday); not a physical-device Safari check or direct origin HTTP200 claim."
+    },
+    {
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "pageTitle": "AMD Radeon RX 7800 XT Drivers and Downloads",
+      "result": "Web open returned matching HTML documentation/page text (reported crawled today or yesterday); not a physical-device Safari check or direct origin HTTP200 claim."
+    }
+  ],
+  "conclusion": "13 literal source URLs returned HTTP200 with system curl. Four AMD direct checks failed HTTP2 and HTTP1 timed out; web retrieval returned corresponding pages. No confirmed broken link and no URL substitutions. Human Safari validation remains separate."
+}

@@ -72,7 +72,18 @@ final class BuildSharingUITests: XCTestCase {
         // iPad exposes covered parent dismissal regions with the same ID.
         // Resolve the actionable region instead of choosing a background one.
         let dismissRegions = app.otherElements.matching(identifier: "PopoverDismissRegion")
-        if let dismissRegion = dismissRegions.allElementsBoundByIndex.first(where: { $0.isHittable }) {
+        let popover = app.popovers.containing(.other, identifier: "ActivityListView").firstMatch
+        if app.frame.width < 600, popover.exists {
+            // Outside taps did not reliably dismiss the captured compact card.
+            // Keep the entire drag on its native header/card so the containing
+            // Share Build task cannot receive an app-wide dismissal gesture.
+            let header = popover.navigationBars.firstMatch
+            XCTAssertTrue(header.waitForExistence(timeout: 5))
+            let start = header.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.25))
+            let end = popover.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95))
+            start.press(forDuration: 0.05, thenDragTo: end,
+                        withVelocity: .slow, thenHoldForDuration: 0.2)
+        } else if let dismissRegion = dismissRegions.allElementsBoundByIndex.first(where: { $0.isHittable }) {
             dismissActivityPopover(using: dismissRegion)
         } else {
             let close = app.buttons["Close"].firstMatch

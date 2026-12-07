@@ -1,0 +1,22 @@
+{
+  "archivePath": "/tmp/red-release-readiness-approved-2026-12-07/RedComputing-Signed.xcarchive",
+  "succeeded": true,
+  "codesignVerifyDeepStrictExit": 0,
+  "applicationProperties": {
+    "ApplicationPath": "Applications/Red Computing.app",
+    "Architectures": [
+      "arm64"
+    ],
+    "CFBundleIdentifier": "com.red-apps.red-computing",
+    "CFBundleShortVersionString": "1.0",
+    "CFBundleVersion": "1",
+    "SigningIdentity": "Apple Development: DAVID JOHN DELANO (7LFQV53AKK)",
+    "Team": "85MF8674VG"
+  },
+  "diagnostics": [
+    "2026-12-07 12:41:50.758 appintentsmetadataprocessor[25777:7928703] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+  ],
+  "scope": "Development-signed archive with existing team/profile. Not an App Store distribution export or App Store Connect validation.",
+  "buildLogPath": "/tmp/red-release-readiness-signed-2026-12-07.log",
+  "buildLogSHA256": "983d9ca7e209075453d05a5871130e52d45768e335c9ed5de7a0853808ede7f7"
+}

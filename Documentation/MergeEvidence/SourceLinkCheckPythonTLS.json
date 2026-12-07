@@ -1,0 +1,144 @@
+{
+  "scope": "Literal HTTP URLs in current Swift sources; not external links in the unwired GPU database, nor human browser rendering verification.",
+  "results": [
+    {
+      "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+      "references": [
+        "Red Computing/Models/GPUBenchmark.swift",
+        "Red Computing/Views/GPUComparisonChartView.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000092149/processors.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/technologies/dlss/",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.amd.com/en/gaming/desktops/ryzen-radeon-platforms.html",
+      "references": [
+        "Red Computing/Models/GuideArticle.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/techspec/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b650-plus-wifi/helpdesk_cpu?model2Name=TUF-GAMING-B650-PLUS-WIFI",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.asus.com/in/supportonly/tuf%20gaming%20z790-plus%20wifi/helpdesk_qvl_cpu/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.kingston.com/datasheets/KF548C38BBK2-32.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.kingston.com/datasheets/KF548C38BBK2-64.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift",
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    },
+    {
+      "url": "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+      "references": [
+        "Red Computing/Models/ComponentCatalog.swift",
+        "Red Computing/Models/ComponentCatalog.swift"
+      ],
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)>",
+      "note": "Automated retrieval failure is not proof of a broken user-facing link."
+    }
+  ]
+}

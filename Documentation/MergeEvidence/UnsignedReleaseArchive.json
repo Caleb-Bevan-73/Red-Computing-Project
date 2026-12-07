@@ -1,0 +1,48 @@
+{
+  "archiveExists": true,
+  "signed": false,
+  "info": {
+    "CFBundleIdentifier": "com.red-apps.red-computing",
+    "CFBundleShortVersionString": "1.0",
+    "CFBundleVersion": "1",
+    "MinimumOSVersion": "27.2",
+    "UILaunchScreen": {},
+    "CFBundleDocumentTypes": [
+      {
+        "CFBundleTypeName": "Red Computing Build",
+        "CFBundleTypeRole": "Viewer",
+        "LSHandlerRank": "Owner",
+        "LSItemContentTypes": [
+          "com.red-apps.red-computing.build"
+        ]
+      }
+    ],
+    "ITSAppUsesNonExemptEncryption": false
+  },
+  "privacy": {
+    "NSPrivacyTracking": false,
+    "NSPrivacyTrackingDomains": [],
+    "NSPrivacyCollectedDataTypes": [],
+    "NSPrivacyAccessedAPITypes": [
+      {
+        "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+        "NSPrivacyAccessedAPITypeReasons": [
+          "CA92.1"
+        ]
+      },
+      {
+        "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+        "NSPrivacyAccessedAPITypeReasons": [
+          "C617.1"
+        ]
+      }
+    ]
+  },
+  "privacyMatchesSource": true,
+  "diagnostics": [
+    "2026-12-07 12:39:56.186 appintentsmetadataprocessor[24809:7921963] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+  ],
+  "unwantedCopies": [],
+  "buildLogPath": "/tmp/red-release-readiness-approved-2026-12-07.log",
+  "buildLogSHA256": "0bb9689582801a6d490bcbd5c7bf55f5845d0a2b8617ec7fa5e808ea7cf30ccc"
+}

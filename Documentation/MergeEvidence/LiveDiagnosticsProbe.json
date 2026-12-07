@@ -1,0 +1,55 @@
+[
+  {
+    "path": "Red Computing/Red Computing/Models/GPUComparisonData.swift",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Models\\/GPUComparisonData.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "path": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"content\":\"No issues found in 'Red Computing\\/Red ComputingAccessibilityTests\\/BuildSharingUITests.swift'.\",\"diagnosticsCount\":0,\"filePath\":\"Red Computing\\/Red ComputingAccessibilityTests\\/BuildSharingUITests.swift\",\"success\":true}"
+        }
+      ],
+      "structuredContent": {
+        "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+        "success": true
+      }
+    }
+  },
+  {
+    "path": "Red Computing/Red ComputingTests/ViewModelTests.swift",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/ViewModelTests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "path": "Red Computing/Red ComputingTests/GPUComparisonDataTests.swift",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/GPUComparisonDataTests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 2.)\",\"type\":\"error\"}"
+        }
+      ],
+      "isError": true
+    }
+  }
+]
