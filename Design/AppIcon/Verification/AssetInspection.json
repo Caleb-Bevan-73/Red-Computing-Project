@@ -1,0 +1,43 @@
+{
+  "files" : [
+    {
+      "alphaInfo" : 5,
+      "bitsPerComponent" : 8,
+      "colorModel" : 1,
+      "colorSpace" : "kCGColorSpaceSRGB",
+      "height" : 1024,
+      "path" : "Exports\/RedComputing-Default-1024.png",
+      "width" : 1024
+    },
+    {
+      "alphaInfo" : 3,
+      "bitsPerComponent" : 8,
+      "colorModel" : 1,
+      "colorSpace" : "kCGColorSpaceSRGB",
+      "height" : 1024,
+      "path" : "Exports\/RedComputing-Dark-1024.png",
+      "width" : 1024
+    },
+    {
+      "alphaInfo" : 0,
+      "bitsPerComponent" : 8,
+      "colorModel" : 0,
+      "colorSpace" : "kCGColorSpaceGenericGrayGamma2_2",
+      "height" : 1024,
+      "path" : "Exports\/RedComputing-Tinted-1024.png",
+      "width" : 1024
+    }
+  ],
+  "foregroundAlpha128Bounds" : {
+    "maxX" : 782,
+    "maxY" : 881,
+    "minX" : 217,
+    "minY" : 148
+  },
+  "foregroundPixelCount" : 364623,
+  "note" : "Asset conformance\/registration inspection, not unit tests or native system appearance verification.",
+  "registeredLayerComposite" : {
+    "maximumChannelDifferenceOutOf255" : 3,
+    "pixelsDifferingByMoreThan2" : 5
+  }
+}

@@ -21,7 +21,7 @@ struct ArticleDetailView: View {
                 }
                 if let url = viewModel.sourceURL {
                     Link(destination: url) {
-                        Label(viewModel.article.sourceTitle, systemImage: "arrow.up.right")
+                        Label("\(viewModel.article.sourceTitle) (External)", systemImage: "arrow.up.right.square")
                     }
                     .buttonStyle(WorkshopButtonStyle())
                 }
@@ -38,6 +38,7 @@ struct ArticleDetailView: View {
         }
         // Keep the native reading viewport separate from translucent bars.
         .padding(.vertical, 16)
-        .navigationTitle("Field guide")
+        .navigationTitle(viewModel.article.title)
+        .navigationBarTitleDisplayMode(.inline)
     }
 }

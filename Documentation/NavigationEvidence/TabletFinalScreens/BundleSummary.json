@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "modelName" : "iPad (A16)",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 9,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Red ComputingAccessibilityTests · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796595403.801,
+  "passedTests" : 9,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796594864.779,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertGreaterThan failed: (\"0.0\") is not greater than (\"100.0\") - A focused field alone is not proof of a visible keyboard",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "NavigationUITests/testKeyboardVisibleNamingActions()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/NavigationUITests/testKeyboardVisibleNamingActions",
+      "testName" : "testKeyboardVisibleNamingActions()"
+    }
+  ],
+  "title" : "Test - Red ComputingAccessibilityTests",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 10
+}

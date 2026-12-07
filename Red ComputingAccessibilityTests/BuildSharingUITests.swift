@@ -4,17 +4,20 @@ import XCUIAutomation
 @MainActor
 final class BuildSharingUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+    private var usesDisposableDevice = false
     private var files: [URL] = []
 
     override func setUpWithError() throws {
         continueAfterFailure = false
         let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
         try XCTSkipUnless(device.contains("Red Computing Accessibility "), "Disposable simulators only.")
+        usesDisposableDevice = true
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
     override func tearDownWithError() throws {
+        guard usesDisposableDevice else { return }
         app.terminate()
         for url in files { try? FileManager.default.removeItem(at: url) }
     }
@@ -31,8 +34,16 @@ final class BuildSharingUITests: XCTestCase {
             let origin = app.coordinate(withNormalizedOffset: .zero)
             let start = origin.withOffset(CGVector(dx: viewport.midX, dy: viewport.midY + distance / 2))
             let end = origin.withOffset(CGVector(dx: viewport.midX, dy: viewport.midY - distance / 2))
-            start.press(forDuration: 0.05, thenDragTo: end)
+            // End the drag at rest. Native release momentum can otherwise
+            // overshoot a large control in alternating directions at AX5.
+            start.press(forDuration: 0.05, thenDragTo: end,
+                        withVelocity: .slow, thenHoldForDuration: 0.2)
         }
+        let hierarchy = XCTAttachment(string: "Viewport: \(app.scrollViews.firstMatch.frame)\nTarget: \(element.frame)\n\(app.debugDescription)")
+        hierarchy.name = "Unexposed sharing control hierarchy"
+        hierarchy.lifetime = .keepAlways
+        add(hierarchy)
+        capture("Unexposed sharing control: \(element.label)")
         XCTFail("The control could not be fully exposed: \(element.label)")
     }
 
@@ -43,7 +54,70 @@ final class BuildSharingUITests: XCTestCase {
         add(attachment)
     }
 
+    private func jump(to section: String) {
+        let menu = app.buttons["buildSectionJump"]
+        XCTAssertTrue(menu.wait(for: \.isHittable, toEqual: true, timeout: 5))
+        menu.tap()
+        let destination = app.buttons[section].firstMatch
+        XCTAssertTrue(destination.waitForExistence(timeout: 5))
+        destination.tap()
+    }
+
+    private func dismissNativeShareSheet(_ name: String) {
+        let activity = app.otherElements["ActivityListView"].firstMatch
+        // A cold iPad system share service took about 12 seconds to expose
+        // this native view in captured runs; await presentation, not a delay.
+        XCTAssertTrue(activity.waitForExistence(timeout: 15))
+        capture(name)
+        // iPad exposes covered parent dismissal regions with the same ID.
+        // Resolve the actionable region instead of choosing a background one.
+        let dismissRegions = app.otherElements.matching(identifier: "PopoverDismissRegion")
+        if let dismissRegion = dismissRegions.allElementsBoundByIndex.first(where: { $0.isHittable }) {
+            dismissActivityPopover(using: dismissRegion)
+        } else {
+            let close = app.buttons["Close"].firstMatch
+            XCTAssertTrue(close.wait(for: \.isHittable, toEqual: true, timeout: 5))
+            close.tap()
+        }
+        let dismissed = activity.waitForNonExistence(timeout: 5)
+        if !dismissed {
+            let hierarchy = XCTAttachment(string: app.debugDescription)
+            hierarchy.name = "Native share cancellation failure hierarchy"
+            hierarchy.lifetime = .keepAlways
+            add(hierarchy)
+            capture("Native share cancellation failed")
+        }
+        XCTAssertTrue(dismissed, "Dismiss the activity UI before continuing its parent task")
+        XCTAssertTrue(app.navigationBars["Share Build"].waitForExistence(timeout: 5),
+                      "Canceling system sharing must preserve the Share Build task")
+    }
+
+    private func dismissActivityPopover(using region: XCUIElement) {
+        let popover = app.popovers.containing(.other, identifier: "ActivityListView").firstMatch
+        XCTAssertTrue(popover.waitForExistence(timeout: 5))
+        let screen = app.frame
+        let bounds = region.frame.intersection(screen)
+        let covered = popover.frame.intersection(bounds)
+        XCTAssertFalse(bounds.isEmpty)
+        XCTAssertFalse(covered.isEmpty)
+        // The full-screen AX dismissal rectangle overlaps the popover and
+        // underlying actions. Use the containing task's inert native title,
+        // checking its actual position instead of tapping another control.
+        let title = app.navigationBars["Share Build"].staticTexts["Share Build"].firstMatch
+        XCTAssertTrue(title.waitForExistence(timeout: 5))
+        let titleFrame = title.frame
+        XCTAssertFalse(titleFrame.isEmpty)
+        let point = CGPoint(x: titleFrame.midX, y: titleFrame.midY)
+        XCTAssertTrue(bounds.contains(point))
+        XCTAssertFalse(covered.contains(point))
+        print("NATIVE ACTIVITY DISMISS: region=\(bounds), popover=\(covered), point=\(point)")
+        app.coordinate(withNormalizedOffset: .zero)
+            .withOffset(CGVector(dx: point.x - screen.minX, dy: point.y - screen.minY)).tap()
+    }
+
     private func selectCPU() {
+        // Use the same logical section access a person can use at large text.
+        jump(to: "Components")
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
@@ -108,6 +182,7 @@ final class BuildSharingUITests: XCTestCase {
     func testCurrentSummaryCopyAndNativeShareSheets() throws {
         app.launch()
         selectCPU()
+        jump(to: "Saved Builds")
         let share = app.buttons["Share Current Configuration"]
         reveal(share)
         share.tap()
@@ -123,20 +198,11 @@ final class BuildSharingUITests: XCTestCase {
         XCTAssertTrue(editable.waitForExistence(timeout: 8))
         reveal(editable)
         editable.tap()
-        let close = app.buttons["Close"].firstMatch
-        // Remote system sharing controls are not always exposed in the app query.
-        // Capture the whole screen for review, and exercise native cancellation.
-        let canCloseFile = close.waitForExistence(timeout: 5)
-        capture("Native editable build share sheet")
-        if canCloseFile { close.tap() }
-        else { app.swipeDown() }
+        dismissNativeShareSheet("Native editable build share sheet")
         let textShare = app.buttons["Share Summary"]
         reveal(textShare)
         textShare.tap()
-        let canCloseSummary = close.waitForExistence(timeout: 5)
-        capture("Native summary share sheet")
-        if canCloseSummary { close.tap() }
-        else { app.swipeDown() }
+        dismissNativeShareSheet("Native summary share sheet")
         let done = app.navigationBars.buttons["Done"]
         reveal(done)
         done.tap()
@@ -247,6 +313,7 @@ final class BuildSharingUITests: XCTestCase {
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
         app.launch()
         selectCPU()
+        jump(to: "Saved Builds")
         let share = app.buttons["Share Current Configuration"]
         reveal(share)
         share.tap()

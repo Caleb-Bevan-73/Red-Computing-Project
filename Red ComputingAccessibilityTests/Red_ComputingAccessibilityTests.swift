@@ -6,6 +6,7 @@ import UIKit
 @MainActor
 final class RedComputingAccessibilityTests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+    private var usesDisposableDevice = false
 
     override func setUpWithError() throws {
         continueAfterFailure = true
@@ -17,9 +18,11 @@ final class RedComputingAccessibilityTests: XCTestCase {
         let simulatorName = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
         try XCTSkipUnless(simulatorName.contains("Red Computing Accessibility "),
                           "Run only on the disposable Red Computing Accessibility simulators.")
+        usesDisposableDevice = true
     }
 
     override func tearDownWithError() throws {
+        guard usesDisposableDevice else { return }
         app.terminate()
     }
 
@@ -150,20 +153,23 @@ final class RedComputingAccessibilityTests: XCTestCase {
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         XCTAssertEqual(field.label, "Build name")
-        field.tap()
-        field.typeText(originalName)
+        enterBuildName(originalName, in: field)
         app.buttons["submitBuildName"].tap()
+        XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["buildOperationStatus"].waitForExistence(timeout: 5)
                       || app.otherElements["buildOperationStatus"].exists)
         app.buttons["Save as New"].tap()
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         app.buttons["cancelBuildName"].tap()
+        XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
         XCTAssertTrue(app.buttons["Save as New"].exists)
         app.buttons["Save as New"].tap()
         XCTAssertTrue(field.waitForExistence(timeout: 5))
-        field.tap()
-        field.typeText("Copy")
+        enterBuildName("Copy", in: field)
         app.buttons["submitBuildName"].tap()
+        XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["Open saved build Copy"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.buttons.matching(identifier: "Open saved build Copy").count, 1)
         let original = app.buttons["Open saved build \(originalName)"].firstMatch
         reveal(original)
         original.tap()
@@ -357,22 +363,36 @@ final class RedComputingAccessibilityTests: XCTestCase {
     func testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate() throws {
         continueAfterFailure = false
         app.launch()
-        XCTAssertTrue(app.buttons["Save as New"].waitForExistence(timeout: 5))
+        let saveAsNew = app.buttons["Save as New"]
+        // Failure injection belongs to the save, after durable bootstrap has
+        // enabled workspace management, rather than to initial file creation.
+        XCTAssertTrue(saveAsNew.wait(for: \.isEnabled, toEqual: true, timeout: 5))
         app.terminate()
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "writeFailureOnce"
         app.launch()
-        app.buttons["Save as New"].tap()
+        XCTAssertTrue(saveAsNew.wait(for: \.isEnabled, toEqual: true, timeout: 5))
+        saveAsNew.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
-        field.tap()
-        field.typeText("Retry Name")
-        app.buttons["submitBuildName"].tap()
+        enterBuildName("Retry Name", in: field)
+        let submit = app.buttons["submitBuildName"]
+        captureStorage("Named-save attempt ready above visible keyboard")
+        submit.tap()
         let error = app.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", "Could not complete the operation")).firstMatch
-        XCTAssertTrue(error.waitForExistence(timeout: 5))
+        let errorAppeared = error.waitForExistence(timeout: 5)
+        if !errorAppeared {
+            let hierarchy = XCTAttachment(string: app.debugDescription)
+            hierarchy.name = "Missing named-save error hierarchy"
+            hierarchy.lifetime = .keepAlways
+            add(hierarchy)
+            captureStorage("Named-save error presentation failure")
+        }
+        XCTAssertTrue(errorAppeared)
         XCTAssertEqual(field.value as? String, "Retry Name")
         captureStorage("Failed named save retains name and draft")
         app.buttons["submitBuildName"].tap()
         XCTAssertTrue(field.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
         let saved = app.buttons.matching(identifier: "Open saved build Retry Name")
         XCTAssertEqual(saved.count, 1)
     }
@@ -406,16 +426,31 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any)["articleSearchField"].firstMatch.waitForExistence(timeout: 5))
     }
 
+    private func enterBuildName(_ name: String, in field: XCUIElement) {
+        field.tap()
+        // Keyboard presentation moves the native footer. Establish real input
+        // readiness before typing or resolving a consequential Save tap point.
+        let keyboard = app.keyboards.firstMatch
+        XCTAssertTrue(keyboard.wait(for: \.isHittable, toEqual: true, timeout: 5))
+        XCTAssertGreaterThanOrEqual(keyboard.frame.intersection(app.frame).height, 100)
+        field.typeText(name)
+        XCTAssertEqual(field.value as? String, name)
+        let submit = app.buttons["submitBuildName"]
+        XCTAssertTrue(submit.wait(for: \.isEnabled, toEqual: true, timeout: 5))
+        XCTAssertTrue(submit.isHittable)
+        XCTAssertLessThanOrEqual(submit.frame.maxY, keyboard.frame.minY)
+    }
+
     private func saveNamedBuild(_ name: String) {
         let save = app.buttons["Save as New"]
         reveal(save, upward: false)
         save.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
-        field.tap()
-        field.typeText(name)
+        enterBuildName(name, in: field)
         app.buttons["submitBuildName"].tap()
         XCTAssertTrue(field.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
     }
 
     private func captureStorage(_ name: String) {
@@ -432,16 +467,39 @@ final class RedComputingAccessibilityTests: XCTestCase {
         }
         for _ in 0..<16 {
             if element.isHittable { return }
-            let viewport = scrollViewports(containing: element).first ?? app.frame
-            if !element.frame.isEmpty {
-                if element.frame.minY < viewport.minY { app.swipeDown() } else { app.swipeUp() }
-            } else if upward {
-                app.swipeUp()
-            } else {
-                app.swipeDown()
+            guard let scrollFrame = scrollViewports(containing: element).first else {
+                // Scrolling cannot expose native toolbar or modal-footer
+                // controls. Await their transition without dismissing a task.
+                if element.wait(for: \.isHittable, toEqual: true, timeout: 5) { return }
+                break
             }
+            let screen = app.frame
+            let viewport = scrollFrame.intersection(screen)
+            guard !viewport.isEmpty else { break }
+            let maximumDistance = viewport.height * 0.4
+            let frame = element.frame
+            let distance = frame.isEmpty ? (upward ? maximumDistance : -maximumDistance)
+                : min(max(frame.midY - viewport.midY, -maximumDistance), maximumDistance)
+            guard abs(distance) > 1 else {
+                if element.wait(for: \.isHittable, toEqual: true, timeout: 5) { return }
+                break
+            }
+            // Full-screen flicks overshoot short controls. Move a measured
+            // distance in the gutter, outside native text editors, and settle.
+            let origin = app.coordinate(withNormalizedOffset: .zero)
+            let x = viewport.minX - screen.minX + min(12, viewport.width * 0.05)
+            let y = viewport.midY - screen.minY
+            origin.withOffset(CGVector(dx: x, dy: y + distance / 2))
+                .press(forDuration: 0.05,
+                       thenDragTo: origin.withOffset(CGVector(dx: x, dy: y - distance / 2)),
+                       withVelocity: .slow, thenHoldForDuration: 0.2)
         }
-        XCTAssertTrue(element.isHittable)
+        let hierarchy = XCTAttachment(string: app.debugDescription)
+        hierarchy.name = "Unexposed accessibility-test control hierarchy"
+        hierarchy.lifetime = .keepAlways
+        add(hierarchy)
+        captureStorage("Unexposed control: \(element.label)")
+        XCTAssertTrue(element.isHittable, "Could not expose \(element.label)")
     }
 
     private func scrollViewports(containing element: XCUIElement) -> [CGRect] {

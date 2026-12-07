@@ -1,0 +1,2422 @@
+{
+  "scope": "Full current Xcode Swift inventory and explicit public user/final-message snapshot; no raw-tool or historical nested-attachment exhaustive reread.",
+  "sourceFileCount": 84,
+  "appFiles": 68,
+  "unitTestFiles": 11,
+  "uiTestFiles": 5,
+  "swiftLines": 10826,
+  "logManifest": {
+    "sessions": [
+      {
+        "file": "11/06/rollout-2026-11-06T15-27-32-01a1b28b-8bd9-7181-8a54-8c1633882997.jsonl",
+        "included": false
+      },
+      {
+        "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+        "included": true
+      },
+      {
+        "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+        "included": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+        "included": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+        "included": true
+      },
+      {
+        "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+        "included": true
+      },
+      {
+        "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+        "included": true
+      },
+      {
+        "file": "12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+        "included": true
+      }
+    ],
+    "messages": 303,
+    "roles": {
+      "user": 125,
+      "assistant": 178
+    },
+    "originalCharacters": 583311,
+    "repeatedParagraphs": 244,
+    "pages": 17,
+    "reviewCharacters": 417508
+  },
+  "messageIndex": [
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 10,
+      "time": "2026-11-06T20:36:45.142Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 13,
+      "time": "2026-11-06T20:36:48.705Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 24,
+      "time": "2026-11-07T04:01:50.584Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 77,
+      "time": "2026-11-07T04:04:22.443Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 86,
+      "time": "2026-11-07T04:07:44.125Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 89,
+      "time": "2026-11-07T04:07:50.465Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 96,
+      "time": "2026-11-07T04:15:06.057Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 142,
+      "time": "2026-11-07T04:15:50.967Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 152,
+      "time": "2026-11-07T04:58:10.754Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 168,
+      "time": "2026-11-07T04:58:19.389Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 178,
+      "time": "2026-11-07T05:17:07.803Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 326,
+      "time": "2026-11-07T05:20:17.464Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 334,
+      "time": "2026-11-07T05:24:30.643Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 407,
+      "time": "2026-11-07T05:25:56.693Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 414,
+      "time": "2026-11-07T05:30:41.302Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 457,
+      "time": "2026-11-07T05:31:26.874Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 464,
+      "time": "2026-11-07T06:03:41.877Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 781,
+      "time": "2026-11-07T06:13:11.945Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 789,
+      "time": "2026-11-07T06:15:27.287Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 994,
+      "time": "2026-11-07T06:20:41.842Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1001,
+      "time": "2026-11-07T06:33:21.711Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1004,
+      "time": "2026-11-07T06:33:25.047Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1013,
+      "time": "2026-11-07T06:36:44.499Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1016,
+      "time": "2026-11-07T06:36:46.488Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1023,
+      "time": "2026-11-07T06:37:11.276Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1066,
+      "time": "2026-11-07T06:38:24.637Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1073,
+      "time": "2026-11-07T07:08:14.163Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1408,
+      "time": "2026-11-07T07:20:27.854Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1416,
+      "time": "2026-11-07T07:25:50.626Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1481,
+      "time": "2026-11-07T07:26:42.456Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1488,
+      "time": "2026-11-07T07:29:12.193Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1526,
+      "time": "2026-11-07T07:30:32.641Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1533,
+      "time": "2026-11-07T07:39:44.657Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1775,
+      "time": "2026-11-07T07:46:34.260Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1783,
+      "time": "2026-11-07T08:10:27.620Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1809,
+      "time": "2026-11-07T08:11:07.656Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1816,
+      "time": "2026-11-07T08:12:16.685Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1819,
+      "time": "2026-11-07T08:12:31.645Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1826,
+      "time": "2026-11-07T08:13:30.696Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1829,
+      "time": "2026-11-07T08:13:35.431Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1836,
+      "time": "2026-11-07T08:29:27.667Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1942,
+      "time": "2026-11-07T08:32:07.446Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 10,
+      "time": "2026-11-06T20:43:11.171Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 27,
+      "time": "2026-11-25T02:50:04.756Z",
+      "role": "user"
+    },
+    {
+      "file": "11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 30,
+      "time": "2026-11-25T02:50:06.536Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 10,
+      "time": "2026-11-07T05:26:33.737Z",
+      "role": "user"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 33,
+      "time": "2026-11-07T05:26:50.052Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 42,
+      "time": "2026-11-07T05:28:04.099Z",
+      "role": "user"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 52,
+      "time": "2026-11-07T05:28:11.068Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 247,
+      "time": "2026-11-07T06:13:04.801Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 365,
+      "time": "2026-11-07T06:20:38.482Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 226,
+      "time": "2026-11-07T07:20:12.957Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 340,
+      "time": "2026-11-07T07:45:40.837Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 14,
+      "time": "2026-11-25T03:07:12.678Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 22,
+      "time": "2026-11-25T03:07:41.593Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 25,
+      "time": "2026-11-25T03:07:44.431Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 33,
+      "time": "2026-11-25T03:08:49.745Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 36,
+      "time": "2026-11-25T03:08:52.629Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 43,
+      "time": "2026-11-25T03:09:54.877Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 65,
+      "time": "2026-11-25T03:10:12.452Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 72,
+      "time": "2026-11-25T03:11:16.342Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 75,
+      "time": "2026-11-25T03:11:20.399Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 82,
+      "time": "2026-11-25T03:11:43.031Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 85,
+      "time": "2026-11-25T03:11:47.203Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 93,
+      "time": "2026-11-25T03:15:06.845Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 96,
+      "time": "2026-11-25T03:15:10.015Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 103,
+      "time": "2026-11-25T03:15:48.799Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 121,
+      "time": "2026-11-25T03:16:02.717Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 128,
+      "time": "2026-11-25T03:19:14.894Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 131,
+      "time": "2026-11-25T03:19:21.119Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 138,
+      "time": "2026-11-25T03:21:31.002Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 143,
+      "time": "2026-11-25T03:21:35.942Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 150,
+      "time": "2026-11-25T03:24:08.060Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 162,
+      "time": "2026-11-25T03:24:35.094Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 169,
+      "time": "2026-11-25T03:25:38.221Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 181,
+      "time": "2026-11-25T03:25:59.068Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 188,
+      "time": "2026-11-25T03:27:42.942Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 294,
+      "time": "2026-11-25T03:29:04.119Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 301,
+      "time": "2026-11-25T03:33:49.790Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 306,
+      "time": "2026-11-25T03:33:54.840Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 313,
+      "time": "2026-11-25T03:34:34.026Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 325,
+      "time": "2026-11-25T03:34:44.076Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 332,
+      "time": "2026-11-25T03:37:17.102Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 379,
+      "time": "2026-11-25T03:38:02.279Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 386,
+      "time": "2026-11-25T03:47:28.474Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 398,
+      "time": "2026-11-25T03:47:42.766Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 405,
+      "time": "2026-11-25T03:59:33.569Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 408,
+      "time": "2026-11-25T03:59:38.914Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 415,
+      "time": "2026-11-25T04:00:03.768Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 433,
+      "time": "2026-11-25T04:00:20.344Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 440,
+      "time": "2026-11-25T04:00:37.133Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 443,
+      "time": "2026-11-25T04:00:40.886Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 450,
+      "time": "2026-11-25T04:02:15.045Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 463,
+      "time": "2026-11-25T04:02:28.759Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 470,
+      "time": "2026-11-25T04:03:43.153Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 510,
+      "time": "2026-11-25T04:04:17.208Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 517,
+      "time": "2026-11-25T04:08:51.296Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 537,
+      "time": "2026-11-25T04:09:17.748Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 544,
+      "time": "2026-11-25T04:12:26.461Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 561,
+      "time": "2026-11-25T04:12:42.694Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 572,
+      "time": "2026-11-25T04:34:08.682Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 591,
+      "time": "2026-11-25T04:34:34.000Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 598,
+      "time": "2026-11-25T04:35:49.119Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 601,
+      "time": "2026-11-25T04:35:52.944Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 612,
+      "time": "2026-11-25T05:48:23.272Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 626,
+      "time": "2026-11-25T05:48:48.054Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 633,
+      "time": "2026-11-26T03:26:37.904Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 636,
+      "time": "2026-11-26T03:26:43.697Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 643,
+      "time": "2026-11-26T03:39:34.711Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 646,
+      "time": "2026-11-26T03:39:38.175Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 653,
+      "time": "2026-11-26T03:40:26.866Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 656,
+      "time": "2026-11-26T03:40:36.154Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 663,
+      "time": "2026-11-26T03:46:07.391Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 666,
+      "time": "2026-11-26T03:46:13.266Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 673,
+      "time": "2026-11-26T03:47:03.368Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 676,
+      "time": "2026-11-26T03:47:09.619Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 683,
+      "time": "2026-11-26T03:51:27.852Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 686,
+      "time": "2026-11-26T03:51:36.008Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 695,
+      "time": "2026-12-02T17:26:51.694Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 712,
+      "time": "2026-12-02T17:27:09.358Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 719,
+      "time": "2026-12-02T17:27:26.220Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 735,
+      "time": "2026-12-04T06:31:04.045Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 738,
+      "time": "2026-12-04T06:31:10.224Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 745,
+      "time": "2026-12-04T06:32:58.487Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 785,
+      "time": "2026-12-04T06:33:36.834Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 792,
+      "time": "2026-12-04T06:34:11.171Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 923,
+      "time": "2026-12-04T06:38:23.632Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 930,
+      "time": "2026-12-04T06:48:36.806Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 962,
+      "time": "2026-12-04T06:49:34.016Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 971,
+      "time": "2026-12-04T17:00:01.034Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1086,
+      "time": "2026-12-04T17:04:54.406Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1094,
+      "time": "2026-12-04T17:25:39.720Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1140,
+      "time": "2026-12-04T17:27:30.887Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1151,
+      "time": "2026-12-04T23:11:11.418Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1237,
+      "time": "2026-12-04T23:14:19.060Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1244,
+      "time": "2026-12-04T23:36:07.553Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1287,
+      "time": "2026-12-04T23:38:19.478Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1294,
+      "time": "2026-12-04T23:39:49.867Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1297,
+      "time": "2026-12-04T23:39:54.470Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1304,
+      "time": "2026-12-04T23:43:55.020Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1382,
+      "time": "2026-12-04T23:46:33.201Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1389,
+      "time": "2026-12-04T23:57:40.521Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1408,
+      "time": "2026-12-04T23:58:44.661Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1415,
+      "time": "2026-12-05T00:01:27.409Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1475,
+      "time": "2026-12-05T00:03:54.442Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1482,
+      "time": "2026-12-05T00:28:52.781Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1511,
+      "time": "2026-12-05T00:30:20.793Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1518,
+      "time": "2026-12-05T00:30:21.976Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1521,
+      "time": "2026-12-05T00:30:25.095Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1528,
+      "time": "2026-12-05T00:34:30.768Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1593,
+      "time": "2026-12-05T00:37:03.706Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1600,
+      "time": "2026-12-05T00:58:50.385Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1651,
+      "time": "2026-12-05T01:01:14.043Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1658,
+      "time": "2026-12-05T01:02:09.090Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1661,
+      "time": "2026-12-05T01:02:13.543Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1668,
+      "time": "2026-12-05T01:06:30.393Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1726,
+      "time": "2026-12-05T01:08:55.181Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1734,
+      "time": "2026-12-05T01:35:59.247Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1764,
+      "time": "2026-12-05T01:37:36.759Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1771,
+      "time": "2026-12-05T01:41:36.710Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1824,
+      "time": "2026-12-05T01:43:13.017Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1839,
+      "time": "2026-12-05T02:53:23.461Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1903,
+      "time": "2026-12-05T02:54:56.323Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1910,
+      "time": "2026-12-05T03:02:43.648Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1915,
+      "time": "2026-12-05T03:03:11.191Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1924,
+      "time": "2026-12-05T03:45:20.000Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1983,
+      "time": "2026-12-05T03:46:22.124Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1990,
+      "time": "2026-12-05T03:47:41.218Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2016,
+      "time": "2026-12-05T03:51:12.388Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2023,
+      "time": "2026-12-05T03:51:52.523Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2026,
+      "time": "2026-12-05T03:51:55.688Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2033,
+      "time": "2026-12-05T03:56:05.632Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3008,
+      "time": "2026-12-05T04:31:38.332Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3016,
+      "time": "2026-12-05T04:33:05.447Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3583,
+      "time": "2026-12-05T04:53:47.426Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3593,
+      "time": "2026-12-05T05:01:44.033Z",
+      "role": "user"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3631,
+      "time": "2026-12-05T05:05:45.898Z",
+      "role": "assistant"
+    },
+    {
+      "file": "11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3641,
+      "time": "2026-12-05T05:19:30.845Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 11,
+      "time": "2026-12-04T02:33:16.378Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 26,
+      "time": "2026-12-04T02:33:43.633Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 35,
+      "time": "2026-12-04T06:18:50.918Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 53,
+      "time": "2026-12-04T06:19:32.755Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 60,
+      "time": "2026-12-04T06:23:05.310Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 156,
+      "time": "2026-12-04T06:25:48.602Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 163,
+      "time": "2026-12-04T06:27:56.078Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 342,
+      "time": "2026-12-04T06:30:57.652Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 353,
+      "time": "2026-12-04T14:19:54.537Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 356,
+      "time": "2026-12-04T14:19:58.841Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 363,
+      "time": "2026-12-04T14:20:44.648Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 366,
+      "time": "2026-12-04T14:20:46.918Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 373,
+      "time": "2026-12-04T16:58:39.133Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1929,
+      "time": "2026-12-04T17:56:36.594Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1937,
+      "time": "2026-12-04T22:57:41.908Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2308,
+      "time": "2026-12-04T23:12:50.394Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2315,
+      "time": "2026-12-04T23:15:24.672Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2318,
+      "time": "2026-12-04T23:15:34.240Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2331,
+      "time": "2026-12-04T23:19:09.653Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2336,
+      "time": "2026-12-04T23:19:17.953Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2343,
+      "time": "2026-12-04T23:24:53.202Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2830,
+      "time": "2026-12-04T23:36:16.779Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2837,
+      "time": "2026-12-04T23:38:38.795Z",
+      "role": "user"
+    },
+    {
+      "file": "12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 5002,
+      "time": "2026-12-05T01:21:23.079Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1319,
+      "time": "2026-12-04T17:53:12.438Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1360,
+      "time": "2026-12-04T17:55:01.628Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 11,
+      "time": "2026-12-05T03:20:28.797Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 63,
+      "time": "2026-12-05T03:21:08.149Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 86,
+      "time": "2026-12-05T03:21:22.607Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 178,
+      "time": "2026-12-05T03:22:10.826Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 291,
+      "time": "2026-12-05T03:23:47.619Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 380,
+      "time": "2026-12-05T03:28:08.648Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 387,
+      "time": "2026-12-05T03:28:14.944Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 390,
+      "time": "2026-12-05T03:28:16.836Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 401,
+      "time": "2026-12-05T05:03:21.754Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 468,
+      "time": "2026-12-05T05:04:28.267Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 477,
+      "time": "2026-12-05T05:20:06.536Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 480,
+      "time": "2026-12-05T05:20:08.463Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 487,
+      "time": "2026-12-05T05:21:31.089Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 513,
+      "time": "2026-12-05T05:21:44.451Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 522,
+      "time": "2026-12-05T05:34:21.520Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 2052,
+      "time": "2026-12-05T06:36:16.691Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3028,
+      "time": "2026-12-05T07:09:02.865Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3035,
+      "time": "2026-12-05T22:51:16.680Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4326,
+      "time": "2026-12-05T23:36:16.484Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4744,
+      "time": "2026-12-05T23:47:41.090Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4751,
+      "time": "2026-12-05T23:52:14.080Z",
+      "role": "user"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 6573,
+      "time": "2026-12-06T00:48:38.949Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 124,
+      "time": "2026-12-05T04:17:52.905Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 158,
+      "time": "2026-12-05T04:25:35.842Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 563,
+      "time": "2026-12-05T05:58:47.753Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 755,
+      "time": "2026-12-05T06:11:17.279Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 951,
+      "time": "2026-12-05T06:33:00.614Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 1147,
+      "time": "2026-12-06T00:32:04.375Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 71,
+      "time": "2026-12-06T01:33:16.374Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 174,
+      "time": "2026-12-06T01:36:09.643Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 555,
+      "time": "2026-12-06T01:42:43.561Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 562,
+      "time": "2026-12-06T01:43:48.769Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 565,
+      "time": "2026-12-06T01:43:52.274Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 572,
+      "time": "2026-12-06T01:45:05.710Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 3543,
+      "time": "2026-12-06T03:46:48.000Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4609,
+      "time": "2026-12-06T04:27:54.495Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4616,
+      "time": "2026-12-06T04:30:57.833Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4619,
+      "time": "2026-12-06T04:31:00.350Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 45,
+      "time": "2026-12-06T01:47:07.501Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 146,
+      "time": "2026-12-06T02:37:14.912Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 153,
+      "time": "2026-12-06T02:39:29.313Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 165,
+      "time": "2026-12-06T02:39:37.906Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 172,
+      "time": "2026-12-06T02:44:58.467Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 175,
+      "time": "2026-12-06T02:44:59.974Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 44,
+      "time": "2026-12-06T01:49:40.442Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 165,
+      "time": "2026-12-06T04:40:03.343Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 572,
+      "time": "2026-12-06T04:45:11.343Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 582,
+      "time": "2026-12-06T04:45:47.346Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 595,
+      "time": "2026-12-06T04:47:44.240Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4051,
+      "time": "2026-12-06T07:07:35.680Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4827,
+      "time": "2026-12-06T07:34:00.473Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4834,
+      "time": "2026-12-06T07:35:53.804Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4837,
+      "time": "2026-12-06T07:35:55.553Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 38,
+      "time": "2026-12-06T01:51:19.635Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 100,
+      "time": "2026-12-06T02:37:24.926Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 108,
+      "time": "2026-12-06T02:43:50.003Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 118,
+      "time": "2026-12-06T02:43:58.396Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 128,
+      "time": "2026-12-06T02:44:46.283Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 420,
+      "time": "2026-12-06T02:10:03.012Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 564,
+      "time": "2026-12-06T03:05:27.253Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 694,
+      "time": "2026-12-06T03:17:10.688Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 791,
+      "time": "2026-12-06T03:40:05.244Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 991,
+      "time": "2026-12-06T04:16:56.746Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 52,
+      "time": "2026-12-06T02:28:37.016Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 117,
+      "time": "2026-12-06T02:37:13.110Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 125,
+      "time": "2026-12-06T02:52:58.224Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 169,
+      "time": "2026-12-06T02:54:18.153Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 176,
+      "time": "2026-12-06T02:54:34.949Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 179,
+      "time": "2026-12-06T02:54:36.864Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 190,
+      "time": "2026-12-06T18:16:31.828Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 195,
+      "time": "2026-12-06T18:16:35.236Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 202,
+      "time": "2026-12-06T18:17:04.149Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 214,
+      "time": "2026-12-06T18:17:18.797Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 221,
+      "time": "2026-12-06T18:18:14.144Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 244,
+      "time": "2026-12-06T18:18:32.833Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 251,
+      "time": "2026-12-06T18:19:57.499Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 254,
+      "time": "2026-12-06T18:19:58.697Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 52,
+      "time": "2026-12-06T02:29:12.243Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 185,
+      "time": "2026-12-06T22:45:45.979Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 60,
+      "time": "2026-12-06T02:29:15.685Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 179,
+      "time": "2026-12-06T07:39:40.760Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 661,
+      "time": "2026-12-06T07:49:05.247Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 673,
+      "time": "2026-12-06T07:49:27.585Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 682,
+      "time": "2026-12-06T21:06:28.876Z",
+      "role": "user"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 2923,
+      "time": "2026-12-06T22:20:52.381Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 3369,
+      "time": "2026-12-06T22:36:52.550Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 3379,
+      "time": "2026-12-06T22:38:23.107Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "line": 49,
+      "time": "2026-12-06T02:41:28.992Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 842,
+      "time": "2026-12-06T05:57:17.462Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 934,
+      "time": "2026-12-06T06:20:56.824Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1114,
+      "time": "2026-12-06T06:34:35.369Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1184,
+      "time": "2026-12-06T06:42:18.591Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1269,
+      "time": "2026-12-06T06:45:59.564Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1316,
+      "time": "2026-12-06T06:59:11.285Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1383,
+      "time": "2026-12-06T07:02:15.677Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1421,
+      "time": "2026-12-06T07:03:48.308Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 387,
+      "time": "2026-12-06T21:17:40.061Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 436,
+      "time": "2026-12-06T21:31:00.833Z",
+      "role": "assistant"
+    },
+    {
+      "file": "12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 477,
+      "time": "2026-12-06T22:02:12.191Z",
+      "role": "assistant"
+    }
+  ],
+  "files": {
+    "BuildTransfer-Info.plist": {
+      "sha256": "69fa88f00e47ce010adea446fa16fe992cb722ed1fbd56a458eb0b0cff3e7959",
+      "bytes": 1204,
+      "lines": 24
+    },
+    "Red Computing/Assets.xcassets/AccentColor.colorset/Contents.json": {
+      "sha256": "9af65086fa30b49252fae1a1225731691de794f7775af74d71befeb507d12b7c",
+      "bytes": 123,
+      "lines": 11
+    },
+    "Red Computing/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "sha256": "662f83ef8b08cc75f5594b682ef1df9e7105130ba15688ca809e5ef2b89a2a02",
+      "bytes": 1422,
+      "lines": 86
+    },
+    "Red Computing/Assets.xcassets/Contents.json": {
+      "sha256": "0fd49ba3c3585c709678e0046a821c3c60685ec7063720d30d3a3448be3a208b",
+      "bytes": 63,
+      "lines": 6
+    },
+    "Red Computing/Assets.xcassets/TourChecks.imageset/Contents.json": {
+      "sha256": "1ba74671a10cd34fd6e6ad200cb0bf9079e704f654a9ef417ccbf9a18dd95aa9",
+      "bytes": 154,
+      "lines": 12
+    },
+    "Red Computing/Assets.xcassets/TourCompare.imageset/Contents.json": {
+      "sha256": "8b9276db6ca838f84dc5e79a5d092dc13a04b04eade0c99751695231cafbd20c",
+      "bytes": 155,
+      "lines": 12
+    },
+    "Red Computing/Assets.xcassets/TourComponents.imageset/Contents.json": {
+      "sha256": "65ac8a1a9536f4b5f0a774ca9332ae2ac96d2d0ba35a7d6a73285a3220e8e47e",
+      "bytes": 158,
+      "lines": 12
+    },
+    "Red Computing/Assets.xcassets/TourLearn.imageset/Contents.json": {
+      "sha256": "64aba76ad5782a60223fa25a7074aff37c5bcbf75ba3dc3f3b4624d117245996",
+      "bytes": 153,
+      "lines": 12
+    },
+    "Red Computing/Assets.xcassets/TourSaved.imageset/Contents.json": {
+      "sha256": "fcf51b4205272ad620547fbab49f4f98d1652e18b60b5faf6b17f56c9a4e32c0",
+      "bytes": 153,
+      "lines": 12
+    },
+    "Red Computing/Assets.xcassets/WelcomeTower.imageset/Contents.json": {
+      "sha256": "af7c77313b0541fe8e4c42c51c732b95fc3ca6e16bd5058b4d78ad0db4e8c255",
+      "bytes": 156,
+      "lines": 12
+    },
+    "Red Computing/Compatibility/BuildCompatibility.swift": {
+      "sha256": "5f05e4cc72a038fde71991cc3c485f45938155f04e991337954320230da70e52",
+      "bytes": 12316,
+      "lines": 168
+    },
+    "Red Computing/Models/BuildConfiguration.swift": {
+      "sha256": "d17da281baf89e8e7a1435450d1a1720a80f131c7a31c7e0e85c1870ab39961e",
+      "bytes": 3081,
+      "lines": 75
+    },
+    "Red Computing/Models/BuildEditorDestination.swift": {
+      "sha256": "6fd642c550b9eb8906897bad32c5f6825985a170ed4b586ea32d7deca4633c55",
+      "bytes": 1044,
+      "lines": 24
+    },
+    "Red Computing/Models/BuildShareSnapshot.swift": {
+      "sha256": "6dec73804e23054bc843f1ffdd91f98ae7a31dcb054cd855dfdaaaaa58631bfd",
+      "bytes": 4270,
+      "lines": 76
+    },
+    "Red Computing/Models/BuildTransferCodec.swift": {
+      "sha256": "1fedbf7bfe0bd5102153a6286ced3d52dd4c8be8a72d6c7005a414bf67c95fac",
+      "bytes": 10202,
+      "lines": 167
+    },
+    "Red Computing/Models/BuildWorkspace.swift": {
+      "sha256": "cec38ea6154239cadd2c5b3e89982c9464530b0e6f3e53cb6594d4c5e64f3e7c",
+      "bytes": 297,
+      "lines": 8
+    },
+    "Red Computing/Models/CompatibilityCheck.swift": {
+      "sha256": "384f204e7a474252a32f567965c852a6f1f4cf5f08ff3e84f08dd6ac92b3a327",
+      "bytes": 672,
+      "lines": 26
+    },
+    "Red Computing/Models/ComponentCatalog.swift": {
+      "sha256": "84dd4747ceecf195b399c55b46c00e68c3562340fe9b6aae7e467effcc915e6a",
+      "bytes": 9248,
+      "lines": 84
+    },
+    "Red Computing/Models/ComponentSpecifications.swift": {
+      "sha256": "2cad26c98af84f142f28ff31b0d2b59142ff98c677c4318a9286c88be7fef12c",
+      "bytes": 2097,
+      "lines": 80
+    },
+    "Red Computing/Models/DemoResult.swift": {
+      "sha256": "4eadbff99a4a03ce727ead6d7a5eb15988f98c6bd2757809b796cda5b6ee14a4",
+      "bytes": 93,
+      "lines": 6
+    },
+    "Red Computing/Models/FilterAdapters.swift": {
+      "sha256": "5e3c7060ae1f83f5a4e5e560fafe80f8a5d3e9a92e4589198f4e64d10c845a88",
+      "bytes": 4110,
+      "lines": 72
+    },
+    "Red Computing/Models/Filters.swift": {
+      "sha256": "be15b5df5e431ab1c8edb8afb7024aaf219ec91cccf7145d13b6e92bff1efbdd",
+      "bytes": 8049,
+      "lines": 190
+    },
+    "Red Computing/Models/GPUBenchmark.swift": {
+      "sha256": "17adae5080f670b523c1ac744cd1205e9d99371bbff3ae379325ec05c5f4bb63",
+      "bytes": 5288,
+      "lines": 89
+    },
+    "Red Computing/Models/GuideArticle.swift": {
+      "sha256": "19f49aa5e75788ba70796636c528e502ca3773228b82c4b1d144489c7d4761b2",
+      "bytes": 3941,
+      "lines": 47
+    },
+    "Red Computing/Models/LocalSearch.swift": {
+      "sha256": "163dac3101a02555b898ebfe66a3b9c7780afa22d2f5e79ec2444a30ad8c4a98",
+      "bytes": 2325,
+      "lines": 64
+    },
+    "Red Computing/Models/Onboarding.swift": {
+      "sha256": "b4f68062e484fdd22f008639cb305e4638e792f6e209a88c97b2bd474323335e",
+      "bytes": 5466,
+      "lines": 76
+    },
+    "Red Computing/Models/Part.swift": {
+      "sha256": "88f5a236cc0ee78db9f687b604edf49c67cd60c8d2b332099e6f2555537b0067",
+      "bytes": 257,
+      "lines": 12
+    },
+    "Red Computing/Models/PartKind.swift": {
+      "sha256": "6397a0ba722f9eb444ce0fa0d9bb3cae65ed22181be700a4051c7e960508fedb",
+      "bytes": 665,
+      "lines": 22
+    },
+    "Red Computing/Models/PartOption.swift": {
+      "sha256": "0e96ff92a5a08d70722c8c259222c34b8d57f65ff8e3ac0cfe208b0f110258f7",
+      "bytes": 506,
+      "lines": 14
+    },
+    "Red Computing/Models/PortableBuild.swift": {
+      "sha256": "9323248ff0b9016533101b8e0967f0a33c6f51128caaa53783503a1fddd36511",
+      "bytes": 2643,
+      "lines": 61
+    },
+    "Red Computing/Models/SavedBuild.swift": {
+      "sha256": "1812f3ed3db4bd0597490950e0a0db3f5f4629767c2494e30f8a1678a600a102",
+      "bytes": 177,
+      "lines": 7
+    },
+    "Red Computing/Models/SearchAdapters.swift": {
+      "sha256": "40a3d9771ba933983ae841db00e7efc04ef0ca3fa0f83a5336cac06fd1dcede8",
+      "bytes": 3573,
+      "lines": 71
+    },
+    "Red Computing/Models/TransferJSON.swift": {
+      "sha256": "db9918ae43701d5e8fd04ecb4a0b797d58961f26ea7c892d6199ade133bf300a",
+      "bytes": 5677,
+      "lines": 136
+    },
+    "Red Computing/Models/WorkspaceNavigation.swift": {
+      "sha256": "27a8e517a5d79503e57dcb0eb677211c4df4ef80a2d0e759a5f47811fb3da6af",
+      "bytes": 930,
+      "lines": 34
+    },
+    "Red Computing/Models/WorkspaceStorageState.swift": {
+      "sha256": "33d885a8b81f2a5c1a123f56c3f11480e4bb3a56696d6bc948a3dedd6de0b6f3",
+      "bytes": 1560,
+      "lines": 54
+    },
+    "Red Computing/Persistence/BuildStore.swift": {
+      "sha256": "43c88c9777c8e23f676a334ca410888c2117059709544a0876773d986395de4b",
+      "bytes": 16031,
+      "lines": 356
+    },
+    "Red Computing/Persistence/BuildStoreFactory.swift": {
+      "sha256": "0f33d8827c66457afdf778063d7e4eddf02fae41dd42a06eb7bf107c09641c83",
+      "bytes": 2537,
+      "lines": 57
+    },
+    "Red Computing/Persistence/BuildTransferFiles.swift": {
+      "sha256": "0075467c302ce82858f5edb9a8d01da7cd8c530dd86b093577d3740c8c47a48e",
+      "bytes": 3859,
+      "lines": 72
+    },
+    "Red Computing/Persistence/OnboardingSettings.swift": {
+      "sha256": "db634bed82b3cabc435545e2de6ef813325ae44d5b4055f49e7c236b237a9654",
+      "bytes": 2348,
+      "lines": 56
+    },
+    "Red Computing/Red_ComputingApp.swift": {
+      "sha256": "62927f569d8eeeeb374c04afdbfc5fbb6f0fbab897a4928b4d826ba9ce0dd9c6",
+      "bytes": 316,
+      "lines": 19
+    },
+    "Red Computing/Styling/WorkshopCardModifier.swift": {
+      "sha256": "10f56e00c60f7280b3d7bae24a30cd6d2b60aecb64550c85742e64dd348c4414",
+      "bytes": 516,
+      "lines": 19
+    },
+    "Red Computing/Styling/WorkshopTheme.swift": {
+      "sha256": "0d75b6327bc01e8c52ac296b8c3432569fa0684b21e460ce7c9109f7dd0aa46d",
+      "bytes": 3148,
+      "lines": 71
+    },
+    "Red Computing/ViewModels/ArticleDetailViewModel.swift": {
+      "sha256": "6f5e71b8c923d385e6282498551f5a6ce14177fc736a9ec02a03fa55b6be5485",
+      "bytes": 741,
+      "lines": 23
+    },
+    "Red Computing/ViewModels/BuildTransferViewModel.swift": {
+      "sha256": "66c68efb332ae90e5badd6dd470bec803ca111804df3cf7e3fe02000e552099c",
+      "bytes": 5207,
+      "lines": 127
+    },
+    "Red Computing/ViewModels/ComparisonViewModel.swift": {
+      "sha256": "1cd8963297c4362f4c4d964abd7013b4b62aa698dad9e1c206be14b8dbf78074",
+      "bytes": 744,
+      "lines": 29
+    },
+    "Red Computing/ViewModels/ComponentSearchViewModel.swift": {
+      "sha256": "6bf1c4a5cd7f00a72cc730193e490da7e3115ff9ae23f6e7f04aaf4c510a2ae8",
+      "bytes": 4024,
+      "lines": 87
+    },
+    "Red Computing/ViewModels/FilterViewModel.swift": {
+      "sha256": "990a6a2f0bc659bd9613df1ecdd35ff52152c29ee1f6bdc4f0641b4fbd87f12d",
+      "bytes": 6127,
+      "lines": 135
+    },
+    "Red Computing/ViewModels/GPUComparisonViewModel.swift": {
+      "sha256": "471465239be1661e8115fd4d7d24ac5303bf639cac0b2ab1d7bd0e60ccba72eb",
+      "bytes": 2669,
+      "lines": 69
+    },
+    "Red Computing/ViewModels/KnowledgeViewModel.swift": {
+      "sha256": "6e3a4d8ea0e93e224ff67e0e0b170fc4976ab1f7c9f88c8cbe5ac0d9c53419ca",
+      "bytes": 1846,
+      "lines": 51
+    },
+    "Red Computing/ViewModels/MyBuildsViewModel.swift": {
+      "sha256": "617e4b4d71b9b8b8f6ce07ed2f85aa9d3a8aa5455c14c88db32cb0ca9f5853e4",
+      "bytes": 31020,
+      "lines": 684
+    },
+    "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift": {
+      "sha256": "61ff011c8f6131d67e118e973f8f934d68776cbb3b9d8cb97de263bf00897d6e",
+      "bytes": 3127,
+      "lines": 85
+    },
+    "Red Computing/ViewModels/OnboardingViewModel.swift": {
+      "sha256": "fbbb86ff5ccf7b3e35e257f5ef5a9556774dd1e51b91dc2ac02fc0e69e7074a9",
+      "bytes": 7448,
+      "lines": 207
+    },
+    "Red Computing/ViewModels/PartResourceViewModel.swift": {
+      "sha256": "64504f30c93b1cfe72b8883075874476315065cbc565f17d1602d3ed4251f319",
+      "bytes": 771,
+      "lines": 22
+    },
+    "Red Computing/ViewModels/SavedBuildSearchViewModel.swift": {
+      "sha256": "40fec5784b1c3dd3260efd58d530f3606b1d6a3aa209e3df02ee113b63af3e42",
+      "bytes": 1139,
+      "lines": 28
+    },
+    "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift": {
+      "sha256": "141546f6825201c19d454508e74a5e967bcc60c2605cf8b9bc199ceb9ab1b416",
+      "bytes": 1120,
+      "lines": 30
+    },
+    "Red Computing/Views/ArticleDetailView.swift": {
+      "sha256": "9686fb827abd7191ab3e457cd86e84bbf80aecdd02700ae496333686ef1180a3",
+      "bytes": 1803,
+      "lines": 44
+    },
+    "Red Computing/Views/ArticleLinkView.swift": {
+      "sha256": "4ff9154ea1c5242e5ad7f035d47839862a01593b5f3928cfe954716f24280be5",
+      "bytes": 1702,
+      "lines": 40
+    },
+    "Red Computing/Views/BuildCompatibilityView.swift": {
+      "sha256": "11d884d223d31fdbba5797d8740969ee38a3137583bfa2ab1d7b5f7ba2a80347",
+      "bytes": 659,
+      "lines": 18
+    },
+    "Red Computing/Views/BuildNameView.swift": {
+      "sha256": "5e55097e5243a8c46cf1b3c6f6400574db4ef9ee892e8080ba3cd2b3247e4531",
+      "bytes": 3339,
+      "lines": 73
+    },
+    "Red Computing/Views/BuildSectionHeading.swift": {
+      "sha256": "e317e6befb9c1ef8572a92c6bc7a49bc3207d91cf364101b453550ce6a6280e4",
+      "bytes": 1383,
+      "lines": 38
+    },
+    "Red Computing/Views/BuildStorageStatusView.swift": {
+      "sha256": "6d5458448d615e0d424096e86b55dded5a8a761dd6bf82336cb4755716cdb5fe",
+      "bytes": 7497,
+      "lines": 138
+    },
+    "Red Computing/Views/BuildTransferViews.swift": {
+      "sha256": "d65468b864bcf27e9772efe1cc7b07046ac0192acd70f17399da99a80616fd4f",
+      "bytes": 8517,
+      "lines": 165
+    },
+    "Red Computing/Views/ComparisonView.swift": {
+      "sha256": "768c92f6fa92ac284dcc6d9a1f53fdd47917ec3af9b0527c5ec5fea2d92692c6",
+      "bytes": 6339,
+      "lines": 113
+    },
+    "Red Computing/Views/CompatibilityCheckView.swift": {
+      "sha256": "8ad0f562eae43a46f66d18541982b7b603654716711607fdde32ed8703024971",
+      "bytes": 753,
+      "lines": 17
+    },
+    "Red Computing/Views/ContentView.swift": {
+      "sha256": "54acb2b7ba94d06c87608ff8f31ad22b91d0732d04dc05c6943d2992465a1ec8",
+      "bytes": 5225,
+      "lines": 114
+    },
+    "Red Computing/Views/FilterViews.swift": {
+      "sha256": "726dff2a23cd54f1d4feda1a067afd8d446ade22f46b936d07f174a880447cc9",
+      "bytes": 7903,
+      "lines": 181
+    },
+    "Red Computing/Views/GPUComparisonChartView.swift": {
+      "sha256": "c717c921af9a589e8f4ddb99f89e345541634888e5edc11c2af56e3a60a6f0fb",
+      "bytes": 11962,
+      "lines": 211
+    },
+    "Red Computing/Views/GuideDestinationView.swift": {
+      "sha256": "63f71b07054af85d8c1d1f44b57c1ed02355f197f94f7b4fb121554d3e3c3b88",
+      "bytes": 1576,
+      "lines": 43
+    },
+    "Red Computing/Views/KnowledgeView.swift": {
+      "sha256": "ccd51311e1ca812a2e41d08a95f7343862356bcb020e193344b6f2e5645950e9",
+      "bytes": 4658,
+      "lines": 89
+    },
+    "Red Computing/Views/MyBuildsView.swift": {
+      "sha256": "070ced046a5fb4d614077de7a67ef82f4e449ab555d36787eebb244c4c9c0afe",
+      "bytes": 8456,
+      "lines": 152
+    },
+    "Red Computing/Views/OnboardingMediaView.swift": {
+      "sha256": "54ec2cb5d36f6aa9c68a685ba59f7fca6e7724d9aecba1e852c88ccd30f8443f",
+      "bytes": 3050,
+      "lines": 58
+    },
+    "Red Computing/Views/OnboardingViews.swift": {
+      "sha256": "421e48b7e1fbb216b8b5c541e0f3c7fdc35a05c8f0a4c9b220b253b4a51538ee",
+      "bytes": 12939,
+      "lines": 225
+    },
+    "Red Computing/Views/PageIntroView.swift": {
+      "sha256": "080933199527d7265de7088c27e676e6caca93d4ba342e1bb62d9116179f9e69",
+      "bytes": 890,
+      "lines": 27
+    },
+    "Red Computing/Views/PartPickerView.swift": {
+      "sha256": "fd68d29917161e5816f20f52ab33d44264901d5d90d6df68d3340201a72dad6c",
+      "bytes": 3477,
+      "lines": 70
+    },
+    "Red Computing/Views/PartResourceView.swift": {
+      "sha256": "30a62125af823da3456f1c5da1ba38619c80bfb1f6c9199a75e7d7e595a09191",
+      "bytes": 2212,
+      "lines": 46
+    },
+    "Red Computing/Views/PartSelectionView.swift": {
+      "sha256": "7bf01a45705d0381c1b2c4a184fc77df7728cd32161a90b4f9dde49d519265e3",
+      "bytes": 4101,
+      "lines": 73
+    },
+    "Red Computing/Views/SavedBuildsView.swift": {
+      "sha256": "8d4af6e456a57d444745f6eeedc6170759c269954bc66b40298225586b75d458",
+      "bytes": 6285,
+      "lines": 109
+    },
+    "Red Computing/Views/ScopedSearchField.swift": {
+      "sha256": "f9458d61ca21afcca3239793aefa5ac2901bea8add7e66f88cc542b4323bb572",
+      "bytes": 1685,
+      "lines": 42
+    },
+    "Red Computing.xcodeproj/project.xcproj": {
+      "sha256": "5c7a3e7fc7c6940ad6818ca8b5bb64b4c67d24c81faf2533aa2ba5edd4c52b3e",
+      "bytes": 9542,
+      "lines": 220
+    },
+    "Red Computing.xcodeproj/xcshareddata/xcschemes/Red Computing.xcscheme": {
+      "sha256": "372a010c1357eb3cbfcdfba528563cac7f69f1d0ee9b9460547980f8d253b9ab",
+      "bytes": 2835,
+      "lines": 76
+    },
+    "Red Computing.xcodeproj/xcshareddata/xcschemes/Red ComputingTests.xcscheme": {
+      "sha256": "806ef97ce513b86497a100416ab41a794d2cb4bae3671049e8c4e7b5868b0981",
+      "bytes": 3196,
+      "lines": 87
+    },
+    "Red ComputingAccessibilityTests/BuildSharingUITests.swift": {
+      "sha256": "3b8e9b00865fc28e51284761abeee0244d85aea29a1f90ba09dd9186d630ad05",
+      "bytes": 12756,
+      "lines": 269
+    },
+    "Red ComputingAccessibilityTests/NavigationUITests.swift": {
+      "sha256": "15ef939163bdaaf5f94477828016d846be2c282106d931711e1367dc450dd4aa",
+      "bytes": 15186,
+      "lines": 305
+    },
+    "Red ComputingAccessibilityTests/OnboardingUITests.swift": {
+      "sha256": "fe867bc268ad2351aa8d4ad48a75086d6af792f184a2fafd4d8d6a8592f687f4",
+      "bytes": 14436,
+      "lines": 259
+    },
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift": {
+      "sha256": "0c52a61e26c5e107e0a3a98bb90ca13c102d1343b4f8051f877d97646a1b87b9",
+      "bytes": 28074,
+      "lines": 557
+    },
+    "Red ComputingAccessibilityTests/SearchUITests.swift": {
+      "sha256": "b91733c150907a9b38fe92bfd5ec22ba90c9d877555e47b777fe439509f2edbb",
+      "bytes": 23188,
+      "lines": 448
+    },
+    "Red ComputingTests/BuildSharingTests.swift": {
+      "sha256": "bfbbe45657bbdf7db5b674a1bfc13ace92c2b8e7b3cad0de521afdf862ae5d83",
+      "bytes": 26973,
+      "lines": 460
+    },
+    "Red ComputingTests/ComponentBuildTests.swift": {
+      "sha256": "c9865b7ccdad56f5fb780538fa714ddc858f4f0e567d3967cdf00209ca3c275c",
+      "bytes": 11877,
+      "lines": 231
+    },
+    "Red ComputingTests/FilterTests.swift": {
+      "sha256": "ab3936825060c2744da18fc749d0120fcfe559ffb184e083d35c56e1a307c410",
+      "bytes": 21483,
+      "lines": 354
+    },
+    "Red ComputingTests/NavigationTests.swift": {
+      "sha256": "b8a7df6921e6c6be83fcf041eead45db1268f2e362bedf003c3ba8f1b5d6b4aa",
+      "bytes": 7154,
+      "lines": 144
+    },
+    "Red ComputingTests/OnboardingTests.swift": {
+      "sha256": "b9defefe38b9c3a45cdcc99b55b57998bfecd1aa464d047822665457e85b0d23",
+      "bytes": 13279,
+      "lines": 297
+    },
+    "Red ComputingTests/ReliableStateTests.swift": {
+      "sha256": "c497f8fe7bc0daab4bf022243ab33c5c5d23ca4905a835545683afc80796ccad",
+      "bytes": 17392,
+      "lines": 407
+    },
+    "Red ComputingTests/SavedBuildsTests.swift": {
+      "sha256": "cfb80bb3a4a844fc983eea16acff05507097366c07dec6a2516626d2bc672464",
+      "bytes": 10869,
+      "lines": 264
+    },
+    "Red ComputingTests/SearchTests.swift": {
+      "sha256": "90086ac2a6881aef02186556609e6c2d5a0090edf382f65655786540b002c442",
+      "bytes": 19360,
+      "lines": 342
+    },
+    "Red ComputingTests/ViewModelTests.swift": {
+      "sha256": "1ae3bb3696a8a33010ffbfae7da00fecfbabe49507c40b306acfe158a94bd941",
+      "bytes": 2915,
+      "lines": 64
+    },
+    "Red ComputingTests/WorkspaceStorageTests.swift": {
+      "sha256": "866d59e51321e0743b5734cbb8226c2f6557a45b1fcdb5d6311b074a28f3a568",
+      "bytes": 16722,
+      "lines": 332
+    },
+    "Red ComputingTests/WorkspaceTestSupport.swift": {
+      "sha256": "0ffee1256ae9fda3668aaf32c5fdc43050cc3850d1d83586ba4f46d6f6cd47fb",
+      "bytes": 4508,
+      "lines": 117
+    }
+  },
+  "closingIntervalChangedFiles": [],
+  "hashQualification": "Hash baseline captured after source reading, before final documentation/build wrap-up. This comparison covers that closing interval, not an initial pre-turn snapshot. No app/test code editing tool was used."
+}

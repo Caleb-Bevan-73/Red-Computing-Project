@@ -1,0 +1,91 @@
+    t =    13.87s     Wait for com.red-apps.red-computing to idle
+    t =    13.88s     Find the "Save as New" Button
+    t =    14.37s     Check for interrupting elements affecting "Save as New" Button
+    t =    14.71s     Synthesize event
+    t =    15.03s     Wait for com.red-apps.red-computing to idle
+    t =    15.17s Waiting 5.0s for "buildNameField" Any to exist
+    t =    16.21s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+    t =    16.21s         Checking existence of `"buildNameField" Any`
+    t =    16.32s Tap "buildNameField" Any
+    t =    16.32s     Wait for com.red-apps.red-computing to idle
+    t =    16.33s     Find the "buildNameField" Any
+    t =    16.44s     Check for interrupting elements affecting "buildNameField" TextField
+    t =    16.73s     Synthesize event
+    t =    17.04s     Wait for com.red-apps.red-computing to idle
+    t =    18.11s Type 'Retry Name' into "buildNameField" TextField
+    t =    18.11s     Wait for com.red-apps.red-computing to idle
+    t =    18.45s     Find the "buildNameField" TextField
+    t =    18.66s     Check for interrupting elements affecting "buildNameField" TextField
+    t =    19.01s     Synthesize event
+    t =    19.40s     Wait for com.red-apps.red-computing to idle
+    t =    19.56s Tap "submitBuildName" Button
+    t =    19.56s     Wait for com.red-apps.red-computing to idle
+    t =    19.57s     Find the "submitBuildName" Button
+    t =    19.90s     Check for interrupting elements affecting "submitBuildName" Button
+    t =    20.22s     Synthesize event
+    t =    20.53s     Wait for com.red-apps.red-computing to idle
+    t =    20.92s Waiting 5.0s for StaticText (First Match) to exist
+    t =    21.94s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    21.94s         Checking existence of `StaticText (First Match)`
+    t =    22.13s         Capturing element debug description
+    t =    22.95s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    22.95s         Checking existence of `StaticText (First Match)`
+    t =    23.13s         Capturing element debug description
+    t =    23.95s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    23.95s         Checking existence of `StaticText (First Match)`
+    t =    24.13s         Capturing element debug description
+    t =    24.94s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    24.95s         Checking existence of `StaticText (First Match)`
+    t =    25.13s         Capturing element debug description
+    t =    25.93s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    25.93s         Checking existence of `StaticText (First Match)`
+    t =    26.11s         Capturing element debug description
+    t =    26.11s     Checking existence of `StaticText (First Match)`
+    t =    26.29s Collecting debug information to assist test failure triage
+    t =    26.29s     Requesting snapshot of accessibility hierarchy for app with pid 57815
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:374: error: -[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate] : XCTAssertTrue failed
+    t =    26.67s Tear Down
+    t =    26.67s     Terminate com.red-apps.red-computing:57815
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate]' failed (27.770 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testFilterSheetsAccessibilityAudit]' started.
+    t =     0.00s Start Test at 2026-12-06 19:44:42.872
+    t =     0.02s Set Up
+    t =     0.02s Open com.red-apps.red-computing
+    t =     0.02s     Launch com.red-apps.red-computing
+    t =     0.24s         Setting up automation session
+    t =     2.94s         Wait for com.red-apps.red-computing to idle
+    t =     5.32s Tap "Learn" Button
+    t =     5.32s     Wait for com.red-apps.red-computing to idle
+    t =     5.33s     Find the "Learn" Button
+    t =     5.55s     Check for interrupting elements affecting "Learn" Button
+    t =     5.92s     Synthesize event
+    t =     6.27s     Wait for com.red-apps.red-computing to idle
+    t =     8.48s Tap "articleFilters" Button
+    t =     8.48s     Wait for com.red-apps.red-computing to idle
+    t =     8.48s     Find the "articleFilters" Button
+    t =     8.63s     Check for interrupting elements affecting "articleFilters" Button
+    t =     8.74s     Synthesize event
+    t =     9.04s     Wait for com.red-apps.red-computing to idle
+    t =     9.19s Waiting 5.0s for "filtersDone" Button to exist
+    t =    10.22s     Checking `Expect predicate `existsNoRetry == 1` for object "filtersDone" Button`
+    t =    10.22s         Checking existence of `"filtersDone" Button`
+    t =    10.41s Find the Target Application 'com.red-apps.red-computing'
+    t =    10.65s Added attachment named 'Learn filters sheet'
+    t =    10.65s Checking existence of `"My Builds" Button`
+    t =    10.69s Find the "My Builds" Button
+    t =    13.25s Tap "filtersDone" Button
+    t =    13.25s     Wait for com.red-apps.red-computing to idle
+    t =    13.26s     Find the "filtersDone" Button
+    t =    13.49s     Check for interrupting elements affecting "filtersDone" Button
+    t =    13.69s     Synthesize event
+    t =    14.01s     Wait for com.red-apps.red-computing to idle
+    t =    14.43s Tap "Compare" Button
+    t =    14.43s     Wait for com.red-apps.red-computing to idle
+    t =    14.44s     Find the "Compare" Button
+    t =    14.47s     Check for interrupting elements affecting "chart.bar.xaxis" Button
+    t =    14.58s     Synthesize event
+    t =    14.89s     Wait for com.red-apps.red-computing to idle
+    t =    17.03s Waiting 5.0s for "gpuFilters" Button to exist
+    t =    18.06s     Checking `Expect predicate `existsNoRetry == 1` for object "gpuFilters" Button`
+    t =    18.06s         Checking existence of `"gpuFilters" Button`
+    t =    18.27s Find the "gpuFilters" Button

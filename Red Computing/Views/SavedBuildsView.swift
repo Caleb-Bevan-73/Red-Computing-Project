@@ -3,14 +3,14 @@ import SwiftUI
 struct SavedBuildsView: View {
     @Bindable var viewModel: MyBuildsViewModel
     let transfer: BuildTransferViewModel
+    let sectionFocus: AccessibilityFocusState<BuildSection?>.Binding
     @State private var search = SavedBuildSearchViewModel()
     @Environment(\.locale) private var locale
 
     var body: some View {
         @Bindable var search = search
         VStack(alignment: .leading, spacing: 16) {
-            Label("Saved Builds", systemImage: "folder").font(.title2.bold())
-                .accessibilityAddTraits(.isHeader)
+            BuildSectionHeading(section: .savedBuilds, focus: sectionFocus)
             Text(viewModel.activeBuildName).font(.headline)
             BuildStorageStatusView(viewModel: viewModel)
 
@@ -22,7 +22,7 @@ struct SavedBuildsView: View {
             }
 
             VStack(alignment: .leading, spacing: 10) {
-                Button("Save", systemImage: "square.and.arrow.down", action: viewModel.save)
+                Button("Save", systemImage: "checkmark", action: viewModel.save)
                     .buttonStyle(WorkshopButtonStyle(prominent: true))
                 Button("Save as New", systemImage: "doc.on.doc", action: viewModel.saveAsNew)
                     .buttonStyle(WorkshopButtonStyle())
@@ -37,7 +37,7 @@ struct SavedBuildsView: View {
                 }
                 .buttonStyle(WorkshopButtonStyle())
                 .disabled(transfer.hasPresentation || viewModel.isCommitting || viewModel.availability == .loading)
-                Button("Import Build", systemImage: "square.and.arrow.down") { transfer.showingFileImporter = true }
+                Button("Import Build", systemImage: "doc.badge.plus") { transfer.showingFileImporter = true }
                     .buttonStyle(WorkshopButtonStyle())
                     .disabled(transfer.hasPresentation || viewModel.isCommitting)
             }
@@ -73,8 +73,9 @@ struct SavedBuildsView: View {
                                     .foregroundStyle(WorkshopTheme.secondaryText)
                             }
                             Spacer()
-                            Image(systemName: build.id == viewModel.activeBuildID ? "checkmark.circle" : "chevron.right")
-                                .accessibilityHidden(true)
+                            if build.id == viewModel.activeBuildID {
+                                Image(systemName: "checkmark.circle").accessibilityHidden(true)
+                            }
                         }
                         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)
                         .contentShape(Rectangle())

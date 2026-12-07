@@ -1,0 +1,36 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 1,
+    "skipped": 0,
+    "total": 2
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T16-25-35-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/89385DB4-EEF4-49B7-B3A7-EBFA171FAE22.txt",
+  "results": [
+    {
+      "displayName": "testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:68 NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings(): failed - Could not expose Jump to Section"
+      ],
+      "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnQueryAndArticlePathSurviveTabs()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "2 tests: 1 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 2,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_16-25-34--0500.xcresult"
+}

@@ -1,0 +1,271 @@
+Attributes: Application, 0x1167cf480, pid: 43985, label: 'Red Computing'
+Element subtree:
+ →Application, 0x1167cf480, pid: 43985, label: 'Red Computing'
+    Window, 0x1167ce300, {{0.0, 0.0}, {820.0, 1180.0}}
+      Other, 0x1167ce440, {{0.0, 0.0}, {820.0, 1180.0}}
+      Other, 0x1167ce580, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x1167ce6c0, {{0.0, 0.0}, {820.0, 1180.0}}
+          Other, 0x1167ce800, {{-820.0, -1180.0}, {2460.0, 3540.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+          Other, 0x1167ce940, {{0.0, 0.0}, {820.0, 1180.0}}
+            Other, 0x1167cea80, {{0.0, 0.0}, {820.0, 1180.0}}
+              Other, 0x1167cebc0, {{0.0, 0.0}, {820.0, 1180.0}}
+                Other, 0x1167ced00, {{0.0, 0.0}, {820.0, 1180.0}}
+                  Other, 0x1167cee40, {{0.0, 0.0}, {820.0, 1180.0}}
+                    Other, 0x1167cef80, {{0.0, 0.0}, {820.0, 1180.0}}
+                      Other, 0x1167cf0c0, {{0.0, 0.0}, {820.0, 1180.0}}
+                        Other, 0x1167cf200, {{0.0, 0.0}, {820.0, 1180.0}}
+                          Other, 0x11668b480, {{0.0, 0.0}, {820.0, 1180.0}}
+                            NavigationBar, 0x11690a1c0, {{0.0, 32.0}, {820.0, 54.0}}, identifier: 'Compare'
+                            Other, 0x11690a300, {{0.0, 0.0}, {820.0, 1180.0}}
+                              Other, 0x116908140, {{0.0, 0.0}, {820.0, 1180.0}}
+                                Other, 0x116908280, {{0.0, 0.0}, {820.0, 1180.0}}
+                                  Other, 0x1169083c0, {{0.0, 0.0}, {820.0, 1180.0}}
+                                    ScrollView, 0x116908500, {{0.0, 0.0}, {820.0, 1180.0}}
+                                      Other, 0x116908640, {{0.0, -510.5}, {820.0, 2667.0}}
+                                        StaticText, 0x116908780, {{25.5, -474.5}, {173.0, 14.5}}, label: 'THE PERFORMANCE LAB'
+                                        StaticText, 0x1169088c0, {{24.0, -444.0}, {346.5, 41.0}}, label: 'An equal playing field.'
+                                        StaticText, 0x116908a00, {{24.0, -387.0}, {487.5, 20.5}}, label: 'Native rendering first. Technology features explained separately.'
+                                        Button, 0x116908b40, {{24.0, -330.5}, {195.0, 44.0}}, label: 'Component type: GPU'
+                                          Button, 0x116908c80, {{24.0, -330.5}, {195.0, 44.0}}
+                                            StaticText, 0x116908dc0, {{24.0, -330.5}, {195.0, 44.0}}, label: 'Component type: GPU'
+                                            Image, 0x11690a080, {{26.0, -316.5}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        StaticText, 0x116909180, {{44.0, -242.5}, {280.0, 26.5}}, label: 'GPU benchmarks hierarchy'
+                                        StaticText, 0x1169092c0, {{44.0, -198.0}, {171.0, 20.5}}, label: 'Raster gaming · 2026'
+                                        Button, 0x116909400, {{44.0, -159.5}, {161.0, 44.0}}, label: 'Resolution: 1440p'
+                                          Button, 0x11690b980, {{44.0, -159.5}, {161.0, 44.0}}
+                                            StaticText, 0x11690bac0, {{44.0, -159.5}, {161.0, 44.0}}, label: 'Resolution: 1440p'
+                                            Image, 0x11690bc00, {{46.0, -145.5}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        StaticText, 0x11690bd40, {{44.0, -97.5}, {265.0, 18.0}}, label: 'Native resolution · Higher FPS is better'
+                                        Button, 0x11690be80, {{44.0, -61.5}, {266.0, 44.0}}, label: 'Highlight GPU: RTX 4070 Super'
+                                          Button, 0x116909f40, {{44.0, -61.5}, {266.0, 44.0}}
+                                            StaticText, 0x116908f00, {{44.0, -61.5}, {266.0, 44.0}}, label: 'Highlight GPU: RTX 4070 Super'
+                                            Image, 0x116909040, {{46.0, -47.5}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        StaticText, 0x11690b700, {{44.0, 0.5}, {318.5, 18.0}}, label: 'Highlighted: RTX 4070 Super, 1440p, 91.2 FPS'
+                                        ScrollView, 0x116909a40, {{44.0, 36.5}, {732.0, 448.0}}
+                                          Other, 0x116909b80, {{44.0, 36.5}, {720.0, 448.0}}
+                                            Other, 0x116909cc0, {{44.0, 44.5}, {720.0, 440.0}}, identifier: 'completeGPUChart'
+                                              Other, 0x116909e00, {{69.0, 66.5}, {139.0, 400.0}}, label: 'Blackwell / Ada', value: average 93, Blackw...
+                                              Other, 0x116909540, {{208.0, 66.5}, {139.0, 400.0}}, label: 'RDNA 4 / 3', value: average 84, RDNA 4...
+                                              Other, 0x116909680, {{347.0, 66.5}, {139.0, 400.0}}, label: 'Ampere', value: average 68, Ampere
+                                              Other, 0x1169097c0, {{486.0, 66.5}, {139.0, 400.0}}, label: 'RDNA 2', value: average 59, RDNA 2
+                                              Other, 0x116909900, {{625.0, 66.5}, {139.0, 400.0}}, label: 'Battlemage', value: average 48, Battle...
+                                          Other, 0x11690b840, {{44.0, 451.5}, {732.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                            Other, 0x116a2c000, {{766.0, 478.5}, {7.0, 3.0}}
+                                          Other, 0x116a2c140, {{44.0, 451.5}, {732.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                            Other, 0x116a2c280, {{766.0, 478.5}, {7.0, 3.0}}
+                                        StaticText, 0x116a2c3c0, {{44.0, 502.5}, {432.5, 14.5}}, label: 'Choose a GPU to show its label. Scroll horizontally to see every architecture.'
+                                        StaticText, 0x116a2c500, {{44.0, 535.0}, {301.5, 18.0}}, label: 'Tom’s Hardware · June 24, 2026 snapshot'
+                                        StaticText, 0x116a2c640, {{44.0, 561.0}, {714.0, 30.5}}, label: 'Geometric mean across 11 raster games on a Ryzen 7 9800X3D. High/Ultra settings vary by game. Ray tracing, upscaling, and frame generation are off.'
+                                        StaticText, 0x116a2c780, {{44.0, 599.5}, {732.0, 30.5}}, label: 'Values follow the published rasterization table; some chart-image values differ. Retrieved November 6, 2026. This snapshot does not update automatically.'
+                                        Link, 0x116a2c8c0, {{44.0, 638.0}, {199.0, 44.0}}, label: 'View source and testing details'
+                                          StaticText, 0x116a2ca00, {{44.0, 638.0}, {199.0, 44.0}}, label: 'View source and testing details'
+                                          Image, 0x116a2cb40, {{45.5, 654.5}, {11.0, 11.0}}, identifier: 'arrow.up.right.square', label: 'Up-Right Arrow In A Square'
+                                        StaticText, 0x116a2cc80, {{44.0, 718.5}, {124.0, 20.5}}, label: '1440p rankings'
+                                        StaticText, 0x116a2cdc0, {{44.0, 757.0}, {168.0, 20.5}}, label: 'Search GPU rankings'
+                                        SearchField, 0x116a2cf00, {{44.0, 796.5}, {732.0, 22.0}}, identifier: 'gpuSearchField', label: 'Search GPU rankings', placeholderValue: 'GPU model or architecture'
+                                          Other, 0x116a2d040, {{44.0, 804.5}, {732.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                            Other, 0x116a2d180, {{47.0, 812.5}, {726.0, 3.0}}
+                                        StaticText, 0x116a2d2c0, {{44.0, 847.5}, {711.0, 38.0}}, label: 'Search and filters affect the ranking list only. The complete chart stays visible. Benchmark highlights do not select editor products.'
+                                        StaticText, 0x116a2d400, {{44.0, 903.5}, {189.0, 14.5}}, identifier: 'gpuSearchCount', label: 'Results: 1 of 48 GPUs · FPS order'
+                                        Button, 0x116a2d540, {{44.0, 936.0}, {127.5, 44.0}}, identifier: 'gpuFilters', label: 'Filters (1)'
+                                          StaticText, 0x116a2d680, {{60.0, 947.8}, {97.5, 20.5}}, label: 'Filters (1)'
+                                          Image, 0x116a2d7c0, {{60.0, 953.0}, {17.0, 10.0}}, identifier: 'line.3.horizontal.decrease', label: 'Filter'
+                                        StaticText, 0x116a2d900, {{44.0, 992.0}, {144.5, 18.0}}, identifier: 'gpuFiltersCount', label: 'Active filter groups: 1'
+                                        StaticText, 0x116a2da40, {{44.0, 1022.0}, {202.5, 20.5}}, label: 'Minimum benchmark FPS'
+                                        StaticText, 0x116a2db80, {{44.0, 1046.5}, {111.5, 18.0}}, label: 'At least 150 FPS'
+                                        Button, 0x116a2dcc0, {{44.0, 1068.5}, {326.5, 44.0}}, identifier: 'removeFilter-minimum-fps', label: 'Remove Minimum benchmark FPS filter'
+                                        Button, 0x116a2de00, {{44.0, 1124.5}, {122.0, 44.0}}, identifier: 'gpuFiltersReset', label: 'Reset Filters'
+                                        StaticText, 0x116a2df40, {{44.0, 1186.5}, {685.5, 38.0}}, label: 'Minimum FPS uses this resolution's bundled benchmark suite, not an estimate for an arbitrary game or build.'
+                                        StaticText, 0x116a2e080, {{44.0, 1242.5}, {725.0, 20.5}}, identifier: 'hiddenGPUHighlight', label: 'Highlighted GPU hidden by search or filters: RTX 4070 Super. The chart highlight is unchanged.'
+                                        Button, 0x116a2e1c0, {{44.0, 1281.0}, {401.0, 44.0}}, label: 'Clear Search and Filters to show highlighted GPU'
+                                        Button, 0x116a2e300, {{24.0, 1431.0}, {772.0, 105.0}}, label: 'PERFORMANCE, Read a rasterization chart, Compare native rendering on equal terms.'
+                                          Image, 0x116a2e440, {{48.0, 1453.0}, {24.0, 20.0}}, identifier: 'chart.bar.xaxis', label: 'Bar Chart With An X Axis'
+                                          StaticText, 0x116a2e580, {{92.0, 1451.0}, {92.5, 14.5}}, label: 'PERFORMANCE'
+                                          StaticText, 0x116a2e6c0, {{92.0, 1471.5}, {204.0, 20.5}}, label: 'Read a rasterization chart'
+                                          StaticText, 0x116a2e800, {{92.0, 1498.0}, {288.0, 18.0}}, label: 'Compare native rendering on equal terms.'
+                                        StaticText, 0x116a2e940, {{24.0, 1560.0}, {303.5, 26.5}}, label: 'Component technology notes'
+                                        StaticText, 0x116a2ea80, {{44.0, 1630.5}, {133.0, 14.5}}, label: 'AMD · Radeon graphics'
+                                        StaticText, 0x116a2ebc0, {{44.0, 1657.0}, {160.0, 20.5}}, label: 'Radeon RX 7800 XT'
+                                        StaticText, 0x116a2ed00, {{44.0, 1689.5}, {731.5, 38.0}}, label: 'FSR features depend on the game and supported hardware. Upscaling and generated frames are excluded from native raster comparisons.'
+                                        Link, 0x116a2ee40, {{44.0, 1739.5}, {274.5, 44.0}}, label: 'Manufacturer website for Radeon RX 7800 XT, external resource'
+                                          StaticText, 0x116a2ef80, {{44.0, 1739.5}, {274.5, 44.0}}, label: 'Manufacturer Website (External)'
+                                          Image, 0x116a2f0c0, {{46.0, 1753.5}, {15.5, 15.5}}, identifier: 'arrow.up.right.square', label: 'Up-Right Arrow In A Square'
+                                        Button, 0x116a2f200, {{44.0, 1795.5}, {264.0, 44.0}}, label: 'Understand graphics technologies for Radeon RX 7800 XT'
+                                          StaticText, 0x116a2f340, {{44.0, 1795.5}, {264.0, 44.0}}, label: 'Understand graphics technologies'
+                                          Image, 0x116a2f480, {{46.0, 1810.5}, {16.5, 14.0}}, identifier: 'book', label: 'Bookmark'
+                                        StaticText, 0x116a2f5c0, {{44.0, 1903.5}, {150.5, 14.5}}, label: 'NVIDIA · GeForce graphics'
+                                        StaticText, 0x116a2f700, {{44.0, 1930.0}, {209.5, 20.5}}, label: 'GeForce RTX 4070 SUPER'
+                                        StaticText, 0x116a2f840, {{44.0, 1962.5}, {732.0, 38.0}}, label: 'DLSS feature support varies by GPU and game. Keep upscaling, frame generation, and ray tracing separate from native raster results.'
+                                        Link, 0x116a2f980, {{44.0, 2012.5}, {274.5, 44.0}}, label: 'Manufacturer website for GeForce RTX 4070 SUPER, external resource'
+                                          StaticText, 0x116a2fac0, {{44.0, 2012.5}, {274.5, 44.0}}, label: 'Manufacturer Website (External)'
+                                          Image, 0x116a2fc00, {{46.0, 2026.5}, {15.5, 15.5}}, identifier: 'arrow.up.right.square', label: 'Up-Right Arrow In A Square'
+                                        Button, 0x116a2fd40, {{44.0, 2068.5}, {264.0, 44.0}}, label: 'Understand graphics technologies for GeForce RTX 4070 SUPER'
+                                          StaticText, 0x116a2fe80, {{44.0, 2068.5}, {264.0, 44.0}}, label: 'Understand graphics technologies'
+                                          Image, 0x116a3c000, {{46.0, 2083.5}, {16.5, 14.0}}, identifier: 'book', label: 'Bookmark'
+                                        Other, 0x116a3c140, {{0.0, 0.0}, {0.0, 0.0}}
+                                      Other, 0x116a3c280, {{0.0, 0.0}, {820.0, 1180.0}}
+                                        Other, 0x116a3c3c0, {{0.0, 0.0}, {820.0, 116.0}}
+                                      Other, 0x116a3c500, {{0.0, 0.0}, {820.0, 1180.0}}
+                                        Other, 0x116a3c640, {{0.0, 0.0}, {820.0, 116.0}}
+                                      Other, 0x116a3c780, {{787.0, 86.0}, {30.0, 757.0}}, label: 'Vertical scroll bar, 4 pages', value: 31%
+                                        Other, 0x116a3c8c0, {{814.0, 234.0}, {3.0, 287.0}}
+                                      Other, 0x116a3ca00, {{787.0, 86.0}, {30.0, 757.0}}, label: 'Vertical scroll bar, 4 pages', value: 31%
+                                        Other, 0x116a3cb40, {{814.0, 234.0}, {3.0, 287.0}}
+                            Toolbar, 0x116a3cc80, {{0.0, 0.0}, {820.0, 1180.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                              Other, 0x116a3cdc0, {{0.0, 0.0}, {820.0, 1180.0}}
+                Other, 0x116a3cf00, {{0.0, 0.0}, {820.0, 1180.0}}
+                  Other, 0x116a3d040, {{0.0, 32.0}, {820.0, 44.0}}
+                    Button, 0x116a3d180, {{266.2, 36.0}, {108.0, 36.0}}, identifier: 'pc', label: 'My Builds'
+                      Button, 0x116a3d2c0, {{266.2, 36.0}, {108.0, 36.0}}, identifier: 'pc', label: 'My Builds'
+                    Button, 0x116a3d400, {{374.2, 36.0}, {103.5, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected
+                      Button, 0x116a3d540, {{374.2, 36.0}, {103.5, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected
+                    Button, 0x116a3d680, {{477.8, 36.0}, {76.0, 36.0}}, identifier: 'books.vertical', label: 'Learn'
+                      Button, 0x116a3d7c0, {{477.8, 36.0}, {76.0, 36.0}}, identifier: 'books.vertical', label: 'Learn'
+      Other, 0x116a3d900, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x116a3da40, {{-820.0, -1180.0}, {2460.0, 3540.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+        Other, 0x116a3db80, {{120.0, 91.5}, {580.0, 660.0}}
+          Image, 0x116a3dcc0, {{-30.0, -58.5}, {880.0, 960.0}}
+          Other, 0x116a3de00, {{120.0, 91.5}, {580.0, 660.0}}
+            Other, 0x116a3df40, {{120.0, 91.5}, {580.0, 660.0}}
+              Other, 0x116a3e080, {{120.0, 91.5}, {580.0, 660.0}}
+                Other, 0x116a3e1c0, {{120.0, 91.5}, {580.0, 660.0}}
+                  NavigationBar, 0x116a3e300, {{120.0, 101.5}, {580.0, 54.0}}, identifier: 'Filters'
+                    StaticText, 0x116a3e440, {{385.0, 113.0}, {49.5, 21.0}}, label: 'Filters'
+                  Other, 0x116a3e580, {{120.0, 91.5}, {580.0, 660.0}}
+                    Other, 0x116a3e6c0, {{120.0, 91.5}, {580.0, 660.0}}
+                      Other, 0x116a3e800, {{120.0, 91.5}, {580.0, 660.0}}
+                        Other, 0x116a3e940, {{120.0, 91.5}, {580.0, 660.0}}
+                          ScrollView, 0x116a3ea80, {{120.0, 91.5}, {580.0, 660.0}}
+                            Other, 0x116a3ebc0, {{120.0, 91.5}, {580.0, 660.0}}
+                              Other, 0x116a3ed00, {{120.0, 91.5}, {580.0, 104.0}}
+                            Other, 0x116a3ee40, {{120.0, 91.5}, {580.0, 660.0}}
+                            Other, 0x116a3ef80, {{120.0, 155.5}, {580.0, 598.0}}
+                              StaticText, 0x116a3f0c0, {{144.0, 179.5}, {261.0, 26.5}}, label: 'GPU benchmark rankings'
+                              StaticText, 0x116a3f200, {{144.0, 226.0}, {532.0, 42.5}}, label: 'Changes apply immediately. Done or dismissing this sheet keeps your filters. Clear Search keeps filters; Reset Filters keeps search text.'
+                              StaticText, 0x116a3f340, {{144.0, 288.5}, {117.0, 20.5}}, identifier: 'filterSheetResults', label: 'Results: 1 of 48'
+                              StaticText, 0x116a3f480, {{144.0, 329.0}, {489.5, 58.0}}, label: 'Choose any values within a group. Different groups and search must all match. Items with unspecified values may be excluded by active requirements.'
+                              StaticText, 0x116a3f5c0, {{164.0, 427.0}, {202.5, 20.5}}, label: 'Minimum benchmark FPS'
+                              StaticText, 0x116a3f700, {{164.0, 459.5}, {209.0, 18.0}}, label: 'Units: FPS · Inclusive minimum'
+                              TextField, 0x116a3f840, {{164.0, 500.5}, {492.0, 22.0}}, identifier: 'filterMinimum-minimum-fps', label: 'Minimum benchmark FPS, frames per second', value: 150, Keyboard Focused
+                                Other, 0x116a3f980, {{164.0, 500.5}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+                                  Other, 0x116a3fac0, {{164.0, 500.5}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                                    Other, 0x116a3fc00, {{156.8, 487.0}, {16.5, 16.5}}
+                                    Other, 0x116a3fd40, {{164.0, 500.5}, {2.0, 0.0}}
+                                  Other, 0x116a3fe80, {{164.0, 500.5}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                                    Other, 0x116a48000, {{156.8, 487.0}, {16.5, 16.5}}
+                                    Other, 0x116a48140, {{164.0, 500.5}, {2.0, 0.0}}
+                                Other, 0x116a48280, {{164.0, 508.5}, {492.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x116a483c0, {{167.0, 516.5}, {486.0, 3.0}}
+                              Button, 0x116a48500, {{164.0, 545.5}, {199.5, 44.0}}, label: 'Done Editing Minimum'
+                              Button, 0x116a48640, {{164.0, 601.5}, {266.5, 44.0}}, identifier: 'clearFilter-minimum-fps', label: 'Clear Minimum benchmark FPS'
+                              Button, 0x116a48780, {{144.0, 685.5}, {122.0, 44.0}}, identifier: 'filterSheetReset', label: 'Reset Filters'
+                            Other, 0x116a488c0, {{667.0, 155.5}, {30.0, 512.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                              Other, 0x116a48a00, {{694.0, 158.5}, {3.0, 447.5}}
+                            Other, 0x116a48b40, {{667.0, 155.5}, {30.0, 512.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                              Other, 0x116a48c80, {{694.0, 158.5}, {3.0, 447.5}}
+                          Button, 0x116a48dc0, {{615.5, 691.5}, {68.5, 44.0}}, identifier: 'filtersDone', label: 'Done'
+                  Toolbar, 0x116a48f00, {{120.0, 91.5}, {580.0, 660.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                    Other, 0x116a49040, {{120.0, 91.5}, {580.0, 660.0}}
+    Window, 0x116a49180, {{0.0, 0.0}, {820.0, 1180.0}}
+      Other, 0x116a492c0, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x116a49400, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x116a49540, {{0.0, 843.0}, {820.0, 337.0}}
+          Other, 0x116a49680, {{0.0, 843.0}, {820.0, 337.0}}, identifier: 'inputView'
+    Window (Main), 0x116a497c0, {{0.0, 0.0}, {820.0, 1180.0}}
+      Other, 0x116a49900, {{0.0, 0.0}, {820.0, 1180.0}}
+      Other, 0x116a49a40, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x116a49b80, {{0.0, 843.0}, {820.0, 337.0}}
+          Other, 0x116a49cc0, {{0.0, 843.0}, {820.0, 55.0}}, identifier: 'inputAssistantView'
+            Other, 0x116a49e00, {{0.0, 843.0}, {820.0, 55.0}}
+              Other, 0x116a49f40, {{0.0, 843.0}, {410.0, 49.0}}, identifier: 'LeftButtonBar'
+                Other, 0x116a4a080, {{28.0, 843.0}, {382.0, 49.0}}
+                  Other, 0x116a4a1c0, {{28.0, 844.0}, {114.0, 49.0}}
+                    Other, 0x116a4a300, {{28.0, 844.0}, {22.0, 49.0}}
+                      Button, 0x116a4a440, {{28.0, 844.0}, {22.0, 49.0}}, identifier: 'assistantUndo', label: 'undo'
+                    Other, 0x116a4a580, {{74.0, 844.0}, {22.0, 49.0}}
+                      Button, 0x116a4a6c0, {{74.0, 844.0}, {22.0, 49.0}}, identifier: 'assistantRedo', label: 'Redo', Disabled
+                    Other, 0x116a4a800, {{120.0, 844.0}, {22.0, 49.0}}
+                      Button, 0x116a4a940, {{120.0, 844.0}, {22.0, 49.0}}, identifier: 'assistantPaste:forEvent:', label: 'Paste'
+              Other, 0x116a4aa80, {{410.0, 843.0}, {410.0, 49.0}}, identifier: 'RightButtonBar'
+                Other, 0x116a4abc0, {{410.0, 843.0}, {382.0, 49.0}}
+          Other, 0x116a4ad00, {{0.0, 843.0}, {820.0, 338.0}}
+            Other, 0x116a4ae40, {{0.0, 843.0}, {820.0, 338.0}}
+              Other, 0x116a4af80, {{0.0, 843.0}, {820.0, 338.0}}
+          Other, 0x116a4b0c0, {{0.0, 898.0}, {820.0, 279.0}}, identifier: 'inputView'
+            Keyboard, 0x116a4b200, {{0.0, 898.0}, {820.0, 279.0}}
+              Other, 0x116a4b340, {{0.0, 898.0}, {820.0, 279.0}}
+                Other, 0x116a4b480, {{0.0, 898.0}, {820.0, 279.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Button, 0x116a4b5c0, {{6.0, 905.0}, {81.0, 64.0}}, identifier: 'tab', label: 'Tab'
+                  Key, 0x116a4b700, {{87.0, 905.0}, {65.0, 64.0}}, label: '1'
+                  Key, 0x116a4b840, {{152.0, 905.0}, {65.0, 64.0}}, label: '2'
+                  Key, 0x116a4b980, {{217.0, 905.0}, {65.0, 64.0}}, label: '3'
+                  Key, 0x116a4bac0, {{282.0, 905.0}, {65.0, 64.0}}, label: '4'
+                  Key, 0x116a4bc00, {{347.0, 905.0}, {65.0, 64.0}}, label: '5'
+                  Key, 0x116a4bd40, {{412.0, 905.0}, {65.0, 64.0}}, label: '6'
+                  Key, 0x116a4be80, {{477.0, 905.0}, {65.0, 64.0}}, label: '7'
+                  Key, 0x116a58000, {{542.0, 905.0}, {65.0, 64.0}}, label: '8'
+                  Key, 0x116a58140, {{607.0, 905.0}, {65.0, 64.0}}, label: '9'
+                  Key, 0x116a58280, {{672.0, 905.0}, {65.0, 64.0}}, label: '0'
+                  Key, 0x116a583c0, {{737.0, 905.0}, {81.0, 64.0}}, identifier: 'delete', label: 'delete'
+                  Button, 0x116a58500, {{6.0, 969.0}, {100.5, 63.5}}, label: 'Undo', Disabled
+                  Button, 0x116a58640, {{0.0, 898.0}, {0.0, 0.0}}, label: 'Redo', Disabled
+                  Key, 0x116a58780, {{106.5, 969.0}, {65.0, 63.5}}, label: '@'
+                  Key, 0x116a588c0, {{171.5, 969.0}, {65.0, 63.5}}, label: '#'
+                  Key, 0x116a58a00, {{236.5, 969.0}, {65.0, 63.5}}, label: '$'
+                  Key, 0x116a58b40, {{301.5, 969.0}, {65.0, 63.5}}, label: 'ampersand'
+                  Key, 0x116a58c80, {{366.5, 969.0}, {65.0, 63.5}}, label: '*'
+                  Key, 0x116a58dc0, {{431.5, 969.0}, {65.0, 63.5}}, label: '('
+                  Key, 0x116a58f00, {{496.5, 969.0}, {65.0, 63.5}}, label: ')'
+                  Key, 0x116a59040, {{561.5, 969.0}, {65.0, 63.5}}, label: '''
+                  Key, 0x116a59180, {{626.5, 969.0}, {65.0, 63.5}}, label: '"'
+                  Button, 0x116a592c0, {{691.5, 969.0}, {126.5, 63.5}}, identifier: 'Done', label: 'done'
+                  Button, 0x116a59400, {{6.0, 1032.5}, {130.0, 64.0}}, identifier: 'shift', label: 'symbols'
+                  Key, 0x116a59540, {{136.0, 1032.5}, {65.0, 64.0}}, label: '%'
+                  Key, 0x116a59680, {{201.0, 1032.5}, {65.0, 64.0}}, label: '-'
+                  Key, 0x116a597c0, {{266.0, 1032.5}, {65.0, 64.0}}, label: '+'
+                  Key, 0x116a59900, {{331.0, 1032.5}, {65.0, 64.0}}, label: '='
+                  Key, 0x116a59a40, {{396.0, 1032.5}, {64.5, 64.0}}, label: '/'
+                  Key, 0x116a59b80, {{460.5, 1032.5}, {65.0, 64.0}}, label: ';'
+                  Key, 0x116a59cc0, {{525.5, 1032.5}, {65.0, 64.0}}, label: ':'
+                  Key, 0x116a59e00, {{590.5, 1032.5}, {65.0, 64.0}}, label: ','
+                  Key, 0x116a59f40, {{655.5, 1032.5}, {65.0, 64.0}}, label: '.'
+                  Key, 0x116a5a080, {{720.5, 1032.5}, {97.5, 64.0}}, label: 'symbols'
+                  Key, 0x116a5a1c0, {{6.0, 1096.5}, {137.5, 63.5}}, identifier: 'more', label: 'letters'
+                  Key, 0x116a5a300, {{143.5, 1096.5}, {479.0, 63.5}}, label: 'space'
+                  Key, 0x116a5a440, {{622.5, 1096.5}, {97.5, 63.5}}, identifier: 'more', label: 'letters'
+                  Button, 0x116a5a580, {{720.0, 1096.5}, {98.0, 63.5}}, label: 'Hide keyboard'
+      Other, 0x116a5a6c0, {{0.0, 0.0}, {820.0, 1180.0}}
+        Other, 0x116a5a800, {{0.0, 0.0}, {820.0, 1180.0}}, identifier: 'PopoverDismissRegion', label: 'dismiss popup'
+        Popover, 0x116a5a940, {{59.0, 239.5}, {267.0, 261.0}}
+          Other, 0x116a5aa80, {{59.0, 239.5}, {267.0, 261.0}}
+            Other, 0x116a5abc0, {{59.0, 239.5}, {267.0, 261.0}}
+              Other, 0x116a5ad00, {{59.0, 239.5}, {267.0, 261.0}}
+                Other, 0x116a5ae40, {{59.0, 239.5}, {267.0, 248.0}}
+                  Other, 0x116a5af80, {{59.0, 239.5}, {267.0, 248.0}}
+                    Other, 0x116a5b0c0, {{59.0, 239.5}, {0.0, 0.0}}
+                      Other, 0x116a5b200, {{59.0, 239.5}, {267.0, 248.0}}
+                        Other, 0x116a5b340, {{59.0, 239.5}, {267.0, 248.0}}
+                          Other, 0x116a5b480, {{59.0, 239.5}, {267.0, 248.0}}
+                            Other, 0x116a5b5c0, {{59.0, 239.5}, {267.0, 248.0}}
+                              Other, 0x116a5b700, {{59.0, 239.5}, {267.0, 248.0}}
+                                Other, 0x116a5b840, {{59.0, 239.5}, {267.0, 248.0}}
+                                  Other, 0x116a5b980, {{59.0, 239.5}, {267.0, 248.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                                    Key, 0x116a5bac0, {{74.0, 254.5}, {81.0, 56.0}}, label: '1'
+                                    Key, 0x116a5bc00, {{155.0, 254.5}, {81.0, 56.0}}, label: '2'
+                                    Key, 0x116a5bd40, {{236.0, 254.5}, {81.0, 56.0}}, label: '3'
+                                    Key, 0x116a5be80, {{74.0, 310.5}, {81.0, 56.0}}, label: '4'
+                                    Key, 0x116a60000, {{155.0, 310.5}, {81.0, 56.0}}, label: '5'
+                                    Key, 0x116a60140, {{236.0, 310.5}, {81.0, 56.0}}, label: '6'
+                                    Key, 0x116a60280, {{74.0, 366.5}, {81.0, 56.0}}, label: '7'
+                                    Key, 0x116a603c0, {{155.0, 366.5}, {81.0, 56.0}}, label: '8'
+                                    Key, 0x116a60500, {{236.0, 366.5}, {81.0, 56.0}}, label: '9'
+                                    Key, 0x116a60640, {{74.0, 422.5}, {81.0, 56.0}}, label: '.'
+                                    Key, 0x116a60780, {{155.0, 422.5}, {81.0, 56.0}}, label: '0'
+                                    Key, 0x116a608c0, {{236.0, 422.5}, {81.0, 56.0}}, label: 'Delete'
+Path to element:
+ →Application, 0x1167cf480, pid: 43985, label: 'Red Computing'
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  Output: {
+    Application, 0x116a60a00, pid: 43985, label: 'Red Computing'
+  }

@@ -1,0 +1,128 @@
+{
+  "devices": [
+    {
+      "architecture": "arm64",
+      "deviceId": "06A90986-5008-44E3-8191-2544AB867F81",
+      "deviceName": "Red Computing Accessibility iPad Disposable",
+      "modelName": "iPad (A16)",
+      "osBuildNumber": "24B8117",
+      "osVersion": "27.2",
+      "platform": "iOS Simulator"
+    }
+  ],
+  "testNodes": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "name": "XCTAssertTrue failed",
+                      "nodeType": "Failure Message",
+                      "sourceLocation": {
+                        "filePath": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+                        "lineNumber": 74
+                      }
+                    }
+                  ],
+                  "duration": "1m 40s",
+                  "durationInSeconds": 100.85553991794586,
+                  "name": "testCurrentSummaryCopyAndNativeShareSheets()",
+                  "nodeIdentifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets",
+                  "nodeType": "Test Case",
+                  "result": "Failed"
+                },
+                {
+                  "duration": "1m 19s",
+                  "durationInSeconds": 79.7935780286789,
+                  "name": "testLargestTextShareAndImportPreview()",
+                  "nodeIdentifier": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests/testLargestTextShareAndImportPreview",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                }
+              ],
+              "name": "BuildSharingUITests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests",
+              "nodeType": "Test Suite",
+              "result": "Failed"
+            },
+            {
+              "children": [
+                {
+                  "duration": "33s",
+                  "durationInSeconds": 33.52491998672485,
+                  "name": "testKeyboardVisibleNamingActions()",
+                  "nodeIdentifier": "NavigationUITests/testKeyboardVisibleNamingActions()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/NavigationUITests/testKeyboardVisibleNamingActions",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                }
+              ],
+              "name": "NavigationUITests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/NavigationUITests",
+              "nodeType": "Test Suite",
+              "result": "Passed"
+            },
+            {
+              "children": [
+                {
+                  "duration": "34s",
+                  "durationInSeconds": 34.52531599998474,
+                  "name": "testBackupWarningDoesNotHideCommittedSnapshot()",
+                  "nodeIdentifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "35s",
+                  "durationInSeconds": 35.41841101646423,
+                  "name": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+                  "nodeIdentifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Testing was canceled",
+                      "nodeType": "Failure Message"
+                    }
+                  ],
+                  "name": "testPartialBuildNamingCopyAndCancel()",
+                  "nodeIdentifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel",
+                  "nodeType": "Test Case",
+                  "result": "Failed"
+                }
+              ],
+              "name": "RedComputingAccessibilityTests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests",
+              "nodeType": "Test Suite",
+              "result": "Failed"
+            }
+          ],
+          "name": "Red ComputingAccessibilityTests",
+          "nodeIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests",
+          "nodeType": "UI test bundle",
+          "result": "Failed"
+        }
+      ],
+      "name": "Red ComputingAccessibilityTests",
+      "nodeType": "Test Plan",
+      "result": "Failed"
+    }
+  ],
+  "testPlanConfigurations": [
+    {
+      "configurationId": "1",
+      "configurationName": "Test Scheme Action"
+    }
+  ]
+}

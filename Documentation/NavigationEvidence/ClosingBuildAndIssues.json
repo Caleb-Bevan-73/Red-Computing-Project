@@ -1,0 +1,33 @@
+{
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 14.269,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/BuildProject/BuildProject-Log-20261206-171840.txt"
+  },
+  "issues": {
+    "issues": [
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"NavigationUITests\", \"testKeyboardVisibleNamingActions\"]>)",
+        "line": 294,
+        "message": "testKeyboardVisibleNamingActions(): XCTAssertGreaterThan failed: (\"0.0\") is not greater than (\"100.0\") - A focused field alone is not proof of a visible keyboard",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      }
+    ],
+    "totalFound": 1,
+    "truncated": false
+  },
+  "warnings": {
+    "buildIsRunning": false,
+    "buildLogEntries": [],
+    "buildResult": "The build succeeded",
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/GetBuildLog/4A4D8FAB-62EA-4FAB-9815-417062E4E212.txt",
+    "totalFound": 0,
+    "truncated": false
+  },
+  "scheme": "Red Computing",
+  "destination": "iPhone 18 Pro Max",
+  "normalDestinationNotLaunched": true
+}

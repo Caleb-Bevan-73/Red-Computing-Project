@@ -1,0 +1,1344 @@
+{
+  "initialModels": {
+    "activeTestPlanName": "Red ComputingTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 0,
+      "notRun": 0,
+      "passed": 134,
+      "skipped": 0,
+      "total": 134
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunAllTests/test-console-log-2026-12-06T17-23-15-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunAllTests/4FA7917C-9ADD-482D-8972-05EDF4C255C2.txt",
+    "message": "Results truncated to 100 of 134 tests. Failed tests shown first. Full logs available at /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunAllTests/4FA7917C-9ADD-482D-8972-05EDF4C255C2.txt.",
+    "results": [
+      {
+        "displayName": "snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/snapshotUsesCorrectSourceAndNeverTracksLaterEdits()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/encodingIsDeterministicAndContainsOnlyTheIntendedBuild()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "parserLimitsBytesDepthStringsAndNumericPrecision()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/parserLimitsBytesDepthStringsAndNumericPrecision()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "acceptedRetentionReservesRoomForKnownCategoryEdits()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/acceptedRetentionReservesRoomForKnownCategoryEdits()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "denseExtensionsLeaveRoomForNormalSelections()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/incomingCallbacksAreBoundedAndRequireExplicitConfirmation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "backupWarningStillReportsSuccessfulIndependentImport()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/backupWarningStillReportsSuccessfulIndependentImport()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+        "errorMessages": [],
+        "identifier": "BuildSharingTests/preparationFailureIsRetryableAndDoesNotMutateSnapshot()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "exactCPUAndBIOSSupportAreDistinguished()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/exactCPUAndBIOSSupportAreDistinguished()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/memoryGenerationModuleCountCapacityAndProfilesAreChecked()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "storageConnectionsAndPowerRequirementsAreChecked()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/storageConnectionsAndPowerRequirementsAreChecked()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "incompleteAndUnknownPartsDoNotPassChecks()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/incompleteAndUnknownPartsDoNotPassChecks()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "selectionReplacementRemovalAndConflictRecovery()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/selectionReplacementRemovalAndConflictRecovery()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/newSelectionsSurviveSaveCopyCancelAndRelaunch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+        "errorMessages": [],
+        "identifier": "ComponentBuildTests/versionOneSavedJSONLoadsWithNewSelectionsUnset()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "purePredicatesORANDInclusiveAndUnknown()",
+        "errorMessages": [],
+        "identifier": "FilterTests/purePredicatesORANDInclusiveAndUnknown()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "minimumParsingLocaleAndInvalidInput()",
+        "errorMessages": [],
+        "identifier": "FilterTests/minimumParsingLocaleAndInvalidInput()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unitsAndRealDescriptorsAreExplicit()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unitsAndRealDescriptorsAreExplicit()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()",
+        "errorMessages": [],
+        "identifier": "FilterTests/newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableChoiceRetainedWithUnitsUntilExplicitReset()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unavailableChoiceRetainedWithUnitsUntilExplicitReset()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()",
+        "errorMessages": [],
+        "identifier": "FilterTests/componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "buildRefreshUsesCachedChecksAndSelectionStillValidates()",
+        "errorMessages": [],
+        "identifier": "FilterTests/buildRefreshUsesCachedChecksAndSelectionStillValidates()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unknownValuesVisibleUntilSpecRequirementIsActive()",
+        "errorMessages": [],
+        "identifier": "FilterTests/unknownValuesVisibleUntilSpecRequirementIsActive()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "psuMinimumIsInclusiveAndNotPlanningPower()",
+        "errorMessages": [],
+        "identifier": "FilterTests/psuMinimumIsInclusiveAndNotPlanningPower()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "benchmarkThresholdResolutionTiesChartAndHighlight()",
+        "errorMessages": [],
+        "identifier": "FilterTests/benchmarkThresholdResolutionTiesChartAndHighlight()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "benchmarkRefreshKeepsUnavailableMinimumAndHighlight()",
+        "errorMessages": [],
+        "identifier": "FilterTests/benchmarkRefreshKeepsUnavailableMinimumAndHighlight()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "learnCategorySearchResetAndSourceRefresh()",
+        "errorMessages": [],
+        "identifier": "FilterTests/learnCategorySearchResetAndSourceRefresh()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()",
+        "errorMessages": [],
+        "identifier": "FilterTests/indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()",
+        "errorMessages": [],
+        "identifier": "FilterTests/largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "largerCombinedFilterWorkload()",
+        "errorMessages": [],
+        "identifier": "FilterTests/largerCombinedFilterWorkload()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "navigationSymbolsResolveInSupportedRuntime()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/navigationSymbolsResolveInSupportedRuntime()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "compareShortcutRevealsSurfaceWithoutChangingOriginOrControls()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/compareShortcutRevealsSurfaceWithoutChangingOriginOrControls()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "activePresentationRejectsRequestWithoutDeferredNavigation()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/activePresentationRejectsRequestWithoutDeferredNavigation()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "editorRepeatedAndCompetingRequestsNeverStackOrReplay()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/editorRepeatedAndCompetingRequestsNeverStackOrReplay()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "missingSavedIDAndFailedSaveDoNotNavigateOrReplace()",
+        "errorMessages": [],
+        "identifier": "NavigationTests/missingSavedIDAndFailedSaveDoNotNavigateOrReplace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "returningEmptyAndFailedLoadingNeverAutoPresent()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/returningEmptyAndFailedLoadingNeverAutoPresent()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "independentCopyPreservesOriginalAndSelectionValidationStaysActive()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/independentCopyPreservesOriginalAndSelectionValidationStaysActive()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableLessonsAndSettingsFailureStayUsable()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/unavailableLessonsAndSettingsFailureStayUsable()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "bundledMediaAndArtworkArePresentAndPlayable()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/bundledMediaAndArtworkArePresentAndPlayable()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "missingCorruptMediaAndPlaybackCleanup()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/missingCorruptMediaAndPlaybackCleanup()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveAndContinueIsNotGuidedCompletion()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/saveAndContinueIsNotGuidedCompletion()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "settingsRoundTripAndCorruptionDoNotForceBranding()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/settingsRoundTripAndCorruptionDoNotForceBranding()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()",
+        "errorMessages": [],
+        "identifier": "OnboardingTests/otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "retryWithoutScratchRestoresFullStoredWorkspace()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/retryWithoutScratchRestoresFullStoredWorkspace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedRecoveryCommitDoesNotDropEitherAlternative()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/failedRecoveryCommitDoesNotDropEitherAlternative()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/draftFailureRemainsVisibleWhenNamingAndValidationChange()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/backupWarningDoesNotTurnCommittedSaveIntoFailure()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/unavailableSelectionsSurviveOpeningCopyingAndRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "pendingModalDecisionsAreNotRestored()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/pendingModalDecisionsAreNotRestored()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "emptyLibraryIsDistinctFromNoSearchMatches()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/emptyLibraryIsDistinctFromNoSearchMatches()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/outsideDialogAndSheetDismissalCannotReplayPendingSwitch()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "alternativesRemainUntilExplicitSuccessfulRemoval()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/alternativesRemainUntilExplicitSuccessfulRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "false",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "true",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/recoveryReadRetryPreservesPreviouslyActiveAlternative()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+        "errorMessages": [],
+        "identifier": "ReliableStateTests/interruptedRecoveryBookkeepingRetainsBothOnDisk()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/savedBuildsAreIndependentAndCopiesHaveUniqueIDs()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "namingAndSwitchCancellationPreserveWork()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/namingAndSwitchCancellationPreserveWork()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "saveFailuresNeverSwitchOrMutateSavedBuilds()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/saveFailuresNeverSwitchOrMutateSavedBuilds()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unnamedSaveFailureAndLoadFailurePreserveWork()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/unnamedSaveFailureAndLoadFailurePreserveWork()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "failedOpenPreservesDraft()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/failedOpenPreservesDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "operationFeedbackReportsOnlyCompletedActions()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/operationFeedbackReportsOnlyCompletedActions()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "localStoreRoundTripMigrationAndCorruption()",
+        "errorMessages": [],
+        "identifier": "SavedBuildsTests/localStoreRoundTripMigrationAndCorruption()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "literalNormalizationAndPunctuationAcrossLocales()",
+        "errorMessages": [],
+        "identifier": "SearchTests/literalNormalizationAndPunctuationAcrossLocales()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "relevanceIsSmallStableAndRestoresSourceOrder()",
+        "errorMessages": [],
+        "identifier": "SearchTests/relevanceIsSmallStableAndRestoresSourceOrder()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "syntheticFutureDescriptorUsesTheSameMatcher()",
+        "errorMessages": [],
+        "identifier": "SearchTests/syntheticFutureDescriptorUsesTheSameMatcher()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+        "errorMessages": [],
+        "identifier": "SearchTests/componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+        "errorMessages": [],
+        "identifier": "SearchTests/textChangesDoNotRecheckCompatibilityOrWriteWorkspace()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "hiddenSelectionIsRetainedUntilExplicitRemoval()",
+        "errorMessages": [],
+        "identifier": "SearchTests/hiddenSelectionIsRetainedUntilExplicitRemoval()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+        "errorMessages": [],
+        "identifier": "SearchTests/deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+        "errorMessages": [],
+        "identifier": "SearchTests/unknownOptionsRemainSelectableAndUnverifiedUnderFilter()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "emptySourcesAreDistinctFromNoMatches()",
+        "errorMessages": [],
+        "identifier": "SearchTests/emptySourcesAreDistinctFromNoMatches()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      },
+      {
+        "displayName": "savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+        "errorMessages": [],
+        "identifier": "SearchTests/savedSearchUsesSnapshotsUUIDsAndProtectedOpening()",
+        "state": "Passed",
+        "targetName": "Red ComputingTests"
+      }
+    ],
+    "schemeName": "Red ComputingTests",
+    "summary": "134 tests: 134 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 134,
+    "truncated": true,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunAllTests/Test-Red ComputingTests-2026.12.06_17-23-15--0500.xcresult"
+  },
+  "diagnostics": [
+    {
+      "file": "Red Computing/Red ComputingTests/NavigationTests.swift",
+      "data": "Failed to retrieve diagnostics for 'Red Computing/Red ComputingTests/NavigationTests.swift': The operation couldn\u2019t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)",
+      "type": "error"
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ComparisonView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ComparisonView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ComparisonView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/WorkspaceNavigationViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ContentView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ContentView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ContentView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GuideArticle.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/GuideArticle.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/GuideArticle.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+      "data": "Failed to retrieve diagnostics for 'Red Computing/Red Computing/Views/MyBuildsView.swift': The operation couldn\u2019t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)",
+      "type": "error"
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildEditorDestination.swift",
+      "data": "Failed to retrieve diagnostics for 'Red Computing/Red Computing/Models/BuildEditorDestination.swift': The operation couldn\u2019t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)",
+      "type": "error"
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildCompatibilityView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "type": "error",
+      "data": "Failed to retrieve diagnostics for 'Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift': The operation couldn\u2019t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)"
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/SavedBuildsView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartResourceView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PartResourceView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PartResourceView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ArticleLinkView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ArticleDetailView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildSectionHeading.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildSectionHeading.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildSectionHeading.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/GuideDestinationView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/WorkspaceNavigation.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/WorkspaceNavigation.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/WorkspaceNavigation.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingViews.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/OnboardingViews.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/OnboardingViews.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartPickerView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PartPickerView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PartPickerView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Onboarding.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/Onboarding.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/Onboarding.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingMediaView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/OnboardingMediaView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/OnboardingMediaView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/OnboardingTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/OnboardingTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/OnboardingTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/OnboardingPlaybackViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/OnboardingViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/OnboardingViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/OnboardingSettings.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/OnboardingSettings.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/OnboardingSettings.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/KnowledgeView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildStore.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceTestSupport.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/WorkspaceTestSupport.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/WorkspaceTestSupport.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/WorkspaceStorageState.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ScopedSearchField.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/ScopedSearchField.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/ScopedSearchField.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/FilterViews.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/FilterViews.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/FilterViews.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Filters.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/Filters.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/Filters.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/FilterViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/FilterViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/FilterViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/FilterTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/FilterTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/FilterTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/FilterAdapters.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/FilterAdapters.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/FilterAdapters.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Compatibility/BuildCompatibility.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/GPUComparisonChartView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PartSelectionView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SearchTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/SearchTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/SearchTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ViewModelTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/ViewModelTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/ViewModelTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/LocalSearch.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/LocalSearch.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/LocalSearch.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SearchAdapters.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/SearchAdapters.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/SearchAdapters.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/BuildSharingTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildTransferCodec.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/TransferJSON.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/CompatibilityCheck.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildTransferFiles.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildTransferViews.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildShareSnapshot.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartKind.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PartKind.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PartKind.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildConfiguration.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildStorageStatusView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PortableBuild.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PortableBuild.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PortableBuild.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ReliableStateTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/ReliableStateTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/ReliableStateTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Persistence/BuildStoreFactory.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceStorageTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/WorkspaceStorageTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/WorkspaceStorageTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SavedBuildsTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/SavedBuildsTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/SavedBuildsTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ComponentBuildTests.swift",
+      "content": "No issues found in 'Red Computing/Red ComputingTests/ComponentBuildTests.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red ComputingTests/ComponentBuildTests.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Red_ComputingApp.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Red_ComputingApp.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Red_ComputingApp.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildNameView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/BuildNameView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/BuildNameView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/BuildWorkspace.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SavedBuild.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/SavedBuild.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/SavedBuild.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Styling/WorkshopTheme.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PageIntroView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/PageIntroView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/PageIntroView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Views/CompatibilityCheckView.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Styling/WorkshopCardModifier.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Part.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/Part.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/Part.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/ComponentCatalog.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartOption.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/PartOption.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/PartOption.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/ComponentSpecifications.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/DemoResult.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/DemoResult.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/DemoResult.swift",
+      "success": true
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+      "content": "No issues found in 'Red Computing/Red Computing/Models/GPUBenchmark.swift'.",
+      "diagnosticsCount": 0,
+      "filePath": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+      "success": true
+    }
+  ],
+  "diagnosticRetries": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": "No issues found in 'Red Computing/Red ComputingTests/NavigationTests.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red ComputingTests/NavigationTests.swift",
+        "success": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": "No issues found in 'Red Computing/Red Computing/Views/MyBuildsView.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+        "success": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": "No issues found in 'Red Computing/Red Computing/Models/BuildEditorDestination.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red Computing/Models/BuildEditorDestination.swift",
+        "success": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": "No issues found in 'Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+        "success": true
+      }
+    }
+  ],
+  "note": "Initial review baseline model suite; final source attribution and UI results follow separately. All84 source diagnostic queries clear after4 retrieval rechecks."
+}

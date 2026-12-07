@@ -1,0 +1,81 @@
+Device orientation: Portrait
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 21762, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 106.0}}, identifier: 'My Builds', hitPoint: {195.0, 100.0}
+              StaticText, {{16.0, 104.7}, {153.3, 40.7}}, label: 'My Builds', hitPoint: {92.7, 125.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 Button, {{24.0, 169.0}, {342.0, 44.0}}, identifier: 'buildSectionJump', label: 'Jump to Section', hitPoint: {195.0, 191.0}
+                  Button, {{24.0, 169.0}, {342.0, 44.0}}, hitPoint: {195.0, 191.0}
+                 ScrollView, {{0.0, 213.0}, {390.0, 532.0}}, hitPoint: {195.0, 479.0}
+                  Other, {{0.0, -33.7}, {390.0, 4167.7}}, hitPoint: {195.0, 422.0}
+                   StaticText, {{24.3, 3.3}, {210.3, 15.1}}, label: 'RED COMPUTING / WORKSHOP', hitPoint: {129.5, 10.9}
+                   StaticText, {{24.0, 35.1}, {234.3, 81.7}}, label: 'Your next build
+starts here.', hitPoint: {141.2, 75.9}
+                   StaticText, {{24.0, 132.7}, {342.0, 42.3}}, label: 'Choose your parts. Understand your options. Build with confidence.', hitPoint: {195.0, 153.9}
+                   StaticText, {{44.0, 233.1}, {86.7, 14.3}}, identifier: 'buildGuidanceCard', label: 'GUIDED BUILD', hitPoint: {87.3, 240.2}
+                   StaticText, {{44.0, 261.4}, {230.7, 26.3}}, identifier: 'buildGuidanceCard', label: 'Give your build a name', hitPoint: {159.3, 274.6}
+                   StaticText, {{44.0, 301.7}, {291.0, 130.3}}, identifier: 'buildGuidanceCard', label: 'Use the normal Save controls below. Draft changes and named snapshots are separate. A partial build is fine. Guidance finishes only when a named snapshot is successfully kept on this device.', hitPoint: {189.5, 366.9}
+                   Button, {{44.0, 446.0}, {189.0, 44.0}}, identifier: 'buildGuidanceCard', label: 'Name and Save Build', hitPoint: {138.5, 468.0}
+                   Button, {{44.0, 504.0}, {65.7, 44.0}}, identifier: 'buildGuidanceCard', label: 'Back', hitPoint: {76.8, 526.0}
+                   Button, {{44.0, 562.0}, {98.7, 44.0}}, identifier: 'buildGuidanceCard', label: 'Skip step', hitPoint: {93.3, 584.0}
+                   Button, {{44.0, 620.0}, {102.7, 44.0}}, identifier: 'buildGuidanceCard', label: 'Exit guide', hitPoint: {95.3, 642.0}
+                   StaticText, {{44.0, 678.1}, {299.0, 58.0}}, identifier: 'buildGuidanceCard', label: 'Exiting retains real edits under normal draft behavior. Completing this guide does not certify a complete or fully compatible PC.', hitPoint: {193.5, 707.1}
+                   StaticText, {{46.7, 802.1}, {167.7, 26.3}}, identifier: 'buildSection-savedBuilds', label: 'Saved Builds', hitPoint: {130.5, 815.2}
+                  Other, {{357.0, 213.0}, {30.0, 532.0}}, label: 'Vertical scroll bar, 8 pages', value: 7%, hitPoint: {372.0, 479.0}
+                   Other, {{384.0, 247.0}, {3.0, 67.0}}, hitPoint: {385.5, 280.5}
+                  Other, {{357.0, 213.0}, {30.0, 532.0}}, label: 'Vertical scroll bar, 8 pages', value: 7%, hitPoint: {372.0, 479.0}
+                   Other, {{384.0, 247.0}, {3.0, 67.0}}, hitPoint: {385.5, 280.5}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected, hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+             Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                 Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}

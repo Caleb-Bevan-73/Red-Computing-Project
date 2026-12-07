@@ -1,0 +1,303 @@
+{
+  "integrityPhoneFullUIRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 5,
+        "passedTests": 43,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 5,
+    "finishTime": 1796605971.627,
+    "passedTests": 43,
+    "result": "Failed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796601825.643,
+    "statistics": [],
+    "testFailures": [
+      {
+        "failureText": "XCTAssertTrue failed",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 22,
+        "testIdentifierString": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot",
+        "testName": "testBackupWarningDoesNotHideCommittedSnapshot()"
+      },
+      {
+        "failureText": "XCTAssertTrue failed",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 25,
+        "testIdentifierString": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate",
+        "testName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()"
+      },
+      {
+        "failureText": "failed - Could not expose Clear Search",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 44,
+        "testIdentifierString": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes",
+        "testName": "testLargestTextInputsClearAndKeyboardAcrossScopes()"
+      },
+      {
+        "failureText": "failed - The control could not be fully exposed: Share Current Configuration",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 4,
+        "testIdentifierString": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests/testLargestTextShareAndImportPreview",
+        "testName": "testLargestTextShareAndImportPreview()"
+      },
+      {
+        "failureText": "XCTAssertTrue failed",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 36,
+        "testIdentifierString": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel",
+        "testName": "testPartialBuildNamingCopyAndCancel()"
+      }
+    ],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [
+      {
+        "category": "Longest Test Runs",
+        "impact": "17% of duration",
+        "text": "2 longest test runs with outlier durations exceeding 338.18s (three standard deviations)"
+      }
+    ],
+    "totalTestCount": 48
+  },
+  "integrityPhoneFiveRepairRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 2,
+        "passedTests": 3,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 2,
+    "finishTime": 1796606970.168,
+    "passedTests": 3,
+    "result": "Failed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796606467.316,
+    "statistics": [],
+    "testFailures": [
+      {
+        "failureText": "failed - Could not expose Done Editing Search",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 5,
+        "testIdentifierString": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes",
+        "testName": "testLargestTextInputsClearAndKeyboardAcrossScopes()"
+      },
+      {
+        "failureText": "failed - The control could not be fully exposed: Choose Processor",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 1,
+        "testIdentifierString": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests/testLargestTextShareAndImportPreview",
+        "testName": "testLargestTextShareAndImportPreview()"
+      }
+    ],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [],
+    "totalTestCount": 5
+  },
+  "integrityPhoneTwoLayoutRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 0,
+        "passedTests": 2,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 0,
+    "finishTime": 1796607431.697,
+    "passedTests": 2,
+    "result": "Passed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796607081.646,
+    "statistics": [],
+    "testFailures": [],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [],
+    "totalTestCount": 2
+  },
+  "integrityPhoneThirtyRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 1,
+        "passedTests": 29,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 1,
+    "finishTime": 1796609261.849,
+    "passedTests": 29,
+    "result": "Failed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796607480.496,
+    "statistics": [],
+    "testFailures": [
+      {
+        "failureText": "XCTAssertTrue failed",
+        "targetName": "Red ComputingAccessibilityTests",
+        "testIdentifier": 1,
+        "testIdentifierString": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+        "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets",
+        "testName": "testCurrentSummaryCopyAndNativeShareSheets()"
+      }
+    ],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [
+      {
+        "category": "Longest Test Runs",
+        "impact": "12% of duration",
+        "text": "1 longest test run with outlier durations exceeding 203.26s (three standard deviations)"
+      }
+    ],
+    "totalTestCount": 30
+  },
+  "integrityPhoneNativeShareRepairRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 0,
+        "passedTests": 1,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 0,
+    "finishTime": 1796609421.087,
+    "passedTests": 1,
+    "result": "Passed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796609340.981,
+    "statistics": [],
+    "testFailures": [],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [],
+    "totalTestCount": 1
+  },
+  "integrityPhoneFinalRepeatRun": {
+    "devicesAndConfigurations": [
+      {
+        "device": {
+          "architecture": "arm64",
+          "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+          "deviceName": "Red Computing Accessibility iPhone Disposable",
+          "modelName": "iPhone 17e",
+          "osBuildNumber": "24B8117",
+          "osVersion": "27.2",
+          "platform": "iOS Simulator"
+        },
+        "expectedFailures": 0,
+        "failedTests": 0,
+        "passedTests": 2,
+        "skippedTests": 0,
+        "testPlanConfiguration": {
+          "configurationId": "1",
+          "configurationName": "Test Scheme Action"
+        }
+      }
+    ],
+    "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+    "expectedFailures": 0,
+    "failedTests": 0,
+    "finishTime": 1796609549.206,
+    "passedTests": 2,
+    "result": "Passed",
+    "runtimeWarnings": [],
+    "skippedTests": 0,
+    "startTime": 1796609429.234,
+    "statistics": [],
+    "testFailures": [],
+    "title": "Test - Red ComputingAccessibilityTests",
+    "topInsights": [],
+    "totalTestCount": 2
+  }
+}

@@ -1,0 +1,788 @@
+{
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 0.623,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/A240C779-4395-4427-8366-098397CDDBB3/BuildProject/BuildProject-Log-20261206-175423.txt"
+  },
+  "warnings": {
+    "buildIsRunning": false,
+    "buildLogEntries": [],
+    "buildResult": "The build succeeded",
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/A240C779-4395-4427-8366-098397CDDBB3/GetBuildLog/4F17DA47-9B0E-4FDD-BEE0-C5836A17BF06.txt",
+    "totalFound": 0,
+    "truncated": false
+  },
+  "navigator": {
+    "issues": [
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"NavigationUITests\", \"testKeyboardVisibleNamingActions\"]>)",
+        "line": 294,
+        "message": "testKeyboardVisibleNamingActions(): XCTAssertGreaterThan failed: (\"0.0\") is not greater than (\"100.0\") - A focused field alone is not proof of a visible keyboard",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      }
+    ],
+    "totalFound": 1,
+    "truncated": false
+  },
+  "selection": {
+    "activeDestinationDisplayTitle": "Red Computing Accessibility iPhone Disposable",
+    "activeSchemeName": "Red Computing",
+    "destinations": [
+      {
+        "architecture": "arm64",
+        "displayTitle": "Red Computing Accessibility iPhone Disposable",
+        "group": "Simulators",
+        "isActive": true,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "Caleb Bevan’s iPhone",
+        "group": "Devices",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": false,
+        "osVersion": "27.2.1",
+        "platformIdentifier": "com.apple.platform.iphoneos",
+        "sdkDisplayName": "iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone 17",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone 17e",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone 18 Pro",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone 18 Pro Max",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone Air",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPhone Duo",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad (A16)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad Air 11-inch (M4)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad Air 13-inch (M4)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad mini (A20 Pro)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad Pro 11-inch (M5)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "iPad Pro 13-inch (M5)",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "arm64",
+        "displayTitle": "Red Computing Accessibility iPad Disposable",
+        "group": "Simulators",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": false,
+        "isSimulator": true,
+        "osVersion": "27.2",
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      },
+      {
+        "architecture": "undefined_arch",
+        "displayTitle": "Any iOS Device (arm64)",
+        "group": "Build",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": true,
+        "isSimulator": false,
+        "platformIdentifier": "com.apple.platform.iphoneos",
+        "sdkDisplayName": "iOS 27.2"
+      },
+      {
+        "architecture": "undefined_arch",
+        "displayTitle": "Any iOS Simulator Device (arm64, x86_64)",
+        "group": "Build",
+        "isActive": false,
+        "isEligible": true,
+        "isGenericDevice": true,
+        "isSimulator": false,
+        "platformIdentifier": "com.apple.platform.iphonesimulator",
+        "sdkDisplayName": "Simulator - iOS 27.2"
+      }
+    ],
+    "fullRunDestinationListPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/A240C779-4395-4427-8366-098397CDDBB3/XcodeListRunDestinations/76C0F4E1-AB23-4ECE-923B-C38413D58F29.txt",
+    "groups": [
+      {
+        "count": 1,
+        "name": "Devices"
+      },
+      {
+        "count": 14,
+        "name": "Simulators"
+      },
+      {
+        "count": 2,
+        "name": "Build"
+      },
+      {
+        "count": 25,
+        "name": "Incompatible"
+      }
+    ],
+    "message": "Omitted 25 incompatible destinations from the inline list; pass includeIncompatible: true to include them, or read fullRunDestinationListPath for the complete list.",
+    "totalDestinations": 42,
+    "truncated": true
+  },
+  "documentation": {
+    "documents": [
+      {
+        "title": "Managing model data in your app: Create the source of truth for model data",
+        "uri": "/documentation/SwiftUI/Managing-model-data-in-your-app#Create-the-source-of-truth-for-model-data",
+        "kind": "article"
+      },
+      {
+        "title": "init(path:root:)",
+        "uri": "/documentation/SwiftUI/NavigationStack/init(path:root:)-3bt4q",
+        "kind": "symbol"
+      },
+      {
+        "title": "init(path:root:)",
+        "uri": "/documentation/SwiftUI/NavigationStack/init(path:root:)-63x0h",
+        "kind": "symbol"
+      },
+      {
+        "title": "NavigationStack: Manage navigation state",
+        "uri": "/documentation/SwiftUI/NavigationStack#Manage-navigation-state",
+        "kind": "symbol"
+      },
+      {
+        "title": "ObservedObject",
+        "uri": "/documentation/SwiftUI/ObservedObject",
+        "kind": "symbol"
+      },
+      {
+        "title": "Understanding the navigation stack: Present view–destination links",
+        "uri": "/documentation/SwiftUI/Understanding-the-navigation-stack#Present-viewdestination-links",
+        "kind": "article"
+      },
+      {
+        "title": "Understanding the navigation stack: Manage navigation state and compose links",
+        "uri": "/documentation/SwiftUI/Understanding-the-navigation-stack#Manage-navigation-state-and-compose-links",
+        "kind": "article"
+      },
+      {
+        "title": "Managing user interface state: Manage mutable values as state",
+        "uri": "/documentation/SwiftUI/Managing-User-Interface-State#Manage-mutable-values-as-state",
+        "kind": "article"
+      },
+      {
+        "title": "Monitoring data changes in your app: Create a two-way connection using bindings",
+        "uri": "/documentation/SwiftUI/Monitoring-model-data-changes-in-your-app#Create-a-two-way-connection-using-bindings",
+        "kind": "article"
+      },
+      {
+        "title": "Managing user interface state: Share access to state with bindings",
+        "uri": "/documentation/SwiftUI/Managing-User-Interface-State#Share-access-to-state-with-bindings",
+        "kind": "article"
+      },
+      {
+        "title": "navigationDestination(item:destination:)",
+        "uri": "/documentation/SwiftUI/View/navigationDestination(item:destination:)",
+        "kind": "symbol"
+      },
+      {
+        "title": "onSubmit(of:_:)",
+        "uri": "/documentation/SwiftUI/View/onSubmit(of:_:)",
+        "kind": "symbol"
+      },
+      {
+        "title": "Understanding the navigation stack",
+        "uri": "/documentation/SwiftUI/Understanding-the-navigation-stack",
+        "kind": "article"
+      },
+      {
+        "title": "StateObject: Share state objects with subviews",
+        "uri": "/documentation/SwiftUI/StateObject#Share-state-objects-with-subviews",
+        "kind": "symbol"
+      },
+      {
+        "title": "modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)",
+        "uri": "/documentation/SwiftUI/View/modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)",
+        "kind": "symbol"
+      },
+      {
+        "title": "modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)",
+        "uri": "/documentation/SwiftUI/View/modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)-8oc48",
+        "kind": "symbol"
+      },
+      {
+        "title": "makeNSView(context:)",
+        "uri": "/documentation/SwiftUI/NSViewRepresentable/makeNSView(context:)",
+        "kind": "symbol"
+      },
+      {
+        "title": "modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)",
+        "uri": "/documentation/SwiftUI/View/modelContainer(for:inMemory:isAutosaveEnabled:isUndoEnabled:onSetup:)-18hhy",
+        "kind": "symbol"
+      },
+      {
+        "title": "init(root:)",
+        "uri": "/documentation/SwiftUI/NavigationStack/init(root:)",
+        "kind": "symbol"
+      },
+      {
+        "title": "focusedSceneObject(_:)",
+        "uri": "/documentation/SwiftUI/View/focusedSceneObject(_:)-8ovym",
+        "kind": "symbol"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "file": "Red Computing/Red Computing/Compatibility/BuildCompatibility.swift",
+      "linesRead": 169,
+      "totalLines": 169
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildConfiguration.swift",
+      "linesRead": 76,
+      "totalLines": 76
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildEditorDestination.swift",
+      "linesRead": 25,
+      "totalLines": 25
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildShareSnapshot.swift",
+      "linesRead": 77,
+      "totalLines": 77
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildTransferCodec.swift",
+      "linesRead": 168,
+      "totalLines": 168
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/BuildWorkspace.swift",
+      "linesRead": 9,
+      "totalLines": 9
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/CompatibilityCheck.swift",
+      "linesRead": 27,
+      "totalLines": 27
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentCatalog.swift",
+      "linesRead": 85,
+      "totalLines": 85
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/ComponentSpecifications.swift",
+      "linesRead": 81,
+      "totalLines": 81
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/DemoResult.swift",
+      "linesRead": 7,
+      "totalLines": 7
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/FilterAdapters.swift",
+      "linesRead": 73,
+      "totalLines": 73
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Filters.swift",
+      "linesRead": 191,
+      "totalLines": 191
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GPUBenchmark.swift",
+      "linesRead": 90,
+      "totalLines": 90
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/GuideArticle.swift",
+      "linesRead": 48,
+      "totalLines": 48
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/LocalSearch.swift",
+      "linesRead": 65,
+      "totalLines": 65
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Onboarding.swift",
+      "linesRead": 77,
+      "totalLines": 77
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/Part.swift",
+      "linesRead": 13,
+      "totalLines": 13
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartKind.swift",
+      "linesRead": 23,
+      "totalLines": 23
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PartOption.swift",
+      "linesRead": 15,
+      "totalLines": 15
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/PortableBuild.swift",
+      "linesRead": 62,
+      "totalLines": 62
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SavedBuild.swift",
+      "linesRead": 8,
+      "totalLines": 8
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/SearchAdapters.swift",
+      "linesRead": 72,
+      "totalLines": 72
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/TransferJSON.swift",
+      "linesRead": 137,
+      "totalLines": 137
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/WorkspaceNavigation.swift",
+      "linesRead": 35,
+      "totalLines": 35
+    },
+    {
+      "file": "Red Computing/Red Computing/Models/WorkspaceStorageState.swift",
+      "linesRead": 55,
+      "totalLines": 55
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStore.swift",
+      "linesRead": 357,
+      "totalLines": 357
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildStoreFactory.swift",
+      "linesRead": 58,
+      "totalLines": 58
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/BuildTransferFiles.swift",
+      "linesRead": 73,
+      "totalLines": 73
+    },
+    {
+      "file": "Red Computing/Red Computing/Persistence/OnboardingSettings.swift",
+      "linesRead": 57,
+      "totalLines": 57
+    },
+    {
+      "file": "Red Computing/Red Computing/Red_ComputingApp.swift",
+      "linesRead": 20,
+      "totalLines": 20
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopCardModifier.swift",
+      "linesRead": 20,
+      "totalLines": 20
+    },
+    {
+      "file": "Red Computing/Red Computing/Styling/WorkshopTheme.swift",
+      "linesRead": 72,
+      "totalLines": 72
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "linesRead": 24,
+      "totalLines": 24
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "linesRead": 128,
+      "totalLines": 128
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComparisonViewModel.swift",
+      "linesRead": 30,
+      "totalLines": 30
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "linesRead": 88,
+      "totalLines": 88
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/FilterViewModel.swift",
+      "linesRead": 136,
+      "totalLines": 136
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "linesRead": 70,
+      "totalLines": 70
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "linesRead": 52,
+      "totalLines": 52
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "linesRead": 685,
+      "totalLines": 685
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "linesRead": 86,
+      "totalLines": 86
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/OnboardingViewModel.swift",
+      "linesRead": 208,
+      "totalLines": 208
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/PartResourceViewModel.swift",
+      "linesRead": 23,
+      "totalLines": 23
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "linesRead": 29,
+      "totalLines": 29
+    },
+    {
+      "file": "Red Computing/Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "linesRead": 31,
+      "totalLines": 31
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleDetailView.swift",
+      "linesRead": 45,
+      "totalLines": 45
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ArticleLinkView.swift",
+      "linesRead": 41,
+      "totalLines": 41
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildCompatibilityView.swift",
+      "linesRead": 19,
+      "totalLines": 19
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildNameView.swift",
+      "linesRead": 74,
+      "totalLines": 74
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildSectionHeading.swift",
+      "linesRead": 39,
+      "totalLines": 39
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildStorageStatusView.swift",
+      "linesRead": 139,
+      "totalLines": 139
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/BuildTransferViews.swift",
+      "linesRead": 166,
+      "totalLines": 166
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ComparisonView.swift",
+      "linesRead": 114,
+      "totalLines": 114
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/CompatibilityCheckView.swift",
+      "linesRead": 18,
+      "totalLines": 18
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ContentView.swift",
+      "linesRead": 115,
+      "totalLines": 115
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/FilterViews.swift",
+      "linesRead": 182,
+      "totalLines": 182
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/GPUComparisonChartView.swift",
+      "linesRead": 212,
+      "totalLines": 212
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+      "linesRead": 44,
+      "totalLines": 44
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/KnowledgeView.swift",
+      "linesRead": 90,
+      "totalLines": 90
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/MyBuildsView.swift",
+      "linesRead": 153,
+      "totalLines": 153
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingMediaView.swift",
+      "linesRead": 59,
+      "totalLines": 59
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/OnboardingViews.swift",
+      "linesRead": 226,
+      "totalLines": 226
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PageIntroView.swift",
+      "linesRead": 28,
+      "totalLines": 28
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartPickerView.swift",
+      "linesRead": 71,
+      "totalLines": 71
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartResourceView.swift",
+      "linesRead": 47,
+      "totalLines": 47
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/PartSelectionView.swift",
+      "linesRead": 74,
+      "totalLines": 74
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/SavedBuildsView.swift",
+      "linesRead": 110,
+      "totalLines": 110
+    },
+    {
+      "file": "Red Computing/Red Computing/Views/ScopedSearchField.swift",
+      "linesRead": 43,
+      "totalLines": 43
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "linesRead": 270,
+      "totalLines": 270
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "linesRead": 306,
+      "totalLines": 306
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "linesRead": 260,
+      "totalLines": 260
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "linesRead": 558,
+      "totalLines": 558
+    },
+    {
+      "file": "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+      "linesRead": 449,
+      "totalLines": 449
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/BuildSharingTests.swift",
+      "linesRead": 461,
+      "totalLines": 461
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ComponentBuildTests.swift",
+      "linesRead": 232,
+      "totalLines": 232
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/FilterTests.swift",
+      "linesRead": 355,
+      "totalLines": 355
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/NavigationTests.swift",
+      "linesRead": 145,
+      "totalLines": 145
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/OnboardingTests.swift",
+      "linesRead": 298,
+      "totalLines": 298
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ReliableStateTests.swift",
+      "linesRead": 408,
+      "totalLines": 408
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SavedBuildsTests.swift",
+      "linesRead": 265,
+      "totalLines": 265
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/SearchTests.swift",
+      "linesRead": 343,
+      "totalLines": 343
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/ViewModelTests.swift",
+      "linesRead": 65,
+      "totalLines": 65
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceStorageTests.swift",
+      "linesRead": 333,
+      "totalLines": 333
+    },
+    {
+      "file": "Red Computing/Red ComputingTests/WorkspaceTestSupport.swift",
+      "linesRead": 118,
+      "totalLines": 118
+    }
+  ],
+  "testsRun": false,
+  "sourceEdits": false
+}

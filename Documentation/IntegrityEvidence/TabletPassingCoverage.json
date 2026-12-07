@@ -1,0 +1,343 @@
+{
+  "scope": "Distinct targeted tablet checks across batches, not a contiguous16-case run or complete48-case tablet suite.",
+  "coverage": {
+    "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()": {
+      "state": "Passed",
+      "source": "integrityTabletFilterFixRun"
+    },
+    "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()": {
+      "state": "Passed",
+      "source": "integrityTabletFilterFixRun"
+    },
+    "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "OnboardingUITests/testLargeTextTourAndKeyboardNaming()": {
+      "state": "Passed",
+      "source": "integrityTabletRegressionRun"
+    },
+    "NavigationUITests/testKeyboardVisibleNamingActions()": {
+      "state": "Passed",
+      "source": "agent-stopped seven-case bundle"
+    },
+    "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()": {
+      "state": "Passed",
+      "source": "integrityTabletFinalThreeRun"
+    },
+    "BuildSharingUITests/testLargestTextShareAndImportPreview()": {
+      "state": "Passed",
+      "source": "agent-stopped seven-case bundle"
+    },
+    "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()": {
+      "state": "Passed",
+      "source": "agent-stopped seven-case bundle"
+    },
+    "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()": {
+      "state": "Passed",
+      "source": "agent-stopped seven-case bundle"
+    },
+    "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()": {
+      "state": "Passed",
+      "source": "integrityTabletFinalThreeRun"
+    },
+    "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()": {
+      "state": "Passed",
+      "source": "integrityTabletFinalThreeRun"
+    }
+  },
+  "runs": {
+    "integrityTabletRegressionRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 2,
+        "notRun": 0,
+        "passed": 7,
+        "skipped": 0,
+        "total": 9
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T18-14-33-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/08D9540F-2A65-4E6F-9E45-89A26C96C51D.txt",
+      "results": [
+        {
+          "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "errorMessages": [
+            "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:79 SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight(): failed - Could not expose Done Editing Minimum"
+          ],
+          "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "state": "Failed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "errorMessages": [
+            "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:79 SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks(): failed - Could not expose Done Editing Minimum"
+          ],
+          "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "state": "Failed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLearnQueryAndArticlePathSurviveTabs()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testNewOpenCancelNamingAndDismissalPreserveWork()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextGuideTitleAndExternalLabel()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargeTextTourAndKeyboardNaming()",
+          "errorMessages": [],
+          "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "9 tests: 7 passed, 2 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 9,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_18-14-33--0500.xcresult"
+    },
+    "integrityTabletFilterFixRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 3,
+        "skipped": 0,
+        "total": 3
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T18-47-59-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/809BB860-DCE0-413E-9CC1-D5B95C708D33.txt",
+      "results": [
+        {
+          "displayName": "testKeyboardVisibleNamingActions()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testKeyboardVisibleNamingActions()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "3 tests: 3 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 3,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_18-47-58--0500.xcresult"
+    },
+    "integrityTabletTitleShareRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 1,
+        "skipped": 0,
+        "total": 1
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-51-26-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/A1CF5D54-78AD-4D0B-A740-F7DFD113DE00.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "1 tests: 1 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 1,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_21-51-26--0500.xcresult"
+    },
+    "integrityTabletFinalThreeRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 3,
+        "skipped": 0,
+        "total": 3
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-53-40-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/BA47DEE6-8F6C-41CE-AB5A-99999B8C4C98.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testPartialBuildNamingCopyAndCancel()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "3 tests: 3 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 3,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_21-53-40--0500.xcresult"
+    }
+  },
+  "independentFinalSummaries": {
+    "integrityTabletTitleShareRun": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "06A90986-5008-44E3-8191-2544AB867F81",
+            "deviceName": "Red Computing Accessibility iPad Disposable",
+            "modelName": "iPad (A16)",
+            "osBuildNumber": "24B8117",
+            "osVersion": "27.2",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 1,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1796611997.081,
+      "passedTests": 1,
+      "result": "Passed",
+      "runtimeWarnings": [],
+      "skippedTests": 0,
+      "startTime": 1796611886.583,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - Red ComputingAccessibilityTests",
+      "topInsights": [],
+      "totalTestCount": 1
+    },
+    "integrityTabletFinalThreeRun": {
+      "devicesAndConfigurations": [
+        {
+          "device": {
+            "architecture": "arm64",
+            "deviceId": "06A90986-5008-44E3-8191-2544AB867F81",
+            "deviceName": "Red Computing Accessibility iPad Disposable",
+            "modelName": "iPad (A16)",
+            "osBuildNumber": "24B8117",
+            "osVersion": "27.2",
+            "platform": "iOS Simulator"
+          },
+          "expectedFailures": 0,
+          "failedTests": 0,
+          "passedTests": 3,
+          "skippedTests": 0,
+          "testPlanConfiguration": {
+            "configurationId": "1",
+            "configurationName": "Test Scheme Action"
+          }
+        }
+      ],
+      "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+      "expectedFailures": 0,
+      "failedTests": 0,
+      "finishTime": 1796612295.395,
+      "passedTests": 3,
+      "result": "Passed",
+      "runtimeWarnings": [],
+      "skippedTests": 0,
+      "startTime": 1796612020.14,
+      "statistics": [],
+      "testFailures": [],
+      "title": "Test - Red ComputingAccessibilityTests",
+      "topInsights": [],
+      "totalTestCount": 3
+    }
+  }
+}

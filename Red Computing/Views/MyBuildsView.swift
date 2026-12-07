@@ -6,6 +6,8 @@ struct MyBuildsView: View {
     @Bindable var transfer: BuildTransferViewModel
     var onboarding: OnboardingViewModel? = nil
     @Binding var editorNavigation: BuildEditorNavigation
+    let openCompare: () -> Void
+    @AccessibilityFocusState private var sectionFocus: BuildSection?
     @State private var announcedFeedbackID: UUID?
     @State private var namingSheetVisible = false
 
@@ -16,85 +18,87 @@ struct MyBuildsView: View {
     var body: some View {
         // Separate the reading viewport from translucent navigation and tab bars.
         ScrollViewReader { proxy in
-            ScrollView {
-                VStack(alignment: .leading, spacing: 26) {
-                    PageIntroView(eyebrow: "RED COMPUTING / WORKSHOP", title: "Your next build\nstarts here.",
-                              subtitle: "Choose your parts. Understand your options. Build with confidence.", icon: "square.stack.3d.up")
-                    if let onboarding {
-                        if let saved = onboarding.completedBuild {
-                            GuidedBuildCompletionView(saved: saved) {
-                                onboarding.dismissCompletion()
-                                viewModel.openBuild(saved.id)
-                            }.id("guideCompletion")
+            VStack(spacing: 0) {
+                BuildSectionJumpMenu { section in
+                    // An immediate jump avoids motion and focuses the real heading.
+                    sectionFocus = nil
+                    proxy.scrollTo(section, anchor: .top)
+                    sectionFocus = section
+                }
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 26) {
+                        PageIntroView(eyebrow: "RED COMPUTING / WORKSHOP", title: "Your next build\nstarts here.",
+                                  subtitle: "Choose your parts. Understand your options. Build with confidence.", icon: "square.stack.3d.up")
+                        if let onboarding {
+                            if let saved = onboarding.completedBuild {
+                                GuidedBuildCompletionView(saved: saved) {
+                                    onboarding.dismissCompletion()
+                                    viewModel.openBuild(saved.id)
+                                }.id("guideCompletion")
+                            }
+                            if let lesson = onboarding.lesson, lesson == .save, viewModel.storageAvailable,
+                               !viewModel.showingRecovery, !viewModel.showingBackupConfirmation {
+                                BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
+                            }
                         }
-                        if let lesson = onboarding.lesson, lesson == .save, viewModel.storageAvailable,
-                           !viewModel.showingRecovery, !viewModel.showingBackupConfirmation {
+                        SavedBuildsView(viewModel: viewModel, transfer: transfer, sectionFocus: $sectionFocus)
+                        if let details = viewModel.retainedTransferDetails {
+                            RetainedTransferDetailsView(details: details).workshopCard()
+                        }
+
+                        if let onboarding, let lesson = onboarding.lesson,
+                           lesson == .select || lesson == .inspect, viewModel.storageAvailable {
                             BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
                         }
-                    }
-                    SavedBuildsView(viewModel: viewModel, transfer: transfer)
-                    if let details = viewModel.retainedTransferDetails {
-                        RetainedTransferDetailsView(details: details).workshopCard()
-                    }
-
-                    if let onboarding, let lesson = onboarding.lesson,
-                       lesson == .select || lesson == .inspect, viewModel.storageAvailable {
-                        BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
-                    }
-                    VStack(alignment: .leading, spacing: 18) {
-                        Label("Your core components", systemImage: "cpu").font(.title3.bold())
-                            .accessibilityAddTraits(.isHeader)
-                            .accessibilityIdentifier("coreComponentsHeading")
-                        Text("Choose one component in each category. Incomplete builds can be saved.")
-                            .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
-                        ForEach(viewModel.componentKinds) { kind in
-                            PartPickerView(kind: kind, viewModel: viewModel, isBrowsing: destinationBinding(for: .component(kind))) { onboarding?.didInspect($0) }
-                            Divider()
+                        VStack(alignment: .leading, spacing: 18) {
+                            BuildSectionHeading(section: .components, focus: $sectionFocus)
+                            Text("Choose one component in each category. Incomplete builds can be saved.")
+                                .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
+                            ForEach(viewModel.componentKinds) { kind in
+                                PartPickerView(kind: kind, viewModel: viewModel, isBrowsing: destinationBinding(for: .component(kind))) { onboarding?.didInspect($0) }
+                                Divider()
+                            }
+                            Text("\(viewModel.selectedComponentCount) of \(viewModel.componentKinds.count) components selected")
+                                .font(.caption).foregroundStyle(WorkshopTheme.secondaryText)
                         }
-                        Text("\(viewModel.selectedComponentCount) of \(viewModel.componentKinds.count) components selected")
-                            .font(.caption).foregroundStyle(WorkshopTheme.secondaryText)
-                    }
-                    .workshopCard()
+                        .workshopCard()
 
-                    if let onboarding, onboarding.lesson == .understand, viewModel.storageAvailable {
-                        BuildGuidanceCard(onboarding: onboarding, lesson: .understand).id("guidance")
-                    }
-                    BuildCompatibilityView(checks: viewModel.compatibilityChecks)
+                        if let onboarding, onboarding.lesson == .understand, viewModel.storageAvailable {
+                            BuildGuidanceCard(onboarding: onboarding, lesson: .understand).id("guidance")
+                        }
+                        BuildCompatibilityView(checks: viewModel.compatibilityChecks, sectionFocus: $sectionFocus)
 
-                    VStack(alignment: .leading, spacing: 14) {
-                        Text("Made for your build").font(.title2.bold())
-                            .accessibilityAddTraits(.isHeader)
-                        if viewModel.selectedParts.isEmpty {
-                            Label("Select components to unlock matching manufacturer resources.", systemImage: "link")
-                                .foregroundStyle(WorkshopTheme.secondaryText)
-                                .workshopCard()
+                        VStack(alignment: .leading, spacing: 14) {
+                            BuildSectionHeading(section: .resources, focus: $sectionFocus)
+                            if viewModel.selectedParts.isEmpty {
+                                Label("Select components to unlock matching manufacturer resources.", systemImage: "link")
+                                    .foregroundStyle(WorkshopTheme.secondaryText)
+                                    .workshopCard()
+                            }
+                            ForEach(viewModel.selectedParts) { part in
+                                PartResourceView(part: part)
+                            }
+                            ArticleLinkView(article: .compatibility, presentation: destinationBinding(for: .compatibilityGuide))
+                            ArticleLinkView(article: .checklist, presentation: destinationBinding(for: .purchaseChecklist))
                         }
-                        ForEach(viewModel.selectedParts) { part in
-                            PartResourceView(part: part)
+                        Button(action: openCompare) {
+                            Label("Open Compare Tab", systemImage: "chart.bar.xaxis")
+                                .font(.headline).frame(maxWidth: .infinity).padding()
                         }
-                        ArticleLinkView(article: .compatibility, presentation: destinationBinding(for: .compatibilityGuide))
-                        ArticleLinkView(article: .checklist, presentation: destinationBinding(for: .purchaseChecklist))
+                        .buttonStyle(WorkshopButtonStyle())
+                        .accessibilityIdentifier("openCompareTab")
+                        .accessibilityHint("Switches to Compare. Use the My Builds tab to return to your work.")
                     }
-                    Button {
-                        editorNavigation[presenting: .comparison] = true
-                    } label: {
-                        Label("Explore performance comparisons", systemImage: "arrow.up.right")
-                            .font(.headline).frame(maxWidth: .infinity).padding()
-                    }
-                    .buttonStyle(WorkshopButtonStyle())
-                    .navigationDestination(isPresented: destinationBinding(for: .comparison)) {
-                        ComparisonView()
-                    }
+                    .padding(24)
+                    .frame(maxWidth: 850)
+                    .frame(maxWidth: .infinity)
                 }
-                .padding(24)
-                .frame(maxWidth: 850)
-                .frame(maxWidth: .infinity)
-            }
-            .onChange(of: onboarding?.lesson) { _, lesson in
-                if lesson != nil { proxy.scrollTo("guidance", anchor: .top) }
-            }
-            .onChange(of: onboarding?.completedBuild?.id) { _, id in
-                if id != nil { proxy.scrollTo("guideCompletion", anchor: .top) }
+                .onChange(of: onboarding?.lesson) { _, lesson in
+                    if lesson != nil { proxy.scrollTo("guidance", anchor: .top) }
+                }
+                .onChange(of: onboarding?.completedBuild?.id) { _, id in
+                    if id != nil { proxy.scrollTo("guideCompletion", anchor: .top) }
+                }
             }
         }
         .scrollEdgeEffectHidden()

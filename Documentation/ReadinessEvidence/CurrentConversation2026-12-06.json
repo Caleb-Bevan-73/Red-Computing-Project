@@ -1,0 +1,2533 @@
+{
+  "date": "2026-12-06",
+  "scope": "Readiness only; no app code changes or fresh runtime verification",
+  "sourceFiles": [
+    {
+      "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+      "bytes": 12316,
+      "lines": 168,
+      "sha256": "5f05e4cc72a038fde71991cc3c485f45938155f04e991337954320230da70e52"
+    },
+    {
+      "path": "Red Computing/Models/BuildConfiguration.swift",
+      "bytes": 3081,
+      "lines": 75,
+      "sha256": "d17da281baf89e8e7a1435450d1a1720a80f131c7a31c7e0e85c1870ab39961e"
+    },
+    {
+      "path": "Red Computing/Models/BuildEditorDestination.swift",
+      "bytes": 1044,
+      "lines": 24,
+      "sha256": "6fd642c550b9eb8906897bad32c5f6825985a170ed4b586ea32d7deca4633c55"
+    },
+    {
+      "path": "Red Computing/Models/BuildShareSnapshot.swift",
+      "bytes": 4270,
+      "lines": 76,
+      "sha256": "6dec73804e23054bc843f1ffdd91f98ae7a31dcb054cd855dfdaaaaa58631bfd"
+    },
+    {
+      "path": "Red Computing/Models/BuildTransferCodec.swift",
+      "bytes": 10202,
+      "lines": 167,
+      "sha256": "1fedbf7bfe0bd5102153a6286ced3d52dd4c8be8a72d6c7005a414bf67c95fac"
+    },
+    {
+      "path": "Red Computing/Models/BuildWorkspace.swift",
+      "bytes": 297,
+      "lines": 8,
+      "sha256": "cec38ea6154239cadd2c5b3e89982c9464530b0e6f3e53cb6594d4c5e64f3e7c"
+    },
+    {
+      "path": "Red Computing/Models/CompatibilityCheck.swift",
+      "bytes": 672,
+      "lines": 26,
+      "sha256": "384f204e7a474252a32f567965c852a6f1f4cf5f08ff3e84f08dd6ac92b3a327"
+    },
+    {
+      "path": "Red Computing/Models/ComponentCatalog.swift",
+      "bytes": 9248,
+      "lines": 84,
+      "sha256": "84dd4747ceecf195b399c55b46c00e68c3562340fe9b6aae7e467effcc915e6a"
+    },
+    {
+      "path": "Red Computing/Models/ComponentSpecifications.swift",
+      "bytes": 2097,
+      "lines": 80,
+      "sha256": "2cad26c98af84f142f28ff31b0d2b59142ff98c677c4318a9286c88be7fef12c"
+    },
+    {
+      "path": "Red Computing/Models/DemoResult.swift",
+      "bytes": 93,
+      "lines": 6,
+      "sha256": "4eadbff99a4a03ce727ead6d7a5eb15988f98c6bd2757809b796cda5b6ee14a4"
+    },
+    {
+      "path": "Red Computing/Models/FilterAdapters.swift",
+      "bytes": 4110,
+      "lines": 72,
+      "sha256": "5e3c7060ae1f83f5a4e5e560fafe80f8a5d3e9a92e4589198f4e64d10c845a88"
+    },
+    {
+      "path": "Red Computing/Models/Filters.swift",
+      "bytes": 8049,
+      "lines": 190,
+      "sha256": "be15b5df5e431ab1c8edb8afb7024aaf219ec91cccf7145d13b6e92bff1efbdd"
+    },
+    {
+      "path": "Red Computing/Models/GPUBenchmark.swift",
+      "bytes": 5288,
+      "lines": 89,
+      "sha256": "17adae5080f670b523c1ac744cd1205e9d99371bbff3ae379325ec05c5f4bb63"
+    },
+    {
+      "path": "Red Computing/Models/GuideArticle.swift",
+      "bytes": 3941,
+      "lines": 47,
+      "sha256": "19f49aa5e75788ba70796636c528e502ca3773228b82c4b1d144489c7d4761b2"
+    },
+    {
+      "path": "Red Computing/Models/LocalSearch.swift",
+      "bytes": 2325,
+      "lines": 64,
+      "sha256": "163dac3101a02555b898ebfe66a3b9c7780afa22d2f5e79ec2444a30ad8c4a98"
+    },
+    {
+      "path": "Red Computing/Models/Onboarding.swift",
+      "bytes": 5466,
+      "lines": 76,
+      "sha256": "b4f68062e484fdd22f008639cb305e4638e792f6e209a88c97b2bd474323335e"
+    },
+    {
+      "path": "Red Computing/Models/Part.swift",
+      "bytes": 257,
+      "lines": 12,
+      "sha256": "88f5a236cc0ee78db9f687b604edf49c67cd60c8d2b332099e6f2555537b0067"
+    },
+    {
+      "path": "Red Computing/Models/PartKind.swift",
+      "bytes": 665,
+      "lines": 22,
+      "sha256": "6397a0ba722f9eb444ce0fa0d9bb3cae65ed22181be700a4051c7e960508fedb"
+    },
+    {
+      "path": "Red Computing/Models/PartOption.swift",
+      "bytes": 506,
+      "lines": 14,
+      "sha256": "0e96ff92a5a08d70722c8c259222c34b8d57f65ff8e3ac0cfe208b0f110258f7"
+    },
+    {
+      "path": "Red Computing/Models/PortableBuild.swift",
+      "bytes": 2643,
+      "lines": 61,
+      "sha256": "9323248ff0b9016533101b8e0967f0a33c6f51128caaa53783503a1fddd36511"
+    },
+    {
+      "path": "Red Computing/Models/SavedBuild.swift",
+      "bytes": 177,
+      "lines": 7,
+      "sha256": "1812f3ed3db4bd0597490950e0a0db3f5f4629767c2494e30f8a1678a600a102"
+    },
+    {
+      "path": "Red Computing/Models/SearchAdapters.swift",
+      "bytes": 3573,
+      "lines": 71,
+      "sha256": "40a3d9771ba933983ae841db00e7efc04ef0ca3fa0f83a5336cac06fd1dcede8"
+    },
+    {
+      "path": "Red Computing/Models/TransferJSON.swift",
+      "bytes": 5677,
+      "lines": 136,
+      "sha256": "db9918ae43701d5e8fd04ecb4a0b797d58961f26ea7c892d6199ade133bf300a"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceNavigation.swift",
+      "bytes": 930,
+      "lines": 34,
+      "sha256": "27a8e517a5d79503e57dcb0eb677211c4df4ef80a2d0e759a5f47811fb3da6af"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceStorageState.swift",
+      "bytes": 1560,
+      "lines": 54,
+      "sha256": "33d885a8b81f2a5c1a123f56c3f11480e4bb3a56696d6bc948a3dedd6de0b6f3"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStore.swift",
+      "bytes": 16031,
+      "lines": 356,
+      "sha256": "43c88c9777c8e23f676a334ca410888c2117059709544a0876773d986395de4b"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+      "bytes": 2537,
+      "lines": 57,
+      "sha256": "0f33d8827c66457afdf778063d7e4eddf02fae41dd42a06eb7bf107c09641c83"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+      "bytes": 3859,
+      "lines": 72,
+      "sha256": "0075467c302ce82858f5edb9a8d01da7cd8c530dd86b093577d3740c8c47a48e"
+    },
+    {
+      "path": "Red Computing/Persistence/OnboardingSettings.swift",
+      "bytes": 2348,
+      "lines": 56,
+      "sha256": "db634bed82b3cabc435545e2de6ef813325ae44d5b4055f49e7c236b237a9654"
+    },
+    {
+      "path": "Red Computing/Red_ComputingApp.swift",
+      "bytes": 316,
+      "lines": 19,
+      "sha256": "62927f569d8eeeeb374c04afdbfc5fbb6f0fbab897a4928b4d826ba9ce0dd9c6"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+      "bytes": 516,
+      "lines": 19,
+      "sha256": "10f56e00c60f7280b3d7bae24a30cd6d2b60aecb64550c85742e64dd348c4414"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopTheme.swift",
+      "bytes": 3148,
+      "lines": 71,
+      "sha256": "0d75b6327bc01e8c52ac296b8c3432569fa0684b21e460ce7c9109f7dd0aa46d"
+    },
+    {
+      "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "bytes": 741,
+      "lines": 23,
+      "sha256": "6f5e71b8c923d385e6282498551f5a6ce14177fc736a9ec02a03fa55b6be5485"
+    },
+    {
+      "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "bytes": 5207,
+      "lines": 127,
+      "sha256": "66c68efb332ae90e5badd6dd470bec803ca111804df3cf7e3fe02000e552099c"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+      "bytes": 744,
+      "lines": 29,
+      "sha256": "1cd8963297c4362f4c4d964abd7013b4b62aa698dad9e1c206be14b8dbf78074"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "bytes": 4024,
+      "lines": 87,
+      "sha256": "6bf1c4a5cd7f00a72cc730193e490da7e3115ff9ae23f6e7f04aaf4c510a2ae8"
+    },
+    {
+      "path": "Red Computing/ViewModels/FilterViewModel.swift",
+      "bytes": 6127,
+      "lines": 135,
+      "sha256": "990a6a2f0bc659bd9613df1ecdd35ff52152c29ee1f6bdc4f0641b4fbd87f12d"
+    },
+    {
+      "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "bytes": 2669,
+      "lines": 69,
+      "sha256": "471465239be1661e8115fd4d7d24ac5303bf639cac0b2ab1d7bd0e60ccba72eb"
+    },
+    {
+      "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "bytes": 1846,
+      "lines": 51,
+      "sha256": "6e3a4d8ea0e93e224ff67e0e0b170fc4976ab1f7c9f88c8cbe5ac0d9c53419ca"
+    },
+    {
+      "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "bytes": 31020,
+      "lines": 684,
+      "sha256": "617e4b4d71b9b8b8f6ce07ed2f85aa9d3a8aa5455c14c88db32cb0ca9f5853e4"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "bytes": 3127,
+      "lines": 85,
+      "sha256": "61ff011c8f6131d67e118e973f8f934d68776cbb3b9d8cb97de263bf00897d6e"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+      "bytes": 7448,
+      "lines": 207,
+      "sha256": "fbbb86ff5ccf7b3e35e257f5ef5a9556774dd1e51b91dc2ac02fc0e69e7074a9"
+    },
+    {
+      "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+      "bytes": 771,
+      "lines": 22,
+      "sha256": "64504f30c93b1cfe72b8883075874476315065cbc565f17d1602d3ed4251f319"
+    },
+    {
+      "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "bytes": 1139,
+      "lines": 28,
+      "sha256": "40fec5784b1c3dd3260efd58d530f3606b1d6a3aa209e3df02ee113b63af3e42"
+    },
+    {
+      "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "bytes": 1120,
+      "lines": 30,
+      "sha256": "141546f6825201c19d454508e74a5e967bcc60c2605cf8b9bc199ceb9ab1b416"
+    },
+    {
+      "path": "Red Computing/Views/ArticleDetailView.swift",
+      "bytes": 1803,
+      "lines": 44,
+      "sha256": "9686fb827abd7191ab3e457cd86e84bbf80aecdd02700ae496333686ef1180a3"
+    },
+    {
+      "path": "Red Computing/Views/ArticleLinkView.swift",
+      "bytes": 1702,
+      "lines": 40,
+      "sha256": "4ff9154ea1c5242e5ad7f035d47839862a01593b5f3928cfe954716f24280be5"
+    },
+    {
+      "path": "Red Computing/Views/BuildCompatibilityView.swift",
+      "bytes": 659,
+      "lines": 18,
+      "sha256": "11d884d223d31fdbba5797d8740969ee38a3137583bfa2ab1d7b5f7ba2a80347"
+    },
+    {
+      "path": "Red Computing/Views/BuildNameView.swift",
+      "bytes": 3339,
+      "lines": 73,
+      "sha256": "5e55097e5243a8c46cf1b3c6f6400574db4ef9ee892e8080ba3cd2b3247e4531"
+    },
+    {
+      "path": "Red Computing/Views/BuildSectionHeading.swift",
+      "bytes": 1383,
+      "lines": 38,
+      "sha256": "e317e6befb9c1ef8572a92c6bc7a49bc3207d91cf364101b453550ce6a6280e4"
+    },
+    {
+      "path": "Red Computing/Views/BuildStorageStatusView.swift",
+      "bytes": 7497,
+      "lines": 138,
+      "sha256": "6d5458448d615e0d424096e86b55dded5a8a761dd6bf82336cb4755716cdb5fe"
+    },
+    {
+      "path": "Red Computing/Views/BuildTransferViews.swift",
+      "bytes": 8517,
+      "lines": 165,
+      "sha256": "d65468b864bcf27e9772efe1cc7b07046ac0192acd70f17399da99a80616fd4f"
+    },
+    {
+      "path": "Red Computing/Views/ComparisonView.swift",
+      "bytes": 6339,
+      "lines": 113,
+      "sha256": "768c92f6fa92ac284dcc6d9a1f53fdd47917ec3af9b0527c5ec5fea2d92692c6"
+    },
+    {
+      "path": "Red Computing/Views/CompatibilityCheckView.swift",
+      "bytes": 753,
+      "lines": 17,
+      "sha256": "8ad0f562eae43a46f66d18541982b7b603654716711607fdde32ed8703024971"
+    },
+    {
+      "path": "Red Computing/Views/ContentView.swift",
+      "bytes": 5225,
+      "lines": 114,
+      "sha256": "54acb2b7ba94d06c87608ff8f31ad22b91d0732d04dc05c6943d2992465a1ec8"
+    },
+    {
+      "path": "Red Computing/Views/FilterViews.swift",
+      "bytes": 7903,
+      "lines": 181,
+      "sha256": "726dff2a23cd54f1d4feda1a067afd8d446ade22f46b936d07f174a880447cc9"
+    },
+    {
+      "path": "Red Computing/Views/GPUComparisonChartView.swift",
+      "bytes": 11962,
+      "lines": 211,
+      "sha256": "c717c921af9a589e8f4ddb99f89e345541634888e5edc11c2af56e3a60a6f0fb"
+    },
+    {
+      "path": "Red Computing/Views/GuideDestinationView.swift",
+      "bytes": 1576,
+      "lines": 43,
+      "sha256": "63f71b07054af85d8c1d1f44b57c1ed02355f197f94f7b4fb121554d3e3c3b88"
+    },
+    {
+      "path": "Red Computing/Views/KnowledgeView.swift",
+      "bytes": 4658,
+      "lines": 89,
+      "sha256": "ccd51311e1ca812a2e41d08a95f7343862356bcb020e193344b6f2e5645950e9"
+    },
+    {
+      "path": "Red Computing/Views/MyBuildsView.swift",
+      "bytes": 8456,
+      "lines": 152,
+      "sha256": "070ced046a5fb4d614077de7a67ef82f4e449ab555d36787eebb244c4c9c0afe"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingMediaView.swift",
+      "bytes": 3050,
+      "lines": 58,
+      "sha256": "54ec2cb5d36f6aa9c68a685ba59f7fca6e7724d9aecba1e852c88ccd30f8443f"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingViews.swift",
+      "bytes": 12939,
+      "lines": 225,
+      "sha256": "421e48b7e1fbb216b8b5c541e0f3c7fdc35a05c8f0a4c9b220b253b4a51538ee"
+    },
+    {
+      "path": "Red Computing/Views/PageIntroView.swift",
+      "bytes": 890,
+      "lines": 27,
+      "sha256": "080933199527d7265de7088c27e676e6caca93d4ba342e1bb62d9116179f9e69"
+    },
+    {
+      "path": "Red Computing/Views/PartPickerView.swift",
+      "bytes": 3477,
+      "lines": 70,
+      "sha256": "fd68d29917161e5816f20f52ab33d44264901d5d90d6df68d3340201a72dad6c"
+    },
+    {
+      "path": "Red Computing/Views/PartResourceView.swift",
+      "bytes": 2212,
+      "lines": 46,
+      "sha256": "30a62125af823da3456f1c5da1ba38619c80bfb1f6c9199a75e7d7e595a09191"
+    },
+    {
+      "path": "Red Computing/Views/PartSelectionView.swift",
+      "bytes": 4101,
+      "lines": 73,
+      "sha256": "7bf01a45705d0381c1b2c4a184fc77df7728cd32161a90b4f9dde49d519265e3"
+    },
+    {
+      "path": "Red Computing/Views/SavedBuildsView.swift",
+      "bytes": 6285,
+      "lines": 109,
+      "sha256": "8d4af6e456a57d444745f6eeedc6170759c269954bc66b40298225586b75d458"
+    },
+    {
+      "path": "Red Computing/Views/ScopedSearchField.swift",
+      "bytes": 1685,
+      "lines": 42,
+      "sha256": "f9458d61ca21afcca3239793aefa5ac2901bea8add7e66f88cc542b4323bb572"
+    },
+    {
+      "path": "Red ComputingTests/BuildSharingTests.swift",
+      "bytes": 26973,
+      "lines": 460,
+      "sha256": "bfbbe45657bbdf7db5b674a1bfc13ace92c2b8e7b3cad0de521afdf862ae5d83"
+    },
+    {
+      "path": "Red ComputingTests/ComponentBuildTests.swift",
+      "bytes": 11877,
+      "lines": 231,
+      "sha256": "c9865b7ccdad56f5fb780538fa714ddc858f4f0e567d3967cdf00209ca3c275c"
+    },
+    {
+      "path": "Red ComputingTests/FilterTests.swift",
+      "bytes": 21483,
+      "lines": 354,
+      "sha256": "ab3936825060c2744da18fc749d0120fcfe559ffb184e083d35c56e1a307c410"
+    },
+    {
+      "path": "Red ComputingTests/NavigationTests.swift",
+      "bytes": 7154,
+      "lines": 144,
+      "sha256": "b8a7df6921e6c6be83fcf041eead45db1268f2e362bedf003c3ba8f1b5d6b4aa"
+    },
+    {
+      "path": "Red ComputingTests/OnboardingTests.swift",
+      "bytes": 13279,
+      "lines": 297,
+      "sha256": "b9defefe38b9c3a45cdcc99b55b57998bfecd1aa464d047822665457e85b0d23"
+    },
+    {
+      "path": "Red ComputingTests/ReliableStateTests.swift",
+      "bytes": 17392,
+      "lines": 407,
+      "sha256": "c497f8fe7bc0daab4bf022243ab33c5c5d23ca4905a835545683afc80796ccad"
+    },
+    {
+      "path": "Red ComputingTests/SavedBuildsTests.swift",
+      "bytes": 10869,
+      "lines": 264,
+      "sha256": "cfb80bb3a4a844fc983eea16acff05507097366c07dec6a2516626d2bc672464"
+    },
+    {
+      "path": "Red ComputingTests/SearchTests.swift",
+      "bytes": 19360,
+      "lines": 342,
+      "sha256": "90086ac2a6881aef02186556609e6c2d5a0090edf382f65655786540b002c442"
+    },
+    {
+      "path": "Red ComputingTests/ViewModelTests.swift",
+      "bytes": 2915,
+      "lines": 64,
+      "sha256": "1ae3bb3696a8a33010ffbfae7da00fecfbabe49507c40b306acfe158a94bd941"
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+      "bytes": 16722,
+      "lines": 332,
+      "sha256": "866d59e51321e0743b5734cbb8226c2f6557a45b1fcdb5d6311b074a28f3a568"
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+      "bytes": 4508,
+      "lines": 117,
+      "sha256": "0ffee1256ae9fda3668aaf32c5fdc43050cc3850d1d83586ba4f46d6f6cd47fb"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "bytes": 12888,
+      "lines": 272,
+      "sha256": "d2cda6427c18525442b177a0c7e07b0bcf8da4fa343aae88aeb2b156f13e2f31"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "bytes": 15991,
+      "lines": 317,
+      "sha256": "975e9bd9cc16c91d80ba20c03d647309512bb3882687f79d31c3681ed9795635"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "bytes": 14580,
+      "lines": 264,
+      "sha256": "c2bc45fa44954e317435f1a32cf0fcf8fd84cea462c219f229fa3285996a932f"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "bytes": 28206,
+      "lines": 560,
+      "sha256": "73cf7bd1a4ad66f869a0784715f961d722f271423967432215dec6fc0f253045"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "bytes": 23332,
+      "lines": 453,
+      "sha256": "320692ad8a7cc72f596203a2a544fc49fbcea54e79f12d0e076f2df9258a8961"
+    }
+  ],
+  "sourceTotal": {
+    "files": 84,
+    "app": 68,
+    "unitServiceSupport": 11,
+    "ui": 5,
+    "filesystemLines": 10854,
+    "bytes": 537165
+  },
+  "xcodeAllSourceSecondRead": "84/84 normalized contents matched first read",
+  "sessions": [
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "snapshotBytes": 22666736
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "snapshotBytes": 150390
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "snapshotBytes": 178502
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "snapshotBytes": 617436
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "snapshotBytes": 3684319
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "snapshotBytes": 28034469
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "snapshotBytes": 30541716
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "snapshotBytes": 5655351
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "snapshotBytes": 41676694
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "snapshotBytes": 5950532
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "snapshotBytes": 10880039
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "snapshotBytes": 20693338
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "snapshotBytes": 1338418
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "snapshotBytes": 31360869
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "snapshotBytes": 1051223
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "snapshotBytes": 6325087
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "snapshotBytes": 1324824
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "snapshotBytes": 16932168
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "snapshotBytes": 28121292
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "snapshotBytes": 5557415
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "snapshotBytes": 10016090
+    },
+    {
+      "file": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "snapshotBytes": 6957174
+    }
+  ],
+  "publicRecords": [
+    {
+      "role": "user",
+      "time": "2026-11-06T20:36:45.077Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 6
+    },
+    {
+      "role": "user",
+      "time": "2026-11-06T20:36:45.142Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 10
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-06T20:36:48.705Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 13
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T04:01:50.584Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 24
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T04:04:22.443Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 77
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T04:07:44.125Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 86
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T04:07:50.465Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 89
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T04:15:06.057Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 96
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T04:15:50.967Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 142
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T04:58:10.754Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 152
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T04:58:19.389Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 168
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:17:07.803Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 178
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T05:20:17.464Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 326
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:24:30.643Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 334
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T05:25:56.693Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 407
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:30:41.302Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 414
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T05:31:26.874Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 457
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T06:03:41.877Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 464
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:13:11.945Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 781
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T06:15:27.287Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 789
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:20:41.842Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 994
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T06:33:21.711Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1001
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:33:25.047Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1004
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T06:36:44.499Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1013
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:36:46.488Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1016
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T06:37:11.276Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1023
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:38:24.637Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1066
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T07:08:14.163Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1073
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:20:27.854Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1408
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T07:25:50.626Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1416
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:26:42.456Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1481
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T07:29:12.193Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1488
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:30:32.641Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1526
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T07:39:44.657Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1533
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:46:34.260Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1775
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T08:10:27.620Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1783
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T08:11:07.656Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1809
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T08:12:16.685Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1816
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T08:12:31.645Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1819
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T08:13:30.696Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1826
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T08:13:35.431Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1829
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T08:29:27.667Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1836
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T08:32:07.446Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-36-42-01a1b293-f03c-7bd2-9d3c-057fc5b51cf0.jsonl",
+      "line": 1942
+    },
+    {
+      "role": "user",
+      "time": "2026-11-06T20:43:11.171Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 10
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T02:50:04.756Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 27
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T02:50:06.536Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/06/rollout-2026-11-06T15-43-09-01a1b299-d6f6-72a0-aaa9-409374f3ae15.jsonl",
+      "line": 30
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:26:33.688Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 6
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:26:33.737Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 10
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T05:26:50.052Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 33
+    },
+    {
+      "role": "user",
+      "time": "2026-11-07T05:28:04.099Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 42
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T05:28:11.068Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T00-26-30-01a1b478-fc02-7dc3-9b0c-8ee8e93b1b85.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:13:04.801Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 247
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T06:20:38.482Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T01-05-42-01a1b49c-e0f4-7fc1-8f7c-4a188bfedac9.jsonl",
+      "line": 365
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:20:12.957Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 226
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-07T07:45:40.837Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/07/rollout-2026-11-07T02-16-24-01a1b4dd-9bef-7010-accb-06d1ddbbe0de.jsonl",
+      "line": 340
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:07:12.678Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 14
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:07:41.593Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 22
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:07:44.431Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 25
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:08:49.745Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 33
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:08:52.629Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 36
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:09:54.877Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 43
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:10:12.452Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 65
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:11:16.342Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 72
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:11:20.399Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 75
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:11:43.031Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 82
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:11:47.203Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 85
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:15:06.845Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 93
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:15:10.015Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 96
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:15:48.799Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 103
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:16:02.717Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 121
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:19:14.894Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 128
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:19:21.119Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 131
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:21:31.002Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 138
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:21:35.942Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 143
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:24:08.060Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 150
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:24:35.094Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 162
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:25:38.221Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 169
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:25:59.068Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 181
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:27:42.942Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 188
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:29:04.119Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 294
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:33:49.790Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 301
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:33:54.840Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 306
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:34:34.026Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 313
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:34:44.076Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 325
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:37:17.102Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 332
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:38:02.279Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 379
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:47:28.474Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 386
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:47:42.766Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 398
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T03:59:33.569Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 405
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T03:59:38.914Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 408
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:00:03.768Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 415
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:00:20.344Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 433
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:00:37.133Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 440
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:00:40.886Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 443
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:02:15.045Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 450
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:02:28.759Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 463
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:03:43.153Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 470
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:04:17.208Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 510
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:08:51.296Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 517
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:09:17.748Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 537
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:12:26.461Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 544
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:12:42.694Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 561
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:34:08.682Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:34:34.000Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 591
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T04:35:49.119Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 598
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T04:35:52.944Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 601
+    },
+    {
+      "role": "user",
+      "time": "2026-11-25T05:48:23.272Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 612
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-25T05:48:48.054Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 626
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:26:37.904Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 633
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:26:43.697Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 636
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:39:34.711Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 643
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:39:38.175Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 646
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:40:26.866Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 653
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:40:36.154Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 656
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:46:07.391Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 663
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:46:13.266Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 666
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:47:03.368Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 673
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:47:09.619Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 676
+    },
+    {
+      "role": "user",
+      "time": "2026-11-26T03:51:27.852Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 683
+    },
+    {
+      "role": "assistant",
+      "time": "2026-11-26T03:51:36.008Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 686
+    },
+    {
+      "role": "user",
+      "time": "2026-12-02T17:26:51.694Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 695
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-02T17:27:09.358Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 712
+    },
+    {
+      "role": "user",
+      "time": "2026-12-02T17:27:26.220Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 719
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:31:04.045Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 735
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:31:10.224Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 738
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:32:58.487Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 745
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:33:36.834Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 785
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:34:11.171Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 792
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:38:23.632Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 923
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:48:36.806Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 930
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:49:34.016Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 962
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T17:00:01.034Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 971
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T17:04:54.406Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1086
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T17:25:39.720Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1094
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T17:27:30.887Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1140
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:11:11.418Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1151
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:14:19.060Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1237
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:36:07.553Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1244
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:38:19.478Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1287
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:39:49.867Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1294
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:39:54.470Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1297
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:43:55.020Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1304
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:46:33.201Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1382
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:57:40.521Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1389
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:58:44.661Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1408
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T00:01:27.409Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1415
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T00:03:54.442Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1475
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T00:28:52.781Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1482
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T00:30:20.793Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1511
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T00:30:21.976Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1518
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T00:30:25.095Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1521
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T00:34:30.768Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1528
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T00:37:03.706Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1593
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T00:58:50.385Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1600
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:01:14.043Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1651
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T01:02:09.090Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1658
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:02:13.543Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1661
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T01:06:30.393Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1668
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:08:55.181Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1726
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T01:35:59.247Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1734
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:37:36.759Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1764
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T01:41:36.710Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1771
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:43:13.017Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1824
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T02:53:23.461Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1839
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T02:54:56.323Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1903
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:02:43.648Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1910
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:03:11.191Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1915
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:45:20.000Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1924
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:46:22.124Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1983
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:47:41.218Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 1990
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:51:12.388Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2016
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:51:52.523Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2023
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:51:55.688Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2026
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:56:05.632Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 2033
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T04:31:38.332Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3008
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T04:33:05.447Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3016
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T04:53:47.426Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3583
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T05:01:44.033Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3593
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:05:45.898Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3631
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:19:30.845Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/11/24/rollout-2026-11-24T22-07-09-01a210ab-df8d-73a0-a9a0-91b9c276c3b1.jsonl",
+      "line": 3641
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T02:33:16.378Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 11
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T02:33:43.633Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 26
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:18:50.918Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 35
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:19:32.755Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 53
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:23:05.310Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 60
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:25:48.602Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 156
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T06:27:56.078Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 163
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T06:30:57.652Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 342
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T14:19:54.537Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 353
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T14:19:58.841Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 356
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T14:20:44.648Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 363
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T14:20:46.918Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 366
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T16:58:39.133Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 373
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T17:56:36.594Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1929
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T22:57:41.908Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 1937
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:12:50.394Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2308
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:15:24.672Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2315
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:15:34.240Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2318
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:19:09.653Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2331
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:19:17.953Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2336
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:24:53.202Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2343
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T23:36:16.779Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2830
+    },
+    {
+      "role": "user",
+      "time": "2026-12-04T23:38:38.795Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 2837
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T01:21:23.079Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/03/rollout-2026-12-03T21-33-14-01a23ee6-0f00-78f1-b10d-19b78e1d52d5.jsonl",
+      "line": 5002
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T17:53:12.438Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1319
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-04T17:55:01.628Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T11-59-51-01a241ff-79ca-7082-a120-18c8ffde9af0.jsonl",
+      "line": 1360
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:20:28.797Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 11
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:21:08.149Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 63
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:21:22.607Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 86
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:22:10.826Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 178
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:23:47.619Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 291
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:28:08.648Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 380
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T03:28:14.944Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 387
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T03:28:16.836Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 390
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T05:03:21.754Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 401
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:04:28.267Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 468
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T05:20:06.536Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 477
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:20:08.463Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 480
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T05:21:31.089Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 487
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:21:44.451Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 513
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T05:34:21.520Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 522
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T06:36:16.691Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 2052
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T06:37:42.281Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 2060
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T07:09:02.865Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3028
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T22:51:16.680Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 3035
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T23:36:16.484Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4326
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T23:47:41.090Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4744
+    },
+    {
+      "role": "user",
+      "time": "2026-12-05T23:52:14.080Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 4751
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T00:48:38.949Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T22-20-27-01a24437-a4c2-7f83-a1fa-9f2f3061376a.jsonl",
+      "line": 6573
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T04:17:52.905Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 124
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T04:25:35.842Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/04/rollout-2026-12-04T23-15-37-01a2446a-29c3-7740-8471-85c5b7c974ea.jsonl",
+      "line": 158
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T05:58:47.753Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 563
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T06:11:17.279Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 755
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-05T06:33:00.614Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 951
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T00:32:04.375Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T00-40-42-01a244b8-0d9c-7290-ad4d-7f55dda78ba4.jsonl",
+      "line": 1147
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T01:32:36.080Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 11
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:33:16.374Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 71
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T01:33:59.495Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 78
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:36:09.643Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 174
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:42:43.561Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 555
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T01:43:48.769Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 562
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:43:52.274Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 565
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T01:45:05.710Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T03:46:48.000Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 3543
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:27:54.495Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4609
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T04:30:57.833Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4616
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:31:00.350Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-32-34-01a248fb-3c37-7d50-973a-0cbb366967de.jsonl",
+      "line": 4619
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:47:07.501Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 45
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:37:14.912Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 146
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T02:39:29.313Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 153
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:39:37.906Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 165
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T02:44:58.467Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 172
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:44:59.974Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-46-32-01a24908-056c-7b02-bceb-17ae053150b3.jsonl",
+      "line": 175
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:49:40.442Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 44
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:40:03.343Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 165
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:45:11.343Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 572
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:45:47.346Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 582
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T04:47:44.240Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 595
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:07:35.680Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4051
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:34:00.473Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4827
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T07:35:53.804Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4834
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:35:55.553Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-49-06-01a2490a-5fff-7a61-8729-8b92b01a7367.jsonl",
+      "line": 4837
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T01:51:19.635Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 38
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:37:24.926Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 100
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T02:43:50.003Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 108
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:43:58.396Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 118
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:44:46.283Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-50-46-01a2490b-e681-7061-8843-712f011c5def.jsonl",
+      "line": 128
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:10:03.012Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 420
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T03:05:27.253Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 564
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T03:17:10.688Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 694
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T03:40:05.244Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 791
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T04:16:56.746Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T20-56-04-01a24910-c086-7251-9264-d2777c6ce830.jsonl",
+      "line": 991
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:28:37.016Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:37:13.110Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 117
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T02:52:58.224Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 125
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:54:18.153Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 169
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T02:54:34.949Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 176
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:54:36.864Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 179
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T18:16:31.828Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 190
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T18:16:35.236Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 195
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T18:17:04.149Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 202
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T18:17:18.797Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 214
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T18:18:14.144Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 221
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T18:18:32.833Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 244
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T18:19:57.499Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 251
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T18:19:58.697Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-02-01a2492e-043f-7992-8e84-5e56d609757a.jsonl",
+      "line": 254
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:29:12.243Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 52
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:45:45.979Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 185
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:56:28.312Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 632
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:56:36.177Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 643
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T23:23:53.440Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 658
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T23:23:57.672Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-31-01a2492e-74ed-7633-8c05-27057e4a70e6.jsonl",
+      "line": 666
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:29:15.685Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 60
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:39:40.760Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 179
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:49:05.247Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 661
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:49:27.585Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 673
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T21:06:28.876Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 682
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:20:52.381Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 2923
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:36:52.550Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 3369
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:38:23.107Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 3379
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T22:52:09.044Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-28-38-01a2492e-925a-7eb2-a642-b40550efa430.jsonl",
+      "line": 3387
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T02:41:28.992Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "line": 49
+    },
+    {
+      "role": "user",
+      "time": "2026-12-06T23:31:55.306Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "line": 60
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T05:57:17.462Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 842
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T06:20:56.824Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 934
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T06:34:35.369Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1114
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T06:42:18.591Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1184
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T06:45:59.564Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1269
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T06:59:11.285Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1316
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:02:15.677Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1383
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T07:03:48.308Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T23-51-03-01a249b0-f659-79e0-a23b-7633c6a5abf7.jsonl",
+      "line": 1421
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T21:17:40.061Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 387
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T21:31:00.833Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 436
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:02:12.191Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 477
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T22:55:42.668Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 633
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T23:05:03.069Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 764
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T23:08:53.337Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 888
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T23:33:47.724Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/05/rollout-2026-12-05T21-40-56-01a24939-d264-7f70-bc07-2bf0c62185e2.jsonl",
+      "line": 158
+    },
+    {
+      "role": "assistant",
+      "time": "2026-12-06T23:36:34.266Z",
+      "source": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/CodingAssistant/codex/sessions/2026/12/06/rollout-2026-12-06T16-09-37-01a24d30-db14-7da1-87b8-cc790489b77e.jsonl",
+      "line": 939
+    }
+  ],
+  "publicRecordCount": 319,
+  "publicUserRoleCount": 134,
+  "exactRepeatedParagraphReferences": 238,
+  "limits": [
+    "No exhaustive raw tool/progress/unchannelled/reasoning/nested-attachment review",
+    "No fresh build/test/diagnostic/device/profile run",
+    "Concurrent verification remains owned by other conversations"
+  ]
+}

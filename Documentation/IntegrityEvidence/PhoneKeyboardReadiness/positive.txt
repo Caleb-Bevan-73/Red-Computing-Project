@@ -1,0 +1,102 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 51886, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Save Build', hitPoint: {195.0, 90.0}
+         StaticText, {{145.0, 72.3}, {99.7, 25.3}}, label: 'Save Build', hitPoint: {194.8, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, 117.0}, {390.0, 591.3}}, hitPoint: {195.0, 412.7}
+              StaticText, {{44.0, 161.0}, {262.3, 63.3}}, label: 'Build name', hitPoint: {175.2, 192.7}
+              TextField, {{44.0, 236.3}, {302.0, 125.3}}, identifier: 'buildNameField', label: 'Build name', value: Phone AX5 45005, Keyboard Focused, hitPoint: {195.0, 299.0}
+                 Other, {{36.8, 222.2}, {16.5, 16.5}}, hitPoint: {45.0, 230.4}
+                 Other, {{36.8, 222.2}, {16.5, 16.5}}, hitPoint: {45.0, 230.4}
+               Other, {{44.0, 328.7}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 343.7}
+                Other, {{47.0, 355.7}, {296.0, 3.0}}, hitPoint: {195.0, 357.2}
+              StaticText, {{44.0, 373.6}, {290.0, 290.7}}, label: 'You can save a build before selecting all its components.', hitPoint: {189.0, 519.0}
+             Other, {{357.0, 117.0}, {30.0, 275.7}}, label: 'Vertical scroll bar, 3 pages', value: 0%, hitPoint: {372.0, 254.8}
+              Other, {{384.0, 120.0}, {3.0, 193.0}}, hitPoint: {385.5, 216.5}
+             Other, {{357.0, 117.0}, {30.0, 275.7}}, label: 'Vertical scroll bar, 3 pages', value: 0%, hitPoint: {372.0, 254.8}
+              Other, {{384.0, 120.0}, {3.0, 193.0}}, hitPoint: {385.5, 216.5}
+            Button, {{16.0, 416.7}, {185.3, 83.3}}, identifier: 'cancelBuildName', label: 'Cancel', hitPoint: {108.7, 458.3}
+            Button, {{217.3, 416.7}, {139.0, 83.3}}, identifier: 'submitBuildName', label: 'Save', hitPoint: {286.8, 458.3}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 516.0}, {390.0, 328.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 516.0}, {390.0, 328.0}}, identifier: 'inputView', hitPoint: {195.0, 680.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 516.0}, {390.0, 328.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView', hitPoint: {195.0, 538.0}
+     Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+      Other, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'CenterPageView', hitPoint: {195.0, 538.0}
+       Other, {{0.0, -84.0}, {390.0, 1244.0}}, hitPoint: {195.0, 422.0}
+        ScrollView, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+       Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+        Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+         Other, {{0.0, 516.0}, {390.0, 44.0}}, label: 'Typing Predictions', hitPoint: {195.0, 538.0}
+          Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+           Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+            Button, {{0.0, 516.0}, {130.0, 44.0}}, label: '“45005”', hitPoint: {65.0, 538.0}
+            Button, {{130.0, 516.0}, {130.0, 44.0}}, hitPoint: {195.0, 538.0}
+            Button, {{260.0, 516.0}, {130.0, 44.0}}, hitPoint: {325.0, 538.0}
+    Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+     Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+      Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+     Keyboard, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+      Other, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+       Other, {{0.0, 560.0}, {390.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview', hitPoint: {195.0, 673.0}
+        Key, {{4.7, 567.0}, {38.0, 54.0}}, label: 'q', hitPoint: {23.7, 594.0}
+        Key, {{42.7, 567.0}, {38.3, 54.0}}, label: 'w', hitPoint: {61.8, 594.0}
+        Key, {{81.0, 567.0}, {38.3, 54.0}}, label: 'e', hitPoint: {100.2, 594.0}
+        Key, {{119.3, 567.0}, {38.3, 54.0}}, label: 'r', hitPoint: {138.5, 594.0}
+        Key, {{157.7, 567.0}, {38.3, 54.0}}, label: 't', hitPoint: {176.8, 594.0}
+        Key, {{196.0, 567.0}, {38.3, 54.0}}, label: 'y', hitPoint: {215.2, 594.0}
+        Key, {{234.3, 567.0}, {38.3, 54.0}}, label: 'u', hitPoint: {253.5, 594.0}
+        Key, {{272.7, 567.0}, {38.3, 54.0}}, label: 'i', hitPoint: {291.8, 594.0}
+        Key, {{311.0, 567.0}, {38.3, 54.0}}, label: 'o', hitPoint: {330.2, 594.0}
+        Key, {{349.3, 567.0}, {38.3, 54.0}}, label: 'p', hitPoint: {368.5, 594.0}
+        Key, {{23.7, 621.0}, {38.3, 54.0}}, label: 'a', hitPoint: {42.8, 648.0}
+        Key, {{62.0, 621.0}, {38.3, 54.0}}, label: 's', hitPoint: {81.2, 648.0}
+        Key, {{100.3, 621.0}, {38.3, 54.0}}, label: 'd', hitPoint: {119.5, 648.0}
+        Key, {{138.7, 621.0}, {38.3, 54.0}}, label: 'f', hitPoint: {157.8, 648.0}
+        Key, {{177.0, 621.0}, {38.0, 54.0}}, label: 'g', hitPoint: {196.0, 648.0}
+        Key, {{215.0, 621.0}, {38.3, 54.0}}, label: 'h', hitPoint: {234.2, 648.0}
+        Key, {{253.3, 621.0}, {38.3, 54.0}}, label: 'j', hitPoint: {272.5, 648.0}
+        Key, {{291.7, 621.0}, {38.3, 54.0}}, label: 'k', hitPoint: {310.8, 648.0}
+        Key, {{330.0, 621.0}, {38.3, 54.0}}, label: 'l', hitPoint: {349.2, 648.0}
+        Button, {{4.7, 675.0}, {49.7, 54.0}}, identifier: 'shift', label: 'shift', hitPoint: {29.5, 702.0}
+        Key, {{62.0, 675.0}, {38.3, 54.0}}, label: 'z', hitPoint: {81.2, 702.0}
+        Key, {{100.3, 675.0}, {38.3, 54.0}}, label: 'x', hitPoint: {119.5, 702.0}
+        Key, {{138.7, 675.0}, {38.3, 54.0}}, label: 'c', hitPoint: {157.8, 702.0}
+        Key, {{177.0, 675.0}, {38.0, 54.0}}, label: 'v', hitPoint: {196.0, 702.0}
+        Key, {{215.0, 675.0}, {38.3, 54.0}}, label: 'b', hitPoint: {234.2, 702.0}
+        Key, {{253.3, 675.0}, {38.3, 54.0}}, label: 'n', hitPoint: {272.5, 702.0}
+        Key, {{291.7, 675.0}, {38.3, 54.0}}, label: 'm', hitPoint: {310.8, 702.0}
+        Key, {{337.7, 675.0}, {50.0, 54.0}}, identifier: 'delete', label: 'delete', hitPoint: {362.7, 702.0}
+        Key, {{4.7, 729.0}, {95.7, 54.0}}, identifier: 'more', label: 'numbers', hitPoint: {52.5, 756.0}
+        Key, {{100.3, 729.0}, {191.3, 54.0}}, identifier: 'space', label: 'space', hitPoint: {196.0, 756.0}
+        Button, {{291.7, 729.0}, {96.0, 54.0}}, identifier: 'Done', label: 'done', hitPoint: {339.7, 756.0}
+    Other, {{0.0, 560.0}, {390.0, 284.0}}, hitPoint: {195.0, 702.0}
+     Button, {{8.5, 775.7}, {68.1, 68.7}}, label: 'Emoji', hitPoint: {42.5, 809.8}
+     Button, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate', hitPoint: {347.5, 809.7}
+     Button, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate', hitPoint: {347.5, 809.7}

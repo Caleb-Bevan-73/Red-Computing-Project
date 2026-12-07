@@ -1,0 +1,52 @@
+{
+  "baselineFiles": 863,
+  "baselineCaptured": "After initial inspection, before icon source generation/preparation; other agent already active",
+  "changedBaselineFiles": [
+    {
+      "path": "DOCUMENTATION_INDEX.txt",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "PROJECT_HISTORY.txt",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "Documentation/FeaturePlanningFollowUp2026-12-06.txt",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "Documentation/IntegrityReview2026-12-06.txt",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "classification": "icon task asset"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon.png",
+      "classification": "icon task asset"
+    },
+    {
+      "path": "Red Computing.xcodeproj/project.xcworkspace/xcuserdata/caleb.iinedibleendd.xcuserdatad/UserInterfaceState.xcuserstate",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    },
+    {
+      "path": "Red Computing.xcodeproj/xcuserdata/caleb.iinedibleendd.xcuserdatad/xcschemes/xcschememanagement.plist",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    }
+  ],
+  "appRuntimeSourceEditedByIconTask": false,
+  "testFilesEditedByIconTask": false,
+  "concurrentSwiftChangesObserved": [
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "classification": "concurrent/shared documentation or IDE/test change; preserved without restoration"
+    }
+  ],
+  "gitIndex": "One newly auto-staged icon export script removed from index only; file preserved. Other index entries untouched; no whole-index restore/checkout/reset.",
+  "scope": "No app code/settings/targets/platform changes; actual modifications limited to own artwork, assigned icon assets and documentation."
+}

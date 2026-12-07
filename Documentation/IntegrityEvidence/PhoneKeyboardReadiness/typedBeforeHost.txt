@@ -1,0 +1,49 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 51886, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Save Build', hitPoint: {195.0, 90.0}
+         StaticText, {{145.0, 72.3}, {99.7, 25.3}}, label: 'Save Build', hitPoint: {194.8, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+             Other, {{0.0, 117.0}, {390.0, 591.3}}, hitPoint: {195.0, 412.7}
+              StaticText, {{44.0, 161.0}, {262.3, 63.3}}, label: 'Build name', hitPoint: {175.2, 192.7}
+              TextField, {{44.0, 236.3}, {302.0, 125.3}}, identifier: 'buildNameField', label: 'Build name', value: Phone AX5 45005, Keyboard Focused, hitPoint: {195.0, 299.0}
+                 Other, {{36.8, 222.2}, {16.5, 16.5}}, hitPoint: {45.0, 230.4}
+                 Other, {{36.8, 222.2}, {16.5, 16.5}}, hitPoint: {45.0, 230.4}
+               Other, {{44.0, 328.7}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 343.7}
+                Other, {{47.0, 355.7}, {296.0, 3.0}}, hitPoint: {195.0, 357.2}
+              StaticText, {{44.0, 373.6}, {290.0, 290.7}}, label: 'You can save a build before selecting all its components.', hitPoint: {189.0, 519.0}
+             Other, {{357.0, 117.0}, {30.0, 569.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 401.8}
+              Other, {{384.0, 159.7}, {3.0, 524.0}}, hitPoint: {385.5, 421.7}
+             Other, {{357.0, 117.0}, {30.0, 569.7}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 401.8}
+              Other, {{384.0, 159.7}, {3.0, 524.0}}, hitPoint: {385.5, 421.7}
+            Button, {{16.0, 710.7}, {185.3, 83.3}}, identifier: 'cancelBuildName', label: 'Cancel', hitPoint: {108.7, 752.3}
+            Button, {{217.3, 710.7}, {139.0, 83.3}}, identifier: 'submitBuildName', label: 'Save', hitPoint: {286.8, 752.3}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 844.0}, {390.0, 270.0}}
+    Other, {{0.0, 844.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 844.0}, {390.0, 44.0}}
+      Other, {{0.0, 844.0}, {390.0, 10.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 244.0}, {390.0, 1210.0}}, hitPoint: {195.0, 544.0}

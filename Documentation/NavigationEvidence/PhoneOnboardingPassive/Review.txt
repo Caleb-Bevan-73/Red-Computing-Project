@@ -1,0 +1,8 @@
+Passive current-phone onboarding observation — 2026-12-06 17:01:49
+Device-interaction subagent read-only capture while parent XCTest independently ran. Standalone session Navigation Onboarding Passive Review on Red Computing Accessibility iPhone Disposable UUID F5557328-8F4B-44A7-A7A2-E3C7685F946D. Empty interactionCommand only; no launch/install/activation, taps/swipes, orientation, settings, selection, app/test or Git changes. Session closed immediately after capture.
+
+Parent requested investigation of repeated helper scrolling toward Browse CPU options and compatibility. By capture time the current UI had progressed to guided SAVE lesson: Give your build a name. Browse CPU is absent from visible hierarchy, so this snapshot cannot establish its earlier visibility/hittability or diagnose that loop.
+
+Foreground app com.red-apps.red-computing PID21762; portrait window390×844points. Jump to Section24,169,342,44, fully visible above scroll viewport0,213,390,532. Save guidance card readable; Name and Save Build44,446,189,44 is fully viewport-contained. Back44,504,65.7,44; Skip step44,562,98.7,44; Exit guide44,620,102.7,44, all visibly reachable. Native tabs761–844. No keyboard/modal visible. No persistent text overlap or unreadable clipping observed in this surface. Card's tail continues below viewport normally. Device hierarchy reports hitPoints, not XCTest isHittable. No interaction success inferred.
+
+Standalone applicationState NotRun means this session did not launch the app; screenshot/hierarchy clearly identify the already-running foreground app. Original paths in Manifest.json; PNG and hierarchy copied beside this report.

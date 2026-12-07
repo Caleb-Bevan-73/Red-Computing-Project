@@ -4,7 +4,6 @@ nonisolated enum BuildEditorDestination: Hashable {
     case component(PartKind)
     case compatibilityGuide
     case purchaseChecklist
-    case comparison
 }
 
 /// Native bindings need a writable, stable accessor without a dictionary default autoclosure.
@@ -14,7 +13,9 @@ nonisolated struct BuildEditorNavigation {
     subscript(presenting route: BuildEditorDestination) -> Bool {
         get { destinations.contains(route) }
         set {
-            if newValue { destinations.insert(route) }
+            // A focused native destination must finish before another request.
+            // Repeated requests are idempotent; conflicting requests are not queued.
+            if newValue, destinations.isEmpty || destinations.contains(route) { destinations.insert(route) }
             else { destinations.remove(route) }
         }
     }

@@ -32,9 +32,10 @@ struct ScopedSearchField: View {
                     .accessibilityIdentifier(identifier + "Clear")
             }
             if focused {
-                Button("Done Editing Search") { focused = false }
+                Button("Done") { focused = false }
                     .font(.body)
                     .buttonStyle(WorkshopButtonStyle())
+                    .accessibilityLabel("Done Editing Search")
                     .accessibilityIdentifier(identifier + "KeyboardDone")
             }
         }

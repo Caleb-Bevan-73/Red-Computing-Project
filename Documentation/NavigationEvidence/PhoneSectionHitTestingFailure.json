@@ -1,0 +1,29 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 0,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T16-33-43-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/CDB7E92F-CC84-4493-A308-54C379AED8D9.txt",
+  "results": [
+    {
+      "displayName": "testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:35 NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings(): XCTAssertTrue failed"
+      ],
+      "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "1 tests: 0 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_16-33-43--0500.xcresult"
+}

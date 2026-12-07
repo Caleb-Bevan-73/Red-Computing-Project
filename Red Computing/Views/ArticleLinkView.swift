@@ -10,10 +10,10 @@ struct ArticleLinkView: View {
             if let presentation {
                 Button { presentation.wrappedValue = true } label: { linkLabel }
                     .navigationDestination(isPresented: presentation) {
-                        ArticleDetailView(article: article)
+                        GuideDestinationView(destination: GuideDestination(id: article.id))
                     }
             } else {
-                NavigationLink { ArticleDetailView(article: article) } label: { linkLabel }
+                GuideLink(destination: GuideDestination(id: article.id)) { linkLabel }
             }
         }
         .buttonStyle(.plain)
@@ -32,11 +32,6 @@ struct ArticleLinkView: View {
                 Text(article.category).font(.caption.bold()).fixedSize(horizontal: false, vertical: true).foregroundStyle(WorkshopTheme.secondaryText)
                 Text(article.title).font(.headline).fixedSize(horizontal: false, vertical: true).foregroundStyle(.primary)
                 Text(article.summary).font(.subheadline).fixedSize(horizontal: false, vertical: true).foregroundStyle(WorkshopTheme.secondaryText)
-            }
-            if !dynamicTypeSize.isAccessibilitySize {
-                Spacer(minLength: 0)
-                Image(systemName: "chevron.right").font(.caption).foregroundStyle(WorkshopTheme.secondaryText)
-                    .accessibilityHidden(true)
             }
         }
         .frame(maxWidth: .infinity, minHeight: 44, alignment: .leading)

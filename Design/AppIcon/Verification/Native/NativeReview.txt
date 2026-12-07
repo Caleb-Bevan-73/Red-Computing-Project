@@ -1,0 +1,25 @@
+NATIVE APP ICON REVIEW — 2026-12-06
+
+Device: newly created Red Computing Icon Review Disposable, iPhone 17e, iOS 27.2 (24B8117), UUID A13F959F-726C-4EF0-9D07-ECFEF9011FC9.
+Installed: /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red Computing.app using simctl install. Parent separately built/inspected this product. No app launch, app data, app-flow tests, Xcode scheme/destination switch or existing device mutation performed by this reviewer. All interaction captures are genuine simulator SpringBoard screens, not design mockups. Full hierarchy accompanies each saved image.
+
+Capture matrix (all on stock brown/cream simulator wallpaper):
+01 Default, regular 64pt tile, original bright wallpaper, Customize dismissed.
+02 Dark Always, regular 64pt, wallpaper dimmed by native system; settled screen, Customize visible.
+03 Clear Light, regular 64pt, dimmed wallpaper; settled, Customize visible.
+04 Clear Dark, regular 64pt, dimmed wallpaper; settled, Customize visible.
+05 Tinted Light neutral (AX gradient gray), regular, luma100%, dimmed wallpaper.
+06 Tinted Light blue (AX azure), regular, luma100%, dimmed wallpaper.
+07 Tinted Dark blue (AX azure), regular, luma100%, dimmed wallpaper.
+08 Tinted Dark red (AX dark red), regular, luma100%, dimmed wallpaper.
+09 Tinted Dark green (AX spring green), regular, luma100%, dimmed wallpaper.
+10 Tinted Dark magenta (AX pink magenta), regular, luma100%, dimmed wallpaper. Extra intermediate hue, not mislabeled purple.
+11 Tinted Dark purple (AX indigo), large, luma100%, dimmed wallpaper. AX button Regular app icons confirms large mode selected.
+12 Dark Always large, dimmed wallpaper, Customize dismissed and settled.
+13 Clear Dark large, wallpaper explicitly brightened through native Brighten wallpaper control; Customize dismissed and settled. Button changed to Dim wallpaper before dismissal.
+
+Findings: Red case geometry remains recognizable and centered at regular and large sizes, with breathing room and no system-mask clipping. Default and dark preserve red identity and visible side-window/component contrast. Native tint conversions preserve silhouette/window/component edges through neutral, blue, red, green, magenta and purple hues. Clear modes are actual OS-derived rendering of the asset-catalog fallback, not a layered Icon Composer document or proof of per-layer lighting. Clear Light front face is lower contrast against a light wallpaper region; side-window outline and interior remain recognizable. Clear Dark gives stronger separation. No claim that clear is fully tuned or that all possible wallpapers/tints are strong.
+
+Coverage limits: This is representative coverage, not five hues × both appearances × both sizes × both wallpapers. Tinted neutral dark, red/green/purple light, broader saturation/luma settings, clear light large, default large, Auto switching, entirely different/custom wallpapers, App Library/Search/Settings/App Store and iPad native captures remain pending. Dim/bright variants of one stock wallpaper were exercised; do not call this two separately selected wallpapers. No iPad device created because bounded phone coverage and preservation of concurrent testing took priority. No physical-device lighting/motion/appearance review performed. Source studies elsewhere remain mockups.
+
+Tool limits: First boot required time; two initial native hierarchy captures timed out, while simctl captured boot and later Home Screen. A later tinted-light-to-dark capture was delayed but ultimately succeeded. Subsequent session expired unexpectedly; a new standalone session on same dedicated device continued successfully. Cause was not established. Only own sessions were ended; no other simulator/process was stopped. Latest session Icon Review Continued ended successfully. Dedicated simulator was subsequently shut down successfully with simctl shutdown scoped to its UUID (exit 0) to release resources. Installed app and Clear Dark large/brightened stock-wallpaper state are preserved for optional manual follow-up; no erase/delete/uninstall occurred and no other device settings changed.

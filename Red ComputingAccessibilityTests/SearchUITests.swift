@@ -4,20 +4,50 @@ import XCUIAutomation
 @MainActor
 final class SearchUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+    private var usesDisposableDevice = false
+    private var minimumKeypadDismissPoint: CGPoint?
 
     override func setUpWithError() throws {
         continueAfterFailure = false
         let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
         try XCTSkipUnless(device.contains("Red Computing Accessibility "), "Disposable simulators only.")
+        usesDisposableDevice = true
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
-    override func tearDownWithError() throws { app.terminate() }
+    override func tearDownWithError() throws {
+        guard usesDisposableDevice else { return }
+        app.terminate()
+    }
+
+    @discardableResult
+    private func dismissMinimumKeypadIfPresent() -> Bool {
+        let keypad = app.popovers.containing(.key, identifier: "1").firstMatch
+        guard keypad.exists else { return false }
+        // A modal numeric keypad hides the sheet's accessibility subtree.
+        // Reuse a point measured in its native navigation bar before focusing;
+        // never drag through keypad keys or infer a hidden control's position.
+        guard let point = minimumKeypadDismissPoint, !keypad.frame.contains(point) else {
+            XCTFail("No measured navigation-bar point outside the numeric keypad")
+            return false
+        }
+        let screen = app.frame
+        app.coordinate(withNormalizedOffset: .zero)
+            .withOffset(CGVector(dx: point.x - screen.minX, dy: point.y - screen.minY)).tap()
+        XCTAssertTrue(keypad.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["filtersDone"].waitForExistence(timeout: 5),
+                      "Dismiss only the native keypad, preserving the Filters task")
+        return true
+    }
 
     private func reveal(_ element: XCUIElement) {
+        dismissMinimumKeypadIfPresent()
         XCTAssertTrue(element.waitForExistence(timeout: 8))
         for _ in 0..<40 {
+            // The native popover can appear after input or a presentation
+            // transition. Recheck before every gesture, not just after typing.
+            if dismissMinimumKeypadIfPresent() { continue }
             // Native vertical text inputs can expose an inner scroll view.
             // Use the largest clipped viewport and exclude the software keyboard.
             let screen = app.frame
@@ -30,10 +60,16 @@ final class SearchUITests: XCTestCase {
                 }
             }
             if viewport.isNull { viewport = screen }
-            if app.keyboards.firstMatch.exists {
-                let top = app.keyboards.firstMatch.frame.minY
-                visibleArea = CGRect(x: screen.minX, y: screen.minY, width: screen.width, height: top - screen.minY)
-                viewport = viewport.intersection(visibleArea)
+            let keyboard = app.keyboards.firstMatch
+            if keyboard.exists {
+                let keyboardFrame = keyboard.frame.intersection(screen)
+                // Only a docked keyboard occludes the full width below its
+                // top edge; a floating keypad must not erase that viewport.
+                if !keyboardFrame.isNull, keyboardFrame.width >= screen.width * 0.9 {
+                    visibleArea = CGRect(x: screen.minX, y: screen.minY,
+                                         width: screen.width, height: keyboardFrame.minY - screen.minY)
+                    viewport = viewport.intersection(visibleArea)
+                }
             }
             let filterDone = app.buttons["filtersDone"]
             if filterDone.exists {
@@ -57,13 +93,14 @@ final class SearchUITests: XCTestCase {
             let origin = app.coordinate(withNormalizedOffset: .zero)
             // Pan in the outer gutter rather than dragging a focused native
             // text editor, which consumes the gesture for editing/selection.
-            let panX = viewport.minX + min(12, viewport.width * 0.05)
+            let gutter = min(12, viewport.width * 0.05)
+            let panX = filterDone.exists ? viewport.maxX - gutter : viewport.minX + gutter
             origin.withOffset(CGVector(dx: panX, dy: viewport.midY + distance / 2))
-                // Settle modal drags before releasing so momentum cannot
-                // oscillate past large controls above the keyboard.
+                // Narrow keyboard viewports need the same controlled pace as
+                // modal sheets to avoid oscillating past large text controls.
                 .press(forDuration: 0.05,
                        thenDragTo: origin.withOffset(CGVector(dx: panX, dy: viewport.midY - distance / 2)),
-                       withVelocity: filterDone.exists ? .slow : .default,
+                       withVelocity: .slow,
                        thenHoldForDuration: 0.2)
         }
         let hierarchy = XCTAttachment(string: app.debugDescription)
@@ -79,6 +116,12 @@ final class SearchUITests: XCTestCase {
     private func enter(_ query: String, in id: String) {
         let input = field(id)
         reveal(input)
+        if id == "filterMinimum-minimum-fps" {
+            let navigation = app.navigationBars["Filters"]
+            XCTAssertTrue(navigation.exists)
+            let frame = navigation.frame
+            minimumKeypadDismissPoint = CGPoint(x: frame.maxX - frame.width * 0.1, y: frame.midY)
+        }
         input.tap()
         let keyboard = app.keyboards.firstMatch
         var keyboardReady = keyboard.waitForExistence(timeout: 5)
@@ -107,6 +150,10 @@ final class SearchUITests: XCTestCase {
         }
         XCTAssertTrue(keyboardReady, "Expected onscreen keyboard for " + id)
         input.typeText(query)
+        if id == "filterMinimum-minimum-fps" {
+            XCTAssertEqual(input.value as? String, query,
+                           "Numeric entry must match the requested value before dismissal")
+        }
     }
 
     private func finishSearchEditing(_ id: String) {
@@ -119,19 +166,7 @@ final class SearchUITests: XCTestCase {
     private func finishMinimumEditing() {
         let input = field("filterMinimum-minimum-fps")
         let originalValue = input.value as? String
-        // iPadOS can present its numeric keypad in a blocking popover even
-        // while the regular keyboard is also exposed in the native hierarchy.
-        let keypad = app.popovers.containing(.key, identifier: "1").firstMatch
-        if keypad.exists {
-            let navigation = app.navigationBars["Filters"].frame
-            let point = CGPoint(x: navigation.midX, y: navigation.midY)
-            XCTAssertFalse(keypad.frame.contains(point))
-            let screen = app.frame
-            app.coordinate(withNormalizedOffset: .zero)
-                .withOffset(CGVector(dx: point.x - screen.minX, dy: point.y - screen.minY)).tap()
-            XCTAssertTrue(keypad.waitForNonExistence(timeout: 5))
-            XCTAssertTrue(app.buttons["filtersDone"].exists, "Dismiss only the native keypad popover")
-        }
+        dismissMinimumKeypadIfPresent()
         let done = app.buttons["Done Editing Minimum"]
         clear("Done Editing Minimum")
         // Native iPad input can consume the first tap to dismiss/reposition

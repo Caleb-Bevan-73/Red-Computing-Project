@@ -4,15 +4,20 @@ import XCUIAutomation
 @MainActor
 final class OnboardingUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+    private var usesDisposableDevice = false
 
     override func setUpWithError() throws {
         continueAfterFailure = false
         try XCTSkipUnless((ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? "").contains("Red Computing Accessibility "), "Disposable simulators only.")
+        usesDisposableDevice = true
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
         app.launchEnvironment["RED_COMPUTING_TEST_ONBOARDING"] = "enabled"
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
-    override func tearDownWithError() throws { app.terminate() }
+    override func tearDownWithError() throws {
+        guard usesDisposableDevice else { return }
+        app.terminate()
+    }
 
     private func reveal(_ element: XCUIElement) {
         guard element.waitForExistence(timeout: 8) else {
@@ -183,7 +188,7 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertFalse(app.navigationBars["Processor"].exists, "Resuming guidance must reveal the editor")
         XCTAssertTrue(app.staticTexts["Give your build a name"].waitForExistence(timeout: 5))
         tap("Exit guide")
-        tap("Explore performance comparisons")
+        tap("openCompareTab")
         openGettingStarted()
         tap("Replay Tour")
         XCTAssertTrue(app.staticTexts["Your parts. Your decisions."].waitForExistence(timeout: 8))

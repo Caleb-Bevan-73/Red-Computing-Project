@@ -1,0 +1,263 @@
+Attributes: Application, 0x117498500, pid: 60259, label: 'Red Computing'
+Element subtree:
+ →Application, 0x117498500, pid: 60259, label: 'Red Computing'
+    Window (Main), 0x117498000, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x117498280, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x1174983c0, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x117499f40, {{0.0, 0.0}, {390.0, 844.0}}
+          Other, 0x11749a080, {{0.0, 0.0}, {390.0, 844.0}}
+            Other, 0x11749a1c0, {{0.0, 0.0}, {390.0, 844.0}}
+              Other, 0x11749a300, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x11749a440, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x11749a580, {{0.0, 0.0}, {390.0, 844.0}}
+                    Other, 0x11749a6c0, {{0.0, 0.0}, {390.0, 844.0}}
+                      Other, 0x11749a800, {{0.0, 0.0}, {390.0, 844.0}}
+                        Other, 0x11749a940, {{0.0, 0.0}, {390.0, 844.0}}
+                          Other, 0x11749aa80, {{0.0, 0.0}, {390.0, 844.0}}
+                            NavigationBar, 0x11749abc0, {{0.0, 47.0}, {390.0, 127.0}}, identifier: 'My Builds'
+                              StaticText, 0x11749ad00, {{16.0, 101.0}, {267.0, 71.7}}, label: 'My Builds'
+                            Other, 0x11749ae40, {{0.0, 0.0}, {390.0, 844.0}}
+                              Other, 0x11749af80, {{0.0, 0.0}, {390.0, 844.0}}
+                                Other, 0x11749b0c0, {{0.0, 0.0}, {390.0, 844.0}}
+                                  Other, 0x11749b200, {{0.0, 0.0}, {390.0, 844.0}}
+                                    Button, 0x11749b340, {{24.0, 190.0}, {342.0, 116.7}}, identifier: 'buildSectionJump', label: 'Jump to Section'
+                                      Button, 0x11749b480, {{24.0, 190.0}, {342.0, 116.7}}
+                                        StaticText, 0x11749b5c0, {{24.0, 190.0}, {342.0, 116.7}}, label: 'Jump to Section'
+                                        Image, 0x11749b700, {{30.0, 201.0}, {50.3, 37.0}}, identifier: 'list.bullet', label: 'List'
+                                    ScrollView, 0x11749b840, {{0.0, 306.7}, {390.0, 193.3}}
+                                      Other, 0x11749b980, {{0.0, -2034.7}, {390.0, 14943.3}}
+                                        StaticText, 0x11749bac0, {{25.7, -1995.0}, {332.0, 155.0}}, label: 'RED COMPUTING / WORKSHOP'
+                                        StaticText, 0x11749bc00, {{24.0, -1824.0}, {312.0, 211.7}}, label: 'Your next build
+starts here.'
+                                        StaticText, 0x11749bd40, {{24.0, -1596.4}, {297.0, 373.3}}, label: 'Choose your parts. Understand your options. Build with confidence.'
+                                        StaticText, 0x11749be80, {{51.0, -1165.0}, {250.7, 133.0}}, identifier: 'buildSection-savedBuilds', label: 'Saved Builds'
+                                        StaticText, 0x117616bc0, {{44.0, -1016.0}, {237.7, 63.3}}, label: 'New Build'
+                                        StaticText, 0x117616d00, {{44.0, -936.7}, {302.0, 348.7}}, identifier: 'draftPersistenceStatus', label: 'Draft kept on this device · Choose components, then save your build.'
+                                        Button, 0x117616e40, {{44.0, -572.0}, {205.0, 83.3}}, label: 'Save'
+                                          StaticText, 0x117616f80, {{64.7, -562.0}, {170.3, 63.3}}, label: 'Save'
+                                          Image, 0x1176170c0, {{64.7, -552.0}, {44.7, 44.3}}, identifier: 'checkmark', label: 'Selected', Selected
+                                        Button, 0x117617200, {{44.0, -478.7}, {268.7, 151.3}}, label: 'Save as New'
+                                          StaticText, 0x117616440, {{64.7, -464.0}, {234.0, 126.6}}, label: 'Save as New'
+                                          Image, 0x117616580, {{64.7, -464.0}, {53.0, 65.3}}, identifier: 'doc.on.doc', label: 'Copy'
+                                        Button, 0x1176166c0, {{44.0, -317.3}, {206.7, 145.3}}, label: 'New Build'
+                                          StaticText, 0x117616800, {{64.7, -307.4}, {172.0, 125.3}}, label: 'New Build'
+                                          Image, 0x117616940, {{64.7, -297.3}, {43.0, 43.0}}, identifier: 'plus', label: 'Add'
+                                        Button, 0x117616a80, {{44.0, -156.0}, {297.0, 278.0}}, label: 'Share Current Configuration'
+                                          StaticText, 0x117617340, {{64.7, -141.3}, {262.3, 253.3}}, label: 'Share Current Configuration'
+                                          Image, 0x117617480, {{64.7, -141.3}, {46.0, 62.3}}, identifier: 'square.and.arrow.up', label: 'Share'
+                                        Button, 0x1176175c0, {{44.0, 132.0}, {251.7, 146.3}}, label: 'Import Build'
+                                          StaticText, 0x117617700, {{50.0, 143.0}, {231.7, 125.3}}, label: 'Import Build'
+                                          Image, 0x117617840, {{50.0, 146.7}, {58.3, 64.0}}, identifier: 'doc.badge.plus', label: 'Document With A Plus Badge'
+                                        StaticText, 0x117617980, {{44.0, 311.3}, {296.0, 125.3}}, label: 'Search saved builds'
+                                        SearchField, 0x117617ac0, {{44.0, 444.7}, {302.0, 71.3}}, identifier: 'savedBuildSearchField', label: 'Search saved builds', value: Long cafe build 7600, Keyboard Focused
+                                          Other, 0x117617c00, {{44.0, 444.7}, {0.0, 0.0}}, identifier: '_UITextSelectionRangeAdjustmentContainerView'
+                                            Other, 0x117617d40, {{44.0, 444.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                                              Other, 0x117617e80, {{36.8, 431.2}, {16.5, 16.5}}
+                                              Other, 0x112cf9f40, {{44.0, 444.7}, {2.0, 0.0}}
+                                            Other, 0x112cfb980, {{44.0, 444.7}, {0.0, 0.0}}, identifier: 'com.apple.text.grabber.leading'
+                                              Other, 0x112cfbac0, {{36.8, 431.2}, {16.5, 16.5}}
+                                              Other, 0x112cfbc00, {{44.0, 444.7}, {2.0, 0.0}}
+                                          Other, 0x112cfbd40, {{44.0, 537.7}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                            Other, 0x112cfbe80, {{47.0, 564.7}, {296.0, 3.0}}
+                                        Button, 0x112e0be80, {{44.0, 578.7}, {185.3, 145.3}}, identifier: 'savedBuildSearchFieldClear', label: 'Clear Search'
+                                        Button, 0x112e0ad00, {{44.0, 732.0}, {195.0, 207.3}}, identifier: 'savedBuildSearchFieldKeyboardDone', label: 'Done Editing Search'
+                                        StaticText, 0x112e0ae40, {{44.0, 955.3}, {302.0, 116.7}}, identifier: 'savedBuildSearchCount', label: 'Results: 0 of 0 saved builds'
+                                        StaticText, 0x112e0af80, {{44.0, 1088.0}, {287.0, 580.7}}, label: 'No saved builds yet. Save a name for your current configuration—even if you haven’t chosen every part.'
+                                        StaticText, 0x112e0b0c0, {{51.0, 1734.7}, {284.3, 133.0}}, identifier: 'coreComponentsHeading', label: 'Components'
+                                        StaticText, 0x112e0b200, {{44.0, 1885.7}, {302.0, 348.7}}, label: 'Choose one component in each category. Incomplete builds can be saved.'
+                                        StaticText, 0x112e0b340, {{44.0, 2252.4}, {238.7, 63.3}}, label: 'Processor'
+                                        Button, 0x112e0b480, {{44.0, 2323.7}, {280.3, 125.3}}, label: 'Choose Processor', value: Processor, No sele...
+                                          Button, 0x112e0b5c0, {{44.0, 2323.7}, {280.3, 125.3}}
+                                            StaticText, 0x112e0b700, {{44.0, 2323.7}, {280.3, 125.3}}, label: 'Choose Processor'
+                                            Image, 0x112e0b840, {{50.7, 2330.3}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x112e0b980, {{44.0, 2457.0}, {274.7, 174.7}}, label: 'Browse CPU options and compatibility'
+                                        StaticText, 0x112e0bac0, {{44.0, 2668.7}, {224.7, 125.3}}, label: 'Graphics card'
+                                        Button, 0x112e0bc00, {{44.0, 2802.0}, {269.7, 187.3}}, label: 'Choose Graphics card', value: Graphics card, No ...
+                                          Button, 0x112e0bd40, {{44.0, 2802.0}, {269.7, 187.3}}
+                                            StaticText, 0x117310000, {{44.0, 2802.0}, {269.7, 187.3}}, label: 'Choose Graphics card'
+                                            Image, 0x117310140, {{50.7, 2808.7}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x117310280, {{44.0, 2997.3}, {275.3, 174.7}}, label: 'Browse GPU options and compatibility'
+                                        StaticText, 0x1173103c0, {{44.0, 3209.1}, {194.0, 125.3}}, label: 'Motherboard'
+                                        Button, 0x117310500, {{44.0, 3342.3}, {242.3, 187.3}}, label: 'Choose Motherboard', value: Motherboard, No se...
+                                          Button, 0x117310640, {{44.0, 3342.3}, {242.3, 187.3}}
+                                            StaticText, 0x117310780, {{44.0, 3342.3}, {242.3, 187.3}}, label: 'Choose Motherboard'
+                                            Image, 0x1173108c0, {{50.7, 3349.0}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x117310a00, {{44.0, 3537.7}, {281.0, 232.7}}, label: 'Browse Motherboard options and compatibility'
+                                        StaticText, 0x117310b40, {{44.0, 3807.4}, {265.7, 63.3}}, label: 'Memory kit'
+                                        Button, 0x117310c80, {{44.0, 3878.7}, {254.0, 187.3}}, label: 'Choose Memory kit', value: Memory kit, No sel...
+                                          Button, 0x117310dc0, {{44.0, 3878.7}, {254.0, 187.3}}
+                                            StaticText, 0x117310f00, {{44.0, 3878.7}, {254.0, 187.3}}, label: 'Choose Memory kit'
+                                            Image, 0x117311040, {{50.7, 3885.3}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x117311180, {{44.0, 4074.0}, {277.7, 174.7}}, label: 'Browse RAM options and compatibility'
+                                        StaticText, 0x1173112c0, {{44.0, 4285.7}, {197.7, 125.3}}, label: 'Storage drive'
+                                        Button, 0x117311400, {{44.0, 4419.0}, {243.0, 187.3}}, label: 'Choose Storage drive', value: Storage drive, No ...
+                                          Button, 0x117311540, {{44.0, 4419.0}, {243.0, 187.3}}
+                                            StaticText, 0x117311680, {{44.0, 4419.0}, {243.0, 187.3}}, label: 'Choose Storage drive'
+                                            Image, 0x1173117c0, {{50.7, 4425.7}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x117311900, {{44.0, 4614.3}, {266.7, 232.7}}, label: 'Browse Storage options and compatibility'
+                                        StaticText, 0x117311a40, {{44.0, 4884.1}, {160.0, 125.3}}, label: 'Power supply'
+                                        Button, 0x117311b80, {{44.0, 5017.3}, {242.3, 187.3}}, label: 'Choose Power supply', value: Power supply, No s...
+                                          Button, 0x117311cc0, {{44.0, 5017.3}, {242.3, 187.3}}
+                                            StaticText, 0x117311e00, {{44.0, 5017.3}, {242.3, 187.3}}, label: 'Choose Power supply'
+                                            Image, 0x117311f40, {{50.7, 5024.0}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons'
+                                        Button, 0x117312080, {{44.0, 5212.7}, {272.7, 174.7}}, label: 'Browse PSU options and compatibility'
+                                        StaticText, 0x1173121c0, {{44.0, 5424.4}, {238.7, 153.3}}, label: '0 of 6 components selected'
+                                        StaticText, 0x117312300, {{51.0, 5643.8}, {279.0, 199.0}}, identifier: 'buildSection-compatibility', label: 'Compatibility'
+                                        StaticText, 0x117312440, {{44.0, 5858.8}, {292.3, 522.7}}, label: 'Checks cover documented parts and installation assumptions. Unknown does not mean compatible.'
+                                        StaticText, 0x117312580, {{44.0, 6397.4}, {298.7, 411.4}}, label: 'Unknown, CPU/motherboard: select both parts with documented specifications.'
+                                          StaticText, 0x1173126c0, {{48.3, 6397.4}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x117312800, {{48.3, 6402.0}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x117312940, {{44.0, 6460.2}, {298.7, 348.7}}, label: 'CPU/motherboard: select both parts with documented specifications.'
+                                        StaticText, 0x117312a80, {{44.0, 6824.8}, {293.7, 527.4}}, label: 'Unknown, RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.'
+                                          StaticText, 0x117312bc0, {{48.3, 6824.8}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x117312d00, {{48.3, 6829.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x117312e40, {{44.0, 6887.6}, {293.7, 464.7}}, label: 'RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.'
+                                        StaticText, 0x117312f80, {{44.0, 7368.3}, {280.3, 469.4}}, label: 'Unknown, Storage: select a motherboard and drive to check interface and slot size.'
+                                          StaticText, 0x1173130c0, {{48.3, 7368.3}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x117313200, {{48.3, 7372.7}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x117313340, {{44.0, 7431.0}, {280.3, 406.7}}, label: 'Storage: select a motherboard and drive to check interface and slot size.'
+                                        StaticText, 0x117313480, {{44.0, 7853.7}, {302.0, 527.4}}, label: 'Unknown, GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.'
+                                          StaticText, 0x1173135c0, {{48.3, 7853.7}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x117313700, {{48.3, 7858.0}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x117313840, {{44.0, 7916.4}, {302.0, 464.7}}, label: 'GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.'
+                                        StaticText, 0x117313980, {{44.0, 8397.1}, {302.0, 817.4}}, label: 'Unknown, Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation.'
+                                          StaticText, 0x117313ac0, {{48.3, 8397.1}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x117313c00, {{48.3, 8401.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x117313d40, {{44.0, 8459.8}, {302.0, 754.7}}, label: 'Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation.'
+                                        StaticText, 0x117313e80, {{44.0, 9230.5}, {290.7, 411.4}}, label: 'Unknown, Motherboard power: select a board and PSU to check ATX and EPS connections.'
+                                          StaticText, 0x1158d8000, {{48.3, 9230.5}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x1158d8140, {{48.3, 9235.0}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x1158d8280, {{44.0, 9293.2}, {290.7, 348.7}}, label: 'Motherboard power: select a board and PSU to check ATX and EPS connections.'
+                                        StaticText, 0x1158d83c0, {{44.0, 9657.9}, {296.3, 1049.4}}, label: 'Unknown, Case dimensions, ATX motherboard/PSU mounting, GPU and cable clearance, CPU cooling, and front-panel connections are not checked. This is not a fully verified PC.'
+                                          StaticText, 0x1158d8500, {{48.3, 9657.9}, {271.3, 58.7}}, label: 'Unknown'
+                                          Image, 0x1158d8640, {{48.3, 9662.3}, {50.0, 50.0}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle'
+                                          StaticText, 0x1158d8780, {{44.0, 9720.6}, {296.3, 986.7}}, label: 'Case dimensions, ATX motherboard/PSU mounting, GPU and cable clearance, CPU cooling, and front-panel connections are not checked. This is not a fully verified PC.'
+                                        StaticText, 0x1158d88c0, {{31.0, 10756.0}, {294.3, 133.0}}, identifier: 'buildSection-resources', label: 'Resources'
+                                        StaticText, 0x1158d8a00, {{48.3, 10925.3}, {292.0, 559.3}}, label: 'Select components to unlock matching manufacturer resources.'
+                                        Button, 0x1158d8b40, {{24.0, 11518.7}, {342.0, 512.3}}, label: 'BUILD ESSENTIALS, Start with the platform, Sockets, motherboards, memory, and BIOS.'
+                                          StaticText, 0x1158d8c80, {{44.0, 11538.7}, {250.7, 102.3}}, label: 'BUILD ESSENTIALS'
+                                          StaticText, 0x1158d8dc0, {{44.0, 11647.0}, {287.7, 125.3}}, label: 'Start with the platform'
+                                          StaticText, 0x1158d8f00, {{44.0, 11778.3}, {302.0, 232.7}}, label: 'Sockets, motherboards, memory, and BIOS.'
+                                        Button, 0x1158d9040, {{24.0, 12045.0}, {342.0, 512.3}}, label: 'BUILD ESSENTIALS, Before you order, The physical checks a parts list cannot skip.'
+                                          StaticText, 0x1158d9180, {{44.0, 12065.0}, {250.7, 102.3}}, label: 'BUILD ESSENTIALS'
+                                          StaticText, 0x1158d92c0, {{44.0, 12173.3}, {223.3, 125.3}}, label: 'Before you order'
+                                          StaticText, 0x1158d9400, {{44.0, 12304.7}, {302.0, 232.7}}, label: 'The physical checks a parts list cannot skip.'
+                                        Button, 0x1158d9540, {{24.0, 12583.3}, {342.0, 301.3}}, identifier: 'openCompareTab', label: 'Open Compare Tab'
+                                          StaticText, 0x1158d9680, {{90.7, 12609.3}, {215.5, 249.3}}, label: 'Open Compare Tab'
+                                          Image, 0x1158d97c0, {{90.7, 12616.3}, {60.3, 49.0}}, identifier: 'chart.bar.xaxis', label: 'Bar Chart With An X Axis'
+                                      Other, 0x1158d9900, {{357.0, 306.7}, {30.0, 193.3}}, label: 'Vertical scroll bar, 78 pages', value: 16%
+                                        Other, 0x1158d9a40, {{384.0, 333.7}, {3.0, 36.0}}
+                                      Other, 0x1158d9b80, {{357.0, 306.7}, {30.0, 193.3}}, label: 'Vertical scroll bar, 78 pages', value: 16%
+                                        Other, 0x1158d9cc0, {{384.0, 333.7}, {3.0, 36.0}}
+                            Toolbar, 0x1158d9e00, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                              Other, 0x1158d9f40, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x1158da080, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x1158da1c0, {{0.0, 761.0}, {390.0, 83.0}}
+                    Other, 0x1158da300, {{0.0, 0.0}, {390.0, 844.0}}
+                      TabBar, 0x1158da440, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar'
+                        Other, 0x1158da580, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x1158da6c0, {{58.0, 761.0}, {94.0, 54.0}}
+                          Other, 0x1158da800, {{58.0, 761.0}, {274.0, 62.0}}
+                            Button, 0x1158da940, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected
+                              Image, 0x1158daa80, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer'
+                            Button, 0x1158dabc0, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare'
+                              Image, 0x1158dad00, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis'
+                            Button, 0x1158dae40, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn'
+                              Image, 0x1158daf80, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf'
+                          Other, 0x1158db0c0, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x1158db200, {{62.0, 765.0}, {94.0, 54.0}}
+                            Other, 0x1158db340, {{62.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x1158db480, {{62.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x1158db5c0, {{62.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x1158db700, {{62.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x1158db840, {{62.0, 765.0}, {94.0, 54.0}}
+                                    Other, 0x1158db980, {{62.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x1158dbac0, {{62.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x1158dbc00, {{62.0, 765.0}, {94.0, 54.0}}
+                    Other, 0x1158dbd40, {{0.0, 761.0}, {390.0, 83.0}}
+                      Other, 0x1158dbe80, {{0.0, 761.0}, {390.0, 83.0}}
+                        Other, 0x117210000, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x117210140, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x117210280, {{0.0, 761.0}, {390.0, 83.0}}
+                              Other, 0x1172103c0, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x117210500, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x117210640, {{0.0, 761.0}, {390.0, 83.0}}
+    Window, 0x117210780, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x1172108c0, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x117210a00, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x117210b40, {{0.0, 516.0}, {390.0, 328.0}}
+          Other, 0x117210c80, {{0.0, 516.0}, {390.0, 328.0}}, identifier: 'inputView'
+    Window, 0x117210dc0, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x117210f00, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x117211040, {{0.0, 516.0}, {390.0, 328.0}}
+          Other, 0x117211180, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView'
+            Other, 0x1172112c0, {{0.0, 516.0}, {390.0, 44.0}}
+              Other, 0x117211400, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'CenterPageView'
+                Other, 0x117211540, {{0.0, -84.0}, {390.0, 1244.0}}
+                  ScrollView, 0x117211680, {{0.0, 516.0}, {390.0, 44.0}}
+                Other, 0x1172117c0, {{0.0, 516.0}, {390.0, 44.0}}
+                  Other, 0x117211900, {{0.0, 516.0}, {390.0, 44.0}}
+                    Other, 0x117211a40, {{0.0, 516.0}, {390.0, 44.0}}, label: 'Typing Predictions'
+                      Other, 0x117211b80, {{0.0, 516.0}, {390.0, 44.0}}
+                        Other, 0x117211cc0, {{0.0, 516.0}, {390.0, 44.0}}
+                          Button, 0x117211e00, {{0.0, 516.0}, {130.0, 44.0}}
+                          Button, 0x117211f40, {{130.0, 516.0}, {130.0, 44.0}}
+                          Button, 0x117212080, {{260.0, 516.0}, {130.0, 44.0}}
+          Other, 0x1172121c0, {{0.0, 516.0}, {390.0, 329.0}}
+            Other, 0x117212300, {{0.0, 516.0}, {390.0, 329.0}}
+              Other, 0x117212440, {{0.0, 516.0}, {390.0, 329.0}}
+          Other, 0x117212580, {{0.0, 560.0}, {390.0, 226.0}}
+            Keyboard, 0x1172126c0, {{0.0, 560.0}, {390.0, 226.0}}
+              Other, 0x117212800, {{0.0, 560.0}, {390.0, 226.0}}
+                Other, 0x117212940, {{0.0, 560.0}, {390.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Key, 0x117212a80, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x117212bc0, {{4.7, 567.0}, {38.0, 54.0}}, label: 'q'
+                  Key, 0x117212d00, {{42.7, 567.0}, {38.3, 54.0}}, label: 'w'
+                  Key, 0x117212e40, {{81.0, 567.0}, {38.3, 54.0}}, label: 'e'
+                  Key, 0x117212f80, {{119.3, 567.0}, {38.3, 54.0}}, label: 'r'
+                  Key, 0x1172130c0, {{157.7, 567.0}, {38.3, 54.0}}, label: 't'
+                  Key, 0x117213200, {{196.0, 567.0}, {38.3, 54.0}}, label: 'y'
+                  Key, 0x117213340, {{234.3, 567.0}, {38.3, 54.0}}, label: 'u'
+                  Key, 0x117213480, {{272.7, 567.0}, {38.3, 54.0}}, label: 'i'
+                  Key, 0x1172135c0, {{311.0, 567.0}, {38.3, 54.0}}, label: 'o'
+                  Key, 0x117213700, {{349.3, 567.0}, {38.3, 54.0}}, label: 'p'
+                  Key, 0x117213840, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x117213980, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x117213ac0, {{23.7, 621.0}, {38.3, 54.0}}, label: 'a'
+                  Key, 0x117213c00, {{62.0, 621.0}, {38.3, 54.0}}, label: 's'
+                  Key, 0x117213d40, {{100.3, 621.0}, {38.3, 54.0}}, label: 'd'
+                  Key, 0x117213e80, {{138.7, 621.0}, {38.3, 54.0}}, label: 'f'
+                  Key, 0x1144e0000, {{177.0, 621.0}, {38.0, 54.0}}, label: 'g'
+                  Key, 0x1144e0140, {{215.0, 621.0}, {38.3, 54.0}}, label: 'h'
+                  Key, 0x1144e0280, {{253.3, 621.0}, {38.3, 54.0}}, label: 'j'
+                  Key, 0x1144e03c0, {{291.7, 621.0}, {38.3, 54.0}}, label: 'k'
+                  Key, 0x1144e0500, {{330.0, 621.0}, {38.3, 54.0}}, label: 'l'
+                  Key, 0x1144e0640, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Button, 0x1144e0780, {{4.7, 675.0}, {49.7, 54.0}}, identifier: 'shift', label: 'shift'
+                  Key, 0x1144e08c0, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x1144e0a00, {{62.0, 675.0}, {38.3, 54.0}}, label: 'z'
+                  Key, 0x1144e0b40, {{100.3, 675.0}, {38.3, 54.0}}, label: 'x'
+                  Key, 0x1144e0c80, {{138.7, 675.0}, {38.3, 54.0}}, label: 'c'
+                  Key, 0x1144e0dc0, {{177.0, 675.0}, {38.0, 54.0}}, label: 'v'
+                  Key, 0x1144e0f00, {{215.0, 675.0}, {38.3, 54.0}}, label: 'b'
+                  Key, 0x1144e1040, {{253.3, 675.0}, {38.3, 54.0}}, label: 'n'
+                  Key, 0x1144e1180, {{291.7, 675.0}, {38.3, 54.0}}, label: 'm'
+                  Key, 0x1144e12c0, {{0.0, 560.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x1144e1400, {{337.7, 675.0}, {50.0, 54.0}}, identifier: 'delete', label: 'delete'
+                  Key, 0x1144e1540, {{4.7, 729.0}, {95.7, 54.0}}, identifier: 'more', label: 'numbers'
+                  Key, 0x1144e1680, {{100.3, 729.0}, {191.3, 54.0}}, identifier: 'space', label: 'space'
+                  Button, 0x1144e17c0, {{291.7, 729.0}, {96.0, 54.0}}, identifier: 'Search', label: 'search'
+          Other, 0x1144e1900, {{0.0, 560.0}, {390.0, 284.0}}
+            Button, 0x1144e1a40, {{8.5, 775.7}, {68.1, 68.7}}, label: 'Emoji'
+              StaticText, 0x1144e1b80, {{8.5, 775.7}, {0.0, 0.0}}
+            Button, 0x1144e1cc0, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+              StaticText, 0x1144e1e00, {{313.4, 775.4}, {0.0, 0.0}}
+            Button, 0x1144e1f40, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate'
+              StaticText, 0x1144e2080, {{313.4, 775.4}, {0.0, 0.0}}
+Path to element:
+ →Application, 0x117498500, pid: 60259, label: 'Red Computing'
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  Output: {
+    Application, 0x1144e21c0, pid: 60259, label: 'Red Computing'
+  }

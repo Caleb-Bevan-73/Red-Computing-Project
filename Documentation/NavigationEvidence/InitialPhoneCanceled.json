@@ -1,0 +1,8 @@
+{
+  "status": "intentionally canceled by agent using StopProject",
+  "reason": "Source inspection found new test helper excluded pinned Jump to Section menu from scrolling viewport but tried to scroll that menu into view.",
+  "countsClaimed": false,
+  "toolResponse": "Test execution was cancelled by a user interaction in Xcode. Stop what you are doing and ask the user how to proceed.",
+  "interpretation": "Cancellation was caused by the agent's own StopProject call, not a new user instruction. Continuing the already authorized implementation and corrected verification.",
+  "correction": "Pinned menu checked as an exposed non-scrolling control; behavioral assertions retained. Added native popover cancellation helper and actual landscape-layout assertion. No app source change."
+}

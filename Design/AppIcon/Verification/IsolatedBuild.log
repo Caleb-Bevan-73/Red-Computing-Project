@@ -1,0 +1,1135 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project "Red Computing.xcodeproj" -scheme "Red Computing" -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/red-icon-isolated-build build
+
+Build settings from command line:
+    SDKROOT = iphonesimulator27.2
+
+2026-12-06 18:45:36.131 xcodebuild[48122:6912967] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x769fcdde00 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Red Computing' in project 'Red Computing' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: d14a61cabb3002d2752bc8b02240730f
+Build description path: /tmp/red-icon-isolated-build/Build/Intermediates.noindex/XCBuildData/d14a61cabb3002d2752bc8b02240730f.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+ProcessInfoPlistFile /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/BuildTransfer-Info.plist (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-infoPlistUtility /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/BuildTransfer-Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist -o /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist
+
+CreateUniversalBinary /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib -output /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib
+
+SwiftDriver Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ptrauth-9VO8OSCPWWMFIQL1P79IDX7RL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-AG2LZRZC6TJEEXEJXHRQHMNE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/DeveloperToolsSupport-5Z58XGLMXW0KZUEVHX2IG6DZW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_AvailabilityInternal-D9DMO8FCAOIKAS019SHJ70N6J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdbool-1L8APWXZK318TVEBRRUQKVRUY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stddef-86NP0BZ50A5HGUTFVWYTXR43O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_float-7RXFX0RS8M3SX5BQJORJP5P4B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdarg-4X5YBFXQN5E4VKWHB1XR6SHP2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_float-5Q2X0AME7FEFB9ZX4KQ4529CU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ptrauth-4KEDBBX0D9H9JUY78S5N19M82.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_AvailabilityInternal-2QICEIF2V8ULSY1Q8RN7QPSZR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-C9DG5W7TJ3N7IM1ABFB7OGYXR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/DeveloperToolsSupport-5IXZS5KIEZIP31MXEGR9W8LBL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftShims-BGPNNH2HY2Z1YNB2CXMEIUCVZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftShims-EVXWN75JU9634434WH6JIQEZA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ptrcheck-7ZE4ZFJKDW81EIQSQ5CXL745.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ptrcheck-E1K41CRMVULDOQNB2A6WYX6R2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdbool-8NAH1Y2BQ7RHNTYLO5527LTLV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stddef-20CYGC47QCMPB9XU79NVX0MB9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdarg-EG303VPPIMMKQDG5PAJZDTWBP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation1-F0989ADI191D3B4PT5EAYNPGM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation1-1MOTUKRSXQROVU9NTOUHV809D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation2-EO6N506YF945VYQM6QWXWBGC6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_limits-5Q3LEEWU4FU6VU6G70NE8MW7W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation2-DI99GJELHF9HHCGZ3V3HNRE7D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_limits-6DKA939Q94TCFI9RQIFY9CD5F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_tgmath-D3GZLEJ9TCC9V7EGL6O99VBST.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/string_h-5G80Y8H2YJHS39P941BSQ437L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/sys_types-5CC6WAXYI9Z1EU0FTVIA1G71Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdint-DSOEKT8FLJQ07LJR6MLN6WMBO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_tgmath-80Q66Q946OSZLC3RKB9HHO9MF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/string_h-9QWD2D6IBUGI08UBK5AIAKQM1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/sys_types-6OTBMU9DVBMRBQKZVMJ5LRSHP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdint-80R34Q5L5DA6YWUW5JK1PCK1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-61RDT01NLHXEDQOVZMKB7CTWY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdatomic-5UR7H6GWVLASOA67WYI6T9X1X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation3-CQBF1V153UZBC7SCZJ145EI6I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_stdatomic-5B516FFL2PIYRR2VMCWCOV55O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_DarwinFoundation3-4KXVTZORKYFR7YZ0CL4RP50SL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_inttypes-97XXT9JQMD9AFI1LJ0D0I3UI7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_inttypes-BLE6LOZTBU26H3XY98F0FN6RY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_Builtin_intrinsics-E15NW656DS81D8T6LRXQ8QWBP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Darwin-XSS7JIMP6MW8KHRSENC7FNMH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Darwin-5OTIYY4F4ZD6ZQ19RIXXFMCCO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/simd-2YRPUMSCTXNFIOFVGYVMRKK0U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/simd-DN4A62OXOGRIVY3DRQ02LZWLX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/MachO-D1OBTUFD69RFL0C8QOIOIH2WU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ObjectiveC-8XEVOA3JBIHQGZF1MJXUSDUP2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/MachO-7BITUZFROFAO75BPQU623KIQE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ObjectiveC-AK0ORAYMOJN17EZ34UNHJ778X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os_object-9M0WX468KT0OP7CJVPTX91LI5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os_object-939I3GWZR5YDKMHN8JIKLO0NC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os_workgroup-9G7OSOF5FSZFKJACF3DLTMLW9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os_workgroup-8YTM8RQ09M3Q6SYSNNH3QM9S8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Spatial-9GFRX31YZICMBQTPKA1X4UAJ6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Dispatch-BZI49CK2IHT0FLJ9REAA61H8U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Dispatch-CNMZDILSXEKD4RAD72J9JCAXU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/dnssd-81EM45U2YAU3I44DUDWX39J7J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/XPC-BPGPJN9F6NIOPO0WHM6BDX894.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreFoundation-2OUVNYVQITSC3VZZYUW2XAE4M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/XPC-1C7GI7BHLBU0F72OZ4E4U5JOL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreFoundation-1LFVUPUHK1CT2TWA4TMLR3H89.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/dnssd-3PS1CX8GT1AYPWTG5IKSMO9JW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os-EJV1WQ3DRKTDBPG5X7U43J93M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/os-CF58DP22BOCFINIW9PAR32TGA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreGraphics-BWWGUII5T16YVW0E1RLM7L39J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CFNetwork-9TLCQLBIZRX7R1QVZQCAJO8DK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Security-9YIK2EVM8GS3CVRVBRAYB3BM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreAudioTypes-78ZXSUG1MPBCELXENJYIOIA4W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CFNetwork-D56EDYG5JMI9M6O1XZHYQV4CH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreAudioTypes-8N7PDSNDVFN1MU9KVSTN3HSEN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Security-40PNS9UZ3A5N9K403HAKXQBP7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Spatial-8JQRXN7HP0QU3QFTO3M1IX1NL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreGraphics-7NZNMK7L9ELT4VCFXR58C2S29.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreAudio-BL61L9D116QVVO3IG3QRJ05LT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreAudio-2L435QZS0W1RYOH30LUXQ2KCA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Foundation-92OB6RJVIZL2BFZIHR76OQKRB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ImageIO-FTZDEB0FR1DYTRGR2QEEO9BY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreText-6CT1CCX7XLLIITEYA2VH7PMMB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Foundation-9PLACGLQ15G598GBMZ6AM0VIS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreText-CGTSWBSAD44NQHWBJUS063H1O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/ImageIO-5OVDJMDHR53HQ98EOU1XTNSBK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/OSLog-F1UWT4TH3MQGBNA7QKRTOWRDC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMIDI-96SN4VHLLHBEN6BYTL5ENN6S7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/DataDetection-9XPKB2YR1YDAMAZKU3PWCIOVI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreTransferable-AGUSA11PU3FO5WZCAYIPO2J9M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/OpenGLES-761GOA1HQS8G6VR5Q4Q9P996K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-56B6YXG7P3FLUSDWY6YX55527.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreData-6LD2DD3WTSGULB7VSYC9DJ07Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UserNotifications-3ETFR8LVR7IM1BWWI7B6LWKM2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-7RT1DRJSNT43439D4GA4W00Y2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/FileProvider-74IVEUCKFJNIO3BUYGKN09HHO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/IOSurface-9HLJWCYW7W17B3NYEAK8N1GZ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UIUtilities-7EAT6S9G8UOLVCEZ4FWNM42IS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreData-EJKMWUYIJBLEEZLZM2B9WKJX3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreTransferable-DTOLP4WKVSY26GXUXLR0DI71E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Symbols-7EK1RTAV0XKVMRI7TVSK5R87R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AudioToolbox-6DOUL09QZ2QKP78BUNAVR75R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UserNotifications-3B8650TSAZZBNADCNMVRM44HI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMIDI-CECH33P8XKNLV05APFC648I4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Metal-5EV00ZSMT5VMTGJ3MV2XNUMJ1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_LocationEssentials-6WEQ0KV04762UJEZ1X1VJ9D63.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Network-43PE2VMJSJOZPBVW38V7XS7DF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/DataDetection-9V8PPZTIKTUNC3PCOK7ZWEUJ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/OpenGLES-6J7TL34IOW1LGX2CMV23NBMHL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Network-3Y6XL2XU3X3GTZPN72ZIK6J7C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Accessibility-1Z1ZXDR3KSRU38HHIHYER9YZR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreLocation-8LBDA0G9J1HPXP0UEOJY9Y9M8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AudioToolbox-EG11V1FI48PAFAB71DVQZOL1L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Accessibility-932OBIM6ZEOW8XHDP1SCNT53A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVRouting-CCBHXIB7J3J1W97E0RU4LG9DN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/FileProvider-5UUT1FWY6QCVDL6XPYR46DH0Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UIUtilities-52LNQH2C9WI5FSKOHXP7XY7BY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/_LocationEssentials-AJNM276R62NNMI7KOEB2EO59D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreVideo-BPJABX1FOFE3X4510446X835V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVRouting-4TJGA72LXY3HN67WPU7KFBN13.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMotion-4QJJHFTV4Q7SXYN6QY7OSBEL5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/OSLog-7OKS66JDM1MOEJ7U0D7KBPEMK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/IOSurface-5DJF38W9JWOEQRYYWRJ8PLL64.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Symbols-2PBH1BF6WAKAWIS1ZSKNX8G4A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreLocation-6RDWSE3ZK8P3LEL6EALEO42H5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreImage-1HT7XP1UJUAOBY644Y98N3S54.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/QuartzCore-CYR7Z56MN4SROUNVLXXIM4D59.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMedia-CW9AL5M4248BYEVMCDXL5UWWH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/Metal-4VR5LA37DRQVXZY8JBXASFP85.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMotion-2P1O97IDWD6S3RJ3HGJM84K41.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftUICore-3SQEE7MQ9EBUNN1V5VWOE8IA8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UIKit-2T5NEPMEQYX04LXY8WJYSWP8G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/MediaToolbox-AGJL4IGAGKY1B8YZZE8ZQC527.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/VideoToolbox-60J17VYNU7TIR3WZS1UCO6GEV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVFAudio-731PWBJP4DQI4XV9TJW03X9QA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreVideo-D84Z3B51471O32WSBJ825935W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/QuartzCore-ASKQ6I9TW5FD1X53GT0UBB32Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreImage-3F4FM8MC9ZV8CVINN8PLXTBZ2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/CoreMedia-AAMN7I3CPHQ8OD0KABHLYD64Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVFoundation-C4RHGNVS34WDW1CBESJ2N1EWR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftUICore-CWXE53OIJN7HD9S5FW3IUSVOC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/UIKit-231WZE7NV1VXMGGUAX319J986.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/VideoToolbox-9B79J5MXSF071DBIUYPRN8RTR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/MediaToolbox-C6DPD8DRW83YP1ZAE8QO8QQ7V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVFAudio-9A4E2NV1NQWZFYTSLK3M69Z2C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVFoundation-6P86ME6GIDFJBAK8OMETY3HYH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVKit-3CBDWL3KF2FDDMGTJ3LZ2TW74.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftUI-D4EY6QSRZXXPBWZ8N0B1688QN.pcm
+
+SwiftCompile normal arm64 Compiling\ GPUComparisonViewModel.swift,\ KnowledgeViewModel.swift,\ MyBuildsViewModel.swift,\ OnboardingPlaybackViewModel.swift,\ OnboardingViewModel.swift,\ PartResourceViewModel.swift,\ SavedBuildSearchViewModel.swift,\ WorkspaceNavigationViewModel.swift,\ ArticleDetailView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/GPUComparisonViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/KnowledgeViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/MyBuildsViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/PartResourceViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/GPUComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUComparisonViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/KnowledgeViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile KnowledgeViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/MyBuildsViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile MyBuildsViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingPlaybackViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/PartResourceViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartResourceViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuildSearchViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceNavigationViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleDetailView.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    
+
+SwiftCompile normal arm64 Compiling\ BuildCompatibility.swift,\ BuildConfiguration.swift,\ BuildEditorDestination.swift,\ BuildShareSnapshot.swift,\ BuildTransferCodec.swift,\ BuildWorkspace.swift,\ CompatibilityCheck.swift,\ ComponentCatalog.swift,\ ComponentSpecifications.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Compatibility/BuildCompatibility.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildConfiguration.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildEditorDestination.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildShareSnapshot.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildTransferCodec.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildWorkspace.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/CompatibilityCheck.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentCatalog.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Compatibility/BuildCompatibility.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildCompatibility.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildConfiguration.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildConfiguration.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildEditorDestination.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildEditorDestination.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildShareSnapshot.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildShareSnapshot.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildTransferCodec.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferCodec.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildWorkspace.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildWorkspace.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/CompatibilityCheck.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile CompatibilityCheck.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentCatalog.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentCatalog.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentSpecifications.swift
+
+SwiftCompile normal arm64 Compiling\ PageIntroView.swift,\ PartPickerView.swift,\ PartResourceView.swift,\ PartSelectionView.swift,\ SavedBuildsView.swift,\ ScopedSearchField.swift,\ Red_ComputingApp.swift,\ GeneratedAssetSymbols.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PageIntroView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartPickerView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartResourceView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartSelectionView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/SavedBuildsView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ScopedSearchField.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Red_ComputingApp.swift /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PageIntroView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PageIntroView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartPickerView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartPickerView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartResourceView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartResourceView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartSelectionView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartSelectionView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/SavedBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuildsView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ScopedSearchField.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ScopedSearchField.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Red_ComputingApp.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Red_ComputingApp.swift
+
+SwiftCompile normal arm64 /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal arm64 Compiling\ DemoResult.swift,\ FilterAdapters.swift,\ Filters.swift,\ GPUBenchmark.swift,\ GuideArticle.swift,\ LocalSearch.swift,\ Onboarding.swift,\ Part.swift,\ PartKind.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/DemoResult.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/FilterAdapters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Filters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GPUBenchmark.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GuideArticle.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/LocalSearch.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Onboarding.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Part.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/DemoResult.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile DemoResult.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/FilterAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterAdapters.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Filters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Filters.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GPUBenchmark.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUBenchmark.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GuideArticle.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GuideArticle.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/LocalSearch.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile LocalSearch.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Onboarding.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Part.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartKind.swift
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift,\ FilterViews.swift,\ GPUComparisonChartView.swift,\ GuideDestinationView.swift,\ KnowledgeView.swift,\ MyBuildsView.swift,\ OnboardingMediaView.swift,\ OnboardingViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ContentView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/FilterViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GPUComparisonChartView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GuideDestinationView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/KnowledgeView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/MyBuildsView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingMediaView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ContentView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ContentView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/FilterViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterViews.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GPUComparisonChartView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUComparisonChartView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GuideDestinationView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GuideDestinationView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/KnowledgeView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile KnowledgeView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/MyBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile MyBuildsView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingMediaView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingMediaView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingViews.swift
+
+SwiftCompile normal arm64 Compiling\ BuildTransferFiles.swift,\ OnboardingSettings.swift,\ WorkshopCardModifier.swift,\ WorkshopTheme.swift,\ ArticleDetailViewModel.swift,\ BuildTransferViewModel.swift,\ ComparisonViewModel.swift,\ ComponentSearchViewModel.swift,\ FilterViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildTransferFiles.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/OnboardingSettings.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopCardModifier.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopTheme.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ArticleDetailViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/BuildTransferViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComparisonViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComponentSearchViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildTransferFiles.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferFiles.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/OnboardingSettings.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingSettings.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopCardModifier.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkshopCardModifier.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopTheme.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkshopTheme.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ArticleDetailViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleDetailViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/BuildTransferViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComparisonViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentSearchViewModel.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterViewModel.swift
+
+SwiftCompile normal arm64 Compiling\ ArticleLinkView.swift,\ BuildCompatibilityView.swift,\ BuildNameView.swift,\ BuildSectionHeading.swift,\ BuildStorageStatusView.swift,\ BuildTransferViews.swift,\ ComparisonView.swift,\ CompatibilityCheckView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleLinkView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildCompatibilityView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildNameView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildSectionHeading.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildStorageStatusView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildTransferViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ComparisonView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleLinkView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleLinkView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildCompatibilityView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildCompatibilityView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildNameView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildNameView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildSectionHeading.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildSectionHeading.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildStorageStatusView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStorageStatusView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildTransferViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferViews.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ComparisonView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComparisonView.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile CompatibilityCheckView.swift
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/SwiftUI-6URSKNR7HYS9KLBW2MFTI798R.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling DemoResult.swift, FilterAdapters.swift, Filters.swift, GPUBenchmark.swift, GuideArticle.swift, LocalSearch.swift, Onboarding.swift, Part.swift, PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules/AVKit-E1T0AL0ZT4Y0ND0I5OA78HWV7.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildCompatibility.swift, BuildConfiguration.swift, BuildEditorDestination.swift, BuildShareSnapshot.swift, BuildTransferCodec.swift, BuildWorkspace.swift, CompatibilityCheck.swift, ComponentCatalog.swift, ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ PartOption.swift,\ PortableBuild.swift,\ SavedBuild.swift,\ SearchAdapters.swift,\ TransferJSON.swift,\ WorkspaceNavigation.swift,\ WorkspaceStorageState.swift,\ BuildStore.swift,\ BuildStoreFactory.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartOption.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PortableBuild.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SavedBuild.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SearchAdapters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/TransferJSON.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceNavigation.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceStorageState.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStore.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartOption.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartOption.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PortableBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PortableBuild.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SavedBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuild.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SearchAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SearchAdapters.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/TransferJSON.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile TransferJSON.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceNavigation.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceNavigation.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceStorageState.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceStorageState.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStore.swift
+
+SwiftCompile normal arm64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStoreFactory.swift
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    
+
+SwiftCompile normal x86_64 Compiling\ BuildCompatibility.swift,\ BuildConfiguration.swift,\ BuildEditorDestination.swift,\ BuildShareSnapshot.swift,\ BuildTransferCodec.swift,\ BuildWorkspace.swift,\ CompatibilityCheck.swift,\ ComponentCatalog.swift,\ ComponentSpecifications.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Compatibility/BuildCompatibility.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildConfiguration.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildEditorDestination.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildShareSnapshot.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildTransferCodec.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildWorkspace.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/CompatibilityCheck.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentCatalog.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Compatibility/BuildCompatibility.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildCompatibility.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildConfiguration.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildConfiguration.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildEditorDestination.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildEditorDestination.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildShareSnapshot.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildShareSnapshot.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildTransferCodec.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferCodec.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/BuildWorkspace.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildWorkspace.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/CompatibilityCheck.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile CompatibilityCheck.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentCatalog.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentCatalog.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentSpecifications.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildTransferFiles.swift, OnboardingSettings.swift, WorkshopCardModifier.swift, WorkshopTheme.swift, ArticleDetailViewModel.swift, BuildTransferViewModel.swift, ComparisonViewModel.swift, ComponentSearchViewModel.swift, FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ GPUComparisonViewModel.swift,\ KnowledgeViewModel.swift,\ MyBuildsViewModel.swift,\ OnboardingPlaybackViewModel.swift,\ OnboardingViewModel.swift,\ PartResourceViewModel.swift,\ SavedBuildSearchViewModel.swift,\ WorkspaceNavigationViewModel.swift,\ ArticleDetailView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/GPUComparisonViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/KnowledgeViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/MyBuildsViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/PartResourceViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/GPUComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUComparisonViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/KnowledgeViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile KnowledgeViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/MyBuildsViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile MyBuildsViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingPlaybackViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/OnboardingViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/PartResourceViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartResourceViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuildSearchViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceNavigationViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleDetailView.swift
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftDriverJobDiscovery normal arm64 Compiling PageIntroView.swift, PartPickerView.swift, PartResourceView.swift, PartSelectionView.swift, SavedBuildsView.swift, ScopedSearchField.swift, Red_ComputingApp.swift, GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal x86_64 Compiling\ PartOption.swift,\ PortableBuild.swift,\ SavedBuild.swift,\ SearchAdapters.swift,\ TransferJSON.swift,\ WorkspaceNavigation.swift,\ WorkspaceStorageState.swift,\ BuildStore.swift,\ BuildStoreFactory.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartOption.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PortableBuild.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SavedBuild.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SearchAdapters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/TransferJSON.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceNavigation.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceStorageState.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStore.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartOption.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartOption.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PortableBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PortableBuild.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SavedBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuild.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/SearchAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SearchAdapters.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/TransferJSON.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile TransferJSON.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceNavigation.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceNavigation.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/WorkspaceStorageState.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkspaceStorageState.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStore.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStoreFactory.swift
+
+SwiftCompile normal x86_64 Compiling\ PageIntroView.swift,\ PartPickerView.swift,\ PartResourceView.swift,\ PartSelectionView.swift,\ SavedBuildsView.swift,\ ScopedSearchField.swift,\ Red_ComputingApp.swift,\ GeneratedAssetSymbols.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PageIntroView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartPickerView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartResourceView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartSelectionView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/SavedBuildsView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ScopedSearchField.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Red_ComputingApp.swift /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PageIntroView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PageIntroView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartPickerView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartPickerView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartResourceView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartResourceView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/PartSelectionView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartSelectionView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/SavedBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile SavedBuildsView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ScopedSearchField.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ScopedSearchField.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Red_ComputingApp.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Red_ComputingApp.swift
+
+SwiftCompile normal x86_64 /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling PartOption.swift, PortableBuild.swift, SavedBuild.swift, SearchAdapters.swift, TransferJSON.swift, WorkspaceNavigation.swift, WorkspaceStorageState.swift, BuildStore.swift, BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ ArticleLinkView.swift,\ BuildCompatibilityView.swift,\ BuildNameView.swift,\ BuildSectionHeading.swift,\ BuildStorageStatusView.swift,\ BuildTransferViews.swift,\ ComparisonView.swift,\ CompatibilityCheckView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleLinkView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildCompatibilityView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildNameView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildSectionHeading.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildStorageStatusView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildTransferViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ComparisonView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ArticleLinkView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleLinkView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildCompatibilityView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildCompatibilityView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildNameView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildNameView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildSectionHeading.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildSectionHeading.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildStorageStatusView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildStorageStatusView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/BuildTransferViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferViews.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ComparisonView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComparisonView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile CompatibilityCheckView.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling ArticleLinkView.swift, BuildCompatibilityView.swift, BuildNameView.swift, BuildSectionHeading.swift, BuildStorageStatusView.swift, BuildTransferViews.swift, ComparisonView.swift, CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ ContentView.swift,\ FilterViews.swift,\ GPUComparisonChartView.swift,\ GuideDestinationView.swift,\ KnowledgeView.swift,\ MyBuildsView.swift,\ OnboardingMediaView.swift,\ OnboardingViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ContentView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/FilterViews.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GPUComparisonChartView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GuideDestinationView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/KnowledgeView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/MyBuildsView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingMediaView.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/ContentView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ContentView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/FilterViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterViews.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GPUComparisonChartView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUComparisonChartView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/GuideDestinationView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GuideDestinationView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/KnowledgeView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile KnowledgeView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/MyBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile MyBuildsView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingMediaView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingMediaView.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingViews.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling GPUComparisonViewModel.swift, KnowledgeViewModel.swift, MyBuildsViewModel.swift, OnboardingPlaybackViewModel.swift, OnboardingViewModel.swift, PartResourceViewModel.swift, SavedBuildSearchViewModel.swift, WorkspaceNavigationViewModel.swift, ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ BuildTransferFiles.swift,\ OnboardingSettings.swift,\ WorkshopCardModifier.swift,\ WorkshopTheme.swift,\ ArticleDetailViewModel.swift,\ BuildTransferViewModel.swift,\ ComparisonViewModel.swift,\ ComponentSearchViewModel.swift,\ FilterViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildTransferFiles.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/OnboardingSettings.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopCardModifier.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopTheme.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ArticleDetailViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/BuildTransferViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComparisonViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComponentSearchViewModel.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/BuildTransferFiles.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferFiles.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Persistence/OnboardingSettings.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile OnboardingSettings.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopCardModifier.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkshopCardModifier.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Styling/WorkshopTheme.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile WorkshopTheme.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ArticleDetailViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ArticleDetailViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/BuildTransferViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile BuildTransferViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComparisonViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile ComponentSearchViewModel.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterViewModel.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BuildCompatibility.swift, BuildConfiguration.swift, BuildEditorDestination.swift, BuildShareSnapshot.swift, BuildTransferCodec.swift, BuildWorkspace.swift, CompatibilityCheck.swift, ComponentCatalog.swift, ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ DemoResult.swift,\ FilterAdapters.swift,\ Filters.swift,\ GPUBenchmark.swift,\ GuideArticle.swift,\ LocalSearch.swift,\ Onboarding.swift,\ Part.swift,\ PartKind.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/DemoResult.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/FilterAdapters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Filters.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GPUBenchmark.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GuideArticle.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/LocalSearch.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Onboarding.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Part.swift /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/DemoResult.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile DemoResult.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/FilterAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile FilterAdapters.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Filters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Filters.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GPUBenchmark.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GPUBenchmark.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/GuideArticle.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile GuideArticle.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/LocalSearch.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile LocalSearch.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Onboarding.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile Part.swift
+
+SwiftCompile normal x86_64 /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-SwiftPerFileCompile PartKind.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PartOption.swift, PortableBuild.swift, SavedBuild.swift, SearchAdapters.swift, TransferJSON.swift, WorkspaceNavigation.swift, WorkspaceStorageState.swift, BuildStore.swift, BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-swiftHeaderTool -arch arm64 /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -arch x86_64 /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftdoc (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftdoc /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.abi.json (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.abi.json /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftsourceinfo (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftsourceinfo /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling DemoResult.swift, FilterAdapters.swift, Filters.swift, GPUBenchmark.swift, GuideArticle.swift, LocalSearch.swift, Onboarding.swift, Part.swift, PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PageIntroView.swift, PartPickerView.swift, PartResourceView.swift, PartSelectionView.swift, SavedBuildsView.swift, ScopedSearchField.swift, Red_ComputingApp.swift, GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BuildTransferFiles.swift, OnboardingSettings.swift, WorkshopCardModifier.swift, WorkshopTheme.swift, ArticleDetailViewModel.swift, BuildTransferViewModel.swift, ComparisonViewModel.swift, ComponentSearchViewModel.swift, FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling GPUComparisonViewModel.swift, KnowledgeViewModel.swift, MyBuildsViewModel.swift, OnboardingPlaybackViewModel.swift, OnboardingViewModel.swift, PartResourceViewModel.swift, SavedBuildSearchViewModel.swift, WorkspaceNavigationViewModel.swift, ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ArticleLinkView.swift, BuildCompatibilityView.swift, BuildNameView.swift, BuildSectionHeading.swift, BuildStorageStatusView.swift, BuildTransferViews.swift, ComparisonView.swift, CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ContentView.swift, FilterViews.swift, GPUComparisonChartView.swift, GuideDestinationView.swift, KnowledgeView.swift, MyBuildsView.swift, OnboardingMediaView.swift, OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -filelist /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    construct-stub-executor-link-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ContentView.swift, FilterViews.swift, GPUComparisonChartView.swift, GuideDestinationView.swift, KnowledgeView.swift, MyBuildsView.swift, OnboardingMediaView.swift, OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-icon-isolated-build/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-icon-isolated-build/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-icon-isolated-build/ModuleCache.noindex -sdk-module-cache-path /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-icon-isolated-build/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -filelist /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.LinkFileList -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib
+
+CreateUniversalBinary /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib -output /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    construct-stub-executor-link-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Red Computing' from project 'Red Computing')
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing
+
+Ld /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -F/tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing
+
+CreateUniversalBinary /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing -output /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing
+
+CopySwiftLibs /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib --scan-folder /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --scan-folder /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PlugIns --scan-folder /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/SystemExtensions --scan-folder /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --module-name Red_Computing --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 27.2 --bundle-identifier com.red-apps.red-computing --output /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app --target-triple arm64-apple-ios27.2-simulator --target-triple x86_64-apple-ios27.2-simulator --binary-file /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing --dependency-file /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat --dependency-file /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat --stringsdata-file /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList --source-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList --metadata-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList --static-metadata-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList --swift-const-vals-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-06 18:46:04.843 appintentsmetadataprocessor[48458:6915409] Starting App Intents metadata extraction
+2026-12-06 18:46:04.854 appintentsmetadataprocessor[48458:6915409] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+AppIntentsSSUTraining (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist --temp-dir-path /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/ssu --bundle-id com.red-apps.red-computing --product-path /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app --extracted-metadata-path /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Metadata.appintents --metadata-file-list /tmp/red-icon-isolated-build/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList --source-file /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist --archive-ssu-assets
+2026-12-06 18:46:04.895 appintentsnltrainingprocessor[48460:6915431] Parsing options for appintentsnltrainingprocessor
+2026-12-06 18:46:04.895 appintentsnltrainingprocessor[48460:6915431] Starting AppIntents SSU YAML Generation
+2026-12-06 18:46:04.897 appintentsnltrainingprocessor[48460:6915431] No AppShortcuts found - Skipping.
+
+CodeSign /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib
+
+CodeSign /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib
+
+CodeSign /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+RegisterExecutionPolicyException /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-RegisterExecutionPolicyException /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+Validate /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    builtin-validationUtility /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /Users/caleb.iinedibleendd/Documents/Hobbie\ Life/Tech/Programming\ projects/Xcode/Developer/Red\ Computing
+    /usr/bin/touch -c /tmp/red-icon-isolated-build/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+PruneExplicitPrecompiledModules /tmp/red-icon-isolated-build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-icon-isolated-build/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-icon-isolated-build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+note: Disabling hardened runtime with ad-hoc codesigning. (in target 'Red Computing' from project 'Red Computing')
+** BUILD SUCCEEDED **
+

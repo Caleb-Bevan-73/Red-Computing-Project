@@ -1,0 +1,36 @@
+integrityPhoneFinalTitleShareRun
+Source: /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-59-58-05-00.txt
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 390.0, 844.0), popover=(9.0, 458.33333333333326, 372.0, 376.66666666666674), point=(105.83333333333333, 141.0)
+t =    74.68s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    76.44s Waiting 5.0s for "Share Build" NavigationBar to exist
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 390.0, 844.0), popover=(9.0, 474.33333333333326, 372.0, 360.66666666666674), point=(105.83333333333333, 141.0)
+t =    90.86s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    92.14s Waiting 5.0s for "Share Build" NavigationBar to exist
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (105.598 seconds).
+
+integrityTabletTitleShareRun
+Source: /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-51-26-05-00.txt
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 820.0, 1180.0), popover=(371.0, 549.5, 388.0, 375.0), point=(225.75, 348.0)
+t =    55.05s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    56.31s Waiting 5.0s for "Share Build" NavigationBar to exist
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 820.0, 1180.0), popover=(340.0, 437.5, 388.0, 359.0), point=(225.75, 348.0)
+t =    67.54s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    68.78s Waiting 5.0s for "Share Build" NavigationBar to exist
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (75.852 seconds).
+
+integrityTabletFinalThreeRun
+Source: /var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-53-40-05-00.txt
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 820.0, 1180.0), popover=(371.0, 549.5, 388.0, 375.0), point=(225.75, 348.0)
+t =    48.97s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    50.21s Waiting 5.0s for "Share Build" NavigationBar to exist
+NATIVE ACTIVITY DISMISS: region=(0.0, 0.0, 820.0, 1180.0), popover=(340.0, 437.5, 388.0, 359.0), point=(225.75, 348.0)
+t =    61.14s Waiting 5.0s for "ActivityListView" Other to not exist
+t =    62.37s Waiting 5.0s for "Share Build" NavigationBar to exist
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.263 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testPartialBuildNamingCopyAndCancel]' started.
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testPartialBuildNamingCopyAndCancel]' passed (70.547 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.SearchUITests testLargestTextInputsClearAndKeyboardAcrossScopes]' started.
+Test Case '-[Red_ComputingAccessibilityTests.SearchUITests testLargestTextInputsClearAndKeyboardAcrossScopes]' passed (125.142 seconds).

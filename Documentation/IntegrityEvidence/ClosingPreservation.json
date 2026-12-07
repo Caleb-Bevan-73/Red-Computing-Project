@@ -1,0 +1,28 @@
+{
+  "baselineFiles": 820,
+  "missing": [],
+  "ownChangedExisting": [
+    "DOCUMENTATION_INDEX.txt",
+    "Documentation/NavigationImplementation.txt",
+    "Documentation/NavigationReview.txt",
+    "PROJECT_HISTORY.txt",
+    "Red Computing/Views/ScopedSearchField.swift",
+    "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+    "Red ComputingAccessibilityTests/NavigationUITests.swift",
+    "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+    "Red ComputingAccessibilityTests/SearchUITests.swift"
+  ],
+  "concurrentOrXcodeChangedExisting": [
+    "Documentation/AppIconToolResearch.txt",
+    "Documentation/FeaturePlanningFollowUp2026-12-06.txt",
+    "Red Computing.xcodeproj/project.xcworkspace/xcuserdata/caleb.iinedibleendd.xcuserdatad/UserInterfaceState.xcuserstate",
+    "Red Computing.xcodeproj/xcuserdata/caleb.iinedibleendd.xcuserdatad/xcschemes/xcschememanagement.plist",
+    "Red Computing/Assets.xcassets/AppIcon.appiconset/Contents.json",
+    "Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon.png"
+  ],
+  "indexChangedPaths": [
+    "Documentation/ReadinessEvidence/PostNavigation2026-12-06-Xcode.json"
+  ],
+  "scope": "No restore/reset/add/commit; concurrent asset/readiness/Xcode UI state preserved."
+}

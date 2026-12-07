@@ -1,0 +1,143 @@
+    t =    67.25s Find the "Save as New" Button
+    t =    67.46s Find the "Save as New" Button
+    t =    67.68s Swipe down Target Application 'com.red-apps.red-computing'
+    t =    67.68s     Wait for com.red-apps.red-computing to idle
+    t =    67.68s     Find the Target Application 'com.red-apps.red-computing'
+    t =    67.88s     Check for interrupting elements affecting "Red Computing" Application
+    t =    68.08s     Synthesize event
+    t =    68.51s     Wait for com.red-apps.red-computing to idle
+    t =    70.61s Find the "Save as New" Button
+    t =    70.89s Find the "Save as New" Button
+    t =    71.12s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Save as New"'
+    t =    71.33s Find the ScrollView (Element at index 0)
+    t =    71.55s Find the ScrollView at {{0.0, 213.0}, {390.0, 532.0}}
+    t =    71.77s Find the "Save as New" Button
+    t =    72.00s Find the "Save as New" Button
+    t =    72.21s Swipe up Target Application 'com.red-apps.red-computing'
+    t =    72.21s     Wait for com.red-apps.red-computing to idle
+    t =    72.21s     Find the Target Application 'com.red-apps.red-computing'
+    t =    72.40s     Check for interrupting elements affecting "Red Computing" Application
+    t =    72.59s     Synthesize event
+    t =    73.02s     Wait for com.red-apps.red-computing to idle
+    t =    75.13s Find the "Save as New" Button
+    t =    75.56s Find the "Save as New" Button
+    t =    75.85s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Save as New"'
+    t =    76.12s Find the ScrollView (Element at index 0)
+    t =    76.41s Find the ScrollView at {{0.0, 213.0}, {390.0, 532.0}}
+    t =    76.66s Find the "Save as New" Button
+    t =    76.89s Find the "Save as New" Button
+    t =    77.10s Swipe down Target Application 'com.red-apps.red-computing'
+    t =    77.10s     Wait for com.red-apps.red-computing to idle
+    t =    77.10s     Find the Target Application 'com.red-apps.red-computing'
+    t =    77.28s     Check for interrupting elements affecting "Red Computing" Application
+    t =    77.49s     Synthesize event
+    t =    77.91s     Wait for com.red-apps.red-computing to idle
+    t =    79.90s Find the "Save as New" Button
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:447: error: -[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testBackupWarningDoesNotHideCommittedSnapshot] : XCTAssertTrue failed
+    t =    80.28s Tear Down
+    t =    80.28s     Terminate com.red-apps.red-computing:57444
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testBackupWarningDoesNotHideCommittedSnapshot]' failed (81.555 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testCompareAccessibilityAudit]' started.
+    t =     0.00s Start Test at 2026-12-06 19:43:03.491
+    t =     0.02s Set Up
+    t =     0.03s Open com.red-apps.red-computing
+    t =     0.03s     Launch com.red-apps.red-computing
+    t =     0.32s         Setting up automation session
+    t =     4.58s         Wait for com.red-apps.red-computing to idle
+    t =     7.63s Tap "Compare" Button
+    t =     7.63s     Wait for com.red-apps.red-computing to idle
+    t =     7.65s     Find the "Compare" Button
+    t =     7.96s     Check for interrupting elements affecting "Compare" Button
+    t =     8.60s     Synthesize event
+    t =     8.97s     Wait for com.red-apps.red-computing to idle
+    t =    11.22s Find the Target Application 'com.red-apps.red-computing'
+    t =    11.50s Added attachment named 'Compare'
+    t =    11.50s Checking existence of `"My Builds" Button`
+    t =    11.53s Find the "My Builds" Button
+    t =    11.56s Find the "pc" Button
+    t =    11.59s Find the Target Application 'com.red-apps.red-computing'
+    t =    14.81s Tear Down
+    t =    14.81s     Terminate com.red-apps.red-computing:57633
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testCompareAccessibilityAudit]' passed (15.878 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testCompatibilityDisclosureAccessibilityAudit]' started.
+    t =     0.00s Start Test at 2026-12-06 19:43:19.369
+    t =     0.02s Set Up
+    t =     0.02s Open com.red-apps.red-computing
+    t =     0.02s     Launch com.red-apps.red-computing
+    t =     0.25s         Setting up automation session
+    t =     2.98s         Wait for com.red-apps.red-computing to idle
+    t =     5.31s Waiting 5.0s for Any (First Match) to exist
+    t =     6.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =     6.34s         Checking existence of `Any (First Match)`
+
+    t =    78.05s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    78.25s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    78.45s Swipe up Target Application 'com.red-apps.red-computing'
+    t =    78.45s     Wait for com.red-apps.red-computing to idle
+    t =    78.45s     Find the Target Application 'com.red-apps.red-computing'
+    t =    78.77s     Check for interrupting elements affecting "Red Computing" Application
+    t =    79.11s     Synthesize event
+    t =    79.54s     Wait for com.red-apps.red-computing to idle
+    t =    79.55s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    79.72s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    79.87s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Open saved build Accessibility partial build with a long descriptive name 18121A"'
+    t =    80.22s Find the ScrollView (Element at index 0)
+    t =    80.56s Find the ScrollView at {{0.0, 213.0}, {390.0, 287.0}}
+    t =    80.88s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    81.03s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    81.19s Swipe up Target Application 'com.red-apps.red-computing'
+    t =    81.19s     Wait for com.red-apps.red-computing to idle
+    t =    81.19s     Find the Target Application 'com.red-apps.red-computing'
+    t =    81.51s     Check for interrupting elements affecting "Red Computing" Application
+    t =    81.80s     Synthesize event
+    t =    82.22s     Wait for com.red-apps.red-computing to idle
+    t =    82.23s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    82.39s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    82.52s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Open saved build Accessibility partial build with a long descriptive name 18121A"'
+    t =    82.83s Find the ScrollView (Element at index 0)
+    t =    83.18s Find the ScrollView at {{0.0, 213.0}, {390.0, 287.0}}
+    t =    83.52s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    83.66s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+    t =    83.80s Swipe up Target Application 'com.red-apps.red-computing'
+    t =    83.80s     Wait for com.red-apps.red-computing to idle
+    t =    83.80s     Find the Target Application 'com.red-apps.red-computing'
+    t =    84.08s     Check for interrupting elements affecting "Red Computing" Application
+    t =    84.39s     Synthesize event
+    t =    84.81s     Wait for com.red-apps.red-computing to idle
+    t =    84.81s Find the "Open saved build Accessibility partial build with a long descriptive name 18121A" Button
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:447: error: -[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testPartialBuildNamingCopyAndCancel] : XCTAssertTrue failed
+    t =    85.01s Tear Down
+    t =    85.01s     Terminate com.red-apps.red-computing:58369
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testPartialBuildNamingCopyAndCancel]' failed (86.183 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testProcessorSelectionAndRemoval]' started.
+    t =     0.01s Start Test at 2026-12-06 19:50:25.553
+    t =     0.07s Set Up
+    t =     0.07s Open com.red-apps.red-computing
+    t =     0.07s     Launch com.red-apps.red-computing
+    t =     0.31s         Setting up automation session
+    t =     3.22s         Wait for com.red-apps.red-computing to idle
+    t =     5.53s Tap "New Build" Button
+    t =     5.53s     Wait for com.red-apps.red-computing to idle
+    t =     5.53s     Find the "New Build" Button
+    t =     6.15s     Check for interrupting elements affecting "New Build" Button
+    t =     6.62s     Synthesize event
+    t =     6.93s     Wait for com.red-apps.red-computing to idle
+    t =     6.94s Checking existence of `"Discard Changes" Button`
+    t =     7.27s Waiting 5.0s for "Choose Processor" Button to exist
+    t =     8.28s     Checking `Expect predicate `existsNoRetry == 1` for object "Choose Processor" Button`
+    t =     8.28s         Checking existence of `"Choose Processor" Button`
+    t =     8.36s Find the "Choose Processor" Button
+    t =     8.45s Find the "Choose Processor" Button
+    t =     8.51s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Choose Processor"'
+    t =     8.76s Find the ScrollView (Element at index 0)
+    t =     9.01s Find the ScrollView at {{0.0, 213.0}, {390.0, 532.0}}
+    t =     9.22s Find the "Choose Processor" Button
+    t =     9.29s Find the "Choose Processor" Button
+    t =     9.35s Swipe up Target Application 'com.red-apps.red-computing'
+    t =     9.35s     Wait for com.red-apps.red-computing to idle
+    t =     9.35s     Find the Target Application 'com.red-apps.red-computing'
+    t =     9.52s     Check for interrupting elements affecting "Red Computing" Application
+    t =     9.71s     Synthesize event
+    t =    10.13s     Wait for com.red-apps.red-computing to idle
+    t =    12.24s Find the "Choose Processor" Button
+    t =    12.35s Tap "Choose Processor" Button

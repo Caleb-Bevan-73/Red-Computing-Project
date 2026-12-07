@@ -1,0 +1,26 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-06T23:10:31Z
+Total Results: 1
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/1
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: NavigationUITests/testKeyboardVisibleNamingActions()
+TEST_DISPLAY_NAME: testKeyboardVisibleNamingActions()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift
+TEST_LINE_NUMBER: 282
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 1
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314 NavigationUITests/testKeyboardVisibleNamingActions(): XCTAssertFalse failed
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

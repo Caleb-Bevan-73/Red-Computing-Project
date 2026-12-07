@@ -1,0 +1,612 @@
+{
+  "scope": "Distinct phone-case passing coverage across batches; NOT one contiguous 48/48 or proof of no future flakiness.",
+  "coverage": {
+    "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()": {
+      "state": "passed",
+      "source": "integrityPhoneFinalTitleShareRun"
+    },
+    "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "BuildSharingUITests/testLargestTextShareAndImportPreview()": {
+      "state": "passed",
+      "source": "integrityPhoneTwoLayoutRun"
+    },
+    "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "BuildSharingUITests/testUnsupportedIncomingFileDoesNotChangeWorkspace()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "NavigationUITests/testKeyboardVisibleNamingActions()": {
+      "state": "passed",
+      "source": "integrityPhoneFinalRepeatRun"
+    },
+    "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testFailedStorageDoesNotOfferAutomaticOnboarding()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testLargeTextTourAndKeyboardNaming()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()": {
+      "state": "passed",
+      "source": "initial full phone console / independent xcresult 43/48"
+    },
+    "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testArticleAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()": {
+      "state": "passed",
+      "source": "integrityPhoneFiveRepairRun"
+    },
+    "RedComputingAccessibilityTests/testCompareAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()": {
+      "state": "passed",
+      "source": "integrityPhoneFiveRepairRun"
+    },
+    "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testLearnAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testNamingFieldHitRegion()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()": {
+      "state": "passed",
+      "source": "integrityPhoneFiveRepairRun"
+    },
+    "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()": {
+      "state": "passed",
+      "source": "integrityPhoneTwoLayoutRun"
+    },
+    "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testRAMFiltersLiveORANDDismissalAndReset()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    },
+    "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()": {
+      "state": "passed",
+      "source": "integrityPhoneThirtyRun"
+    }
+  },
+  "artifacts": {
+    "integrityPhoneFiveRepairRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 2,
+        "notRun": 0,
+        "passed": 3,
+        "skipped": 0,
+        "total": 5
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T20-21-07-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/8F47EFB5-FD7A-4366-867C-F13D2F0A0290.txt",
+      "results": [
+        {
+          "displayName": "testLargestTextShareAndImportPreview()",
+          "errorMessages": [
+            "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift:47 BuildSharingUITests/testLargestTextShareAndImportPreview(): failed - The control could not be fully exposed: Choose Processor"
+          ],
+          "identifier": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+          "state": "Failed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "errorMessages": [
+            "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:111 SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes(): failed - Could not expose Done Editing Search"
+          ],
+          "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "state": "Failed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testBackupWarningDoesNotHideCommittedSnapshot()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testPartialBuildNamingCopyAndCancel()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "5 tests: 3 passed, 2 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 5,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_20-21-07--0500.xcresult"
+    },
+    "integrityPhoneTwoLayoutRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 2,
+        "skipped": 0,
+        "total": 2
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T20-31-21-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/E7E95AEE-FD56-49E1-8E53-F897D237F49C.txt",
+      "results": [
+        {
+          "displayName": "testLargestTextShareAndImportPreview()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "2 tests: 2 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 2,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_20-31-21--0500.xcresult"
+    },
+    "integrityPhoneThirtyRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 1,
+        "notRun": 0,
+        "passed": 29,
+        "skipped": 0,
+        "total": 30
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T20-38-00-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/BA14DDB9-CFB4-4324-A094-ABD861B6690F.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [
+            "Red Computing/Red ComputingAccessibilityTests/BuildSharingUITests.swift:26 BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets(): XCTAssertTrue failed"
+          ],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Failed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testEmptySharingAndFilePickerCancellation()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testOpenImportedBuildFromAnotherTabProtectsDraft()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testUnsupportedIncomingFileDoesNotChangeWorkspace()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testUnsupportedIncomingFileDoesNotChangeWorkspace()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testOnboardingTourAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testMyBuildsAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testCompatibilityDisclosureAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testCompareAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLearnAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testFilterSheetsAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testArticleAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testProcessorSelectionAndRemoval()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testNamingSheetAccessibilityAudit()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testNamingFieldHitRegion()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testNamingFieldHitRegion()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLearnSearchAndEmptyResults()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextNamingActionsAndLongName()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testAppHeadingsScaleThroughLargestTextSize()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLoadFailureRemainsDiscoverable()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testStorageSurvivesProcessRelaunch()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testFutureStorageKeepsOtherTabsUsable()",
+          "errorMessages": [],
+          "identifier": "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testComponentScopeFilteringValidationAndHiddenSelection()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLearnCategoryMultiwordNavigationAndClear()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testRAMFiltersLiveORANDDismissalAndReset()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testRAMFiltersLiveORANDDismissalAndReset()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "errorMessages": [],
+          "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "30 tests: 29 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 30,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_20-38-00--0500.xcresult"
+    },
+    "integrityPhoneNativeShareRepairRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 1,
+        "skipped": 0,
+        "total": 1
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-09-01-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/40B48708-2601-4841-A37A-9A1F45ADF765.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "1 tests: 1 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 1,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_21-09-00--0500.xcresult"
+    },
+    "integrityPhoneFinalRepeatRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 2,
+        "skipped": 0,
+        "total": 2
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-10-29-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/FEE03C19-2547-47F9-9803-349CAB3F5409.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        },
+        {
+          "displayName": "testKeyboardVisibleNamingActions()",
+          "errorMessages": [],
+          "identifier": "NavigationUITests/testKeyboardVisibleNamingActions()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "2 tests: 2 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 2,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_21-10-29--0500.xcresult"
+    },
+    "integrityPhoneFinalTitleShareRun": {
+      "activeTestPlanName": "Red ComputingAccessibilityTests",
+      "counts": {
+        "expectedFailures": 0,
+        "failed": 0,
+        "notRun": 0,
+        "passed": 1,
+        "skipped": 0,
+        "total": 1
+      },
+      "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/test-console-log-2026-12-06T21-59-58-05-00.txt",
+      "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/8AB2B83B-8C4F-4070-AB96-6A51E952AE44.txt",
+      "results": [
+        {
+          "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+          "errorMessages": [],
+          "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+          "state": "Passed",
+          "targetName": "Red ComputingAccessibilityTests"
+        }
+      ],
+      "schemeName": "Red ComputingAccessibilityTests",
+      "summary": "1 tests: 1 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+      "totalResults": 1,
+      "truncated": false,
+      "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/B4CDE558-D25E-4729-8A26-B84D6D0040DB/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_21-59-57--0500.xcresult"
+    }
+  }
+}

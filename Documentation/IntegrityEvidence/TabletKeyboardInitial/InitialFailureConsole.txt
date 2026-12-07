@@ -1,0 +1,852 @@
+Test Red ComputingAccessibilityTests
+  Launch actions
+    Launch Red ComputingAccessibilityTests
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 06A90986-5008-44E3-8191-2544AB867F81
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPad (A16) (iPad15,7)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility iPad Disposable
+        notice:Successfully installed
+      
+      Launching Red ComputingAccessibilityTests
+        notice:Launching com.red-apps.Red-ComputingAccessibilityTests.xctrunner
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red ComputingAccessibilityTests-Runner.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red ComputingAccessibilityTests
+        notice:Process with pid 35532 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+    Launch Red Computing
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 06A90986-5008-44E3-8191-2544AB867F81
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPad (A16) (iPad15,7)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility iPad Disposable
+        notice:Successfully installed
+      
+      Launching Red Computing
+        notice:Launching com.red-apps.red-computing
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red Computing.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red Computing
+        notice:Process with pid 37376 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+  Generating coverage report
+    notice:Unable to find toolchain 'com.apple.dt.toolchain.Metal.32023.922.4'
+  
+    Downloading profiles from Red Computing Accessibility iPad Disposable
+      notice:Downloading profiles for com.red-apps.Red-ComputingAccessibilityTests.xctrunner from 1 directory
+      notice:Downloading profiles for com.red-apps.red-computing from 1 directory
+    
+    Merging 2 profiles using llvm-profdata (2100.4.1.1.0)
+    
+    Pre-processing target built products
+    
+    Processing source file data
+      notice:Archived line-level coverage for 68 file(s):
+      notice:Skipped 5 file(s) with no executable lines:
+    
+    Generating target entries
+      notice:Generating entry for target Red Computing.app
+      notice:Generating entry for target Red ComputingAccessibilityTests.xctest
+    
+  Test target Red ComputingAccessibilityTests
+    Red ComputingAccessibilityTests-Runner (35532)
+      [ConsoleFoundation] Initialization successful2026-12-06 18:09:25.092689-0500 [35532:6801734] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+      2026-12-06 18:09:25.242969-0500 [35532:6800441] [Default] Running tests...
+      2026-12-06 18:09:25.640147-0500 [35532:6800441] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+          t =      nans Interface orientation changed to Portrait
+      Test Suite 'Selected tests' started at 2026-12-06 18:09:30.900.
+      Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-06 18:09:30.909.
+      Test Suite 'NavigationUITests' started at 2026-12-06 18:09:30.909.
+      Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+          t =     0.13s Start Test at 2026-12-06 18:09:31.041
+          t =     0.71s Set Up
+          t =     0.72s     Setting device orientation to Portrait
+          t =     0.80s         Device orientation changed to Portrait
+          t =     0.95s         Wait for com.red-apps.red-computing to idle
+          t =     1.07s         Wait for com.apple.springboard to idle
+      objc[35532]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1082e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10831c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+          t =     1.19s Open com.red-apps.red-computing
+          t =     1.20s     Launch com.red-apps.red-computing
+          t =     1.21s         Terminate com.red-apps.red-computing:33795
+      2026-12-06 18:09:38.920139-0500 [35532:6800441] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+          t =     9.28s         Setting up automation session
+          t =    13.44s         Wait for com.red-apps.red-computing to idle
+          t =    19.25s Waiting 8.0s for "buildSectionJump" Button to exist
+          t =    20.26s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+          t =    20.26s         Checking existence of `"buildSectionJump" Button`
+          t =    20.50s Find the "buildSectionJump" Button
+          t =    20.58s Find the Window (First Match)
+          t =    20.63s Find the Target Application 'com.red-apps.red-computing'
+          t =    20.96s Find the "buildSectionJump" Button
+          t =    21.02s Find the "buildSectionJump" Button
+      NAVIGATION_PINNED_MENU app=(0.0, 0.0, 820.0, 1180.0) window=(0.0, 0.0, 820.0, 1180.0) frame=(24.0, 175.0, 772.0, 58.5) hittable=true
+          t =    21.11s Find the "buildSectionJump" Button
+          t =    21.19s Find the "buildSectionJump" Button
+          t =    21.24s Find the "buildSectionJump" Button
+          t =    21.44s Find the "buildSectionJump" Button
+          t =    21.60s Tap "buildSectionJump" Button
+          t =    21.60s     Wait for com.red-apps.red-computing to idle
+          t =    21.60s     Find the "buildSectionJump" Button
+          t =    21.66s     Check for interrupting elements affecting "buildSectionJump" Button
+          t =    21.97s         Wait for com.apple.springboard to idle
+          t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    22.11s     Synthesize event
+          t =    22.44s     Wait for com.red-apps.red-computing to idle
+          t =    22.62s Tap "Saved Builds" Button
+          t =    22.62s     Wait for com.red-apps.red-computing to idle
+          t =    23.93s     Find the "Saved Builds" Button
+          t =    23.99s     Check for interrupting elements affecting "folder" Button
+          t =    24.26s         Wait for com.apple.springboard to idle
+          t =    24.30s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    24.31s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    24.31s     Synthesize event
+          t =    24.75s     Wait for com.red-apps.red-computing to idle
+          t =    26.19s Waiting 8.0s for "Save" Button to exist
+          t =    27.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+          t =    27.23s         Checking existence of `"Save" Button`
+          t =    27.29s Find the "Save" Button
+          t =    27.34s Find the Window (First Match)
+          t =    27.35s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    27.54s Find the ScrollView (Element at index 0)
+          t =    27.71s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    27.90s Find the NavigationBar (Element at index 0)
+          t =    28.10s Find the "My Builds" NavigationBar
+          t =    28.26s Checking existence of `"buildSectionJump" Button`
+          t =    28.47s Find the "buildSectionJump" Button
+          t =    28.68s Find the "buildSectionJump" Button
+          t =    28.89s Get all elements bound by index for: Descendants matching type TabBar
+          t =    29.07s Checking existence of `Keyboard (First Match)`
+          t =    29.71s Find the "Save" Button
+          t =    29.94s Find the "Save" Button
+          t =    30.03s Tap "Save" Button
+          t =    30.03s     Wait for com.red-apps.red-computing to idle
+          t =    30.04s     Find the "Save" Button
+          t =    30.12s     Check for interrupting elements affecting "Save" Button
+          t =    30.76s         Wait for com.apple.springboard to idle
+          t =    30.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    30.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    30.86s     Synthesize event
+          t =    31.25s     Wait for com.red-apps.red-computing to idle
+          t =    31.93s Waiting 5.0s for "buildNameField" Any to exist
+          t =    32.98s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+          t =    32.98s         Checking existence of `"buildNameField" Any`
+          t =    33.17s Tap "buildNameField" Any
+          t =    33.17s     Wait for com.red-apps.red-computing to idle
+          t =    33.18s     Find the "buildNameField" Any
+          t =    33.32s     Check for interrupting elements affecting "buildNameField" TextField
+          t =    33.80s         Wait for com.apple.springboard to idle
+          t =    33.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    33.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    33.89s     Synthesize event
+          t =    34.22s     Wait for com.red-apps.red-computing to idle
+          t =    36.89s Type 'Visible Keyboard N...' into "buildNameField" TextField
+          t =    36.89s     Wait for com.red-apps.red-computing to idle
+          t =    37.15s     Find the "buildNameField" TextField
+          t =    37.47s     Check for interrupting elements affecting "buildNameField" TextField
+          t =    37.79s         Wait for com.apple.springboard to idle
+          t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    37.87s     Synthesize event
+          t =    38.55s     Wait for com.red-apps.red-computing to idle
+          t =    39.19s Find the "buildNameField" TextField
+          t =    39.39s Waiting 5.0s for Keyboard (First Match) to exist
+          t =    40.42s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+          t =    40.42s         Checking existence of `Keyboard (First Match)`
+          t =    41.52s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+          t =    41.52s     Find the Keyboard (First Match)
+          t =    41.60s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+          t =    41.66s Find the Window (First Match)
+          t =    41.67s Find the "cancelBuildName" Button
+          t =    42.13s Find the "cancelBuildName" Button
+          t =    42.85s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+          t =    42.89s Find the "submitBuildName" Button
+          t =    43.60s Find the "submitBuildName" Button
+          t =    44.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+          t =    44.84s Added attachment named 'Keyboard visible naming actions'
+          t =    44.85s Waiting 8.0s for "cancelBuildName" Button to exist
+          t =    45.88s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+          t =    45.88s         Checking existence of `"cancelBuildName" Button`
+          t =    46.16s Find the "cancelBuildName" Button
+          t =    46.27s Find the Window (First Match)
+          t =    46.29s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    46.65s Find the ScrollView (Element at index 0)
+          t =    47.11s Find the ScrollView (Element at index 1)
+          t =    47.57s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+          t =    47.84s Find the ScrollView (Element at index 2)
+          t =    48.47s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+          t =    48.92s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    49.60s Find the NavigationBar (Element at index 0)
+          t =    50.00s Find the "Save Build" NavigationBar
+          t =    50.28s Checking existence of `"buildSectionJump" Button`
+          t =    50.62s Find the "buildSectionJump" Button
+          t =    51.08s Get all elements bound by index for: Descendants matching type TabBar
+          t =    51.38s Checking existence of `Keyboard (First Match)`
+          t =    51.40s Find the Keyboard (First Match)
+          t =    51.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+          t =    51.46s Find the "cancelBuildName" Button
+          t =    51.58s Find the "cancelBuildName" Button
+          t =    51.68s Tap "cancelBuildName" Button
+          t =    51.68s     Wait for com.red-apps.red-computing to idle
+          t =    51.69s     Find the "cancelBuildName" Button
+          t =    51.80s     Check for interrupting elements affecting "cancelBuildName" Button
+          t =    52.27s         Wait for com.apple.springboard to idle
+          t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+          t =    52.52s     Synthesize event
+          t =    52.88s     Wait for com.red-apps.red-computing to idle
+          t =    54.66s Checking existence of `"Save Build" NavigationBar`
+      /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314: error: -[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions] : XCTAssertFalse failed
+          t =    56.65s Tear Down
+          t =    56.65s     Terminate com.red-apps.red-computing:37376
+          t =    57.70s     Setting device orientation to Portrait
+          t =    58.34s         Wait for com.apple.springboard to idle
+      Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+      Test Suite 'NavigationUITests' failed at 2026-12-06 18:10:30.043.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.134) seconds
+      Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-06 18:10:30.051.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.142) seconds
+      Test Suite 'Selected tests' failed at 2026-12-06 18:10:30.052.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.151) seconds
+    
+      Writing diagnostic log for test runner launch.
+        /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.06_18-08-58--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-66224178-DE36-4920-93D5-BAC25BE408EE-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-AD214B2A-C23B-43B0-940A-1B9B662CEA88/Session-Red ComputingAccessibilityTests-2026-12-06_180859-7aAI7g.log:notice:/Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.06_18-08-58--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-66224178-DE36-4920-93D5-BAC25BE408EE-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-AD214B2A-C23B-43B0-940A-1B9B662CEA88/Session-Red ComputingAccessibilityTests-2026-12-06_180859-7aAI7g.log
+      
+      Run test suite Selected tests
+        Summary: Test Suite 'Selected tests' failed at 2026-12-06 18:10:30.052.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.151) seconds
+
+        [ConsoleFoundation] Initialization successful2026-12-06 18:09:25.092689-0500 [35532:6801734] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+        2026-12-06 18:09:25.242969-0500 [35532:6800441] [Default] Running tests...
+        2026-12-06 18:09:25.640147-0500 [35532:6800441] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+            t =      nans Interface orientation changed to Portrait
+        Test Suite 'Selected tests' started at 2026-12-06 18:09:30.900.
+        Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-06 18:09:30.909.
+        Test Suite 'NavigationUITests' started at 2026-12-06 18:09:30.909.
+        Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+            t =     0.13s Start Test at 2026-12-06 18:09:31.041
+            t =     0.71s Set Up
+            t =     0.72s     Setting device orientation to Portrait
+            t =     0.80s         Device orientation changed to Portrait
+            t =     0.95s         Wait for com.red-apps.red-computing to idle
+            t =     1.07s         Wait for com.apple.springboard to idle
+        objc[35532]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1082e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10831c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+            t =     1.19s Open com.red-apps.red-computing
+            t =     1.20s     Launch com.red-apps.red-computing
+            t =     1.21s         Terminate com.red-apps.red-computing:33795
+        2026-12-06 18:09:38.920139-0500 [35532:6800441] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+            t =     9.28s         Setting up automation session
+            t =    13.44s         Wait for com.red-apps.red-computing to idle
+            t =    19.25s Waiting 8.0s for "buildSectionJump" Button to exist
+            t =    20.26s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+            t =    20.26s         Checking existence of `"buildSectionJump" Button`
+            t =    20.50s Find the "buildSectionJump" Button
+            t =    20.58s Find the Window (First Match)
+            t =    20.63s Find the Target Application 'com.red-apps.red-computing'
+            t =    20.96s Find the "buildSectionJump" Button
+            t =    21.02s Find the "buildSectionJump" Button
+        NAVIGATION_PINNED_MENU app=(0.0, 0.0, 820.0, 1180.0) window=(0.0, 0.0, 820.0, 1180.0) frame=(24.0, 175.0, 772.0, 58.5) hittable=true
+            t =    21.11s Find the "buildSectionJump" Button
+            t =    21.19s Find the "buildSectionJump" Button
+            t =    21.24s Find the "buildSectionJump" Button
+            t =    21.44s Find the "buildSectionJump" Button
+            t =    21.60s Tap "buildSectionJump" Button
+            t =    21.60s     Wait for com.red-apps.red-computing to idle
+            t =    21.60s     Find the "buildSectionJump" Button
+            t =    21.66s     Check for interrupting elements affecting "buildSectionJump" Button
+            t =    21.97s         Wait for com.apple.springboard to idle
+            t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    22.11s     Synthesize event
+            t =    22.44s     Wait for com.red-apps.red-computing to idle
+            t =    22.62s Tap "Saved Builds" Button
+            t =    22.62s     Wait for com.red-apps.red-computing to idle
+            t =    23.93s     Find the "Saved Builds" Button
+            t =    23.99s     Check for interrupting elements affecting "folder" Button
+            t =    24.26s         Wait for com.apple.springboard to idle
+            t =    24.30s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    24.31s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    24.31s     Synthesize event
+            t =    24.75s     Wait for com.red-apps.red-computing to idle
+            t =    26.19s Waiting 8.0s for "Save" Button to exist
+            t =    27.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+            t =    27.23s         Checking existence of `"Save" Button`
+            t =    27.29s Find the "Save" Button
+            t =    27.34s Find the Window (First Match)
+            t =    27.35s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    27.54s Find the ScrollView (Element at index 0)
+            t =    27.71s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    27.90s Find the NavigationBar (Element at index 0)
+            t =    28.10s Find the "My Builds" NavigationBar
+            t =    28.26s Checking existence of `"buildSectionJump" Button`
+            t =    28.47s Find the "buildSectionJump" Button
+            t =    28.68s Find the "buildSectionJump" Button
+            t =    28.89s Get all elements bound by index for: Descendants matching type TabBar
+            t =    29.07s Checking existence of `Keyboard (First Match)`
+            t =    29.71s Find the "Save" Button
+            t =    29.94s Find the "Save" Button
+            t =    30.03s Tap "Save" Button
+            t =    30.03s     Wait for com.red-apps.red-computing to idle
+            t =    30.04s     Find the "Save" Button
+            t =    30.12s     Check for interrupting elements affecting "Save" Button
+            t =    30.76s         Wait for com.apple.springboard to idle
+            t =    30.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    30.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    30.86s     Synthesize event
+            t =    31.25s     Wait for com.red-apps.red-computing to idle
+            t =    31.93s Waiting 5.0s for "buildNameField" Any to exist
+            t =    32.98s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+            t =    32.98s         Checking existence of `"buildNameField" Any`
+            t =    33.17s Tap "buildNameField" Any
+            t =    33.17s     Wait for com.red-apps.red-computing to idle
+            t =    33.18s     Find the "buildNameField" Any
+            t =    33.32s     Check for interrupting elements affecting "buildNameField" TextField
+            t =    33.80s         Wait for com.apple.springboard to idle
+            t =    33.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    33.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    33.89s     Synthesize event
+            t =    34.22s     Wait for com.red-apps.red-computing to idle
+            t =    36.89s Type 'Visible Keyboard N...' into "buildNameField" TextField
+            t =    36.89s     Wait for com.red-apps.red-computing to idle
+            t =    37.15s     Find the "buildNameField" TextField
+            t =    37.47s     Check for interrupting elements affecting "buildNameField" TextField
+            t =    37.79s         Wait for com.apple.springboard to idle
+            t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    37.87s     Synthesize event
+            t =    38.55s     Wait for com.red-apps.red-computing to idle
+            t =    39.19s Find the "buildNameField" TextField
+            t =    39.39s Waiting 5.0s for Keyboard (First Match) to exist
+            t =    40.42s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+            t =    40.42s         Checking existence of `Keyboard (First Match)`
+            t =    41.52s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+            t =    41.52s     Find the Keyboard (First Match)
+            t =    41.60s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+            t =    41.66s Find the Window (First Match)
+            t =    41.67s Find the "cancelBuildName" Button
+            t =    42.13s Find the "cancelBuildName" Button
+            t =    42.85s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+            t =    42.89s Find the "submitBuildName" Button
+            t =    43.60s Find the "submitBuildName" Button
+            t =    44.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+            t =    44.84s Added attachment named 'Keyboard visible naming actions'
+            t =    44.85s Waiting 8.0s for "cancelBuildName" Button to exist
+            t =    45.88s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+            t =    45.88s         Checking existence of `"cancelBuildName" Button`
+            t =    46.16s Find the "cancelBuildName" Button
+            t =    46.27s Find the Window (First Match)
+            t =    46.29s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    46.65s Find the ScrollView (Element at index 0)
+            t =    47.11s Find the ScrollView (Element at index 1)
+            t =    47.57s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+            t =    47.84s Find the ScrollView (Element at index 2)
+            t =    48.47s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+            t =    48.92s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    49.60s Find the NavigationBar (Element at index 0)
+            t =    50.00s Find the "Save Build" NavigationBar
+            t =    50.28s Checking existence of `"buildSectionJump" Button`
+            t =    50.62s Find the "buildSectionJump" Button
+            t =    51.08s Get all elements bound by index for: Descendants matching type TabBar
+            t =    51.38s Checking existence of `Keyboard (First Match)`
+            t =    51.40s Find the Keyboard (First Match)
+            t =    51.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+            t =    51.46s Find the "cancelBuildName" Button
+            t =    51.58s Find the "cancelBuildName" Button
+            t =    51.68s Tap "cancelBuildName" Button
+            t =    51.68s     Wait for com.red-apps.red-computing to idle
+            t =    51.69s     Find the "cancelBuildName" Button
+            t =    51.80s     Check for interrupting elements affecting "cancelBuildName" Button
+            t =    52.27s         Wait for com.apple.springboard to idle
+            t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+            t =    52.52s     Synthesize event
+            t =    52.88s     Wait for com.red-apps.red-computing to idle
+            t =    54.66s Checking existence of `"Save Build" NavigationBar`
+        /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314: error: -[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions] : XCTAssertFalse failed
+            t =    56.65s Tear Down
+            t =    56.65s     Terminate com.red-apps.red-computing:37376
+            t =    57.70s     Setting device orientation to Portrait
+            t =    58.34s         Wait for com.apple.springboard to idle
+        Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+        Test Suite 'NavigationUITests' failed at 2026-12-06 18:10:30.043.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.134) seconds
+        Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-06 18:10:30.051.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.142) seconds
+        Test Suite 'Selected tests' failed at 2026-12-06 18:10:30.052.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.151) seconds
+      
+        Run test suite Red ComputingAccessibilityTests.xctest
+          Summary: Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-06 18:10:30.051.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.142) seconds
+
+          Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-06 18:09:30.909.
+          Test Suite 'NavigationUITests' started at 2026-12-06 18:09:30.909.
+          Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+              t =     0.13s Start Test at 2026-12-06 18:09:31.041
+              t =     0.71s Set Up
+              t =     0.72s     Setting device orientation to Portrait
+              t =     0.80s         Device orientation changed to Portrait
+              t =     0.95s         Wait for com.red-apps.red-computing to idle
+              t =     1.07s         Wait for com.apple.springboard to idle
+          objc[35532]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1082e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10831c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+              t =     1.19s Open com.red-apps.red-computing
+              t =     1.20s     Launch com.red-apps.red-computing
+              t =     1.21s         Terminate com.red-apps.red-computing:33795
+          2026-12-06 18:09:38.920139-0500 [35532:6800441] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+              t =     9.28s         Setting up automation session
+              t =    13.44s         Wait for com.red-apps.red-computing to idle
+              t =    19.25s Waiting 8.0s for "buildSectionJump" Button to exist
+              t =    20.26s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+              t =    20.26s         Checking existence of `"buildSectionJump" Button`
+              t =    20.50s Find the "buildSectionJump" Button
+              t =    20.58s Find the Window (First Match)
+              t =    20.63s Find the Target Application 'com.red-apps.red-computing'
+              t =    20.96s Find the "buildSectionJump" Button
+              t =    21.02s Find the "buildSectionJump" Button
+          NAVIGATION_PINNED_MENU app=(0.0, 0.0, 820.0, 1180.0) window=(0.0, 0.0, 820.0, 1180.0) frame=(24.0, 175.0, 772.0, 58.5) hittable=true
+              t =    21.11s Find the "buildSectionJump" Button
+              t =    21.19s Find the "buildSectionJump" Button
+              t =    21.24s Find the "buildSectionJump" Button
+              t =    21.44s Find the "buildSectionJump" Button
+              t =    21.60s Tap "buildSectionJump" Button
+              t =    21.60s     Wait for com.red-apps.red-computing to idle
+              t =    21.60s     Find the "buildSectionJump" Button
+              t =    21.66s     Check for interrupting elements affecting "buildSectionJump" Button
+              t =    21.97s         Wait for com.apple.springboard to idle
+              t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    22.11s     Synthesize event
+              t =    22.44s     Wait for com.red-apps.red-computing to idle
+              t =    22.62s Tap "Saved Builds" Button
+              t =    22.62s     Wait for com.red-apps.red-computing to idle
+              t =    23.93s     Find the "Saved Builds" Button
+              t =    23.99s     Check for interrupting elements affecting "folder" Button
+              t =    24.26s         Wait for com.apple.springboard to idle
+              t =    24.30s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    24.31s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    24.31s     Synthesize event
+              t =    24.75s     Wait for com.red-apps.red-computing to idle
+              t =    26.19s Waiting 8.0s for "Save" Button to exist
+              t =    27.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+              t =    27.23s         Checking existence of `"Save" Button`
+              t =    27.29s Find the "Save" Button
+              t =    27.34s Find the Window (First Match)
+              t =    27.35s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    27.54s Find the ScrollView (Element at index 0)
+              t =    27.71s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    27.90s Find the NavigationBar (Element at index 0)
+              t =    28.10s Find the "My Builds" NavigationBar
+              t =    28.26s Checking existence of `"buildSectionJump" Button`
+              t =    28.47s Find the "buildSectionJump" Button
+              t =    28.68s Find the "buildSectionJump" Button
+              t =    28.89s Get all elements bound by index for: Descendants matching type TabBar
+              t =    29.07s Checking existence of `Keyboard (First Match)`
+              t =    29.71s Find the "Save" Button
+              t =    29.94s Find the "Save" Button
+              t =    30.03s Tap "Save" Button
+              t =    30.03s     Wait for com.red-apps.red-computing to idle
+              t =    30.04s     Find the "Save" Button
+              t =    30.12s     Check for interrupting elements affecting "Save" Button
+              t =    30.76s         Wait for com.apple.springboard to idle
+              t =    30.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    30.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    30.86s     Synthesize event
+              t =    31.25s     Wait for com.red-apps.red-computing to idle
+              t =    31.93s Waiting 5.0s for "buildNameField" Any to exist
+              t =    32.98s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+              t =    32.98s         Checking existence of `"buildNameField" Any`
+              t =    33.17s Tap "buildNameField" Any
+              t =    33.17s     Wait for com.red-apps.red-computing to idle
+              t =    33.18s     Find the "buildNameField" Any
+              t =    33.32s     Check for interrupting elements affecting "buildNameField" TextField
+              t =    33.80s         Wait for com.apple.springboard to idle
+              t =    33.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    33.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    33.89s     Synthesize event
+              t =    34.22s     Wait for com.red-apps.red-computing to idle
+              t =    36.89s Type 'Visible Keyboard N...' into "buildNameField" TextField
+              t =    36.89s     Wait for com.red-apps.red-computing to idle
+              t =    37.15s     Find the "buildNameField" TextField
+              t =    37.47s     Check for interrupting elements affecting "buildNameField" TextField
+              t =    37.79s         Wait for com.apple.springboard to idle
+              t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    37.87s     Synthesize event
+              t =    38.55s     Wait for com.red-apps.red-computing to idle
+              t =    39.19s Find the "buildNameField" TextField
+              t =    39.39s Waiting 5.0s for Keyboard (First Match) to exist
+              t =    40.42s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+              t =    40.42s         Checking existence of `Keyboard (First Match)`
+              t =    41.52s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+              t =    41.52s     Find the Keyboard (First Match)
+              t =    41.60s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+              t =    41.66s Find the Window (First Match)
+              t =    41.67s Find the "cancelBuildName" Button
+              t =    42.13s Find the "cancelBuildName" Button
+              t =    42.85s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+              t =    42.89s Find the "submitBuildName" Button
+              t =    43.60s Find the "submitBuildName" Button
+              t =    44.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+              t =    44.84s Added attachment named 'Keyboard visible naming actions'
+              t =    44.85s Waiting 8.0s for "cancelBuildName" Button to exist
+              t =    45.88s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+              t =    45.88s         Checking existence of `"cancelBuildName" Button`
+              t =    46.16s Find the "cancelBuildName" Button
+              t =    46.27s Find the Window (First Match)
+              t =    46.29s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    46.65s Find the ScrollView (Element at index 0)
+              t =    47.11s Find the ScrollView (Element at index 1)
+              t =    47.57s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+              t =    47.84s Find the ScrollView (Element at index 2)
+              t =    48.47s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+              t =    48.92s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    49.60s Find the NavigationBar (Element at index 0)
+              t =    50.00s Find the "Save Build" NavigationBar
+              t =    50.28s Checking existence of `"buildSectionJump" Button`
+              t =    50.62s Find the "buildSectionJump" Button
+              t =    51.08s Get all elements bound by index for: Descendants matching type TabBar
+              t =    51.38s Checking existence of `Keyboard (First Match)`
+              t =    51.40s Find the Keyboard (First Match)
+              t =    51.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+              t =    51.46s Find the "cancelBuildName" Button
+              t =    51.58s Find the "cancelBuildName" Button
+              t =    51.68s Tap "cancelBuildName" Button
+              t =    51.68s     Wait for com.red-apps.red-computing to idle
+              t =    51.69s     Find the "cancelBuildName" Button
+              t =    51.80s     Check for interrupting elements affecting "cancelBuildName" Button
+              t =    52.27s         Wait for com.apple.springboard to idle
+              t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+              t =    52.52s     Synthesize event
+              t =    52.88s     Wait for com.red-apps.red-computing to idle
+              t =    54.66s Checking existence of `"Save Build" NavigationBar`
+          /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314: error: -[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions] : XCTAssertFalse failed
+              t =    56.65s Tear Down
+              t =    56.65s     Terminate com.red-apps.red-computing:37376
+              t =    57.70s     Setting device orientation to Portrait
+              t =    58.34s         Wait for com.apple.springboard to idle
+          Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+          Test Suite 'NavigationUITests' failed at 2026-12-06 18:10:30.043.
+          	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.134) seconds
+          Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-06 18:10:30.051.
+          	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.142) seconds
+        
+          Run test suite NavigationUITests
+            Summary: Test Suite 'NavigationUITests' failed at 2026-12-06 18:10:30.043.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.134) seconds
+
+            Test Suite 'NavigationUITests' started at 2026-12-06 18:09:30.909.
+            Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+                t =     0.13s Start Test at 2026-12-06 18:09:31.041
+                t =     0.71s Set Up
+                t =     0.72s     Setting device orientation to Portrait
+                t =     0.80s         Device orientation changed to Portrait
+                t =     0.95s         Wait for com.red-apps.red-computing to idle
+                t =     1.07s         Wait for com.apple.springboard to idle
+            objc[35532]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1082e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10831c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                t =     1.19s Open com.red-apps.red-computing
+                t =     1.20s     Launch com.red-apps.red-computing
+                t =     1.21s         Terminate com.red-apps.red-computing:33795
+            2026-12-06 18:09:38.920139-0500 [35532:6800441] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                t =     9.28s         Setting up automation session
+                t =    13.44s         Wait for com.red-apps.red-computing to idle
+                t =    19.25s Waiting 8.0s for "buildSectionJump" Button to exist
+                t =    20.26s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+                t =    20.26s         Checking existence of `"buildSectionJump" Button`
+                t =    20.50s Find the "buildSectionJump" Button
+                t =    20.58s Find the Window (First Match)
+                t =    20.63s Find the Target Application 'com.red-apps.red-computing'
+                t =    20.96s Find the "buildSectionJump" Button
+                t =    21.02s Find the "buildSectionJump" Button
+            NAVIGATION_PINNED_MENU app=(0.0, 0.0, 820.0, 1180.0) window=(0.0, 0.0, 820.0, 1180.0) frame=(24.0, 175.0, 772.0, 58.5) hittable=true
+                t =    21.11s Find the "buildSectionJump" Button
+                t =    21.19s Find the "buildSectionJump" Button
+                t =    21.24s Find the "buildSectionJump" Button
+                t =    21.44s Find the "buildSectionJump" Button
+                t =    21.60s Tap "buildSectionJump" Button
+                t =    21.60s     Wait for com.red-apps.red-computing to idle
+                t =    21.60s     Find the "buildSectionJump" Button
+                t =    21.66s     Check for interrupting elements affecting "buildSectionJump" Button
+                t =    21.97s         Wait for com.apple.springboard to idle
+                t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    22.11s     Synthesize event
+                t =    22.44s     Wait for com.red-apps.red-computing to idle
+                t =    22.62s Tap "Saved Builds" Button
+                t =    22.62s     Wait for com.red-apps.red-computing to idle
+                t =    23.93s     Find the "Saved Builds" Button
+                t =    23.99s     Check for interrupting elements affecting "folder" Button
+                t =    24.26s         Wait for com.apple.springboard to idle
+                t =    24.30s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    24.31s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    24.31s     Synthesize event
+                t =    24.75s     Wait for com.red-apps.red-computing to idle
+                t =    26.19s Waiting 8.0s for "Save" Button to exist
+                t =    27.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+                t =    27.23s         Checking existence of `"Save" Button`
+                t =    27.29s Find the "Save" Button
+                t =    27.34s Find the Window (First Match)
+                t =    27.35s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    27.54s Find the ScrollView (Element at index 0)
+                t =    27.71s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    27.90s Find the NavigationBar (Element at index 0)
+                t =    28.10s Find the "My Builds" NavigationBar
+                t =    28.26s Checking existence of `"buildSectionJump" Button`
+                t =    28.47s Find the "buildSectionJump" Button
+                t =    28.68s Find the "buildSectionJump" Button
+                t =    28.89s Get all elements bound by index for: Descendants matching type TabBar
+                t =    29.07s Checking existence of `Keyboard (First Match)`
+                t =    29.71s Find the "Save" Button
+                t =    29.94s Find the "Save" Button
+                t =    30.03s Tap "Save" Button
+                t =    30.03s     Wait for com.red-apps.red-computing to idle
+                t =    30.04s     Find the "Save" Button
+                t =    30.12s     Check for interrupting elements affecting "Save" Button
+                t =    30.76s         Wait for com.apple.springboard to idle
+                t =    30.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    30.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    30.86s     Synthesize event
+                t =    31.25s     Wait for com.red-apps.red-computing to idle
+                t =    31.93s Waiting 5.0s for "buildNameField" Any to exist
+                t =    32.98s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+                t =    32.98s         Checking existence of `"buildNameField" Any`
+                t =    33.17s Tap "buildNameField" Any
+                t =    33.17s     Wait for com.red-apps.red-computing to idle
+                t =    33.18s     Find the "buildNameField" Any
+                t =    33.32s     Check for interrupting elements affecting "buildNameField" TextField
+                t =    33.80s         Wait for com.apple.springboard to idle
+                t =    33.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    33.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    33.89s     Synthesize event
+                t =    34.22s     Wait for com.red-apps.red-computing to idle
+                t =    36.89s Type 'Visible Keyboard N...' into "buildNameField" TextField
+                t =    36.89s     Wait for com.red-apps.red-computing to idle
+                t =    37.15s     Find the "buildNameField" TextField
+                t =    37.47s     Check for interrupting elements affecting "buildNameField" TextField
+                t =    37.79s         Wait for com.apple.springboard to idle
+                t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    37.87s     Synthesize event
+                t =    38.55s     Wait for com.red-apps.red-computing to idle
+                t =    39.19s Find the "buildNameField" TextField
+                t =    39.39s Waiting 5.0s for Keyboard (First Match) to exist
+                t =    40.42s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+                t =    40.42s         Checking existence of `Keyboard (First Match)`
+                t =    41.52s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+                t =    41.52s     Find the Keyboard (First Match)
+                t =    41.60s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                t =    41.66s Find the Window (First Match)
+                t =    41.67s Find the "cancelBuildName" Button
+                t =    42.13s Find the "cancelBuildName" Button
+                t =    42.85s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                t =    42.89s Find the "submitBuildName" Button
+                t =    43.60s Find the "submitBuildName" Button
+                t =    44.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                t =    44.84s Added attachment named 'Keyboard visible naming actions'
+                t =    44.85s Waiting 8.0s for "cancelBuildName" Button to exist
+                t =    45.88s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+                t =    45.88s         Checking existence of `"cancelBuildName" Button`
+                t =    46.16s Find the "cancelBuildName" Button
+                t =    46.27s Find the Window (First Match)
+                t =    46.29s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    46.65s Find the ScrollView (Element at index 0)
+                t =    47.11s Find the ScrollView (Element at index 1)
+                t =    47.57s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+                t =    47.84s Find the ScrollView (Element at index 2)
+                t =    48.47s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+                t =    48.92s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    49.60s Find the NavigationBar (Element at index 0)
+                t =    50.00s Find the "Save Build" NavigationBar
+                t =    50.28s Checking existence of `"buildSectionJump" Button`
+                t =    50.62s Find the "buildSectionJump" Button
+                t =    51.08s Get all elements bound by index for: Descendants matching type TabBar
+                t =    51.38s Checking existence of `Keyboard (First Match)`
+                t =    51.40s Find the Keyboard (First Match)
+                t =    51.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                t =    51.46s Find the "cancelBuildName" Button
+                t =    51.58s Find the "cancelBuildName" Button
+                t =    51.68s Tap "cancelBuildName" Button
+                t =    51.68s     Wait for com.red-apps.red-computing to idle
+                t =    51.69s     Find the "cancelBuildName" Button
+                t =    51.80s     Check for interrupting elements affecting "cancelBuildName" Button
+                t =    52.27s         Wait for com.apple.springboard to idle
+                t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                t =    52.52s     Synthesize event
+                t =    52.88s     Wait for com.red-apps.red-computing to idle
+                t =    54.66s Checking existence of `"Save Build" NavigationBar`
+            /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314: error: -[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions] : XCTAssertFalse failed
+                t =    56.65s Tear Down
+                t =    56.65s     Terminate com.red-apps.red-computing:37376
+                t =    57.70s     Setting device orientation to Portrait
+                t =    58.34s         Wait for com.apple.springboard to idle
+            Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+            Test Suite 'NavigationUITests' failed at 2026-12-06 18:10:30.043.
+            	 Executed 1 test, with 1 failure (0 unexpected) in 58.997 (59.134) seconds
+          
+            Run test case testKeyboardVisibleNamingActions()
+              Summary:     t =    56.65s Tear Down
+    t =    56.65s     Terminate com.red-apps.red-computing:37376
+    t =    57.70s     Setting device orientation to Portrait
+    t =    58.34s         Wait for com.apple.springboard to idle
+Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+
+              Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+                  t =     0.13s Start Test at 2026-12-06 18:09:31.041
+                  t =     0.71s Set Up
+                  t =     0.72s     Setting device orientation to Portrait
+                  t =     0.80s         Device orientation changed to Portrait
+                  t =     0.95s         Wait for com.red-apps.red-computing to idle
+                  t =     1.07s         Wait for com.apple.springboard to idle
+              objc[35532]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1082e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10831c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                  t =     1.19s Open com.red-apps.red-computing
+                  t =     1.20s     Launch com.red-apps.red-computing
+                  t =     1.21s         Terminate com.red-apps.red-computing:33795
+              2026-12-06 18:09:38.920139-0500 [35532:6800441] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                  t =     9.28s         Setting up automation session
+                  t =    13.44s         Wait for com.red-apps.red-computing to idle
+                  t =    19.25s Waiting 8.0s for "buildSectionJump" Button to exist
+                  t =    20.26s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+                  t =    20.26s         Checking existence of `"buildSectionJump" Button`
+                  t =    20.50s Find the "buildSectionJump" Button
+                  t =    20.58s Find the Window (First Match)
+                  t =    20.63s Find the Target Application 'com.red-apps.red-computing'
+                  t =    20.96s Find the "buildSectionJump" Button
+                  t =    21.02s Find the "buildSectionJump" Button
+              NAVIGATION_PINNED_MENU app=(0.0, 0.0, 820.0, 1180.0) window=(0.0, 0.0, 820.0, 1180.0) frame=(24.0, 175.0, 772.0, 58.5) hittable=true
+                  t =    21.11s Find the "buildSectionJump" Button
+                  t =    21.19s Find the "buildSectionJump" Button
+                  t =    21.24s Find the "buildSectionJump" Button
+                  t =    21.44s Find the "buildSectionJump" Button
+                  t =    21.60s Tap "buildSectionJump" Button
+                  t =    21.60s     Wait for com.red-apps.red-computing to idle
+                  t =    21.60s     Find the "buildSectionJump" Button
+                  t =    21.66s     Check for interrupting elements affecting "buildSectionJump" Button
+                  t =    21.97s         Wait for com.apple.springboard to idle
+                  t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    22.09s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    22.11s     Synthesize event
+                  t =    22.44s     Wait for com.red-apps.red-computing to idle
+                  t =    22.62s Tap "Saved Builds" Button
+                  t =    22.62s     Wait for com.red-apps.red-computing to idle
+                  t =    23.93s     Find the "Saved Builds" Button
+                  t =    23.99s     Check for interrupting elements affecting "folder" Button
+                  t =    24.26s         Wait for com.apple.springboard to idle
+                  t =    24.30s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    24.31s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    24.31s     Synthesize event
+                  t =    24.75s     Wait for com.red-apps.red-computing to idle
+                  t =    26.19s Waiting 8.0s for "Save" Button to exist
+                  t =    27.23s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+                  t =    27.23s         Checking existence of `"Save" Button`
+                  t =    27.29s Find the "Save" Button
+                  t =    27.34s Find the Window (First Match)
+                  t =    27.35s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    27.54s Find the ScrollView (Element at index 0)
+                  t =    27.71s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    27.90s Find the NavigationBar (Element at index 0)
+                  t =    28.10s Find the "My Builds" NavigationBar
+                  t =    28.26s Checking existence of `"buildSectionJump" Button`
+                  t =    28.47s Find the "buildSectionJump" Button
+                  t =    28.68s Find the "buildSectionJump" Button
+                  t =    28.89s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    29.07s Checking existence of `Keyboard (First Match)`
+                  t =    29.71s Find the "Save" Button
+                  t =    29.94s Find the "Save" Button
+                  t =    30.03s Tap "Save" Button
+                  t =    30.03s     Wait for com.red-apps.red-computing to idle
+                  t =    30.04s     Find the "Save" Button
+                  t =    30.12s     Check for interrupting elements affecting "Save" Button
+                  t =    30.76s         Wait for com.apple.springboard to idle
+                  t =    30.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    30.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    30.86s     Synthesize event
+                  t =    31.25s     Wait for com.red-apps.red-computing to idle
+                  t =    31.93s Waiting 5.0s for "buildNameField" Any to exist
+                  t =    32.98s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+                  t =    32.98s         Checking existence of `"buildNameField" Any`
+                  t =    33.17s Tap "buildNameField" Any
+                  t =    33.17s     Wait for com.red-apps.red-computing to idle
+                  t =    33.18s     Find the "buildNameField" Any
+                  t =    33.32s     Check for interrupting elements affecting "buildNameField" TextField
+                  t =    33.80s         Wait for com.apple.springboard to idle
+                  t =    33.84s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    33.85s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    33.89s     Synthesize event
+                  t =    34.22s     Wait for com.red-apps.red-computing to idle
+                  t =    36.89s Type 'Visible Keyboard N...' into "buildNameField" TextField
+                  t =    36.89s     Wait for com.red-apps.red-computing to idle
+                  t =    37.15s     Find the "buildNameField" TextField
+                  t =    37.47s     Check for interrupting elements affecting "buildNameField" TextField
+                  t =    37.79s         Wait for com.apple.springboard to idle
+                  t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    37.83s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    37.87s     Synthesize event
+                  t =    38.55s     Wait for com.red-apps.red-computing to idle
+                  t =    39.19s Find the "buildNameField" TextField
+                  t =    39.39s Waiting 5.0s for Keyboard (First Match) to exist
+                  t =    40.42s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+                  t =    40.42s         Checking existence of `Keyboard (First Match)`
+                  t =    41.52s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+                  t =    41.52s     Find the Keyboard (First Match)
+                  t =    41.60s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                  t =    41.66s Find the Window (First Match)
+                  t =    41.67s Find the "cancelBuildName" Button
+                  t =    42.13s Find the "cancelBuildName" Button
+                  t =    42.85s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                  t =    42.89s Find the "submitBuildName" Button
+                  t =    43.60s Find the "submitBuildName" Button
+                  t =    44.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                  t =    44.84s Added attachment named 'Keyboard visible naming actions'
+                  t =    44.85s Waiting 8.0s for "cancelBuildName" Button to exist
+                  t =    45.88s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+                  t =    45.88s         Checking existence of `"cancelBuildName" Button`
+                  t =    46.16s Find the "cancelBuildName" Button
+                  t =    46.27s Find the Window (First Match)
+                  t =    46.29s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    46.65s Find the ScrollView (Element at index 0)
+                  t =    47.11s Find the ScrollView (Element at index 1)
+                  t =    47.57s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+                  t =    47.84s Find the ScrollView (Element at index 2)
+                  t =    48.47s Find the ScrollView at {{120.0, 91.5}, {580.0, 660.0}}
+                  t =    48.92s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    49.60s Find the NavigationBar (Element at index 0)
+                  t =    50.00s Find the "Save Build" NavigationBar
+                  t =    50.28s Checking existence of `"buildSectionJump" Button`
+                  t =    50.62s Find the "buildSectionJump" Button
+                  t =    51.08s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    51.38s Checking existence of `Keyboard (First Match)`
+                  t =    51.40s Find the Keyboard (First Match)
+                  t =    51.43s Find the Keyboard at {{0.0, 898.0}, {820.0, 279.0}}
+                  t =    51.46s Find the "cancelBuildName" Button
+                  t =    51.58s Find the "cancelBuildName" Button
+                  t =    51.68s Tap "cancelBuildName" Button
+                  t =    51.68s     Wait for com.red-apps.red-computing to idle
+                  t =    51.69s     Find the "cancelBuildName" Button
+                  t =    51.80s     Check for interrupting elements affecting "cancelBuildName" Button
+                  t =    52.27s         Wait for com.apple.springboard to idle
+                  t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    52.51s Ignoring failure to get hierarchy for remote element in process 33226 (Error getting main window kAXErrorServerNotFound)
+                  t =    52.52s     Synthesize event
+                  t =    52.88s     Wait for com.red-apps.red-computing to idle
+                  t =    54.66s Checking existence of `"Save Build" NavigationBar`
+              /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:314: error: -[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions] : XCTAssertFalse failed
+                  t =    56.65s Tear Down
+                  t =    56.65s     Terminate com.red-apps.red-computing:37376
+                  t =    57.70s     Setting device orientation to Portrait
+                  t =    58.34s         Wait for com.apple.springboard to idle
+              Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' failed (58.997 seconds).
+              /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:test failure:XCTAssertFalse failed
+            
+** TEST FINISHED **

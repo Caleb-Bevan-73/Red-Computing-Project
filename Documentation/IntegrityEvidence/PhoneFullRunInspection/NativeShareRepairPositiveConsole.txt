@@ -1,0 +1,223 @@
+  Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+      t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+      t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+      t =    43.36s         Checking existence of `"ActivityListView" Other`
+      t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+      t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+      t =    44.72s     Find the "PopoverDismissRegion" Other
+      t =    44.76s Tap "PopoverDismissRegion" Other
+      t =    44.77s     Find the "PopoverDismissRegion" Other
+      t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+      t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+      t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+      t =    46.94s         Checking existence of `"ActivityListView" Other`
+      t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+      t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+      t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+      t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+      t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+      t =    52.22s         Checking existence of `"ActivityListView" Other`
+      t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+      t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+      t =    53.53s     Find the "PopoverDismissRegion" Other
+      t =    53.56s Tap "PopoverDismissRegion" Other
+      t =    53.57s     Find the "PopoverDismissRegion" Other
+      t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+      t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+      t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+      t =    55.60s         Checking existence of `"ActivityListView" Other`
+      t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+      t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+      t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+  Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+      Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+          t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+          t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+          t =    43.36s         Checking existence of `"ActivityListView" Other`
+          t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+          t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+          t =    44.72s     Find the "PopoverDismissRegion" Other
+          t =    44.76s Tap "PopoverDismissRegion" Other
+          t =    44.77s     Find the "PopoverDismissRegion" Other
+          t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+          t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+          t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+          t =    46.94s         Checking existence of `"ActivityListView" Other`
+          t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+          t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+          t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+          t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+          t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+          t =    52.22s         Checking existence of `"ActivityListView" Other`
+          t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+          t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+          t =    53.53s     Find the "PopoverDismissRegion" Other
+          t =    53.56s Tap "PopoverDismissRegion" Other
+          t =    53.57s     Find the "PopoverDismissRegion" Other
+          t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+          t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+          t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+          t =    55.60s         Checking existence of `"ActivityListView" Other`
+          t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+          t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+          t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+      Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+        Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+            t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+            t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+            t =    43.36s         Checking existence of `"ActivityListView" Other`
+            t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+            t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+            t =    44.72s     Find the "PopoverDismissRegion" Other
+            t =    44.76s Tap "PopoverDismissRegion" Other
+            t =    44.77s     Find the "PopoverDismissRegion" Other
+            t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+            t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+            t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+            t =    46.94s         Checking existence of `"ActivityListView" Other`
+            t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+            t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+            t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+            t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+            t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+            t =    52.22s         Checking existence of `"ActivityListView" Other`
+            t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+            t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+            t =    53.53s     Find the "PopoverDismissRegion" Other
+            t =    53.56s Tap "PopoverDismissRegion" Other
+            t =    53.57s     Find the "PopoverDismissRegion" Other
+            t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+            t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+            t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+            t =    55.60s         Checking existence of `"ActivityListView" Other`
+            t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+            t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+            t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+        Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+          Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+              t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+              t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+              t =    43.36s         Checking existence of `"ActivityListView" Other`
+              t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+              t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+              t =    44.72s     Find the "PopoverDismissRegion" Other
+              t =    44.76s Tap "PopoverDismissRegion" Other
+              t =    44.77s     Find the "PopoverDismissRegion" Other
+              t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+              t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+              t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+              t =    46.94s         Checking existence of `"ActivityListView" Other`
+              t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+              t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+              t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+              t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+              t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+              t =    52.22s         Checking existence of `"ActivityListView" Other`
+              t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+              t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+              t =    53.53s     Find the "PopoverDismissRegion" Other
+              t =    53.56s Tap "PopoverDismissRegion" Other
+              t =    53.57s     Find the "PopoverDismissRegion" Other
+              t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+              t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+              t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+              t =    55.60s         Checking existence of `"ActivityListView" Other`
+              t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+              t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+              t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+          Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+            Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+                t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+                t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+                t =    43.36s         Checking existence of `"ActivityListView" Other`
+                t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+                t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+                t =    44.72s     Find the "PopoverDismissRegion" Other
+                t =    44.76s Tap "PopoverDismissRegion" Other
+                t =    44.77s     Find the "PopoverDismissRegion" Other
+                t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+                t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+                t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+                t =    46.94s         Checking existence of `"ActivityListView" Other`
+                t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+                t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+                t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+                t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+                t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+                t =    52.22s         Checking existence of `"ActivityListView" Other`
+                t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+                t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+                t =    53.53s     Find the "PopoverDismissRegion" Other
+                t =    53.56s Tap "PopoverDismissRegion" Other
+                t =    53.57s     Find the "PopoverDismissRegion" Other
+                t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+                t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+                t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+                t =    55.60s         Checking existence of `"ActivityListView" Other`
+                t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+                t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+                t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+            Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+    t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+    t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+    t =    43.36s         Checking existence of `"ActivityListView" Other`
+    t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+    t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+    t =    44.72s     Find the "PopoverDismissRegion" Other
+    t =    44.76s Tap "PopoverDismissRegion" Other
+    t =    44.77s     Find the "PopoverDismissRegion" Other
+    t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+    t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+    t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+    t =    46.94s         Checking existence of `"ActivityListView" Other`
+    t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+    t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+    t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+    t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+    t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+    t =    52.22s         Checking existence of `"ActivityListView" Other`
+    t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+    t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+    t =    53.53s     Find the "PopoverDismissRegion" Other
+    t =    53.56s Tap "PopoverDismissRegion" Other
+    t =    53.57s     Find the "PopoverDismissRegion" Other
+    t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+    t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+    t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+    t =    55.60s         Checking existence of `"ActivityListView" Other`
+    t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+    t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+    t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).
+              Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' started.
+                  t =    42.33s Waiting 5.0s for "ActivityListView" Other to exist
+                  t =    43.35s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+                  t =    43.36s         Checking existence of `"ActivityListView" Other`
+                  t =    43.68s Checking existence of `"PopoverDismissRegion" Other`
+                  t =    44.72s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+                  t =    44.72s     Find the "PopoverDismissRegion" Other
+                  t =    44.76s Tap "PopoverDismissRegion" Other
+                  t =    44.77s     Find the "PopoverDismissRegion" Other
+                  t =    44.79s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+                  t =    45.90s Waiting 5.0s for "ActivityListView" Other to not exist
+                  t =    46.94s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+                  t =    46.94s         Checking existence of `"ActivityListView" Other`
+                  t =    47.13s Waiting 5.0s for "Share Build" NavigationBar to exist
+                  t =    48.15s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+                  t =    48.15s         Checking existence of `"Share Build" NavigationBar`
+                  t =    51.19s Waiting 5.0s for "ActivityListView" Other to exist
+                  t =    52.22s     Checking `Expect predicate `existsNoRetry == 1` for object "ActivityListView" Other`
+                  t =    52.22s         Checking existence of `"ActivityListView" Other`
+                  t =    52.48s Checking existence of `"PopoverDismissRegion" Other`
+                  t =    53.53s Checking `Expect predicate `hittable == 1` for object "PopoverDismissRegion" Other`
+                  t =    53.53s     Find the "PopoverDismissRegion" Other
+                  t =    53.56s Tap "PopoverDismissRegion" Other
+                  t =    53.57s     Find the "PopoverDismissRegion" Other
+                  t =    53.59s     Check for interrupting elements affecting "PopoverDismissRegion" Other
+                  t =    54.56s Waiting 5.0s for "ActivityListView" Other to not exist
+                  t =    55.60s     Checking `Expect predicate `existsNoRetry == 0` for object "ActivityListView" Other`
+                  t =    55.60s         Checking existence of `"ActivityListView" Other`
+                  t =    55.79s Waiting 5.0s for "Share Build" NavigationBar to exist
+                  t =    56.80s     Checking `Expect predicate `existsNoRetry == 1` for object "Share Build" NavigationBar`
+                  t =    56.80s         Checking existence of `"Share Build" NavigationBar`
+              Test Case '-[Red_ComputingAccessibilityTests.BuildSharingUITests testCurrentSummaryCopyAndNativeShareSheets]' passed (69.064 seconds).

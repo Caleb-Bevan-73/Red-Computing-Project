@@ -6,11 +6,14 @@ struct ContentView: View {
     @State private var onboarding: OnboardingViewModel
     @State private var transfer = BuildTransferViewModel()
     @State private var pendingOpen: UUID?
-    @State private var selectedTab = WorkspaceTab.builds
-    // Presentation only: returning to the editor retains its category search owners and build data.
-    @State private var editorNavigation = BuildEditorNavigation()
+    @State private var navigation = WorkspaceNavigationViewModel()
+    @State private var comparison = ComparisonViewModel()
 
-    private enum WorkspaceTab: Hashable { case builds, compare, learn }
+    private var focusedTaskActive: Bool {
+        viewModel.showingNamePrompt || viewModel.showingUnsavedChanges ||
+        viewModel.showingRecovery || viewModel.showingBackupConfirmation || viewModel.isCommitting ||
+        transfer.hasPresentation || transfer.showingFileImporter || onboarding.isPresented
+    }
 
     init(viewModel: MyBuildsViewModel) {
         self.viewModel = viewModel
@@ -20,28 +23,31 @@ struct ContentView: View {
 
     var body: some View {
         @Bindable var onboarding = onboarding
+        @Bindable var navigation = navigation
 
-        TabView(selection: $selectedTab) {
-            NavigationStack {
-                MyBuildsView(viewModel: viewModel, transfer: transfer, onboarding: onboarding, editorNavigation: $editorNavigation)
-            }
-            .tabItem { Label("My Builds", systemImage: "pc") }
-            .tag(WorkspaceTab.builds)
-
-            NavigationStack {
-                ComparisonView()
-            }
-            .tabItem { Label("Compare", systemImage: "chart.bar.xaxis") }
-            .tag(WorkspaceTab.compare)
-
-            NavigationStack {
-                KnowledgeView(onboarding: onboarding) {
-                    editorNavigation.returnToEditor()
-                    selectedTab = .builds
+        TabView(selection: $navigation.selectedTab) {
+            Tab("My Builds", systemImage: "pc", value: WorkspaceTab.builds) {
+                NavigationStack {
+                    MyBuildsView(viewModel: viewModel, transfer: transfer, onboarding: onboarding,
+                                 editorNavigation: $navigation.editor, openCompare: {
+                        navigation.openCompare(presentationActive: focusedTaskActive)
+                    })
                 }
             }
-            .tabItem { Label("Learn", systemImage: "books.vertical") }
-            .tag(WorkspaceTab.learn)
+            Tab("Compare", systemImage: "chart.bar.xaxis", value: WorkspaceTab.compare) {
+                NavigationStack(path: $navigation.comparisonPath) {
+                    ComparisonView(viewModel: comparison, surfaceRequest: navigation.comparisonSurfaceRequest)
+                        .navigationDestination(for: GuideDestination.self) { destination in
+                            GuideDestinationView(destination: destination)
+                        }
+                }
+                .environment(\.tracksGuideNavigation, true)
+            }
+            Tab("Learn", systemImage: "books.vertical", value: WorkspaceTab.learn) {
+                NavigationStack {
+                    KnowledgeView(onboarding: onboarding, revealBuilds: navigation.revealEditor)
+                }
+            }
         }
         .sheet(isPresented: $onboarding.isPresented, onDismiss: onboarding.presentationDidDismiss) {
             OnboardingPresentationView(onboarding: onboarding, reducedMotionFixture: reducedMotionFixture)
@@ -54,14 +60,12 @@ struct ContentView: View {
         .onChange(of: onboarding.presentation) { _, presentation in
             // Protected New Build presents its normal dialog from the editor after this sheet closes.
             if presentation == .chooseDraft {
-                editorNavigation.returnToEditor()
-                selectedTab = .builds
+                navigation.revealEditor()
             }
         }
         .onChange(of: onboarding.guideActive) { _, active in
             if active {
-                editorNavigation.returnToEditor()
-                selectedTab = .builds
+                navigation.revealEditor()
             }
         }
         .onChange(of: transfer.hasPresentation || transfer.showingFileImporter, initial: true) { _, visible in
@@ -78,7 +82,7 @@ struct ContentView: View {
             if let id = pendingOpen {
                 pendingOpen = nil
                 // Reveal the existing editor and its unsaved-change protection.
-                selectedTab = .builds
+                navigation.selectedTab = .builds
                 viewModel.openBuild(id)
             }
         }) { preview in
