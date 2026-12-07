@@ -107,11 +107,11 @@ private struct OnboardingWelcomeView: View {
             ZStack {
                 Image("WelcomeTower").resizable().scaledToFit()
                     .brightness(illuminated || reduceMotion ? 0 : -0.42)
-                // Artwork-relative placement, purely decorative; never a coach mark or hit target.
+                // Matches the power button in the registered app-icon artwork; purely decorative.
                 GeometryReader { geometry in
                     Circle().fill(Color.red).frame(width: 8, height: 8)
                         .shadow(color: .red, radius: illuminated ? 12 : 0)
-                        .position(x: geometry.size.width * 0.671, y: geometry.size.height * 0.195)
+                        .position(x: geometry.size.width * 0.570, y: geometry.size.height * 0.228)
                         .opacity(illuminated || reduceMotion ? 0.9 : 0)
                 }
             }

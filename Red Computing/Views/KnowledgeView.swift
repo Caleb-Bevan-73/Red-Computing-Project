@@ -38,9 +38,10 @@ struct KnowledgeView: View {
                             .accessibilityIdentifier("articleSearchClear")
                     }
                     if searchFocused {
-                        Button("Done Editing Search") { searchFocused = false }
+                        Button("Done") { searchFocused = false }
                             .font(.body)
                             .buttonStyle(WorkshopButtonStyle())
+                            .accessibilityLabel("Done Editing Search")
                             .accessibilityIdentifier("articleSearchFieldKeyboardDone")
                     }
                     Text("Search titles, categories, summaries and article text.").font(.subheadline)

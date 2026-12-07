@@ -415,6 +415,39 @@ struct BuildSharingTests {
         #expect(!routing.isReading && routing.incoming == nil)
     }
 
+    @Test func incomingPreviewUsesTheWorkspaceCatalog() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let url = directory.appendingPathComponent("workspace-catalog.redbuild")
+        let configuration = BuildConfiguration(cpuID: "partner-cpu", gpuID: "4070s")
+        try encoded(configuration).write(to: url)
+        let part = Part(id: "partner-cpu", name: "Workspace processor", kind: .cpu,
+                        detail: "Catalog extension fixture", technology: "", resource: "")
+        let store = MemoryBuildStore()
+        let owner = MyBuildsViewModel(store: store, catalog: [part])
+        await owner.waitForIdle()
+        let writes = store.savedWorkspaces.count
+        let routing = BuildTransferViewModel()
+        routing.receive(url, workspace: owner)
+        while routing.isReading { await Task.yield() }
+
+        let incoming = try #require(routing.incoming)
+        let processor = try #require(incoming.preview.rows.first { $0.id == PartKind.cpu.transferID })
+        let gpu = try #require(incoming.preview.rows.first { $0.id == PartKind.gpu.transferID })
+        #expect(processor.selection == part.name && !processor.unverified)
+        #expect(gpu.unverified, "Bundled products absent from this workspace must remain unavailable")
+        #expect(owner.configuration == BuildConfiguration() && owner.savedBuilds.isEmpty)
+        #expect(store.savedWorkspaces.count == writes, "Previewing must not save or replace the draft")
+
+        await incoming.confirm(using: owner)
+        let savedID = try #require(incoming.importedID)
+        let saved = try #require(owner.shareSnapshot(savedID: savedID))
+        #expect(saved.rows.first { $0.id == PartKind.cpu.transferID }?.selection == processor.selection)
+        #expect(saved.rows.first { $0.id == PartKind.gpu.transferID }?.unverified == true)
+        #expect(owner.configuration == BuildConfiguration())
+    }
+
     @Test func backupWarningStillReportsSuccessfulIndependentImport() async throws {
         let store = MemoryBuildStore()
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)

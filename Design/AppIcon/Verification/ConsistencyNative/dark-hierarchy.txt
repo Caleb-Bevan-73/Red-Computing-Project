@@ -1,0 +1,36 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 82697, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{-390.0, -844.0}, {1170.0, 2532.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+    Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+     Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+      Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+       Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+        NavigationBar, {{0.0, 63.0}, {390.0, 54.0}}, identifier: 'Getting Started', hitPoint: {195.0, 90.0}
+         StaticText, {{133.7, 74.7}, {122.7, 20.7}}, label: 'Getting Started', hitPoint: {195.0, 85.0}
+        Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+          Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+           Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+            ScrollView, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'onboardingScroll', hitPoint: {195.0, 445.5}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}
+              Other, {{0.0, 47.0}, {390.0, 110.0}}, hitPoint: {195.0, 102.0}
+             Other, {{0.0, 100.0}, {390.0, 626.0}}, hitPoint: {195.0, 413.0}
+              StaticText, {{24.0, 515.0}, {245.3, 40.7}}, label: 'Red Computing', hitPoint: {146.7, 535.3}
+              StaticText, {{24.0, 579.7}, {236.3, 54.3}}, label: 'Understand your parts.
+Make the build your own.', hitPoint: {142.2, 606.8}
+              Button, {{24.0, 658.0}, {207.3, 44.0}}, label: 'Explore Red Computing', hitPoint: {127.7, 680.0}
+             Other, {{357.0, 117.0}, {30.0, 609.0}}, label: 'Vertical scroll bar, 2 pages', value: 100%, hitPoint: {372.0, 421.5}
+              Other, {{384.0, 132.7}, {3.0, 590.3}}, hitPoint: {385.5, 427.8}
+             Other, {{357.0, 117.0}, {30.0, 609.0}}, label: 'Vertical scroll bar, 2 pages', value: 100%, hitPoint: {372.0, 421.5}
+              Other, {{384.0, 132.7}, {3.0, 590.3}}, hitPoint: {385.5, 427.8}
+            Button, {{16.0, 750.0}, {100.3, 44.0}}, identifier: 'onboardingExit', label: 'Skip Intro', hitPoint: {66.2, 772.0}
+        Toolbar, {{0.0, 47.0}, {390.0, 797.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 445.5}
+         Other, {{0.0, 47.0}, {390.0, 797.0}}, hitPoint: {195.0, 445.5}

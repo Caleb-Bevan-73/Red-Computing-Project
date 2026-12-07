@@ -1,0 +1,13 @@
+2026-12-06 22:46:22.644726-0500 [85403:7414962] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+
+2026-12-06 22:46:27.400690-0500 [85403:7414494] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-06 22:46:27.405111-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.409099-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.421360-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.421411-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+objc[85403]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1113a0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1112b4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.

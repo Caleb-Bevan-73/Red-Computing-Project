@@ -1,0 +1,49 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"activeTestPlanName\":\"Red ComputingAccessibilityTests\",\"counts\":{\"expectedFailures\":0,\"failed\":0,\"notRun\":0,\"passed\":3,\"skipped\":0,\"total\":3},\"fullConsoleLogsPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/7534C997-E965-4E21-A78C-7471F991FAC7\\/RunSomeTests\\/test-console-log-2026-12-06T22-40-14-05-00.txt\",\"fullSummaryPath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/7534C997-E965-4E21-A78C-7471F991FAC7\\/RunSomeTests\\/BCD4E794-349D-44FF-BFE8-E4C87BA520D5.txt\",\"results\":[{\"displayName\":\"testIncomingColdWarmConfirmCancelAndProcessRelaunch()\",\"errorMessages\":[],\"identifier\":\"BuildSharingUITests\\/testIncomingColdWarmConfirmCancelAndProcessRelaunch()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testOpenImportedBuildFromAnotherTabProtectsDraft()\",\"errorMessages\":[],\"identifier\":\"BuildSharingUITests\\/testOpenImportedBuildFromAnotherTabProtectsDraft()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"},{\"displayName\":\"testLearnQueryAndArticlePathSurviveTabs()\",\"errorMessages\":[],\"identifier\":\"NavigationUITests\\/testLearnQueryAndArticlePathSurviveTabs()\",\"state\":\"Passed\",\"targetName\":\"Red ComputingAccessibilityTests\"}],\"schemeName\":\"Red ComputingAccessibilityTests\",\"summary\":\"3 tests: 3 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run\",\"totalResults\":3,\"truncated\":false,\"xcresultBundlePath\":\"\\/var\\/folders\\/5r\\/l2m4_8zx4nv6l_m568fsltwh0000gn\\/T\\/ActionArtifacts\\/7534C997-E965-4E21-A78C-7471F991FAC7\\/RunSomeTests\\/Test-Red ComputingAccessibilityTests-2026.12.06_22-40-14--0500.xcresult\"}"
+    }
+  ],
+  "structuredContent": {
+    "activeTestPlanName": "Red ComputingAccessibilityTests",
+    "counts": {
+      "expectedFailures": 0,
+      "failed": 0,
+      "notRun": 0,
+      "passed": 3,
+      "skipped": 0,
+      "total": 3
+    },
+    "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7534C997-E965-4E21-A78C-7471F991FAC7/RunSomeTests/test-console-log-2026-12-06T22-40-14-05-00.txt",
+    "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7534C997-E965-4E21-A78C-7471F991FAC7/RunSomeTests/BCD4E794-349D-44FF-BFE8-E4C87BA520D5.txt",
+    "results": [
+      {
+        "displayName": "testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+        "errorMessages": [],
+        "identifier": "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testOpenImportedBuildFromAnotherTabProtectsDraft()",
+        "errorMessages": [],
+        "identifier": "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      },
+      {
+        "displayName": "testLearnQueryAndArticlePathSurviveTabs()",
+        "errorMessages": [],
+        "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+        "state": "Passed",
+        "targetName": "Red ComputingAccessibilityTests"
+      }
+    ],
+    "schemeName": "Red ComputingAccessibilityTests",
+    "summary": "3 tests: 3 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+    "totalResults": 3,
+    "truncated": false,
+    "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7534C997-E965-4E21-A78C-7471F991FAC7/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.06_22-40-14--0500.xcresult"
+  }
+}

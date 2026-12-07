@@ -1,0 +1,7 @@
+Native icon consistency verification — 2026-12-06
+Device: existing Red Computing Icon Review Disposable (iPhone 17e), iOS 27.2, portrait 390x844.
+One-shot DEBUG workspace UUID 83B204C8-843D-4F25-AD89-00A3B3B10113, onboarding enabled, Reduce Motion enabled. No developer workspace/device launched.
+LIGHT and DARK welcome screenshots pass visual inspection: new red tower intact, decorative power dot centered on front power button, no clipping or text overlap; title, description, Explore and Skip Intro readable. Dark background variant selected correctly.
+Skip Intro tapped using current hierarchy hitPoint; actual tour page 1 of 5 displayed with native video and Skip Tour. Video initially paused intentionally; explicit Play demonstration changed status to Playing silently and displayed a later Manufacturer resource/platform compatibility frame. No video-unavailable state. This verifies bounded playback, not full clip traversal or every video frame.
+Initial populated hierarchy/white screenshot capture was transient; next capture correctly rendered welcome. A preliminary launch used an invalid descriptive fixture string on disposable device only; corrected to valid UUID before all saved captures. Initial sandbox simctl appearance access refused; scoped native simctl calls succeeded.
+No source/test edits or full tests performed by this verifier. No new app errors observed. Coverage excludes iPad, other sizes/orientations, assistive technology, physical devices and complete Home icon appearance matrix.

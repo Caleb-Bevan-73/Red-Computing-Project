@@ -1,0 +1,1441 @@
+2026-12-06 22:46:22.644726-0500 [85403:7414962] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+
+2026-12-06 22:46:27.400690-0500 [85403:7414494] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-06 22:46:27.405111-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.409099-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.421360-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:27.421411-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+objc[85403]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1113a0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.hApAX9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1112b4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-06 22:46:28.396956-0500 [85403:7414494] void * _Nullable NSMapGet(NSMapTable * _Nonnull, const void * _Nullable): map table argument is NULL
+
+2026-12-06 22:46:28.552459-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2e4e0>
+
+2026-12-06 22:46:28.642179-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2e1c0>
+
+2026-12-06 22:46:28.645385-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2dfe0>
+
+2026-12-06 22:46:28.899714-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340e260>
+
+2026-12-06 22:46:28.919040-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2e800>
+
+2026-12-06 22:46:28.947664-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2cf00>
+
+2026-12-06 22:46:28.947890-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2cdc0>
+
+2026-12-06 22:46:28.961175-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2e9e0>
+
+2026-12-06 22:46:28.961371-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ea80>
+
+2026-12-06 22:46:28.961544-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2eb20>
+
+2026-12-06 22:46:28.961709-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ec60>
+
+2026-12-06 22:46:28.961956-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ed00>
+
+2026-12-06 22:46:28.962133-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2eda0>
+
+2026-12-06 22:46:28.962304-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ef80>
+
+2026-12-06 22:46:28.962466-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f160>
+
+2026-12-06 22:46:28.962635-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f340>
+
+2026-12-06 22:46:28.962800-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f520>
+
+2026-12-06 22:46:28.962963-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f700>
+
+2026-12-06 22:46:28.963167-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f7a0>
+
+2026-12-06 22:46:28.963474-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f840>
+
+2026-12-06 22:46:28.963639-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fa20>
+
+2026-12-06 22:46:28.963800-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fb60>
+
+2026-12-06 22:46:28.963982-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fc00>
+
+2026-12-06 22:46:28.964159-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fca0>
+
+2026-12-06 22:46:28.964323-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ff20>
+
+2026-12-06 22:46:28.964493-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1040d6e40>
+
+2026-12-06 22:46:28.964672-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1040d7b60>
+
+2026-12-06 22:46:28.964834-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f62080>
+
+2026-12-06 22:46:28.968808-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f624e0>
+
+2026-12-06 22:46:28.980426-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f62620>
+
+2026-12-06 22:46:28.980707-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f629e0>
+
+2026-12-06 22:46:28.980894-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f62a80>
+
+2026-12-06 22:46:28.981072-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f62b20>
+
+2026-12-06 22:46:28.981255-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df564e0>
+
+2026-12-06 22:46:28.981424-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df56620>
+
+2026-12-06 22:46:28.981590-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df56760>
+
+2026-12-06 22:46:28.981755-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df57e80>
+
+2026-12-06 22:46:28.981920-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c000>
+
+2026-12-06 22:46:28.982084-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c0a0>
+
+2026-12-06 22:46:28.982249-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c320>
+
+2026-12-06 22:46:28.982413-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c3c0>
+
+2026-12-06 22:46:28.982577-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c460>
+
+2026-12-06 22:46:28.982741-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c5a0>
+
+2026-12-06 22:46:28.982904-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c640>
+
+2026-12-06 22:46:28.983069-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c8c0>
+
+2026-12-06 22:46:28.983248-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cb40>
+
+2026-12-06 22:46:28.983452-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cdc0>
+
+2026-12-06 22:46:28.983618-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d040>
+
+2026-12-06 22:46:28.983781-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d2c0>
+
+2026-12-06 22:46:28.983944-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d540>
+
+2026-12-06 22:46:28.984108-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d7c0>
+
+2026-12-06 22:46:28.984276-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d900>
+
+2026-12-06 22:46:28.984440-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340da40>
+
+2026-12-06 22:46:28.984603-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dcc0>
+
+2026-12-06 22:46:28.984771-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340df40>
+
+2026-12-06 22:46:28.984939-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340e120>
+
+2026-12-06 22:46:28.998684-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2ee40>
+
+2026-12-06 22:46:28.998864-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2eee0>
+
+2026-12-06 22:46:28.999438-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f020>
+
+2026-12-06 22:46:28.999610-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f0c0>
+
+2026-12-06 22:46:29.000179-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f200>
+
+2026-12-06 22:46:29.000340-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f2a0>
+
+2026-12-06 22:46:29.000880-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f3e0>
+
+2026-12-06 22:46:29.001041-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f480>
+
+2026-12-06 22:46:29.001581-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f5c0>
+
+2026-12-06 22:46:29.001744-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2f660>
+
+2026-12-06 22:46:29.029452-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c6e0>
+
+2026-12-06 22:46:29.029637-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c780>
+
+2026-12-06 22:46:29.029802-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c820>
+
+2026-12-06 22:46:29.030327-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c960>
+
+2026-12-06 22:46:29.030524-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340ca00>
+
+2026-12-06 22:46:29.030690-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340caa0>
+
+2026-12-06 22:46:29.031243-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cbe0>
+
+2026-12-06 22:46:29.031399-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cc80>
+
+2026-12-06 22:46:29.031558-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cd20>
+
+2026-12-06 22:46:29.032083-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340ce60>
+
+2026-12-06 22:46:29.032243-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cf00>
+
+2026-12-06 22:46:29.032428-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340cfa0>
+
+2026-12-06 22:46:29.033011-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d0e0>
+
+2026-12-06 22:46:29.033200-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d180>
+
+2026-12-06 22:46:29.033361-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d220>
+
+2026-12-06 22:46:29.033893-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d360>
+
+2026-12-06 22:46:29.034049-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d400>
+
+2026-12-06 22:46:29.034210-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d4a0>
+
+2026-12-06 22:46:29.034750-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d5e0>
+
+2026-12-06 22:46:29.034909-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d680>
+
+2026-12-06 22:46:29.035073-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340d720>
+
+2026-12-06 22:46:29.037209-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dae0>
+
+2026-12-06 22:46:29.037377-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340db80>
+
+2026-12-06 22:46:29.037539-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dc20>
+
+2026-12-06 22:46:29.038064-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dd60>
+
+2026-12-06 22:46:29.038220-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340de00>
+
+2026-12-06 22:46:29.038381-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dea0>
+
+2026-12-06 22:46:29.038928-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340dfe0>
+
+2026-12-06 22:46:29.039092-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340e080>
+
+2026-12-06 22:46:29.047348-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fd40>
+
+2026-12-06 22:46:29.047544-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10ed2fde0>
+
+2026-12-06 22:46:29.048212-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f61ae0>
+
+2026-12-06 22:46:29.048374-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f61f40>
+
+2026-12-06 22:46:29.048979-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f626c0>
+
+2026-12-06 22:46:29.049145-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106f62760>
+
+2026-12-06 22:46:29.049885-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df55040>
+
+2026-12-06 22:46:29.050045-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df56bc0>
+
+2026-12-06 22:46:29.050643-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df57f20>
+
+2026-12-06 22:46:29.050801-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10df57ca0>
+
+2026-12-06 22:46:29.051389-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c140>
+
+2026-12-06 22:46:29.051548-0500 [85403:7414494] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11340c1e0>
+
+2026-12-06 22:46:29.921084-0500 [85403:7414494] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-06 22:46:33.623586-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:33.626728-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:33.626842-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:33.626871-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:45.676146-0500 [85403:7414494] [UIFocus] UIKeyboardLayoutStar implements focusItemsInRect: - caching for linear focus movement is limited as long as this view is on screen.
+
+2026-12-06 22:46:45.740303-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.741882-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.741900-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.741918-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.741935-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742024-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742043-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742059-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742187-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742279-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742379-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742448-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742516-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742574-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742652-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742710-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742765-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742825-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742856-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742875-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742914-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.742984-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743036-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743091-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743149-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743541-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743562-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743578-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743592-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743607-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743623-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743638-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743652-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743695-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743719-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743755-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743805-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743834-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743889-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743925-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.743973-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744019-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744061-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744107-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744139-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744164-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744214-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744267-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744297-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.744357-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747013-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747045-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747061-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747076-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747092-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747627-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747658-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747673-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747688-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747704-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747761-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747780-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747793-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747840-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.747889-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748047-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748068-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748084-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748100-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748115-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748271-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748337-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748385-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748425-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748488-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748574-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748630-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748684-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748723-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748771-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748848-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748893-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748931-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.748986-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749046-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749111-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749130-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749183-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749222-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749285-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749361-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749381-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749448-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749504-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749525-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749627-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749667-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749736-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749759-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749825-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749924-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.749979-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750022-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750051-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750092-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750163-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750216-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750273-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750377-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750452-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750547-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750570-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750628-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750678-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750725-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.750978-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751000-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751015-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751030-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751044-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751080-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751097-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751111-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751127-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751140-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751195-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751214-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751228-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751241-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751255-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751322-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751341-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751355-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751384-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751415-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751482-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751499-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751513-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751528-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751574-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751756-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751804-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751878-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751954-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.751991-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752082-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752125-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752166-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752197-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752243-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752347-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752367-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752382-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752396-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752593-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752671-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752723-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752774-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752823-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.752855-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753011-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753032-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753074-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753130-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753155-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753221-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753237-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753252-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753392-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753407-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753567-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753586-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753601-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753614-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753628-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753662-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753812-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753828-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753842-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753910-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.753988-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754008-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754044-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754087-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754118-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754199-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754231-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754292-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754348-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754396-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754482-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754499-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754537-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754617-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754636-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754709-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754729-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754743-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754801-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754863-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754941-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.754992-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755033-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755060-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755095-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755188-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755223-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755280-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755336-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755367-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755460-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755517-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755565-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755595-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755655-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755754-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755786-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755825-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755868-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.755920-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756079-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756134-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756165-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756218-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756258-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756362-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756385-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756422-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756464-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756494-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756547-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756566-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756594-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756623-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756689-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756740-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756757-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756771-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756799-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756838-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756902-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756920-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756933-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756948-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.756978-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.757173-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.757189-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.757205-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.757266-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.757332-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758285-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758313-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758341-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758358-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758372-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758403-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758419-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758433-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758477-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758527-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758599-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758639-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758690-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758737-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758768-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758805-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758857-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758912-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.758949-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759018-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759063-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759082-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759130-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759160-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759202-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759260-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759310-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759341-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759430-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759480-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759543-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759579-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759623-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759649-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759680-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759735-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759787-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759816-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759852-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759908-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759968-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.759985-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760032-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760150-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760205-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760265-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760283-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760310-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760359-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760385-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760447-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760479-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760535-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760560-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760713-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760740-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760802-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760828-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760858-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.760880-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761117-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761133-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761147-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761193-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761219-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761260-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761512-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761528-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761543-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761557-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761612-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761954-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761970-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761985-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.761998-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762025-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762039-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762232-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762248-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762301-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762342-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762358-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762387-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762722-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762739-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762765-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762780-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762794-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.762809-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763001-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763029-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763045-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763081-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763138-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763407-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763444-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763463-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763478-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763494-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763509-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763786-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763807-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763824-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763844-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763861-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.763915-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764045-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764060-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764106-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764162-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764211-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764260-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764400-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764456-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764492-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764547-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764563-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764647-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764662-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764677-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764803-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764822-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764836-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764944-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.764969-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765001-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765017-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765032-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765047-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765326-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765364-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765382-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765422-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765477-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765647-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765731-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765749-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765764-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765800-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.765835-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766015-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766060-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766144-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766202-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766263-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766333-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766390-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766419-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766478-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766587-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766688-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766746-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766809-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766889-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766913-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766958-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.766978-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767030-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767151-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767183-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767309-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767330-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767376-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767422-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767469-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767512-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767613-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767661-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767754-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767821-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767869-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767934-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767966-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.767996-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768029-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768132-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768191-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768220-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768269-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.768326-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773108-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773150-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773168-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773183-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773199-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773230-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773246-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773260-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773397-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773459-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773526-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773577-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773622-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773654-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773694-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773848-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773868-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773884-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.773956-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.774007-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.774981-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.775012-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.775032-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.775048-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.775063-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.936382-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.936490-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.936516-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.936572-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.936649-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:45.997503-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:45.998296-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:45.999063-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:45.999490-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.000183-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.000618-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.001250-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.001667-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.002191-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.002682-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.003221-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.003735-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.004262-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.004719-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.005328-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.006108-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c00780 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.006812-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.007682-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116c02cd0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.240972-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.241029-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.241048-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.241065-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.241085-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.253638-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.253691-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.253711-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.253730-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.253748-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.255810-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.255839-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.255856-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.255871-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.255887-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.300163-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:46.351051-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:46.351110-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:46.351160-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:46.390621-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.391105-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.391808-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.392427-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.393249-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.393666-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.394186-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.394604-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.395133-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.395551-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.396639-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.397670-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.398678-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.399357-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.399986-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.400744-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc0ff0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.401376-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.401870-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc31e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:46.849518-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.849564-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.849581-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.849597-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.849617-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.850661-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.850682-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.850697-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.850712-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.850728-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.852294-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.852322-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.852336-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.852350-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:46.852366-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:50.977667-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.979260-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.981426-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.982811-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.984242-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.984844-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.985492-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.985961-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.986634-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.987078-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.987587-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.988392-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.989602-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.990179-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.991381-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.993602-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc18f0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.996783-0500 [85403:7415869] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:50.997654-0500 [85403:7415869] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116cc2c10 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:51.076004-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:51.076118-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:51.477725-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.477761-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.477777-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.477793-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.477813-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.482748-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.482779-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.482795-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.482810-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:51.482829-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.247917-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.248538-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.249177-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.249665-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.250266-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.250725-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.251269-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.251717-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.252367-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.252804-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.253329-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.253752-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.254292-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.254725-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.255259-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.255712-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e880 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.256228-0500 [85403:7414962] [hapi]        CHHapticPattern.mm:509   +[CHHapticPattern patternForKey:error:]: Failed to read pattern library data: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.256650-0500 [85403:7414962] [UIKBFeedbackGenerator] <_UIKBFeedbackGenerator: 0x113725380>: Error creating CHHapticPattern: Error Domain=NSCocoaErrorDomain Code=260 "The file “hapticpatternlibrary.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSURL=file:///Library/Audio/Tunings/Generic/Haptics/Library/hapticpatternlibrary.plist, NSUnderlyingError=0x116e9e8e0 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}
+
+2026-12-06 22:46:52.275871-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:52.275926-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:52.283201-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:52.283262-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:52.283288-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:46:52.674675-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.674748-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.674770-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.674791-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.674813-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.675894-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.675918-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.675934-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.675949-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.675966-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.682343-0500 [85403:7414494] [UIKBRenderingLog] isKeyboardMinorEdgeWidth may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.682384-0500 [85403:7414494] [UIKBRenderingLog] keyboardVerticalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.682404-0500 [85403:7414494] [UIKBRenderingLog] keyboardHorizontalSizeClass may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.682420-0500 [85403:7414494] [UIKBRenderingLog] currentHandBias may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:46:52.682440-0500 [85403:7414494] [UIKBRenderingLog] currentHeight may only be set for UIKBDynamicRenderFactory, changes not saved
+
+2026-12-06 22:47:17.677608-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-06 22:47:17.677678-0500 [85403:7414494] [API] cannot add handler to 0 from 0 - dropping

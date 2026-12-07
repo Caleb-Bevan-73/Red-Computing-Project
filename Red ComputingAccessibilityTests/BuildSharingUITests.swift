@@ -275,6 +275,11 @@ final class BuildSharingUITests: XCTestCase {
     func testOpenImportedBuildFromAnotherTabProtectsDraft() throws {
         app.launch()
         selectCPU()
+        jump(to: "Components")
+        let browse = app.buttons["Browse CPU options and compatibility"]
+        reveal(browse)
+        browse.tap()
+        XCTAssertTrue(app.navigationBars["Processor"].waitForExistence(timeout: 5))
         app.buttons["Compare"].firstMatch.tap()
         app.open(try fixture())
         let confirm = app.buttons["confirmBuildImport"]
@@ -289,10 +294,14 @@ final class BuildSharingUITests: XCTestCase {
         if cancel.exists { cancel.tap() }
         else { app.coordinate(withNormalizedOffset: CGVector(dx: 0.1, dy: 0.15)).tap() }
         XCTAssertTrue(discard.waitForNonExistence(timeout: 5))
+        XCTAssertTrue(app.navigationBars["My Builds"].waitForExistence(timeout: 5),
+                      "Explicit Open Imported Build must reveal the editor, not a retained component browser")
+        XCTAssertFalse(app.navigationBars["Processor"].exists)
+        XCTAssertTrue(app.buttons["buildSectionJump"].isHittable)
         let selected = app.buttons["Ryzen 5 7600"].firstMatch
         reveal(selected)
         XCTAssertTrue(selected.exists)
-        capture("Open imported build protects dirty draft from another tab")
+        capture("Open imported build reveals editor and protects dirty draft from another tab")
     }
 
     func testUnsupportedIncomingFileDoesNotChangeWorkspace() throws {

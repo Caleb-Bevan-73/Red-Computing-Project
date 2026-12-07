@@ -115,7 +115,7 @@ final class BuildTransferViewModel {
             defer { isReading = false }
             do {
                 let document = try await BuildTransferFiles.shared.read(url)
-                incoming = BuildImportViewModel(document: document, catalog: ComponentCatalog.parts)
+                incoming = BuildImportViewModel(document: document, catalog: workspace.catalogParts)
                 retryURL = nil
             } catch { notice = error.localizedDescription }
         }

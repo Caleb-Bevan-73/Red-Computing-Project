@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-06",
+  "assets": [
+    {
+      "path": "Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon.png",
+      "sha256": "9d4c42ee75d54cb5a055fc03789f91ae4189b1b38925baf8357f68c2f31ea649",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: no"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon-Dark.png",
+      "sha256": "57344ee3abd50a5e649d5c1dfaf7c15e6b1ab0eb1385f800728b2f7780c91ae6",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon-Dark.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: yes"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon-Tinted.png",
+      "sha256": "74e304620f71171c5bc0bf58f3715b45dbf480dde89d504c087bd31ae7162adc",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets/AppIcon.appiconset/RedComputingIcon-Tinted.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: no"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/WelcomeTower.imageset/WelcomeTower.png",
+      "sha256": "9d4c42ee75d54cb5a055fc03789f91ae4189b1b38925baf8357f68c2f31ea649",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets/WelcomeTower.imageset/WelcomeTower.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: no"
+    },
+    {
+      "path": "Red Computing/Assets.xcassets/WelcomeTower.imageset/WelcomeTower-Dark.png",
+      "sha256": "57344ee3abd50a5e649d5c1dfaf7c15e6b1ab0eb1385f800728b2f7780c91ae6",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Assets.xcassets/WelcomeTower.imageset/WelcomeTower-Dark.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: yes"
+    },
+    {
+      "path": "Design/AppIcon/Original/WelcomeTower.png",
+      "sha256": "4e6586fd6492888a612d8b90af6ee255419cca201316bcb763bf37adcb582978",
+      "inspection": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Design/AppIcon/Original/WelcomeTower.png\n  pixelWidth: 1024\n  pixelHeight: 1024\n  hasAlpha: no"
+    }
+  ],
+  "compiledIconDeclarations": {
+    "CFBundleIcons": {
+      "CFBundlePrimaryIcon": {
+        "CFBundleIconFiles": [
+          "AppIcon60x60"
+        ],
+        "CFBundleIconName": "AppIcon"
+      }
+    },
+    "CFBundleIcons~ipad": {
+      "CFBundlePrimaryIcon": {
+        "CFBundleIconFiles": [
+          "AppIcon60x60",
+          "AppIcon76x76"
+        ],
+        "CFBundleIconName": "AppIcon"
+      }
+    }
+  },
+  "compiledRenditions": [
+    {
+      "AssetType": "Icon Image",
+      "BitsPerComponent": 8,
+      "ColorModel": "RGB",
+      "Colorspace": "srgb",
+      "Compression": "lzfse",
+      "Encoding": "ARGB",
+      "Icon Index": 1,
+      "Idiom": "phone",
+      "Name": "AppIcon",
+      "NameIdentifier": 6849,
+      "Opaque": true,
+      "PixelHeight": 1024,
+      "PixelWidth": 1024,
+      "RenditionName": "RedComputingIcon.png",
+      "Scale": 1,
+      "SHA1Digest": "FEA922CDB0A4504BCAA2BD91B3E74596F5D3E4F21B7E45796E7AE243403C3B99",
+      "SizeOnDisk": 658678
+    },
+    {
+      "Appearance": "UIAppearanceDark",
+      "AssetType": "Icon Image",
+      "BitsPerComponent": 8,
+      "ColorModel": "RGB",
+      "Colorspace": "srgb",
+      "Compression": "lzfse",
+      "Encoding": "ARGB",
+      "Icon Index": 1,
+      "Idiom": "phone",
+      "Name": "AppIcon",
+      "NameIdentifier": 6849,
+      "Opaque": false,
+      "PixelHeight": 1024,
+      "PixelWidth": 1024,
+      "RenditionName": "RedComputingIcon-Dark.png",
+      "Scale": 1,
+      "SHA1Digest": "ECCBDDE4E24A4E82786D8F0DB9AC37998A54B614A3ADF2C22765419B5164F958",
+      "SizeOnDisk": 672286
+    },
+    {
+      "Appearance": "ISAppearanceTintable",
+      "AssetType": "Icon Image",
+      "BitsPerComponent": 8,
+      "ColorModel": "Monochrome",
+      "Colorspace": "gray gamma 22",
+      "Compression": "lzfse",
+      "Encoding": "Gray",
+      "Icon Index": 1,
+      "Idiom": "phone",
+      "Name": "AppIcon",
+      "NameIdentifier": 6849,
+      "Opaque": true,
+      "PixelHeight": 1024,
+      "PixelWidth": 1024,
+      "RenditionName": "RedComputingIcon-Tinted.png",
+      "Scale": 1,
+      "SHA1Digest": "A9A04AF51D0C77B1654249E94915B1C2181AEF8DA1AE7DE2621D469F2C74A8CC",
+      "SizeOnDisk": 289954
+    },
+    {
+      "AssetType": "Image",
+      "BitsPerComponent": 8,
+      "ColorModel": "RGB",
+      "Colorspace": "srgb",
+      "Compression": "deepmap2",
+      "Encoding": "ARGB",
+      "Idiom": "universal",
+      "Name": "WelcomeTower",
+      "NameIdentifier": 55714,
+      "Opaque": true,
+      "PixelHeight": 1024,
+      "PixelWidth": 1024,
+      "RenditionName": "WelcomeTower.png",
+      "Scale": 1,
+      "SHA1Digest": "F2DEE1025DE22ED79AF3F9E578D94CA8FD4F629016313C6CEC99AFD82CBD9F1E",
+      "SizeOnDisk": 339472,
+      "Template Mode": "automatic"
+    },
+    {
+      "Appearance": "UIAppearanceDark",
+      "AssetType": "Image",
+      "BitsPerComponent": 8,
+      "ColorModel": "RGB",
+      "Colorspace": "srgb",
+      "Compression": "deepmap2",
+      "Encoding": "ARGB",
+      "Idiom": "universal",
+      "Name": "WelcomeTower",
+      "NameIdentifier": 55714,
+      "Opaque": false,
+      "PixelHeight": 1024,
+      "PixelWidth": 1024,
+      "RenditionName": "WelcomeTower-Dark.png",
+      "Scale": 1,
+      "SHA1Digest": "1FEAA3EE54C2F4CDCB07247069EDEF5693E62FF444F1C5392D93B71B12544103",
+      "SizeOnDisk": 358491,
+      "Template Mode": "automatic"
+    },
+    {
+      "AssetType": "MultiSized Image",
+      "Idiom": "phone",
+      "Name": "AppIcon",
+      "NameIdentifier": 6849,
+      "Scale": 1,
+      "SHA1Digest": "8E49D581FF1D34636A0ECFFD14AD9B1285DB705B1278A7F599E196C35454BDA3",
+      "SizeOnDisk": 236,
+      "Sizes": [
+        "1024x1024 index:1 idiom:phone"
+      ]
+    }
+  ],
+  "buildLog": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7534C997-E965-4E21-A78C-7471F991FAC7/BuildProject/BuildProject-Log-20261206-222634.txt",
+  "buildSeconds": 7.275,
+  "newCompilerErrors": 0,
+  "sourceDiagnostics": 0,
+  "initialNavigatorIssues": 0,
+  "notes": [
+    "No test suite executed; build-for-testing plus scoped native verification.",
+    "assetutil snapshot is phone-thinned; compiled phone/pad PNGs and both primary declarations visually/structurally inspected.",
+    "Raw historical Apple metadata warning remains.",
+    "Desktop sandbox video decoder failed; actual native playback separately succeeded."
+  ],
+  "unchangedSystemIconMatchesExports": true,
+  "newWelcomeMatchesSystemDefaultAndDark": true,
+  "nativeVerification": {
+    "device": "Red Computing Icon Review Disposable / iPhone17e / iOS27.2",
+    "appearance": [
+      "light",
+      "dark"
+    ],
+    "workspaceUUID": "83B204C8-843D-4F25-AD89-00A3B3B10113",
+    "reduceMotionFixture": true,
+    "welcome": "new artwork; centered power dot; no clipping/overlap",
+    "skipIntro": "opens actual tour",
+    "video": "explicit Play displays frames and Playing silently; full traversal not claimed",
+    "evidence": "Design/AppIcon/Verification/ConsistencyNative",
+    "sessionEnded": true,
+    "originalXcodeSelectionRestored": true,
+    "developerWorkspaceLaunched": false,
+    "limits": [
+      "No iPad native run",
+      "No full Home icon appearance matrix",
+      "No physical-device/assistive-technology checks",
+      "No full automated regression suite rerun"
+    ]
+  },
+  "closingBuild": {
+    "seconds": 6.072,
+    "result": "passed",
+    "errors": [],
+    "buildForTesting": true,
+    "log": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7534C997-E965-4E21-A78C-7471F991FAC7/BuildProject/BuildProject-Log-20261206-223318.txt"
+  },
+  "nativeFileHashes": {
+    "Design/AppIcon/Verification/ConsistencyNative/tour-hierarchy.txt": "32ef8e1ce981d6f55ebf04c7c226536a53057d1a7457a362c6a5c79321f1c7d8",
+    "Design/AppIcon/Verification/ConsistencyNative/playing.png": "53be2c557dfff7068371d146530c23a9dc0c656f8a796f2227bc7464f684da87",
+    "Design/AppIcon/Verification/ConsistencyNative/tour.png": "d69d6b4740ac936070319db652fff98c0ed930fa0ca2b4202677fa86d186d39a",
+    "Design/AppIcon/Verification/ConsistencyNative/dark.png": "ff439dd4ed7393bb0717163e781e461058f8d7b29b7aff09661abafb2fa8972d",
+    "Design/AppIcon/Verification/ConsistencyNative/capture-provenance.json": "a08b4e2a3957bf8e333dcf0cbd25367c9b50fcce76d7c90bad25442de1837f2b",
+    "Design/AppIcon/Verification/ConsistencyNative/tour-logs.txt": "2243888ecd1218fae66126c3ddebab435c9ee724d0815a923d7a67fe1c375059",
+    "Design/AppIcon/Verification/ConsistencyNative/tourLater-hierarchy.txt": "372f53b1b697f715ca2781320c050d0901184d573d7f588c075d63f1fd58cce0",
+    "Design/AppIcon/Verification/ConsistencyNative/playing-hierarchy.txt": "6ced6c7a6ecdeb9c68ea1ea16852ef94d9d421b111bacb2e2829d20c0f8f331d",
+    "Design/AppIcon/Verification/ConsistencyNative/tourControls-logs.txt": "c106b829d40ccfd0ab0ab2366cf4f03b3d172b6f0f13949337e9fd4dcd293a81",
+    "Design/AppIcon/Verification/ConsistencyNative/light.png": "4fc63c262a4081e91d548d5a63e7e5281321184abf065c1ba58bc2faf4174b6b",
+    "Design/AppIcon/Verification/ConsistencyNative/tourControls-hierarchy.txt": "9c2815c1bb128818ca96426843530eb3402aa42cf0eea028168de8cf77aa7485",
+    "Design/AppIcon/Verification/ConsistencyNative/light-hierarchy.txt": "722a8ce6c28a61736aa3201715ffb575f845a7a50efc83b4e28e9e388cdd5ff1",
+    "Design/AppIcon/Verification/ConsistencyNative/playing-logs.txt": "9cf6fb2819d807b58fb848a87b6b6f07194e086469a4a6b890e32cf8dbb55686",
+    "Design/AppIcon/Verification/ConsistencyNative/tourLater-logs.txt": "c106b829d40ccfd0ab0ab2366cf4f03b3d172b6f0f13949337e9fd4dcd293a81",
+    "Design/AppIcon/Verification/ConsistencyNative/tourControls.png": "7728ed21c3ec6134cf7221b20a0a6e57b16784449b37b39a66456681c12d4257",
+    "Design/AppIcon/Verification/ConsistencyNative/dark-logs.txt": "648edcdafe1b2d34e51316c4e202fe63658a5eb75dd1a0c8d31cd96bf2a203f4",
+    "Design/AppIcon/Verification/ConsistencyNative/light-logs.txt": "3992a03ff9d2e101dcd6d037affec61d669c9b85fd19d6034fc774784e77fb67",
+    "Design/AppIcon/Verification/ConsistencyNative/tourLater.png": "d69d6b4740ac936070319db652fff98c0ed930fa0ca2b4202677fa86d186d39a",
+    "Design/AppIcon/Verification/ConsistencyNative/dark-hierarchy.txt": "722a8ce6c28a61736aa3201715ffb575f845a7a50efc83b4e28e9e388cdd5ff1",
+    "Design/AppIcon/Verification/ConsistencyNative/Findings.txt": "051806bc23974f7327ac67bc1529ac758408453695c9310ae44458517ec6fbf1"
+  }
+}

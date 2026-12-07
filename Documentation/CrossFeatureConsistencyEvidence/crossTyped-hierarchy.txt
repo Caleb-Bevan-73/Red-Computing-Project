@@ -1,0 +1,85 @@
+Device orientation: Portrait
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 85403, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Learn', hitPoint: {195.0, 74.0}
+              StaticText, {{16.0, 28.0}, {156.0, 71.7}}, label: 'Learn', hitPoint: {94.0, 63.8}
+              StaticText, {{167.7, 56.3}, {54.3, 25.3}}, label: 'Learn', hitPoint: {194.8, 69.0}
+              Button, {{334.0, 51.0}, {36.0, 36.0}}, label: 'Getting Started', hitPoint: {352.0, 69.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 117.0}, {390.0, 628.0}}, hitPoint: {195.0, 431.0}
+                  Other, {{0.0, -558.3}, {390.0, 2402.0}}, hitPoint: {195.0, 422.0}
+                   StaticText, {{24.0, -2.7}, {328.7, 249.3}}, label: 'A little context makes every component choice clearer.', hitPoint: {188.3, 123.3}
+                   StaticText, {{44.0, 298.7}, {177.7, 125.3}}, label: 'Search articles', hitPoint: {132.8, 361.3}
+                   SearchField, {{44.0, 432.0}, {302.0, 64.0}}, identifier: 'articleSearchField', label: 'Search articles', value: platform, Keyboard Focused, hitPoint: {195.0, 464.0}
+                      Other, {{36.8, 418.5}, {16.5, 16.5}}, hitPoint: {45.0, 426.7}
+                      Other, {{36.8, 418.5}, {16.5, 16.5}}, hitPoint: {45.0, 426.7}
+                    Other, {{44.0, 463.0}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 478.0}
+                     Other, {{47.0, 490.0}, {296.0, 3.0}}, hitPoint: {195.0, 491.5}
+                   Button, {{44.0, 504.0}, {185.3, 145.3}}, identifier: 'articleSearchClear', label: 'Clear Search', hitPoint: {136.7, 576.7}
+                   Button, {{44.0, 657.3}, {148.7, 83.3}}, identifier: 'articleSearchFieldKeyboardDone', label: 'Done Editing Search', hitPoint: {118.3, 699.0}
+                   StaticText, {{44.0, 748.7}, {274.7, 290.7}}, label: 'Search titles, categories, summaries and article text.', hitPoint: {181.3, 796.3}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 4 pages', value: 38%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 184.0}, {3.0, 36.3}}, hitPoint: {385.5, 202.2}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 4 pages', value: 38%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 184.0}, {3.0, 36.3}}, hitPoint: {385.5, 202.2}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', Selected, hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+             Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                 Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 844.0}, {390.0, 270.0}}
+    Other, {{0.0, 844.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView'
+     Other, {{0.0, 844.0}, {390.0, 44.0}}
+      Other, {{0.0, 844.0}, {390.0, 44.0}}, identifier: 'CenterPageView'
+       Other, {{0.0, 244.0}, {390.0, 1244.0}}, hitPoint: {195.0, 544.0}

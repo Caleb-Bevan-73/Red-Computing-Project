@@ -82,7 +82,7 @@ struct ContentView: View {
             if let id = pendingOpen {
                 pendingOpen = nil
                 // Reveal the existing editor and its unsaved-change protection.
-                navigation.selectedTab = .builds
+                navigation.revealEditor()
                 viewModel.openBuild(id)
             }
         }) { preview in

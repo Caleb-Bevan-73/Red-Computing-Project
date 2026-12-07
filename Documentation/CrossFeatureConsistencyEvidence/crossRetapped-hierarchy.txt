@@ -1,0 +1,163 @@
+Device orientation: Portrait
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 85403, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Learn', hitPoint: {195.0, 74.0}
+              StaticText, {{16.0, 28.0}, {156.0, 71.7}}, label: 'Learn', hitPoint: {94.0, 63.8}
+              StaticText, {{167.7, 56.3}, {54.3, 25.3}}, label: 'Learn', hitPoint: {194.8, 69.0}
+              Button, {{334.0, 51.0}, {36.0, 36.0}}, label: 'Getting Started', hitPoint: {352.0, 69.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 117.0}, {390.0, 383.0}}, hitPoint: {195.0, 308.5}
+                  Other, {{0.0, -558.3}, {390.0, 2402.0}}, hitPoint: {195.0, 422.0}
+                   StaticText, {{24.0, -2.7}, {328.7, 249.3}}, label: 'A little context makes every component choice clearer.', hitPoint: {188.3, 123.3}
+                   StaticText, {{44.0, 298.7}, {177.7, 125.3}}, label: 'Search articles', hitPoint: {132.8, 361.3}
+                   SearchField, {{44.0, 432.0}, {302.0, 64.0}}, identifier: 'articleSearchField', label: 'Search articles', value: platform, Keyboard Focused, hitPoint: {195.0, 464.0}
+                      Other, {{36.8, 418.5}, {16.5, 16.5}}, hitPoint: {45.0, 426.7}
+                      Other, {{36.8, 418.5}, {16.5, 16.5}}, hitPoint: {45.0, 426.7}
+                    Other, {{44.0, 463.0}, {302.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 478.0}
+                     Other, {{47.0, 490.0}, {296.0, 3.0}}, hitPoint: {195.0, 491.5}
+                   Button, {{44.0, 504.0}, {185.3, 145.3}}, identifier: 'articleSearchClear', label: 'Clear Search', hitPoint: {136.7, 576.7}
+                   Button, {{44.0, 657.3}, {148.7, 83.3}}, identifier: 'articleSearchFieldKeyboardDone', label: 'Done Editing Search', hitPoint: {118.3, 699.0}
+                   StaticText, {{44.0, 748.7}, {274.7, 290.7}}, label: 'Search titles, categories, summaries and article text.', hitPoint: {181.3, 796.3}
+                  Other, {{357.0, 117.0}, {30.0, 383.0}}, label: 'Vertical scroll bar, 7 pages', value: 33%, hitPoint: {372.0, 308.5}
+                   Other, {{384.0, 184.0}, {3.0, 36.3}}, hitPoint: {385.5, 202.2}
+                  Other, {{357.0, 117.0}, {30.0, 383.0}}, label: 'Vertical scroll bar, 7 pages', value: 33%, hitPoint: {372.0, 308.5}
+                   Other, {{384.0, 184.0}, {3.0, 36.3}}, hitPoint: {385.5, 202.2}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', Selected, hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+             Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                 Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 516.0}, {390.0, 328.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 516.0}, {390.0, 328.0}}, identifier: 'inputView', hitPoint: {195.0, 680.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{16.0, 332.3}, {358.0, 84.7}}, hitPoint: {195.0, 374.7}
+    Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+     Other, {{16.0, 332.3}, {358.0, 84.7}}, hitPoint: {195.0, 374.7}
+      Other, {{97.0, 332.3}, {144.7, 84.7}}, hitPoint: {169.3, 374.7}
+       CollectionView, {{93.0, 332.3}, {211.3, 84.7}}, hitPoint: {198.7, 374.7}
+        MenuItem, {{97.0, 332.3}, {146.7, 84.7}}, label: 'Paste', hitPoint: {170.3, 374.7}
+         Other, {{113.0, 345.3}, {114.7, 58.7}}, hitPoint: {170.3, 374.7}
+          StaticText, {{113.0, 345.3}, {114.7, 58.7}}, label: 'Paste', hitPoint: {170.3, 374.7}
+      Button, {{21.7, 336.3}, {76.3, 76.3}}, label: 'Previous Page', hitPoint: {59.8, 374.5}
+      Button, {{241.7, 336.3}, {76.3, 76.3}}, label: 'Next Page', hitPoint: {279.8, 374.5}
+     Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+      Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+       Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+        Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+         Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+          Other, {{93.0, 332.3}, {400.0, 400.0}}, hitPoint: {241.5, 532.3}
+        Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+         Other, {{93.0, 332.3}, {400.0, 400.0}}, hitPoint: {241.5, 532.3}
+       Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+        Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+         Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+        Other, {{93.0, 332.3}, {229.0, 84.7}}, hitPoint: {207.5, 374.7}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 516.0}, {390.0, 328.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'SystemInputAssistantView', hitPoint: {195.0, 538.0}
+     Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+      Other, {{0.0, 516.0}, {390.0, 44.0}}, identifier: 'CenterPageView', hitPoint: {195.0, 538.0}
+       Other, {{0.0, -84.0}, {390.0, 1244.0}}, hitPoint: {195.0, 422.0}
+        ScrollView, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+       Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+        Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+         Other, {{0.0, 516.0}, {390.0, 44.0}}, label: 'Typing Predictions', hitPoint: {195.0, 538.0}
+          Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+           Other, {{0.0, 516.0}, {390.0, 44.0}}, hitPoint: {195.0, 538.0}
+            Button, {{0.0, 516.0}, {130.0, 44.0}}, hitPoint: {65.0, 538.0}
+            Button, {{130.0, 516.0}, {130.0, 44.0}}, hitPoint: {195.0, 538.0}
+            Button, {{260.0, 516.0}, {130.0, 44.0}}, hitPoint: {325.0, 538.0}
+    Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+     Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+      Other, {{0.0, 516.0}, {390.0, 329.0}}, hitPoint: {195.0, 680.0}
+    Other, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+     Keyboard, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+      Other, {{0.0, 560.0}, {390.0, 226.0}}, hitPoint: {195.0, 673.0}
+       Other, {{0.0, 560.0}, {390.0, 226.0}}, identifier: 'UIKeyboardLayoutStar Preview', hitPoint: {195.0, 673.0}
+        Key, {{4.7, 567.0}, {38.0, 54.0}}, label: 'q', hitPoint: {23.7, 594.0}
+        Key, {{42.7, 567.0}, {38.3, 54.0}}, label: 'w', hitPoint: {61.8, 594.0}
+        Key, {{81.0, 567.0}, {38.3, 54.0}}, label: 'e', hitPoint: {100.2, 594.0}
+        Key, {{119.3, 567.0}, {38.3, 54.0}}, label: 'r', hitPoint: {138.5, 594.0}
+        Key, {{157.7, 567.0}, {38.3, 54.0}}, label: 't', hitPoint: {176.8, 594.0}
+        Key, {{196.0, 567.0}, {38.3, 54.0}}, label: 'y', hitPoint: {215.2, 594.0}
+        Key, {{234.3, 567.0}, {38.3, 54.0}}, label: 'u', hitPoint: {253.5, 594.0}
+        Key, {{272.7, 567.0}, {38.3, 54.0}}, label: 'i', hitPoint: {291.8, 594.0}
+        Key, {{311.0, 567.0}, {38.3, 54.0}}, label: 'o', hitPoint: {330.2, 594.0}
+        Key, {{349.3, 567.0}, {38.3, 54.0}}, label: 'p', hitPoint: {368.5, 594.0}
+        Key, {{23.7, 621.0}, {38.3, 54.0}}, label: 'a', hitPoint: {42.8, 648.0}
+        Key, {{62.0, 621.0}, {38.3, 54.0}}, label: 's', hitPoint: {81.2, 648.0}
+        Key, {{100.3, 621.0}, {38.3, 54.0}}, label: 'd', hitPoint: {119.5, 648.0}
+        Key, {{138.7, 621.0}, {38.3, 54.0}}, label: 'f', hitPoint: {157.8, 648.0}
+        Key, {{177.0, 621.0}, {38.0, 54.0}}, label: 'g', hitPoint: {196.0, 648.0}
+        Key, {{215.0, 621.0}, {38.3, 54.0}}, label: 'h', hitPoint: {234.2, 648.0}
+        Key, {{253.3, 621.0}, {38.3, 54.0}}, label: 'j', hitPoint: {272.5, 648.0}
+        Key, {{291.7, 621.0}, {38.3, 54.0}}, label: 'k', hitPoint: {310.8, 648.0}
+        Key, {{330.0, 621.0}, {38.3, 54.0}}, label: 'l', hitPoint: {349.2, 648.0}
+        Button, {{4.7, 675.0}, {49.7, 54.0}}, identifier: 'shift', label: 'shift', hitPoint: {29.5, 702.0}
+        Key, {{62.0, 675.0}, {38.3, 54.0}}, label: 'z', hitPoint: {81.2, 702.0}
+        Key, {{100.3, 675.0}, {38.3, 54.0}}, label: 'x', hitPoint: {119.5, 702.0}
+        Key, {{138.7, 675.0}, {38.3, 54.0}}, label: 'c', hitPoint: {157.8, 702.0}
+        Key, {{177.0, 675.0}, {38.0, 54.0}}, label: 'v', hitPoint: {196.0, 702.0}
+        Key, {{215.0, 675.0}, {38.3, 54.0}}, label: 'b', hitPoint: {234.2, 702.0}
+        Key, {{253.3, 675.0}, {38.3, 54.0}}, label: 'n', hitPoint: {272.5, 702.0}
+        Key, {{291.7, 675.0}, {38.3, 54.0}}, label: 'm', hitPoint: {310.8, 702.0}
+        Key, {{337.7, 675.0}, {50.0, 54.0}}, identifier: 'delete', label: 'delete', hitPoint: {362.7, 702.0}
+        Key, {{4.7, 729.0}, {95.7, 54.0}}, identifier: 'more', label: 'numbers', hitPoint: {52.5, 756.0}
+        Key, {{100.3, 729.0}, {191.3, 54.0}}, identifier: 'space', label: 'space', hitPoint: {196.0, 756.0}
+        Button, {{291.7, 729.0}, {96.0, 54.0}}, identifier: 'Search', label: 'search', hitPoint: {339.7, 756.0}
+    Other, {{0.0, 560.0}, {390.0, 284.0}}, hitPoint: {195.0, 702.0}
+     Button, {{8.5, 775.7}, {68.1, 68.7}}, label: 'Emoji', hitPoint: {42.5, 809.8}
+     Button, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate', hitPoint: {347.5, 809.7}
+     Button, {{313.4, 775.4}, {68.1, 68.7}}, identifier: 'dictation', label: 'Dictate', hitPoint: {347.5, 809.7}

@@ -113,6 +113,7 @@ struct BuildImportView: View {
                             .onSubmit { nameFocused = false }
                             .accessibilityLabel("Build name")
                             .accessibilityIdentifier("importBuildName")
+                            .disabled(viewModel.isImporting)
                         if !viewModel.validName {
                             Text("Enter a nonblank name of at most 512 characters, without control characters.")
                         }
