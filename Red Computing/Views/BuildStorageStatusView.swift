@@ -1,3 +1,5 @@
+// Presents storage health and explicit recovery actions from the workspace view model.
+
 import SwiftUI
 
 struct BuildStorageStatusView: View {
@@ -33,6 +35,8 @@ struct BuildStorageStatusView: View {
                     .buttonStyle(WorkshopButtonStyle())
                     .disabled(!viewModel.canEdit)
             }
+            // Backup health is independent of the primary save result. Retry maintenance
+            // without implying that the user's successfully committed workspace was lost.
             if viewModel.backupWarning != nil {
                 Button("Retry Backup", action: viewModel.retryBackup)
                     .buttonStyle(WorkshopButtonStyle())
@@ -81,6 +85,8 @@ private struct WorkspaceRecoveryView: View {
                         Text("The primary workspace must be loaded or explicitly restored from backup before a recovery workspace can replace it. Your recovery work remains protected separately.")
                             .font(.subheadline)
                     }
+                    // Each row represents an entire alternative workspace, including saved builds.
+                    // Resuming is a whole-workspace choice, not a merge of selected component fields.
                     ForEach(viewModel.recovery?.drafts ?? []) { draft in
                         VStack(alignment: .leading, spacing: 10) {
                             Text(draft.label).font(.headline).accessibilityAddTraits(.isHeader)

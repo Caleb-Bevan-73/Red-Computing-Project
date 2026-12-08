@@ -1,0 +1,46 @@
+Red Computing — final submission runbook
+2026-12-08 — follow only once the release candidate and owner answers are ready
+
+This file describes the remaining workflow; it is not a record that any step has succeeded. Record actual outcomes below, including failures and the exact version/build.
+
+BEFORE CREATING THE FINAL ARCHIVE
+1. Code-merger finishes integration verification and records final source/commit/results. New history already records D1–D3 choices: David relative-index/labeled-estimates default, separate chart scope versus rankings search/minimum with hidden highlight retained/reset preserving query, and removal of part manufacturer links while retaining BIOS/provenance citations. Ensure no unresolved merge entries or markers remain. Preserve contributor history and MVVM. Recheck CPU illustrative content: decide whether it is finished intentional educational content or needs completion/exclusion before public release; do not advertise it as real measurements.
+2. Finalize the public privacy/support pages with actual publisher facts and publish them on the chosen host. Verify URLs signed out. Implement and verify easily accessible in-app Privacy Policy and support/contact access. No placeholder URLs or in-app legal promises.
+3. Confirm rights and notices for each bundled dataset/media source, the approved artwork and final marketing assets. Record final content review. Do not describe hashes or provenance as proof of permission.
+4. Run appropriate model/integration/UI regressions for the new merge and policy links. Walk through launch, optional onboarding, build selection/compatibility, named save/reopen/copy, share/import/cancel, comparison/filter/search/source context, Learn, background/relaunch and policy/support links on actual supported iPhone/iPad Release builds. Record devices/OS and outcomes. Automated accessibility audits supplement human checks.
+5. Recreate screenshots from the same finished UI and locale as the release build. Check native dimensions, no alpha, actual visible content, no debugger/test overlays or real personal data, readable layout and the final order on each required device class. See Screenshots for baseline candidate evidence; do not mistake baseline for final.
+
+ARCHIVE / VALIDATE / UPLOAD
+6. In Xcode confirm intended David team, matching app/bundle record, public-release toolchain/SDK, version and unused build number, supported device families/minimum OS, capabilities and final assets/resources/privacy report. Existing version1.0/build1 evidence does not establish build1 is still available in App Store Connect.
+7. Use Product > Archive for the device platform. In Organizer select the new archive, inspect its version/build/team and Validate App. Save exact results and resolve findings. A successful local development-signed archive is an earlier gate, not this validation.
+8. Choose the App Store/TestFlight distribution path (actual label depends on installed Xcode); do not use TestFlight Internal Only for a build intended for App Review. Verify symbols/signing options and selected team. Upload when the intended build is concrete, then inspect processing and privacy/export warnings. No upload performed by this preparation task.
+9. Install the processed build with TestFlight on physical devices as appropriate and verify the release workflows. Internal/external beta testing and external beta review are separate from public App Review. No universal mandatory beta-testing period is asserted.
+
+APP STORE CONNECT
+10. Sign in with the user's own Admin account to David's correct team. Do not share passwords, two-factor codes, certificates/private keys or API keys in chat. Use the existing Red Computing record. Review current status and any required-account-action banners.
+11. App Information: verify reserved name, primary locale, Utilities/Education category proposals, content-rights declaration once justified, current age-rating questionnaire, license and applicable compliance forms. Enter actual owner answers, not assumptions. David handles Account Holder agreements if prompted. Verify tax category, price, territories and EU trader information where applicable.
+12. App Privacy: enter published policy URL, complete accurate final collection disclosures, and any required applicable details. Optional accessibility labels need their own per-device verification; do not advertise unverified support.
+13. Version page: paste approved corresponding fields from StoreMetadata.en-US.json, use actual copyright owner/year, support URL, final required screenshots and other requested fields. Preview each localization/device set. Optional promotional text is available; optional movie/marketing URL/custom pages need not be invented. Do not upload the onboarding video without a separate preview-spec review.
+14. Build: select exact intended processed version/build; confirm export-compliance status and resolve applicable questions. Ensure metadata/screenshots/review notes match this build rather than a local baseline or newer unuploaded source.
+15. App Review Information: enter actual contact name/email/phone. Confirm no sign-in required only if true. Rehearse and update ReviewNotesDraft.txt, including final GPU/CPU content and actual in-app policy path. Attach a valid exported example file only if useful and supported by the attachment field.
+16. Version Release: use the owner's chosen manual/automatic/scheduled release mode. Manual release is a proposal in this pack, not an account setting already saved.
+17. Review the complete concrete submission with the owner. Click Add for Review, inspect draft items, then Submit for Review to send it. Saving metadata/Add for Review alone does not send it. Record actual submitted timestamp/build and result. Follow any Apple request factually, retaining the exact issue and response.
+18. If approved with manual release, perform the separate Release This Version action only when launch is intended. Approval and public release are separate events. Verify the live page, availability and downloaded build afterward.
+
+RECORD OF ACTUAL FINAL ACTIONS — not yet performed here
+Final source commit: pending
+Final binary version/build/team: pending
+Policy/support URLs verified: pending
+Rights evidence confirmed: pending
+Physical devices and Release results: pending
+Final screenshot manifest: pending
+Validate App result: pending
+Upload / processing result: pending
+Connect metadata completed/verified: pending
+Owner review / Submit for Review result: pending
+Release mode / public release result: pending
+
+Official workflow references
+https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
+https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/
+https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/select-an-app-store-version-release-option

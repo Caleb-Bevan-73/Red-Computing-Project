@@ -1,3 +1,5 @@
+// Presents saved snapshots and delegates save, open, copy, import, and sharing operations.
+
 import SwiftUI
 
 struct SavedBuildsView: View {
@@ -96,6 +98,8 @@ struct SavedBuildsView: View {
             }
         }
         .workshopCard()
+        // Refresh searchable snapshots after saves/imports and catalog/locale changes.
+        // Draft edits alone do not rebuild these records or change saved-search matches.
         .onChange(of: viewModel.savedBuilds, initial: true) {
             search.synchronize(builds: viewModel.savedBuilds, catalog: viewModel.catalogParts, locale: locale)
         }

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-08",
+  "nativeCandidateCount": 8,
+  "status": "BASELINE_CANDIDATES_PENDING_FINAL_MERGE_CHECK",
+  "performed": "PNG header, dimensions, bit depth, absence of alpha/transparency, complete chunk CRCs and SHA256 independently checked by parent. Worker owns RGB/original equality and capture provenance.",
+  "files": [
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPad-13/01-components.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "cce8e56d340fd442b7696c1a6e83d61f4d5ec88f3bca587ef0048f7364f9a935",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPad-13/02-processor-browser.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "23ea73ba843ccf9abd9772ddb885846dcbbd08047b4202c33d9452985aa146d0",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPad-13/03-platform-article.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "a026c574e32590472039318847984fd2bbf0f6aa1183e99a4f28936f439da8ef",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPad-13/04-compare-baseline.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "aa5161bcacb94c1200fd0bc8b44c546598bd7a82751469acf3bc2d66f2b74a72",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPhone-Medium/01-components.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "063712394fb31d1e6e4fe0b196f4a37c0d3f336b2c2c60208f84814d9f003956",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPhone-Medium/02-share-saved-build.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "921f6698000f1576d7eeda3bebaecc6529fbad2c59fa5c067eac8522ae2c4550",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPhone-Medium/03-platform-article.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "20a0c07d10f3aa0c77d55012944d8f541d97cf6b40dac6466dad3caa29e20fae",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    },
+    {
+      "file": "Screenshots/Baseline-RecaptureRequired/iPhone-Medium/04-compare-baseline.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": "RGB",
+      "alphaChannel": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "sha256": "085a924032502a61807915c48b4601fcd5b579ced4e2261b596470ebdf9e35d1",
+      "formatMatchesResearchedDimensions": true,
+      "releaseApproved": false
+    }
+  ]
+}

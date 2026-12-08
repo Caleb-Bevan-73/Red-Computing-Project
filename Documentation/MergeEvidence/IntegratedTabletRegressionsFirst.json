@@ -1,0 +1,44 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 3
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/test-console-log-2026-12-08T02-43-38-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/B11E4764-6CD2-44D8-BE19-2807E99E91F7.txt",
+  "results": [
+    {
+      "displayName": "testCompareAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:608 RedComputingAccessibilityTests/testCompareAccessibilityAudit(): Contrast failed",
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:608 RedComputingAccessibilityTests/testCompareAccessibilityAudit(): Contrast failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 3,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.08_02-43-38--0500.xcresult"
+}

@@ -1,0 +1,30 @@
+{
+  "sourceResultBundle": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.08_02-05-00--0500.xcresult",
+  "testIdentifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+  "deviceUUID": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+  "deviceName": "Red Computing Accessibility iPhone Disposable",
+  "method": "Export exact original XCTest PNG attachments using public xcresulttool; visual inspection of unaltered images. No live device actions.",
+  "finding": "Target Highlight GPU and Chart scope exposure confirmed; initial capture occlusion was a scroll-position issue. Passing audit supplied by root does not replace human AT/physical-device review.",
+  "images": [
+    {
+      "file": "A4F2B6E8-C6CD-46BE-9CF6-4E3FCBF24F3B.png",
+      "attachmentName": "Compare chart controls fully exposed",
+      "sha256": "7f5ac91c5ef4fdabf525625b07458efeeb3ec1cbf4fb432eefdb26071e3b8f47",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 2,
+      "visualInspection": "Both wrapped Highlight GPU lines and Chart scope label/chevron are fully visible above floating native tab bar. Lower measured/estimated count remains beneath tabbar in this scroll position; this screenshot verifies target exposure, not every content element at once."
+    },
+    {
+      "file": "861CC633-EF5D-4ABF-B419-DB5C3E9E001D.png",
+      "attachmentName": "Exposed contrast Highlight GPU GeForce RTX 4070 SUPER",
+      "sha256": "7f5ac91c5ef4fdabf525625b07458efeeb3ec1cbf4fb432eefdb26071e3b8f47",
+      "width": 1170,
+      "height": 2532,
+      "bitDepth": 8,
+      "colorType": 2,
+      "visualInspection": "Both wrapped Highlight GPU lines and Chart scope label/chevron are fully visible above floating native tab bar. Lower measured/estimated count remains beneath tabbar in this scroll position; this screenshot verifies target exposure, not every content element at once."
+    }
+  ]
+}

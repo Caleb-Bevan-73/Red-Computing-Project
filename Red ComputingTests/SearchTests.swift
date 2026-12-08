@@ -1,3 +1,5 @@
+// Checks search normalization, field selection, relevance, and independence from the editable draft.
+
 import Foundation
 import Testing
 @testable import Red_Computing
@@ -146,9 +148,9 @@ struct SearchTests {
         let learn = KnowledgeViewModel(library: [])
         learn.query = "guide"
         #expect(learn.libraryIsEmpty && learn.articles.isEmpty)
-        let gpu = GPUComparisonViewModel(benchmarks: [])
+        let gpu = GPUComparisonViewModel(scores: [])
         gpu.query = "RTX"
-        #expect(gpu.filteredResults.isEmpty && gpu.rankedResults.isEmpty)
+        #expect(gpu.filteredResults.isEmpty && gpu.plottedResults.isEmpty)
         let saved = SavedBuildSearchViewModel()
         saved.synchronize(builds: [], catalog: [], locale: english)
         #expect(saved.results.isEmpty)
@@ -254,38 +256,38 @@ struct SearchTests {
     }
 
     @Test func gpuPreservesFPSOrderQueryAndHiddenHighlight() {
-        let model = GPUComparisonViewModel(benchmarks: [
-            GPUBenchmark(id: "RTX 3070", fullHD: 50, quadHD: 40, ultraHD: 20),
-            GPUBenchmark(id: "RTX 4070", fullHD: 80, quadHD: 40, ultraHD: 30),
-            GPUBenchmark(id: "RX 6800", fullHD: 90, quadHD: 60, ultraHD: 35)
+        let model = GPUComparisonViewModel(scores: [
+            GPUScoreFixture(id: "RTX 3070", fullHD: 50, quadHD: 40, ultraHD: 20),
+            GPUScoreFixture(id: "RTX 4070", fullHD: 80, quadHD: 40, ultraHD: 30),
+            GPUScoreFixture(id: "RX 6800", fullHD: 90, quadHD: 60, ultraHD: 35)
         ], locale: english)
         model.selectedGPU = "RTX 3070"
         model.query = "RTX"
-        #expect(model.filteredResults.map(\.id) == ["RTX 3070", "RTX 4070"])
-        model.resolution = .fullHD
-        #expect(model.query == "RTX" && model.filteredResults.map(\.id) == ["RTX 4070", "RTX 3070"])
+        #expect(model.filteredResults.map { $0.gpu.id } == ["RTX 3070", "RTX 4070"])
+        model.resolution = "1080p"
+        #expect(model.query == "RTX" && model.filteredResults.map { $0.gpu.id } == ["RTX 4070", "RTX 3070"])
         model.query = "4070"
         #expect(model.highlightIsHidden && model.selectedGPU == "RTX 3070")
-        #expect(model.benchmarks.count == 3 && model.rankedResults.count == 3)
+        #expect(model.catalog.count == 3 && model.plottedResults.count == 3)
         model.query = ""
-        #expect(model.filteredResults.map(\.id) == ["RX 6800", "RTX 4070", "RTX 3070"])
+        #expect(model.filteredResults.map { $0.gpu.id } == ["RX 6800", "RTX 4070", "RTX 3070"])
         #expect(!model.highlightIsHidden && model.selectedGPU == "RTX 3070")
         model.query = "ampere"
-        #expect(model.filteredResults.map(\.id) == ["RTX 3070"])
+        #expect(model.filteredResults.map { $0.gpu.id } == ["RTX 3070"])
         model.updateLocale(Locale(identifier: "fr_FR"))
-        #expect(model.query == "ampere" && model.filteredResults.map(\.id) == ["RTX 3070"])
+        #expect(model.query == "ampere" && model.filteredResults.map { $0.gpu.id } == ["RTX 3070"])
     }
 
     @Test func gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() {
-        let gpu = GPUComparisonViewModel(benchmarks: GPUBenchmark.snapshot, locale: english)
+        let gpu = GPUComparisonViewModel(scores: GPUScoreFixture.sample, locale: english)
         gpu.query = "4070"
         let selected = gpu.selectedGPU
-        gpu.replaceBenchmarks([GPUBenchmark(id: "RTX 4070 Ti", fullHD: 100, quadHD: 80, ultraHD: 40)])
-        #expect(gpu.query == "4070" && gpu.filteredResults.map(\.id) == ["RTX 4070 Ti"])
-        #expect(gpu.selectedGPU == selected && gpu.selectedBenchmark == nil)
+        gpu.replaceDataset(.fixture([GPUScoreFixture(id: "RTX 4070 Ti", fullHD: 100, quadHD: 80, ultraHD: 40)]))
+        #expect(gpu.query == "4070" && gpu.filteredResults.map { $0.gpu.id } == ["RTX 4070 Ti"])
+        #expect(gpu.selectedGPU == selected && gpu.selectedRecord == nil)
         #expect(!ComponentCatalog.parts.map(\.id).contains("RTX 4070 Ti"))
-        let localeFixture = GPUComparisonViewModel(benchmarks: [
-            GPUBenchmark(id: "RTX I", fullHD: 1, quadHD: 1, ultraHD: 1)
+        let localeFixture = GPUComparisonViewModel(scores: [
+            GPUScoreFixture(id: "RTX I", fullHD: 1, quadHD: 1, ultraHD: 1)
         ], locale: english)
         localeFixture.query = "rtx i"
         #expect(localeFixture.filteredResults.count == 1)
@@ -296,7 +298,7 @@ struct SearchTests {
     @Test func representativeSearchWorkloads() {
         let start = ProcessInfo.processInfo.systemUptime
         let parts = ComponentCatalog.parts.map { SearchAdapters.component($0, locale: english) }
-        let benchmarks = GPUBenchmark.snapshot.map { SearchAdapters.benchmark($0, locale: english) }
+        let benchmarks = GPUComparisonDataset.fixture(GPUScoreFixture.sample).catalog.map { SearchAdapters.gpu($0, locale: english) }
         let guides = GuideArticle.library.map { SearchAdapters.article($0, locale: english) }
         let currentPrepared = ProcessInfo.processInfo.systemUptime
         var checksum = 0

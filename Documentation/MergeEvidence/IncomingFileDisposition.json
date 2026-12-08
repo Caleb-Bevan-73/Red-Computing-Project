@@ -1,0 +1,151 @@
+{
+  "mergeBase": "e4efed58c5a398dc59baecbfbed1f4b8f94e51dd",
+  "incomingTip": "5c21a668e58b6c1223bf26a5e035163272a4888c",
+  "scope": "Every path changed on David branch since common ancestor; not a final commit receipt. Personal IDE state must be staged as prior main before commit.",
+  "paths": [
+    {
+      "path": "Red Computing.xcodeproj/project.xcworkspace/xcuserdata/daviddelano.xcuserdatad/UserInterfaceState.xcuserstate",
+      "incomingStatus": "M",
+      "action": "Retain prior main personal IDE state; incoming window layout intentionally excluded.",
+      "incomingSHA256": "c5671c719aaf649d8c3bc31e1da846ea285fca64f1daa6cbb1c53374ae189e94",
+      "currentSHA256": "5599324987e442057467ef45666c6a81b8e15d3d159d0fa5b88393c3846d7bfc",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Models/GPUBenchmark.swift",
+      "incomingStatus": "D",
+      "action": "Retired legacy GPU benchmark model; typed comparison dataset replaces it, fixtures move to test support.",
+      "incomingSHA256": null,
+      "currentSHA256": null,
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Models/GPUComparisonData.swift",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "bcbc46a3a9138b9908b9d659eb790efbca2ec8be082f2891291f78910539db9e",
+      "currentSHA256": "97a184f57a276809e88830b7d9b6b4059a8d326933be5a84bf73f1a068a8755e",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Red Computing/Models/GPUData.sqlite",
+      "incomingStatus": "A",
+      "action": "Incoming bundled resource preserved byte-for-byte.",
+      "incomingSHA256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+      "currentSHA256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Red Computing/Models/GPUDataNotice.txt",
+      "incomingStatus": "A",
+      "action": "Incoming bundled resource preserved byte-for-byte.",
+      "incomingSHA256": "eee9ac2a4d7d36171f3f89c7e1ee9563cdb883b82d2763c0097a4d7ad98ae0fe",
+      "currentSHA256": "eee9ac2a4d7d36171f3f89c7e1ee9563cdb883b82d2763c0097a4d7ad98ae0fe",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "7098d452db21640a9cf894f168e5ef1ffa4734445d077f6ec55de624ee3bb5fd",
+      "currentSHA256": "ff9356b793352092e1a503ea8de16433b04f7c48c09febc5c97c08d7ff3cc8a5",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Views/ComparisonView.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "2b907a732ed0a8da1f0e7dee97de2870da04f9beebe7a550d6fa72d663856a12",
+      "currentSHA256": "491faf046d75ef95b93bad2257e215d50ef7a99bcd1703e7cf9877fcd88ed62a",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Views/GPUComparisonChartView.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "fe3cdae2ac20a52b299672824bd801086183709c9ce3e3f83ee207de8308558a",
+      "currentSHA256": "5fa79557a00eba5ebc29573430843f05c1968a38148509f89489b7a2b786031c",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Views/GPULearningView.swift",
+      "incomingStatus": "A",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "3c82681111d54ec2d18869da53c5d75eb3a7858d624e0fbc2e3bf3167388431d",
+      "currentSHA256": "6783d0f3cf6355f386dc8f0ccf2fd5718501580a5e54147e35d1de18b5569cc7",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Views/KnowledgeView.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "b703c96fd9e0afe59275ce0d26a02296f8979b0fe8bd01728c3f518c78f40e34",
+      "currentSHA256": "41cda381c5739b1d3df1f4dcf4d425fb864c416d3552a7414c8fe0bae9604fa1",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red Computing/Views/PartResourceView.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "0e9dbffe1e791a03e73ca2077885d1afb4cb71f927ee8102281c4cd350862954",
+      "currentSHA256": "bf27ccf48c33b7b9a166aa9bcb3f416423586d40c1608edcc432f61dc049a4c0",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red ComputingTests/GPUComparisonTests.swift",
+      "incomingStatus": "A",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "528eb2ea9648e63b5038b645d96af1dcf6e4a6c153b54ce6644753def8e8327e",
+      "currentSHA256": "e1bebe7dbe98af796e014133c043eb07c2abf3146b7f766ce361189943d68b04",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Red ComputingTests/ViewModelTests.swift",
+      "incomingStatus": "M",
+      "action": "Incoming feature/tests reconciled with approved D1-D3, MVVM, accessibility and main storage/navigation/search contracts; see IntegrationResolution2026-12-08.txt.",
+      "incomingSHA256": "c2a44b6a616d4c9edfd359c55ce6dbb9dc168befb3ae36256244208d27c5dc1f",
+      "currentSHA256": "4fc23d63c13bc0b153d90b1b0dd20411b9f5ee17dbb29532c371b44c3c553df5",
+      "incomingAlreadyIdenticalInPriorMain": false
+    },
+    {
+      "path": "Tools/gpu_average.py",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "81fa04cce8801453a39c5bf8c594d8511f93cc274a0b01051b298298056f4dee",
+      "currentSHA256": "d628d24c0bdc3cb0d07cff3e2621c7d9bf0073cfc44b5618bc7a6e06a5949b6d",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Tools/gpu_estimates.py",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "a56565c1c4357214d40ac04eb7764982cab09b714e880c826565e952ec98a984",
+      "currentSHA256": "1fa3b194f2f063b7de9ee58b2e31639824f9cbb738aca7b69420068019612bb1",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Tools/gpu_mobile_workstation.py",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "840f5520051412812aaa4546df5ab18bea66c73a318ea8b77df74c18af8bee4b",
+      "currentSHA256": "a80c1f6af60f7765a41f9eff48a00ea3fc58dbe1c6a83919e861360b2074226f",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Tools/gpu_sqlite.py",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "cf34acdd4ba16d06c828ee4693ef9ca003f2aa0a0a09b3d732e5273f895a09d6",
+      "currentSHA256": "0729da3036f6c274b3d466123e34ec9bae413fa1ec1974d68e6d757dcfc38990",
+      "incomingAlreadyIdenticalInPriorMain": true
+    },
+    {
+      "path": "Tools/import_gpu_data.py",
+      "incomingStatus": "A",
+      "action": "Previously imported incoming implementation preserved; separate user-requested explanatory comments included.",
+      "incomingSHA256": "0ab8b9143de234f6d5cd0bb490fe85dd6dbbebf3070532d6baa850cd8199fdaa",
+      "currentSHA256": "6b1036bd73f66322f8fc4f1e50d36b7e9312a74cd22f29b5a2c109d370c66d7e",
+      "incomingAlreadyIdenticalInPriorMain": true
+    }
+  ]
+}

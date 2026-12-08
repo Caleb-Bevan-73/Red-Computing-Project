@@ -1,3 +1,5 @@
+// Owns one local tour player and rejects stale asynchronous loads when its page changes.
+
 import Foundation
 import AVFoundation
 import Observation
@@ -25,11 +27,14 @@ final class OnboardingPlaybackViewModel {
 
     func prepare(url: URL?) async {
         release()
+        // Capture this page's lifetime so a late load or observer callback cannot replace a newer player.
         let request = generation
         guard let url else { unavailable = true; return }
         do {
             let asset = AVURLAsset(url: url)
             let playable = try await asset.load(.isPlayable)
+            // Cancellation handles a task that was stopped; the generation check below
+            // also handles an older task that finished after another page prepared its player.
             try Task.checkCancellation()
             guard request == generation else { return }
             guard playable else { unavailable = true; return }
@@ -46,6 +51,8 @@ final class OnboardingPlaybackViewModel {
                 case .waitingToPlayAtSpecifiedRate: status = .waiting
                 @unknown default: status = .paused
                 }
+                // Move the callback's value onto the UI actor. Check the page identity again
+                // inside the task because the page can change while this update is waiting.
                 Task { @MainActor [weak self] in
                     guard let self, self.generation == request else { return }
                     self.status = status
@@ -67,6 +74,8 @@ final class OnboardingPlaybackViewModel {
     func play() { player?.play() }
     func pause() { player?.pause() }
     func release() {
+        // Invalidate pending loads and callbacks before releasing observations/player.
+        // An old callback already queued on the main actor will fail its identity check.
         generation = UUID()
         observation = nil
         playbackObservation = nil

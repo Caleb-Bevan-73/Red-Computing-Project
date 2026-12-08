@@ -1,3 +1,5 @@
+// Renders a compatibility finding with both a status symbol and readable explanation.
+
 import SwiftUI
 
 struct CompatibilityCheckView: View {

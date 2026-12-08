@@ -1,0 +1,74 @@
+Red Computing — App Store requirements and preparation status
+Researched 2026-12-08. Working document, not an Apple approval or exhaustive legal certification.
+
+Confirmed by owner in this conversation
+- Active Apple Developer membership belongs to David; user is an Admin.
+- Red Computing already has an App Store Connect record.
+- Authorized: research requirements, prepare drafts and screenshots, complete preparation accessible to this agent. No account/team substitution or guessed product policy.
+
+Access and build boundary
+No authenticated App Store Connect/browser/account tool is available in this session. Account fields, agreements, app status, app ID, existing screenshots/localizations, processed builds and compliance declarations have NOT been inspected. Credentials are not requested in chat.
+GetTargetBuildSettings confirms the project supports iPhone/iPad with a current iOS27.2 minimum and the existing app icon setting/signing configuration. No settings were changed by the main submission task. Local development signing does not prove distribution access.
+On 2026-12-08 the working tree at HEAD ab18029a87c0103eeedd08db05b54bb0a2be922c had five unmerged index entries while another agent reconciled comparison code. Historical PublishReadiness tests/archives describe the earlier repair checkpoint. They do not certify the in-progress integration. No build/test of the unresolved live tree was intentionally started by the main submission agent. Screenshot worker records its own tooling attempt and source provenance separately. At closing, a fresh git diff --diff-filter=U check returns no entries; concurrent integration/verification has advanced. Earlier unresolved state is historical and explains the isolated baseline choice, not a current claim that conflicts remain.
+
+STATUS LEGEND
+Prepared = local artifact exists. Proposed = needs final-build/owner verification. Owner = actual account or business facts required. Pending = work not completed. Historical = earlier evidence, not final candidate validation.
+
+REQUIRED / APPLICABLE SUBMISSION ITEMS
+1. Membership and app record — owner-confirmed, not account-queried. Confirm the app's bundle ID matches the intended archive and correct David team in Xcode/Connect; confirm editable version and unused build number. No new app record is needed merely to repeat setup.
+2. Complete final integration verification — owned by code-merger. Newer PROJECT_HISTORY records owner decisions: David relative-index/labeled-estimates default; chart scope separate from rankings text/minimum with hidden highlight retained/reset preserving query; remove part manufacturer links while retaining BIOS/provenance citations. Do not ask for those decisions again. Closing submission inspection finds no unmerged index entries, but that alone is not final merge/test/archive/push evidence. New history records157/157model executions and an integrated unsigned archive before further UI refinements; final owning-task handoff remains required. Track final code and commit before release evidence/screenshots.
+3. Build readiness — Historical device Release archives and model/phone/tablet results are documented in PublishReadiness/MergeEvidence. Pending: final merge diagnostics, relevant regressions, device Release archive, public distribution signing, Validate App, processing, and real-device walkthrough. Preserve raw warnings; do not claim warning-free from structured errors[].
+4. SDK / minimum OS — Apple currently lists Xcode26+/iOS26 SDK minimums effective April28,2026 and deployment target iOS13+ effective Sept9,2026. Separate submitting guidance announces April2027 iOS27 SDK/iOS15 target minimums. The project's current minimum is stricter; do not lower it without a separate product decision. Installed Xcode27.2/build27B52 and deviceSDK27.2 were checked; Apple's public release listing/system table matches that toolchain. Confirm actual final archive/accepted upload through validation; a simulator runtime version alone does not establish that.
+   Sources: https://developer.apple.com/support/upcoming-requirements/ ; https://developer.apple.com/app-store/submitting/ ; https://developer.apple.com/news/releases/ ; https://developer.apple.com/xcode/system-requirements
+5. Version metadata — Prepared StoreMetadata.en-US.json: name, subtitle, promotional text, description, keywords and category proposals. Owner: actual primary locale, existing reserved name, category choice, copyright, support/privacy URLs. No unsupported incoming feature counts, live-price or exhaustive-catalog claims. Validate against final app.
+   Sources: https://developer.apple.com/app-store/product-page/ ; https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information
+6. Device screenshots — Prepared eight native baseline candidates, four per required class; worker report/manifest owns provenance/cleanup. Parent independently verified all dimensions, opaque RGB PNG structure/CRCs and hashes. Current specification: medium Dynamic Island iPhone, plus iPad13-inch for iPad support. Captured1206×2622 and2064×2752.1–10JPEG/PNG per size; no alpha/transparency. April2027 Duo requirement is future-dated. Use real nonpersonal app scenes; capture final merged surfaces again if they differ. Read Screenshots/CaptureReport.txt and manifest; do not upload the gallery, logical evidence or a baseline as if final. Initial reduced-resolution MCP captures were moved to Evidence/LogicalCaptures and replaced with native simctl exports, without upscaling.
+   Source: https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/
+7. Icon / launch / resources — Historical archive checks cover current primary assets, launch configuration and privacy packaging. Recheck final archive includes the approved icon, movie, GPU database/notice, privacy manifest and document-type declarations. App icon comes from the build. No new platform is authorized by this checklist.
+8. Privacy policy and support — Prepared unpublished WebsiteDraft/privacy.html and support.html. Owner: publisher identity, contact, hosting, support retention/providers, final data practices. Pending public working URLs and in-app access. Keep draft placeholders out of the release. See PublishInstructions.txt.
+   Sources: https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy ; https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information
+9. App Privacy — Proposed Data Not Collected, conditional on final app, dependencies and publisher/Apple-service practices. Worksheet records evidence/limits; do not submit an answer from a string search alone. Manifest and policy are separate.
+   Source: https://developer.apple.com/app-store/app-privacy-details/
+10. Age rating — Prepared provisional factual worksheet, not a final rating. Complete the current questionnaire on actual final content; Apple calculates regional results. No Kids-category election inferred.
+   Sources: https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating ; https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
+11. Content rights — Owner confirmation Pending for benchmark/catalog sources, media and artwork. GPUDataNotice preserves catalog license/source/hash information, but does not itself establish all upstream permissions or score accuracy. Record the permission/license basis for each included source; retain notices and any required attribution. Do not tick an ownership/permission declaration until supported.
+12. Encryption — Existing non-exempt-encryption flag is not independently certified here. Worksheet records operating-system-only case; answer final encryption questions and attach documentation if applicable.
+   Sources: https://developer.apple.com/help/app-store-connect/manage-app-information/overview-of-export-compliance ; https://developer.apple.com/help/app-store-connect/reference/app-information/export-compliance-documentation-for-encryption
+13. Pricing / availability / release — Owner answer Pending. Draft proposes manual release after approval; price, tax category and territories unset. Confirm the actual tax-category choice with the publisher and verify selected territories against applicable compliance. No automatic worldwide or free launch assumed.
+   Sources: https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/overview-of-publishing-your-app-on-the-app-store ; https://developer.apple.com/help/app-store-connect/manage-app-pricing/set-a-price/ ; https://developer.apple.com/help/app-store-connect/manage-your-apps-availability/select-an-app-store-version-release-option
+14. Agreements / tax / banking — Check account banners. David must handle Account Holder agreements; paid distribution/IAP requires the Paid Apps Agreement and applicable setup. Do not add IAP/subscriptions to satisfy unrelated fields.
+   Source: https://developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements/
+15. EU trader / regional compliance — Owner must determine and complete applicable verified business declarations if distributing there. Review app-specific regional prompts in the live account; do not claim all territory-specific duties have been discovered without territory selection.
+   Source: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements
+16. Digital Goods and Services — If shown, complete from actual business model; no action if absent. No-payment implementation is not a substitute for reading the live questions. EU choices may lock12months.
+   Source: https://developer.apple.com/help/app-store-connect/manage-app-information/complete-the-digital-goods-and-services-questionnaire
+17. Review access / contact / notes — Prepared ReviewNotesDraft.txt. Owner supplies real contact name/email/phone. Rehearse on final processed build; update Compare controls and policy navigation; no sign-in found in current app.
+18. Distribution — Pending. In Xcode Organizer select final archive, Validate App, then distribution method for TestFlight AND App Store. Do not choose internal-only if this is the build intended for public review. Resolve validation/processing findings, select exact processed build in version metadata, and test that build.
+   Source: https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
+19. Submission — Pending. Admin is a supported role. After required fields/build, Add for Review creates/updates the draft; Submit for Review sends it. Record exact version/build, submitted metadata and result. No upload/submission/release performed by this task.
+   Source: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/
+
+APP REVIEW GUIDELINE APPLICABILITY SCAN
+The five guideline groups were scanned for this local build-planning/reference product. Final content, behavior and region decisions still govern applicability.
+- Safety: inspect content, support contact, physical-assembly advice and file display. No medical, gambling, social-hosting or children's service identified.
+- Performance: final app, accurate metadata, real screenshots, public APIs and device stability. CPU illustrations and unknown/estimated benchmarks must remain clearly identified.
+- Business: no in-app purchase/subscription/payment implementation found; actual launch business model unconfirmed.
+- Design: verify native build-planning utility, navigation and final layouts, including new comparison content.
+- Legal: policy access, actual data practices, rights to bundled/source content and applicable regional declarations remain release gates.
+Source: https://developer.apple.com/app-store/review/guidelines/
+
+OPTIONAL / CONDITIONAL ITEMS
+- Preview movie: optional. Existing onboarding movie has not been converted or certified as a store preview; do not upload it by default.
+- Promotional text / marketing URL / secondary category: proposals, not a reason to fabricate content or a URL.
+- Accessibility Nutrition Labels: currently voluntary per reviewed overview; support claims need all common tasks evaluated per device. Historical source/audit results have explicit human/device limits. Leave unverified support unclaimed.
+  Source: https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/
+- Custom EULA: no custom agreement supplied. Apple's standard EULA applies when no custom EULA is provided; no extra custom legal agreement is drafted here.
+  Source: https://developer.apple.com/help/app-store-connect/manage-app-information/provide-a-custom-license-agreement/
+- Accounts/Sign in with Apple/account deletion, ads/ATT, subscriptions, push, location, health, Games/Game Center, extensions and App Clips: not identified in this app's inspected implementation. Reassess if final capabilities introduce any of them; no unrelated framework or entitlement added.
+- TestFlight beta review and reviewer access differ from public App Review. Recommended real-device beta testing is not marked a universal formal prerequisite to every submission.
+
+RESEARCH LIMITS / SOURCE QUALITY
+Official Apple requirements control this package. Full Apple legal agreements, every HIG article, every local law and live-account requirements have not been exhaustively audited. Date-sensitive requirements should be refreshed at actual upload. Earlier two Help URLs failed; current discovered canonical Help pages were retrieved successfully. Apple's Xcode article linked an older publishing-overview URL that returned Page Not Found; the current -on-the-app-store URL was found and substituted above. No acceptance date or guaranteed review outcome claimed.
+Developer examples checked as nonbinding context: SwiftLee's App Store Optimization real-world experience and Hacking with Swift's published-app discussion. These do not override current sizes, fields or policies. No paid screenshot tool installed, third-party screenshot hosting used or new dependency added.
+https://www.avanderlee.com/optimization/app-store-optimization-real-world-best-practices/
+https://www.hackingwithswift.com/forums/app-announcements/my-first-app-got-approved-in-app-store/26496

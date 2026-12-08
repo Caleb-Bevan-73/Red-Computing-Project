@@ -1,3 +1,5 @@
+// Presents prepared article content and related learning links.
+
 import SwiftUI
 
 struct ArticleDetailView: View {

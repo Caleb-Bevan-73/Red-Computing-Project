@@ -1,0 +1,104 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 12,
+    "skipped": 0,
+    "total": 12
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/test-console-log-2026-12-08T02-05-00-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/C915AE83-0A89-455F-9953-7597DB297725.txt",
+  "results": [
+    {
+      "displayName": "testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testArticleAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompareAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompatibilityDisclosureAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFilterSheetsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testMyBuildsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNamingSheetAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testOnboardingTourAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLoadFailureRemainsDiscoverable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "12 tests: 12 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 12,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.08_02-05-00--0500.xcresult"
+}

@@ -1,0 +1,87 @@
+import XCTest
+import XCUIAutomation
+
+@MainActor
+final class IntegratedStoreCaptureTests: XCTestCase {
+    let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
+    func capture(_ name: String) {
+        let picture = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        picture.name = name
+        picture.lifetime = .keepAlways
+        add(picture)
+        let tree = XCTAttachment(string: app.debugDescription)
+        tree.name = name + "-hierarchy"
+        tree.lifetime = .keepAlways
+        add(tree)
+    }
+    func reveal(_ element: XCUIElement) {
+        XCTAssertTrue(element.waitForExistence(timeout: 10))
+        for _ in 0..<30 {
+            let window = app.windows.firstMatch.frame
+            var view = window
+            if let nav = app.navigationBars.allElementsBoundByIndex.first(where: {$0.isHittable}) {
+                view.origin.y = nav.frame.maxY + 12
+                view.size.height = window.maxY - view.minY
+            }
+            if let tabs = app.tabBars.allElementsBoundByIndex.first(where: {$0.isHittable}) {
+                view.size.height = min(view.maxY, tabs.frame.minY - 12) - view.minY
+            }
+            let frame = element.frame
+            if element.isHittable && view.contains(frame) { return }
+            let dy = min(max(view.midY - frame.midY, -view.height * 0.48),view.height * 0.48)
+            let root = app.coordinate(withNormalizedOffset: .zero)
+            let start = root.withOffset(CGVector(dx:view.minX + 12,dy:view.midY - dy/2))
+            start.press(forDuration:0.02,thenDragTo:start.withOffset(CGVector(dx:0,dy:dy)),withVelocity:.slow,thenHoldForDuration:0.15)
+        }
+        capture("unreachable-" + element.label)
+        XCTFail("Cannot expose " + element.label)
+    }
+    func tap(_ label: String) {
+        let e = app.buttons[label].firstMatch
+        reveal(e)
+        e.tap()
+    }
+    func testCaptureFourScenes() throws {
+        continueAfterFailure = false
+        let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
+        XCTAssertTrue(device.hasPrefix("Red Computing Integrated Store "))
+        XCUIDevice.shared.orientation = .portrait
+        app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+        app.launch()
+        XCTAssertTrue(app.buttons["Compare"].firstMatch.waitForExistence(timeout:10))
+        app.buttons["Compare"].firstMatch.tap()
+        let units = app.staticTexts["Average relative performance · RTX 4060 = 100 · not FPS"]
+        reveal(units)
+        XCTAssertTrue(units.isHittable)
+        reveal(app.descendants(matching:.any)["completeGPUChart"].firstMatch)
+        capture("04-merged-compare")
+        app.buttons["Learn"].firstMatch.tap()
+        let article = app.scrollViews.buttons.matching(NSPredicate(format:"label CONTAINS %@","Start with the platform")).firstMatch
+        reveal(article)
+        article.tap()
+        XCTAssertTrue(app.navigationBars["Start with the platform"].waitForExistence(timeout:8))
+        capture("03-platform-article")
+        app.buttons["My Builds"].firstMatch.tap()
+        tap("buildSectionJump")
+        app.buttons["Components"].firstMatch.tap()
+        tap("Choose Processor")
+        XCTAssertTrue(app.navigationBars["Processor"].waitForExistence(timeout:8))
+        capture("02-processor-browser")
+        let cpu = app.buttons.matching(NSPredicate(format:"label BEGINSWITH %@","Ryzen 5 7600")).firstMatch
+        reveal(cpu)
+        cpu.tap()
+        let gpu = app.buttons["Choose Graphics"].firstMatch
+        if gpu.exists {
+            reveal(gpu)
+            gpu.tap()
+            let card = app.buttons.matching(NSPredicate(format:"label BEGINSWITH %@","Radeon RX 7800 XT")).firstMatch
+            if card.waitForExistence(timeout:5) { reveal(card);card.tap() }
+        }
+        tap("buildSectionJump")
+        app.buttons["Components"].firstMatch.tap()
+        reveal(app.descendants(matching:.any)["coreComponentsHeading"].firstMatch)
+        capture("01-components")
+        app.terminate()
+    }
+}

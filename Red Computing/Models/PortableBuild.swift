@@ -1,3 +1,5 @@
+// Defines the portable build format and inert metadata retained for future re-export.
+
 import Foundation
 
 nonisolated enum BuildTransferError: LocalizedError {
@@ -24,6 +26,8 @@ nonisolated struct PortableComponent: Codable, Equatable, Sendable, Identifiable
     var namespace: String? { product?["namespace"]?.string }
     var productID: String? { product?["id"]?.string }
     var hint: String? { fields["nameHint"]?.string }
+    // Presence means the file carries a product reference, not that it is
+    // available or trusted. The codec validates its shape before import.
     var hasSelection: Bool { product != nil }
 }
 

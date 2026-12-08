@@ -3,6 +3,8 @@ import sqlite3
 
 
 def write_database(path, catalog, studies, measurements):
+    # Assemble and validate a sibling file before replacing the app's database.
+    # A failed import must not publish a partially written resource.
     temporary = path.with_suffix('.building')
     temporary.unlink(missing_ok=True)
     with sqlite3.connect(temporary) as db:
@@ -29,13 +31,19 @@ def write_database(path, catalog, studies, measurements):
             CREATE INDEX measurement_gpu ON measurement(gpuID);
         ''')
         for table, rows in [('gpu', catalog), ('study', studies), ('measurement', measurements)]:
+            # Bind in schema column order rather than each input dict's insertion
+            # order. Missing optional values become SQL NULL through row.get below.
             columns = [r[1] for r in db.execute(f'PRAGMA table_info({table})')]
             db.executemany(f'INSERT INTO {table} VALUES ({",".join("?" for _ in columns)})',
                            [tuple(row.get(k) for k in columns) for row in rows])
         for study in studies:
+            # Preserve display order explicitly; SQL row order alone is not an
+            # ordering contract for each study's resolutions and configurations.
             for kind in ['resolutions', 'configurations']:
                 db.executemany('INSERT INTO study_option VALUES (?, ?, ?, ?)',
                                [(study['id'], kind, i, value) for i, value in enumerate(study[kind])])
         assert db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
         assert not db.execute('PRAGMA foreign_key_check').fetchall()
+    # Publish after the transaction context has committed, so the app's resource
+    # path never points to this import's partially populated database.
     temporary.replace(path)

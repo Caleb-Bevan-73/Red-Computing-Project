@@ -1,3 +1,5 @@
+// Displays the workspace's compatibility findings and their associated learning resources.
+
 import SwiftUI
 
 struct BuildCompatibilityView: View {

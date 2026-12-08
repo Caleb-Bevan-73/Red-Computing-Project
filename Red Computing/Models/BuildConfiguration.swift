@@ -1,3 +1,5 @@
+// Stores selected component IDs and preserves unfamiliar imported details until the user edits them.
+
 import Foundation
 
 nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
@@ -25,8 +27,12 @@ nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
                 // Optional metadata stays inert provenance even after an edit.
                 // Only these ordinary IDs determine the editable selection.
                 var fields = transferRetention?.entries[index].fields ?? [:]
+                // A sender's display name may describe the old product. Drop that hint
+                // when the user changes or removes this category, but retain unrelated extension fields.
                 fields.removeValue(forKey: "nameHint")
                 if newValue.isEmpty {
+                    // An explicit JSON null records a cleared selection. Removing the whole
+                    // entry would also lose metadata that this version does not understand.
                     fields["product"] = .null
                 } else {
                     var product = fields["product"]?.object ?? [:]
@@ -64,6 +70,8 @@ nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
     // Version-one snapshots contain only CPU/GPU IDs. Missing selections stay unset.
     init(from decoder: any Decoder) throws {
         let values = try decoder.container(keyedBy: CodingKeys.self)
+        // Missing fields use the empty-selection default for older snapshots.
+        // A present value of the wrong type still throws instead of silently discarding damaged data.
         cpuID = try values.decodeIfPresent(String.self, forKey: .cpuID) ?? ""
         gpuID = try values.decodeIfPresent(String.self, forKey: .gpuID) ?? ""
         motherboardID = try values.decodeIfPresent(String.self, forKey: .motherboardID) ?? ""

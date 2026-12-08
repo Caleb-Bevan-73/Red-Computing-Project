@@ -1,3 +1,5 @@
+// Presents fixed export snapshots and import previews before any saved-build change is committed.
+
 import SwiftUI
 import UIKit
 
@@ -64,6 +66,8 @@ private struct ShareOptionsView: View {
             }
             .buttonStyle(WorkshopButtonStyle())
             .disabled(!viewModel.validTitle)
+            // Share an editable file only after preparation produced an immutable staged
+            // attachment. Text summary sharing remains a separate representation of the snapshot.
             if let attachment = viewModel.attachment {
                 ShareLink("Share Editable Build", item: attachment, preview: SharePreview(viewModel.title))
                     .buttonStyle(WorkshopButtonStyle())
@@ -100,6 +104,8 @@ struct BuildImportView: View {
                     if let imported = viewModel.importedID {
                         Label("Added to Saved Builds", systemImage: "checkmark.circle")
                             .accessibilityIdentifier("importSucceeded")
+                        // Import has already committed an independent snapshot. Ask the parent to
+                        // open it after dismissal, where ordinary unsaved-draft protection can run.
                         Button("Open Imported Build") { requestOpen(imported); dismiss() }
                             .buttonStyle(WorkshopButtonStyle())
                     } else {

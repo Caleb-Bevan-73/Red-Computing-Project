@@ -45,6 +45,8 @@ func snapshot(_ context: CGContext) -> CGImage {
 }
 
 func pixelData(_ context: CGContext) -> UnsafeMutablePointer<UInt8> {
+    // Borrow the RGBA buffer owned by this context. Keep the context alive while
+    // using the pointer; the caller must never deallocate the buffer itself.
     guard let data = context.data else { fatalError("Artwork canvas has no pixel buffer") }
     return data.assumingMemoryBound(to: UInt8.self)
 }
@@ -63,6 +65,8 @@ for seed in visited.indices where !visited[seed] && pixels[seed * 4 + 3] >= 80 {
     var queue = [seed]
     visited[seed] = true
     var next = 0
+    // Walk by index instead of removing the first element on every visit.
+    // Mark neighbors when queued so the same pixel is not enqueued repeatedly.
     while next < queue.count {
         let position = queue[next]
         next += 1
@@ -118,6 +122,8 @@ let regions: [(String, [(CGFloat, CGFloat)])] = [
 func path(_ points: [(CGFloat, CGFloat)]) -> CGPath {
     let path = CGMutablePath()
     for (index, point) in points.enumerated() {
+        // Normalize review-canvas coordinates into the registered artwork rect.
+        // Flip Y because the review canvas starts at the top and Quartz at the bottom.
         let x = artworkRect.minX + point.0 / 1280 * artworkRect.width
         let y = artworkRect.minY + (1 - point.1 / 1280) * artworkRect.height
         if index == 0 { path.move(to: CGPoint(x: x, y: y)) }

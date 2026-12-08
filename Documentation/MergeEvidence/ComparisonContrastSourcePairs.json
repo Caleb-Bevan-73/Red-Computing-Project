@@ -1,0 +1,148 @@
+{
+  "verdict": "NEEDS VERIFICATION",
+  "scope": "Known WorkshopTheme full-opacity sRGB pairs only. Source pair passes do not certify native menu/disclosure rendering, material overlays, opacity, all chart marks or the whole app. Reported comparison audit targets must be fully exposed and remeasured.",
+  "pairs": [
+    {
+      "appearance": "light",
+      "foreground": "accent",
+      "foregroundSRGB": [
+        0.68,
+        0.1,
+        0.07
+      ],
+      "backgroundSRGB": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "ratio": 6.545,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "light",
+      "foreground": "secondaryText",
+      "foregroundSRGB": [
+        0.33,
+        0.33,
+        0.33
+      ],
+      "backgroundSRGB": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "ratio": 6.918,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "lightHighContrast",
+      "foreground": "accent",
+      "foregroundSRGB": [
+        0.52,
+        0.06,
+        0.04
+      ],
+      "backgroundSRGB": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "ratio": 9.31,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "lightHighContrast",
+      "foreground": "secondaryText",
+      "foregroundSRGB": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "backgroundSRGB": [
+        0.96,
+        0.96,
+        0.96
+      ],
+      "ratio": 11.569,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "accent",
+      "foregroundSRGB": [
+        1,
+        0.55,
+        0.5
+      ],
+      "backgroundSRGB": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "ratio": 8.154,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "dark",
+      "foreground": "secondaryText",
+      "foregroundSRGB": [
+        0.73,
+        0.73,
+        0.73
+      ],
+      "backgroundSRGB": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "ratio": 9.475,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "darkHighContrast",
+      "foreground": "accent",
+      "foregroundSRGB": [
+        1,
+        0.76,
+        0.72
+      ],
+      "backgroundSRGB": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "ratio": 11.924,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "appearance": "darkHighContrast",
+      "foreground": "secondaryText",
+      "foregroundSRGB": [
+        0.88,
+        0.88,
+        0.88
+      ],
+      "backgroundSRGB": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "ratio": 13.96,
+      "normalTextMinimum": 4.5,
+      "passesSourcePair": true
+    },
+    {
+      "foreground": "white",
+      "background": "actionFill",
+      "ratio": 8.587,
+      "normalTextMinimum": 4.5
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+// Creates live or explicitly isolated test storage without redirecting the user's normal workspace.
+
 import Foundation
 
 /// App composition is separate from storage transactions. Keep conditional
@@ -8,6 +10,8 @@ extension BuildStore {
         let support = URL.applicationSupportDirectory.appendingPathComponent("RedComputing", isDirectory: true)
         #if DEBUG
         let environment = ProcessInfo.processInfo.environment
+        // Accept only an explicit UUID namespace for debug fixtures. This keeps test
+        // paths distinct and prevents arbitrary environment text from becoming a storage path.
         if let namespace = environment["RED_COMPUTING_TEST_WORKSPACE"], let id = UUID(uuidString: namespace) {
             return BuildStore(directory: support.appendingPathComponent("UITests/" + id.uuidString, isDirectory: true),
                               files: WorkspaceUITestFiles(fixture: environment["RED_COMPUTING_STORAGE_FIXTURE"] ?? ""))
@@ -37,6 +41,8 @@ nonisolated struct WorkspaceUITestFiles: WorkspaceFileAccess {
     func write(_ data: Data, to url: URL) throws {
         if fixture == "writeFailureOnce" && url.lastPathComponent == "workspace.json" {
             let marker = url.deletingLastPathComponent().appendingPathComponent("injected-write-failure")
+            // Persist consumption of the one-shot failure outside workspace.json. A newly
+            // created store or relaunched test app must not inject the same first-write failure again.
             if try local.read(marker) == nil {
                 try local.write(Data("consumed".utf8), to: marker)
                 throw BuildStoreError.writeFailed

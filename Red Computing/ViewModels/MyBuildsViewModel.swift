@@ -1,3 +1,5 @@
+// Owns workspace editing and coordinates ordered saves, explicit build switches, and recovery choices.
+
 import Foundation
 import Observation
 
@@ -7,6 +9,7 @@ final class MyBuildsViewModel {
     private let store: any BuildStoring
     private let catalog: [Part]
     private var workspace = BuildWorkspace()
+    // The disk commit ID detects outside writes; revisions track newer edits still in memory.
     private var commitID: UUID?
     private var revision: UInt64 = 0
     private var persistedRevision: UInt64?
@@ -14,7 +17,8 @@ final class MyBuildsViewModel {
     private var hasScratchWork = false
     private var recoveryReadable = true
 
-    /// Emitted only after the ordinary workspace transaction commits.
+    /// Reports build-action outcomes, including cancellation and failure.
+    /// Successful save/open outcomes are published after the workspace transaction commits.
     struct BuildOperation: Identifiable, Equatable {
         enum Outcome: Equatable { case saved(SavedBuild), openedNew, opened(UUID), canceled, failed }
         let id = UUID()
@@ -46,6 +50,8 @@ final class MyBuildsViewModel {
         return messages.isEmpty ? nil : messages.joined(separator: " ")
     }
     var storageAvailable: Bool { availability == .ready }
+    // Blocked primary storage can still allow scratch edits; persistDraft attempts
+    // separate recovery protection and reports whether those edits actually reached disk.
     var canEdit: Bool { availability != .loading && availability != .choosingRecovery && !isCommitting }
     var canManageBuilds: Bool { storageAvailable && !isCommitting }
     var canResumeRecovery: Bool {
@@ -89,6 +95,8 @@ final class MyBuildsViewModel {
     /// Submission order is explicit, including across actor suspension points.
     /// A task is never canceled to "undo" a write that may already have committed.
     private func enqueue(_ operation: @escaping @MainActor () async -> Void) {
+        // Main-actor tasks can interleave whenever they await. Chaining each task
+        // to the previous one keeps disk operations in the order the user requested.
         let previous = tail
         tail = Task { @MainActor in
             await previous?.value
@@ -101,6 +109,8 @@ final class MyBuildsViewModel {
     var configuration: BuildConfiguration { workspace.configuration }
     var activeBuild: SavedBuild? { savedBuilds.first { $0.id == activeBuildID } }
     var activeBuildName: String { activeBuild?.name ?? "New Build" }
+    // This compares the draft with a named snapshot, not with the latest disk write.
+    // An automatically kept draft can therefore still have unsaved named-build changes.
     var hasUnsavedChanges: Bool {
         configuration != (activeBuild?.configuration ?? BuildConfiguration())
     }
@@ -184,6 +194,8 @@ final class MyBuildsViewModel {
                 return
             }
         }
+        // A foreign imported reference can exist even when the local ID is empty.
+        // Clearing that reference is a real edit and must still reach the subscript setter.
         let retainedSelection = configuration.transferRetention?.entries.contains { $0.category == kind.transferID && $0.hasSelection } == true
         guard configuration[kind] != id || (id.isEmpty && retainedSelection) else { return }
         validationMessage = nil
@@ -200,11 +212,15 @@ final class MyBuildsViewModel {
         guard canManageBuilds, !showingNamePrompt, !showingUnsavedChanges,
               !showingRecovery, !showingBackupConfirmation, BuildTransferCodec.validName(name) else { throw BuildTransferError.busy }
         isCommitting = true
+        // The import caller needs the result of work submitted to the shared queue.
+        // Resume this continuation exactly once, after either commit success or failure.
         return try await withCheckedThrowingContinuation { continuation in
             enqueue {
                 defer { self.isCommitting = false }
                 do {
                     guard let token = self.commitID else { throw BuildStoreError.changedOnDisk }
+                    // Read the workspace when this queued operation starts, so earlier queued
+                    // saves are included before the imported snapshot is appended.
                     var candidate = self.workspace
                     let saved = SavedBuild(id: UUID(), name: name, configuration: configuration)
                     candidate.savedBuilds.append(saved)
@@ -356,6 +372,8 @@ final class MyBuildsViewModel {
         let saved = candidate.savedBuilds.first { $0.id == candidate.activeBuildID }
         var operation = saved.map { BuildOperation.Outcome.saved($0) }
         var message = "Saved \(name)."
+        // Save the departing build and switch the draft in one candidate workspace.
+        // Writing two separate transactions could leave only half of Save and Continue applied.
         if continuing, let action = pendingSwitch {
             guard let transitioned = switched(candidate, to: action) else { return }
             candidate = transitioned
@@ -366,6 +384,7 @@ final class MyBuildsViewModel {
         commit(candidate, message: message, closesNaming: true, operation: operation)
     }
 
+    /// Publishes a named save or build switch only after storage accepts the whole candidate workspace.
     private func commit(_ candidate: BuildWorkspace, message: String, closesNaming: Bool = false, operation: BuildOperation.Outcome? = nil) {
         guard canManageBuilds else { return }
         isCommitting = true
@@ -378,6 +397,8 @@ final class MyBuildsViewModel {
                 // Retain the pre-transition workspace if recovery alternatives exist.
                 try await self.protectRecovery(self.workspace)
                 let outcome = try await self.store.save(candidate, replacing: id)
+                // The candidate becomes visible only after the primary save succeeds.
+                // Until then, a failure leaves the original editor and saved-build list intact.
                 self.workspace = outcome.workspace
                 self.revision += 1
                 self.persistedRevision = self.revision
@@ -408,14 +429,19 @@ final class MyBuildsViewModel {
         }
     }
 
+    /// Queues a captured draft; an older completion cannot mark newer edits as safely stored.
     private func persistDraft() {
         let candidate = workspace
+        // For example, revision 4 may finish saving after the user has typed revision 5.
+        // Remember which edit was submitted so revision 4 cannot mark revision 5 as kept.
         let submittedRevision = revision
         let primary = storageAvailable
         draftPersistence = .saving
         enqueue {
             do {
                 if primary {
+                    // Fetch the commit token inside the queue: the previous save may have
+                    // replaced it while this draft was waiting. Recheck availability for the same reason.
                     guard let id = self.commitID, self.storageAvailable else { throw BuildStoreError.changedOnDisk }
                     try await self.protectRecovery(candidate)
                     let outcome = try await self.store.save(candidate, replacing: id)
@@ -442,6 +468,8 @@ final class MyBuildsViewModel {
                 self.handleConflict(error)
                 if primary {
                     do {
+                        // A failed primary save can still protect this exact draft separately.
+                        // That is recovery success, not permission to report the primary workspace as saved.
                         try await self.protectRecovery(candidate, scratch: true)
                         self.hasScratchWork = true
                         if submittedRevision == self.revision { self.draftPersistence = .recoveryKept }
@@ -459,6 +487,7 @@ final class MyBuildsViewModel {
         persistDraft()
     }
 
+    /// Records primary success separately from backup maintenance, which can still need a retry.
     private func accept(_ outcome: WorkspaceCommit) {
         commitID = outcome.id
         backupWarning = outcome.backupNeedsRepair
@@ -488,6 +517,7 @@ final class MyBuildsViewModel {
         }
     }
 
+    /// Loads stored work and, when needed, retains both versions for an explicit recovery choice.
     private func load(initial: Bool) async {
         if initial {
             do { recovery = try await store.readRecovery() }
@@ -507,6 +537,8 @@ final class MyBuildsViewModel {
                 if hasScratchWork { archive.updateCurrent(workspace) }
                 _ = archive.retain(loaded.workspace, label: "Stored workspace")
                 archive.needsChoice = true
+                // Neither version is chosen yet. Clearing the active ID prevents future
+                // recovery bookkeeping from treating one alternative as the user's decision.
                 archive.activeID = nil
                 recovery = archive
                 availability = .choosingRecovery
@@ -542,6 +574,8 @@ final class MyBuildsViewModel {
     /// Recovery data is written before primary transitions so that both choices
     /// survive an interruption. Existing unreadable recovery data is never replaced.
     private func protectRecovery(_ candidate: BuildWorkspace, scratch: Bool = false) async throws {
+        // Leave unreadable recovery bytes untouched. A normal primary save may continue,
+        // but recovery-only scratch protection must fail because it has no other write path.
         guard recoveryReadable else {
             if scratch { throw BuildStoreError.recoveryUnavailable }
             return
@@ -576,6 +610,8 @@ final class MyBuildsViewModel {
                 archive.needsChoice = true
                 self.recovery = archive
                 try await self.store.writeRecovery(archive)
+                // First retain the alternatives above; then replace the primary with the chosen
+                // whole workspace. Only a successful primary commit makes that choice active below.
                 let outcome = try await self.store.save(selected.workspace, replacing: primaryID)
                 self.workspace = outcome.workspace
                 self.accept(outcome)
@@ -650,6 +686,8 @@ final class MyBuildsViewModel {
                 guard let id = self.commitID else { throw BuildStoreError.changedOnDisk }
                 let committed = try await self.store.save(self.workspace, replacing: id)
                 self.accept(committed)
+                // The current workspace has just committed successfully. Delete the separate
+                // alternatives only after that save, so a failed commit cannot discard the fallback.
                 try await self.store.removeRecovery()
                 self.recovery = nil
                 self.recoveryError = nil

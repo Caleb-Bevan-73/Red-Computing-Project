@@ -1,3 +1,5 @@
+// Coordinates import previews and export preparation before the workspace commits a change.
+
 import Foundation
 import Observation
 
@@ -27,6 +29,8 @@ final class BuildShareViewModel: Identifiable {
         let submittedTitle = title
         defer { isPreparing = false }
         do {
+            // Export name hints only for resolved local rows. An unfamiliar sender's
+            // hint must not become newly endorsed catalog information in our exported file.
             let names = Dictionary(uniqueKeysWithValues: snapshot.rows.compactMap { row -> (String, String)? in
                 guard let kind = PartKind.transferKind(row.id), !snapshot.configuration[kind].isEmpty,
                       !row.unverified else { return nil }
@@ -35,6 +39,7 @@ final class BuildShareViewModel: Identifiable {
             let file = try await BuildTransferFiles.shared.prepare(configuration: snapshot.configuration,
                 title: submittedTitle.trimmingCharacters(in: .whitespacesAndNewlines),
                 sourceVersion: snapshot.sourceVersion, date: snapshot.generatedAt, names: names)
+            // File preparation suspends; discard this result if the export title changed while waiting.
             guard title == submittedTitle else { return }
             attachment = file
             preparationError = nil
@@ -101,12 +106,16 @@ final class BuildTransferViewModel {
     }
 
     func receive(_ url: URL, workspace: MyBuildsViewModel) {
+        // The system can deliver the same file while its preview is already open.
+        // Ignore that duplicate now; didDismiss clears the marker so reopening later is allowed.
         if deliveryURL == url && hasPresentation { return }
         guard !hasPresentation, !showingFileImporter, !workspace.showingNamePrompt, !workspace.showingUnsavedChanges,
               !workspace.showingRecovery, !workspace.showingBackupConfirmation, !workspace.isCommitting else {
             notice = BuildTransferError.busy.localizedDescription
             return
         }
+        // Claim the pending delivery before starting asynchronous file access.
+        // Keep the retry URL until reading succeeds so a temporary file-provider failure is recoverable.
         deliveryURL = url
         retryURL = url
         isReading = true

@@ -1,3 +1,5 @@
+// Coordinates bounded imports and temporary export files for the system sharing interfaces.
+
 import Foundation
 import CoreTransferable
 import UniformTypeIdentifiers
@@ -22,6 +24,8 @@ actor BuildTransferFiles {
 
     func read(_ url: URL) throws -> PortableBuild {
         guard url.isFileURL else { throw BuildTransferError.unavailable }
+        // Balance access only if the URL granted a security scope. An app-owned local
+        // file can be readable without obtaining a scope, so false alone is not a read failure.
         let scoped = url.startAccessingSecurityScopedResource()
         defer { if scoped { url.stopAccessingSecurityScopedResource() } }
         var result: Result<Data, any Error> = .failure(BuildTransferError.unavailable)
@@ -33,6 +37,7 @@ actor BuildTransferFiles {
                 }
                 let handle = try FileHandle(forReadingFrom: coordinated)
                 defer { try? handle.close() }
+                // Read one extra byte to detect oversized files without loading the entire file into memory.
                 let data = try handle.read(upToCount: TransferJSONGuard.maximumBytes + 1) ?? Data()
                 guard data.count <= TransferJSONGuard.maximumBytes else { throw BuildTransferError.limit }
                 return data
@@ -65,6 +70,8 @@ actor BuildTransferFiles {
 
     nonisolated static func filename(_ title: String) -> String {
         let allowed = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: "-_ "))
+        // The display title is not a path. Restrict the filename to a small character
+        // set and length, while the unique parent directory prevents export-name collisions.
         let safe = String(title.unicodeScalars.filter { allowed.contains($0) }.prefix(60))
             .trimmingCharacters(in: .whitespacesAndNewlines)
         return safe.isEmpty ? "Red Computing Build" : safe

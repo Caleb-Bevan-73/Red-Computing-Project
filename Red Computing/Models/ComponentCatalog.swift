@@ -1,3 +1,5 @@
+// Provides the curated build parts and their documented specifications and source references.
+
 import Foundation
 
 /// The curated product data used by the editor and comparison screens.

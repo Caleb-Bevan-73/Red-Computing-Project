@@ -1,3 +1,5 @@
+// Provides reusable guide links for either bound presentation or a navigation destination.
+
 import SwiftUI
 
 struct ArticleLinkView: View {
@@ -7,6 +9,8 @@ struct ArticleLinkView: View {
 
     var body: some View {
         Group {
+            // Editor links use the parent's guarded destination binding. Other contexts
+            // use the normal guide link so their own navigation stack owns Back history.
             if let presentation {
                 Button { presentation.wrappedValue = true } label: { linkLabel }
                     .navigationDestination(isPresented: presentation) {

@@ -1,0 +1,188 @@
+Application, 0x1106d2e40, pid: 85819, label: 'Red Computing' <App element pid: 85819>
+  Window (Main), 0x1106d1680, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4373151744.4>
+    Other, 0x1106d1900, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417330176.525>
+    Other, 0x1106d1a40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4374039552.5>
+    Other, 0x1106d1b80, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417974784.6>
+      Other, 0x1106d1cc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417976064.7>
+        Other, 0x1106d1e00, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4373219840.8>
+          Other, 0x1106d1f40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4589119328.9>
+            Other, 0x1106d2080, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4416610816.10>
+              Other, 0x1106d21c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417718144.11>
+                Other, 0x1106d2300, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417466880.402>
+                  Other, 0x1106d2440, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4373224960.403>
+                    Other, 0x1106d2580, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4722495232.404>
+                      Other, 0x1106d26c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4722493472.405>
+                        Other, 0x1106d2800, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417378816.406>
+                          NavigationBar, 0x1106d2940, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Compare' <AX element pid: 85819, elementOrHash.elementID: 4715824640.407>
+                            StaticText, 0x1106d2a80, {{151.0, 56.3}, {88.0, 25.3}}, label: 'Compare' <AX element pid: 85819, elementOrHash.elementID: 4417380864.523>
+                          Other, 0x1106d2bc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4693899264.408>
+                            Other, 0x1106d2d00, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417382400.411>
+                              Other, 0x1106d3200, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4678872064.413>
+                                Other, 0x1106d3340, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4715848128.414>
+                                  ScrollView, 0x1106d3480, {{0.0, 0.0}, {390.3, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4680115200.415>
+                                    Other, 0x1106d35c0, {{0.0, -1306.0}, {390.3, 14560.0}} <AX element pid: 85819, elementOrHash.elementID: 4592522880.418>
+                                      StaticText, 0x1106d3700, {{29.3, -1270.0}, {308.7, 153.3}}, label: 'THE PERFORMANCE LAB' <AX element pid: 85819, elementOrHash.elementID: 4722493152.423>
+                                      StaticText, 0x1106d3840, {{24.0, -1100.7}, {253.0, 211.7}}, label: 'An equal playing field.' <AX element pid: 85819, elementOrHash.elementID: 4722493952.424>
+                                      StaticText, 0x1106d3980, {{24.0, -873.0}, {342.3, 373.3}}, label: 'Compare like workloads. Understand the measurements and estimates.' <AX element pid: 85819, elementOrHash.elementID: 4722494432.425>
+                                      Button, 0x1106d3ac0, {{24.0, -463.7}, {333.3, 125.3}}, label: 'Component type: GPU' <AX element pid: 85819, elementOrHash.elementID: 4722492832.426>
+                                        Button, 0x1106d3c00, {{24.0, -463.7}, {333.3, 125.3}} <AX element pid: 85819, elementOrHash.elementID: 4694646656.464>
+                                          StaticText, 0x1106d3d40, {{24.0, -463.7}, {333.3, 125.3}}, label: 'Component type: GPU' <AX element pid: 85819, elementOrHash.elementID: 4722495392.494>
+                                          Image, 0x1106d3e80, {{30.7, -457.0}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 85819, elementOrHash.elementID: 4722494752.495>
+                                      StaticText, 0x1118f57c0, {{44.0, -294.3}, {270.0, 199.0}}, label: 'GPU comparison library' <AX element pid: 85819, elementOrHash.elementID: 4722494912.427>
+                                      Button, 0x1118f5900, {{44.0, -75.3}, {302.3, 408.3}}, label: 'Comparisons are rough estimates and can be wrong. Your results may differ. Learn why.' <AX element pid: 85819, elementOrHash.elementID: 4722495872.428>
+                                        StaticText, 0x1118f5a40, {{44.0, -75.3}, {302.3, 408.3}}, label: 'Comparisons are rough estimates and can be wrong. Your results may differ. Learn why.' <AX element pid: 85819, elementOrHash.elementID: 4722495712.465>
+                                        Image, 0x1118f5b80, {{47.7, -71.0}, {43.0, 43.0}}, identifier: 'info.circle', label: 'Info' <AX element pid: 85819, elementOrHash.elementID: 4722495552.466>
+                                      Button, 0x111aca580, {{44.0, 353.0}, {302.3, 77.3}}, label: 'Workload, Raw raster' <AX element pid: 85819, elementOrHash.elementID: 4694643968.429>
+                                        StaticText, 0x111ac8dc0, {{110.0, 330.0}, {127.7, 123.3}}, label: 'Raw raster' <AX element pid: 85819, elementOrHash.elementID: 4417492992.467>
+                                      Button, 0x111ac8f00, {{44.0, 442.3}, {302.3, 77.3}}, label: 'Test suite, Average raster performance' <AX element pid: 85819, elementOrHash.elementID: 4694644864.430>
+                                        StaticText, 0x111ac9040, {{76.3, 359.0}, {195.3, 243.3}}, label: 'Average raster performance' <AX element pid: 85819, elementOrHash.elementID: 4417584128.468>
+                                      Button, 0x111ac9180, {{44.0, 531.7}, {292.7, 125.3}}, label: 'Resolution: 1440p' <AX element pid: 85819, elementOrHash.elementID: 4722496832.431>
+                                        Button, 0x111ac92c0, {{44.0, 531.7}, {292.7, 125.3}} <AX element pid: 85819, elementOrHash.elementID: 4694645760.469>
+                                          Image, 0x111ac9400, {{50.7, 538.3}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 85819, elementOrHash.elementID: 4722496352.496>
+                                          StaticText, 0x111ac9540, {{50.7, 531.7}, {286.0, 125.3}}, label: 'Resolution: 1440p' <AX element pid: 85819, elementOrHash.elementID: 4722496512.497>
+                                      Button, 0x111ac9680, {{44.0, 677.0}, {300.7, 311.3}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER' <AX element pid: 85819, elementOrHash.elementID: 4722497472.432>
+                                        Button, 0x111ac97c0, {{44.0, 677.0}, {300.7, 311.3}} <AX element pid: 85819, elementOrHash.elementID: 4694642176.470>
+                                          Image, 0x111ac9900, {{50.7, 683.7}, {34.7, 50.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons' <AX element pid: 85819, elementOrHash.elementID: 4722496992.498>
+                                          StaticText, 0x111ac9a40, {{50.7, 677.0}, {294.0, 311.3}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER' <AX element pid: 85819, elementOrHash.elementID: 4722497152.499>
+                                      Button, 0x111ac9b80, {{44.0, 1008.3}, {302.3, 133.3}}, label: 'Chart scope' <AX element pid: 85819, elementOrHash.elementID: 4722497952.433>
+                                        StaticText, 0x111ac9cc0, {{44.0, 1008.3}, {302.3, 133.3}}, label: 'Chart scope' <AX element pid: 85819, elementOrHash.elementID: 4722497632.471>
+                                        Image, 0x111ac9e00, {{322.3, 1056.3}, {21.7, 37.3}}, identifier: 'collapsed' <AX element pid: 85819, elementOrHash.elementID: 4722497792.472>
+                                      StaticText, 0x111ac9f40, {{44.0, 1161.7}, {206.0, 249.3}}, label: 'Average raster performance' <AX element pid: 85819, elementOrHash.elementID: 4722498112.434>
+                                      StaticText, 0x111aca080, {{44.0, 1431.0}, {300.0, 204.3}}, label: 'Average relative performance · RTX 4060 = 100 · not FPS' <AX element pid: 85819, elementOrHash.elementID: 4722498272.435>
+                                      StaticText, 0x111aca1c0, {{44.0, 1655.3}, {263.3, 232.7}}, label: '86 with measured inputs · 129 estimated' <AX element pid: 85819, elementOrHash.elementID: 4722498432.436>
+                                      Button, 0x111aca300, {{44.0, 1908.0}, {302.3, 195.3}}, label: 'Highlighted GPU details' <AX element pid: 85819, elementOrHash.elementID: 4722498912.437>
+                                        StaticText, 0x111aca440, {{44.0, 1908.0}, {302.3, 195.3}}, label: 'Highlighted GPU details' <AX element pid: 85819, elementOrHash.elementID: 4722498592.473>
+                                        Image, 0x111d20000, {{322.3, 1987.0}, {21.7, 37.3}}, identifier: 'collapsed' <AX element pid: 85819, elementOrHash.elementID: 4722498752.474>
+                                      ScrollView, 0x111d20140, {{44.0, 2123.3}, {302.3, 1219.7}} <AX element pid: 85819, elementOrHash.elementID: 4680109056.438>
+                                        Other, 0x111d20280, {{44.0, 2123.3}, {6011.3, 1219.7}} <AX element pid: 85819, elementOrHash.elementID: 4679838336.475>
+                                          Other, 0x111d203c0, {{44.0, 2159.3}, {6011.3, 1183.7}}, identifier: 'completeGPUChart' <AX element pid: 85819, elementOrHash.elementID: 4722500672.500>
+                                            Other, 0x111d20500, {{-397.2, 2215.3}, {697.6, 1009.0}}, label: '-2 to 0', value: 351 to 154, NVIDIA... <AX element pid: 85819, elementOrHash.elementID: 4722499072.503>
+                                            Other, 0x111d20640, {{300.4, 2215.3}, {697.6, 1009.0}}, label: '0 to 2', value: varies between 351... <AX element pid: 85819, elementOrHash.elementID: 4722499232.504>
+                                            Other, 0x111d20780, {{998.0, 2215.3}, {697.6, 1009.0}}, label: '2 to 4', value: varies between 270... <AX element pid: 85819, elementOrHash.elementID: 4722499392.505>
+                                            Other, 0x111d208c0, {{1695.5, 2215.3}, {697.6, 1009.0}}, label: '4 to 6', value: varies between 239... <AX element pid: 85819, elementOrHash.elementID: 4722499552.506>
+                                            Other, 0x111d20a00, {{2393.1, 2215.3}, {697.6, 1009.0}}, label: '6 to 8', value: varies between 197... <AX element pid: 85819, elementOrHash.elementID: 4722499712.507>
+                                            Other, 0x111d20b40, {{3090.7, 2215.3}, {697.6, 1009.0}}, label: '8 to 10', value: varies between 124... <AX element pid: 85819, elementOrHash.elementID: 4722500032.508>
+                                            Other, 0x111d20c80, {{3788.2, 2215.3}, {697.6, 1009.0}}, label: '10 to 12', value: varies between 130... <AX element pid: 85819, elementOrHash.elementID: 4722499872.509>
+                                            Other, 0x111d20dc0, {{4485.8, 2215.3}, {697.6, 1009.0}}, label: '12 to 14', value: varies between 97 ... <AX element pid: 85819, elementOrHash.elementID: 4722500192.510>
+                                            Other, 0x111d20f00, {{5183.4, 2215.3}, {697.6, 1009.0}}, label: '14 to 16', value: varies between 48 ... <AX element pid: 85819, elementOrHash.elementID: 4722500352.511>
+                                            Other, 0x111d21040, {{5880.9, 2215.3}, {697.6, 1009.0}}, label: '16 to 18', value: varies between 43 ... <AX element pid: 85819, elementOrHash.elementID: 4722500512.512>
+                                        Other, 0x111d21180, {{44.0, 3310.0}, {302.3, 30.0}}, label: 'Horizontal scroll bar, 20 pages', value: 0% <AX element pid: 85819, elementOrHash.elementID: 4417500160.476>
+                                          Other, 0x111d212c0, {{336.3, 3337.0}, {7.0, 3.0}} <AX element pid: 85819, elementOrHash.elementID: 4693820736.501>
+                                        Other, 0x111d21400, {{44.0, 3310.0}, {302.3, 30.0}}, label: 'Horizontal scroll bar, 20 pages', value: 0% <AX element pid: 85819, elementOrHash.elementID: 4417500160.476>
+                                          Other, 0x111d21540, {{336.3, 3337.0}, {7.0, 3.0}} <AX element pid: 85819, elementOrHash.elementID: 4693820736.501>
+                                      StaticText, 0x111d21680, {{44.0, 3351.0}, {300.0, 510.3}}, label: 'Tap a point or ranked result to select it. Nearby dots are spread sideways within their architecture; height still shows performance.' <AX element pid: 85819, elementOrHash.elementID: 4722501632.439>
+                                      StaticText, 0x111d217c0, {{44.0, 3881.3}, {188.7, 125.3}}, label: 'Ranked results' <AX element pid: 85819, elementOrHash.elementID: 4722501792.440>
+                                      StaticText, 0x111d21900, {{44.0, 4022.7}, {297.0, 125.3}}, label: 'Search GPU rankings' <AX element pid: 85819, elementOrHash.elementID: 4722501952.441>
+                                      SearchField, 0x111d21a40, {{44.0, 4156.0}, {302.3, 64.0}}, identifier: 'gpuSearchField', label: 'Search GPU rankings', placeholderValue: 'GPU model or architecture' <AX element pid: 85819, elementOrHash.elementID: 4680093184.442>
+                                        Other, 0x111d21b80, {{44.0, 4187.0}, {302.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 85819, elementOrHash.elementID: 4417498624.477>
+                                          Other, 0x111d21cc0, {{47.0, 4214.0}, {296.3, 3.0}} <AX element pid: 85819, elementOrHash.elementID: 4693829696.502>
+                                      StaticText, 0x111d21e00, {{44.0, 4236.0}, {290.3, 1044.7}}, label: 'Search and minimum values affect rankings only. The chart keeps its selected scope. Highlights do not select editor products. Minimum values are saved separately for each test suite.' <AX element pid: 85819, elementOrHash.elementID: 4722502272.443>
+                                      StaticText, 0x111d21f40, {{44.0, 5296.7}, {299.7, 204.3}}, identifier: 'gpuSearchCount', label: 'Results: 215 of 215 measurements · Index order' <AX element pid: 85819, elementOrHash.elementID: 4722502432.444>
+                                      Button, 0x111d22080, {{44.0, 5517.0}, {248.7, 145.3}}, identifier: 'gpuFilters', label: 'Filters (0)' <AX element pid: 85819, elementOrHash.elementID: 4722502912.445>
+                                        StaticText, 0x111d221c0, {{64.7, 5527.0}, {214.0, 125.3}}, label: 'Filters (0)' <AX element pid: 85819, elementOrHash.elementID: 4722502752.478>
+                                        Image, 0x111d22300, {{64.7, 5543.0}, {52.7, 31.0}}, identifier: 'line.3.horizontal.decrease', label: 'Filter' <AX element pid: 85819, elementOrHash.elementID: 4722502592.479>
+                                      Button, 0x111d22440, {{44.0, 5678.3}, {302.3, 257.3}}, label: 'Ranked measurements (215)' <AX element pid: 85819, elementOrHash.elementID: 4722503392.446>
+                                        StaticText, 0x111d22580, {{44.0, 5678.3}, {302.3, 257.3}}, label: 'Ranked measurements (215)' <AX element pid: 85819, elementOrHash.elementID: 4722503072.480>
+                                        Image, 0x111d226c0, {{322.3, 5788.3}, {21.7, 37.3}}, identifier: 'collapsed' <AX element pid: 85819, elementOrHash.elementID: 4722503232.481>
+                                      StaticText, 0x111d22800, {{44.0, 5955.7}, {206.0, 249.3}}, label: 'Average raster performance' <AX element pid: 85819, elementOrHash.elementID: 4722503552.447>
+                                      StaticText, 0x111d22940, {{44.0, 6211.0}, {302.3, 1836.3}}, label: 'Each contributing game-suite geometric mean is divided by that suite’s RTX 4060 result at the same resolution (RTX 4060 = 100). The arithmetic mean of available normalized suite scores is shown. Measured inputs take precedence; estimates are used only for GPUs with no measured input. Different GPUs may have different suite coverage, so this is an approximate comparison, not measured FPS. Suites receive equal weight; shared games are not independent samples.' <AX element pid: 85819, elementOrHash.elementID: 4722503712.448>
+                                      StaticText, 0x111d22a80, {{44.0, 8053.3}, {295.0, 255.3}}, label: 'Published: Compiled 2026-12-06 · Higher Index is better' <AX element pid: 85819, elementOrHash.elementID: 4722503872.449>
+                                      Link, 0x111d22bc0, {{44.0, 8314.7}, {289.0, 153.3}}, label: 'Benchmark source and test conditions' <AX element pid: 85819, elementOrHash.elementID: 4722504032.450>
+                                      Button, 0x111d22d00, {{44.0, 8488.0}, {302.3, 257.3}}, label: 'Not rated in this workload (525)' <AX element pid: 85819, elementOrHash.elementID: 4722504512.451>
+                                        StaticText, 0x111d22e40, {{44.0, 8488.0}, {302.3, 257.3}}, label: 'Not rated in this workload (525)' <AX element pid: 85819, elementOrHash.elementID: 4722504192.482>
+                                        Image, 0x111d22f80, {{322.3, 8598.0}, {21.7, 37.3}}, identifier: 'collapsed' <AX element pid: 85819, elementOrHash.elementID: 4722504352.483>
+                                      Button, 0x111d230c0, {{24.0, 8789.3}, {342.3, 574.3}}, label: 'PERFORMANCE, Read a rasterization chart, Compare native rendering on equal terms.' <AX element pid: 85819, elementOrHash.elementID: 4722505152.452>
+                                        StaticText, 0x111d23200, {{44.0, 8809.3}, {180.7, 102.3}}, label: 'PERFORMANCE' <AX element pid: 85819, elementOrHash.elementID: 4722504672.484>
+                                        StaticText, 0x111d23340, {{44.0, 8917.7}, {302.3, 187.3}}, label: 'Read a rasterization chart' <AX element pid: 85819, elementOrHash.elementID: 4722504832.485>
+                                        StaticText, 0x111d23480, {{44.0, 9111.0}, {271.3, 232.7}}, label: 'Compare native rendering on equal terms.' <AX element pid: 85819, elementOrHash.elementID: 4722504992.486>
+                                      StaticText, 0x111d235c0, {{24.0, 9387.7}, {315.3, 199.0}}, label: 'Component technology notes' <AX element pid: 85819, elementOrHash.elementID: 4722505312.453>
+                                      Button, 0x111d23700, {{24.0, 9610.7}, {342.3, 934.3}}, label: 'PERFORMANCE, GPU catalog & understanding comparisons, Graphics workloads, benchmarks, estimates, sources, and GPU generations.' <AX element pid: 85819, elementOrHash.elementID: 4722505952.454>
+                                        StaticText, 0x111d23840, {{44.0, 9630.7}, {180.7, 102.3}}, label: 'PERFORMANCE' <AX element pid: 85819, elementOrHash.elementID: 4722505472.487>
+                                        StaticText, 0x111d23980, {{44.0, 9739.0}, {302.3, 373.3}}, label: 'GPU catalog & understanding comparisons' <AX element pid: 85819, elementOrHash.elementID: 4722505632.488>
+                                        StaticText, 0x111d23ac0, {{44.0, 10118.3}, {276.0, 406.7}}, label: 'Graphics workloads, benchmarks, estimates, sources, and GPU generations.' <AX element pid: 85819, elementOrHash.elementID: 4722505792.489>
+                                      StaticText, 0x111d23c00, {{44.0, 10589.0}, {271.0, 102.3}}, label: 'AMD · Radeon graphics' <AX element pid: 85819, elementOrHash.elementID: 4722506112.455>
+                                      StaticText, 0x111d23d40, {{44.0, 10703.3}, {272.0, 125.3}}, label: 'Radeon RX 7800 XT' <AX element pid: 85819, elementOrHash.elementID: 4722506272.456>
+                                      StaticText, 0x111d23e80, {{44.0, 10840.7}, {302.3, 638.7}}, label: 'FSR features depend on the game and supported hardware. Upscaling and generated frames are excluded from native raster comparisons.' <AX element pid: 85819, elementOrHash.elementID: 4722506432.457>
+                                      Button, 0x110494000, {{44.0, 11491.3}, {275.3, 290.7}}, label: 'Understand graphics technologies for Radeon RX 7800 XT' <AX element pid: 85819, elementOrHash.elementID: 4722506912.458>
+                                        StaticText, 0x110494140, {{44.0, 11491.3}, {275.3, 290.7}}, label: 'Understand graphics technologies' <AX element pid: 85819, elementOrHash.elementID: 4722506752.490>
+                                        Image, 0x110494280, {{50.0, 11498.3}, {53.3, 44.7}}, identifier: 'book', label: 'Bookmark' <AX element pid: 85819, elementOrHash.elementID: 4722506592.491>
+                                      StaticText, 0x1104943c0, {{44.0, 11846.0}, {164.7, 153.3}}, label: 'NVIDIA · GeForce graphics' <AX element pid: 85819, elementOrHash.elementID: 4722507072.459>
+                                      StaticText, 0x110494500, {{44.0, 12011.3}, {253.7, 187.3}}, label: 'GeForce RTX 4070 SUPER' <AX element pid: 85819, elementOrHash.elementID: 4722507232.460>
+                                      StaticText, 0x110494640, {{44.0, 12210.7}, {302.3, 696.7}}, label: 'DLSS feature support varies by GPU and game. Keep upscaling, frame generation, and ray tracing separate from native raster results.' <AX element pid: 85819, elementOrHash.elementID: 4722507392.461>
+                                      Button, 0x110494780, {{44.0, 12919.3}, {275.3, 290.7}}, label: 'Understand graphics technologies for GeForce RTX 4070 SUPER' <AX element pid: 85819, elementOrHash.elementID: 4715840928.462>
+                                        StaticText, 0x1104948c0, {{44.0, 12919.3}, {275.3, 290.7}}, label: 'Understand graphics technologies' <AX element pid: 85819, elementOrHash.elementID: 4679471168.492>
+                                        Image, 0x110494a00, {{50.0, 12926.3}, {53.3, 44.7}}, identifier: 'book', label: 'Bookmark' <AX element pid: 85819, elementOrHash.elementID: 4722507552.493>
+                                    Other, 0x110494b40, {{0.0, 0.0}, {390.3, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4693898368.416>
+                                      Other, 0x110494c80, {{0.0, 0.0}, {390.3, 141.0}} <AX element pid: 85819, elementOrHash.elementID: 4693829248.420>
+                                      Other, 0x110494dc0, {{0.0, 711.0}, {390.3, 133.0}} <AX element pid: 85819, elementOrHash.elementID: 4693831488.421>
+                                    Other, 0x110494f00, {{0.0, 0.0}, {390.3, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4693897920.417>
+                                      Other, 0x110495040, {{0.0, 0.0}, {390.3, 141.0}} <AX element pid: 85819, elementOrHash.elementID: 4679126784.524>
+                                      Other, 0x110495180, {{0.0, 711.0}, {390.3, 133.0}} <AX element pid: 85819, elementOrHash.elementID: 4679128704.422>
+                                    Other, 0x1104952c0, {{357.0, 101.0}, {30.0, 660.0}}, label: 'Vertical scroll bar, 23 pages', value: 10% <AX element pid: 85819, elementOrHash.elementID: 4417493504.419>
+                                      Other, 0x110495400, {{384.0, 166.3}, {3.0, 37.3}} <AX element pid: 85819, elementOrHash.elementID: 4693835072.463>
+                                    Other, 0x110495540, {{357.0, 101.0}, {30.0, 660.0}}, label: 'Vertical scroll bar, 23 pages', value: 10% <AX element pid: 85819, elementOrHash.elementID: 4417493504.419>
+                                      Other, 0x110495680, {{384.0, 166.3}, {3.0, 37.3}} <AX element pid: 85819, elementOrHash.elementID: 4693835072.463>
+                          Toolbar, 0x1104957c0, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar' <AX element pid: 85819, elementOrHash.elementID: 4417379328.409>
+                            Other, 0x110495900, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4679124864.412>
+              Other, 0x110495a40, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4373152768.12>
+                Other, 0x110495b80, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4374036992.14>
+                  Other, 0x110495cc0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4374075072.16>
+                    TabBar, 0x110495e00, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar' <AX element pid: 85819, elementOrHash.elementID: 4417771520.19>
+                      Other, 0x110495f40, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 85819, elementOrHash.elementID: 4416611840.22>
+                        Other, 0x110496080, {{58.0, 761.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4417913856.25>
+                        Other, 0x1104961c0, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 85819, elementOrHash.elementID: 4374070144.26>
+                          Button, 0x110496300, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds' <AX element pid: 85819, elementOrHash.elementID: 4373155840.34>
+                            Image, 0x110496440, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer' <AX element pid: 85819, elementOrHash.elementID: 4474634240.43>
+                          Button, 0x110496580, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected <AX element pid: 85819, elementOrHash.elementID: 4373157888.35>
+                            Image, 0x1104966c0, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis' <AX element pid: 85819, elementOrHash.elementID: 4474635520.44>
+                          Button, 0x110496800, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn' <AX element pid: 85819, elementOrHash.elementID: 4373159936.36>
+                            Image, 0x110496940, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf' <AX element pid: 85819, elementOrHash.elementID: 4474636800.45>
+                        Other, 0x110496a80, {{58.0, 761.0}, {274.0, 62.0}} <AX element pid: 85819, elementOrHash.elementID: 4374070592.27>
+                        Other, 0x110496bc0, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4417973504.28>
+                          Other, 0x110496d00, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4374071488.37>
+                            Other, 0x110496e40, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4416612352.46>
+                            Other, 0x110496f80, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4416614912.47>
+                              Other, 0x1104970c0, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4374072384.50>
+                                Other, 0x110497200, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4374072832.53>
+                                  Other, 0x110497340, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4374073280.57>
+                                Other, 0x110497480, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4416615424.54>
+                              Other, 0x1104975c0, {{148.0, 765.0}, {94.0, 54.0}} <AX element pid: 85819, elementOrHash.elementID: 4374071936.51>
+                  Other, 0x110497700, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4374037504.17>
+                    Other, 0x110497840, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4373122048.20>
+                      Other, 0x110497980, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4417914368.23>
+                        Other, 0x110497ac0, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4417914880.29>
+                          Other, 0x110497c00, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4474638080.38>
+                            Other, 0x110497d40, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4374080448.48>
+                        Other, 0x110497e80, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4474638720.30>
+                          Other, 0x112198000, {{0.0, 761.0}, {390.0, 83.0}} <AX element pid: 85819, elementOrHash.elementID: 4417915904.39>
+    Other, 0x112198140, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417329664.526>
+      Other, 0x112198280, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4694083328.527>
+        Other, 0x1121983c0, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4715834624.528>
+          Other, 0x112198500, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4694648448.529>
+            Other, 0x112198640, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4694084224.530>
+              CollectionView, 0x112198780, {{16.0, 47.0}, {358.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4715859456.532>
+                Cell, 0x1121988c0, {{16.0, -175.0}, {358.0, 426.0}} <AX element pid: 85819, elementOrHash.elementID: 4679907584.535>
+                  Button, 0x112198a00, {{16.0, -175.0}, {358.0, 426.0}}, label: '3DMark Time Spy Graphics · tested model families' <AX element pid: 85819, elementOrHash.elementID: 4679160192.540>
+                Cell, 0x112198b40, {{16.0, 251.0}, {358.0, 306.0}} <AX element pid: 85819, elementOrHash.elementID: 4679906816.536>
+                  Button, 0x112198c80, {{16.0, 251.0}, {358.0, 306.0}}, label: 'Average raster performance', Selected <AX element pid: 85819, elementOrHash.elementID: 4679160832.541>
+                    Image, 0x112198dc0, {{49.0, 384.7}, {43.7, 40.0}}, identifier: 'checkmark', label: 'selected' <AX element pid: 85819, elementOrHash.elementID: 4679161472.546>
+                Other, 0x112198f00, {{341.0, 77.0}, {30.0, 460.0}}, label: 'Vertical scroll bar, 4 pages', value: 100% <AX element pid: 85819, elementOrHash.elementID: 4417313280.537>
+                  Other, 0x112199040, {{368.0, 358.3}, {3.0, 175.7}} <AX element pid: 85819, elementOrHash.elementID: 4694094976.542>
+                Other, 0x112199180, {{47.3, 504.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 85819, elementOrHash.elementID: 4417312256.538>
+                  Other, 0x1121992c0, {{50.3, 531.0}, {289.3, 3.0}} <AX element pid: 85819, elementOrHash.elementID: 4694094528.543>
+                Other, 0x112199400, {{341.0, 77.0}, {30.0, 460.0}}, label: 'Vertical scroll bar, 4 pages', value: 100% <AX element pid: 85819, elementOrHash.elementID: 4417313280.537>
+                  Other, 0x112199540, {{368.0, 358.3}, {3.0, 175.7}} <AX element pid: 85819, elementOrHash.elementID: 4694094976.542>
+                Other, 0x112199680, {{47.3, 504.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 85819, elementOrHash.elementID: 4417312256.538>
+                  Other, 0x1121997c0, {{50.3, 531.0}, {289.3, 3.0}} <AX element pid: 85819, elementOrHash.elementID: 4694094528.543>
+              Other, 0x112199900, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4679133824.533>
+            Other, 0x112199a40, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4417336320.531>
+              Other, 0x112199b80, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4373129728.534>
+                Other, 0x112199cc0, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4417336832.539>
+                  Other, 0x112199e00, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4417337344.544>
+                    Other, 0x112199f40, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4679136384.547>
+                      Other, 0x11219a080, {{16.0, 47.0}, {250.0, 44.0}} <AX element pid: 85819, elementOrHash.elementID: 4694086464.549>
+                  Other, 0x11219a1c0, {{16.0, 47.0}, {358.0, 520.0}} <AX element pid: 85819, elementOrHash.elementID: 4679137024.545>
+                    Other, 0x11219a300, {{16.0, 47.0}, {250.0, 44.0}} <AX element pid: 85819, elementOrHash.elementID: 4417338368.548>
+  Window, 0x11219a440, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4678991872.187>
+    Other, 0x11219a580, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417760768.189>
+      Other, 0x11219a6c0, {{0.0, 0.0}, {390.0, 844.0}} <AX element pid: 85819, elementOrHash.elementID: 4417805824.191>

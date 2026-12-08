@@ -1,9 +1,13 @@
+// Connects each domain model to the typed fields that its filter controls may inspect.
+
 import Foundation
 
 /// The only category-to-facet mapping. New attributes extend this adapter;
 /// matching, summaries, resets and controls consume the same definitions.
 enum FilterAdapters {
     static func components(_ kind: PartKind) -> [FilterDefinition<PartOption>] {
+        // Each definition stores a typed extractor closure; it does not evaluate a
+        // selection yet. The shared engine later runs these extractors against candidate options.
         typealias Definition = FilterDefinition<PartOption>
         let socket = Definition(id: .socket, title: "Socket", attribute: .choices(unit: nil) { option in
             switch option.part.specifications {
@@ -60,9 +64,12 @@ enum FilterAdapters {
                                         explanation: "Conditional and unknown results may remain. Selectable does not mean fully compatible.")]
     }
 
-    static func benchmarks(at resolution: GPUResolution) -> [FilterDefinition<GPUBenchmark>] {
-        [FilterDefinition(id: .minimumFPS, title: "Minimum benchmark FPS",
-                          attribute: .minimum(unit: .framesPerSecond, value: { $0.fps(at: resolution) }))]
+    // Use the selected study's unit for the same numeric predicate. Changing the
+    // label to FPS must never imply conversion of an index or another workload's score.
+    static func comparison(unit: String) -> [FilterDefinition<GPUComparisonPoint>] {
+        [FilterDefinition(id: .minimumBenchmark, title: "Minimum benchmark value",
+                          attribute: .minimum(unit: unit == "FPS" ? .framesPerSecond : .benchmark(unit),
+                                              value: { $0.measurement.value }))]
     }
 
     static let articles: [FilterDefinition<GuideArticle>] = [

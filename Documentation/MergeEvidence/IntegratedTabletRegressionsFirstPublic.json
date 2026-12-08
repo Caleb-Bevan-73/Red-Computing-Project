@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "64847756-1EFB-4B07-92C0-1271C578CDE0",
+        "deviceName": "Red Computing Accessibility Store iPad Disposable",
+        "modelName": "iPad Pro 13-inch (M5)",
+        "osBuildNumber": "24B8117",
+        "osVersion": "27.2",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 1,
+      "passedTests": 2,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+  "expectedFailures": 0,
+  "failedTests": 1,
+  "finishTime": 1796716202.606,
+  "passedTests": 2,
+  "result": "Failed",
+  "runtimeWarnings": [],
+  "skippedTests": 0,
+  "startTime": 1796715818.63,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "Contrast failed",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 1,
+      "testIdentifierString": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testCompareAccessibilityAudit",
+      "testName": "testCompareAccessibilityAudit()"
+    }
+  ],
+  "title": "Test - Red ComputingAccessibilityTests",
+  "topInsights": [
+    {
+      "category": "Common Failures",
+      "impact": "100% of failures",
+      "text": "2 runs of 1 test failed with Contrast failed"
+    }
+  ],
+  "totalTestCount": 3
+}

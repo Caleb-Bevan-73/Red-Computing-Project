@@ -1,0 +1,29 @@
+{
+  "sourceImage": "Documentation/AppStore/Screenshots/Integrated-2026-12-08/iPad-13/01-merged-relative-index.png",
+  "imageFormat": "2064x2752,sRGB,8bitRGB",
+  "reportedTargetFramePoints": [
+    135,
+    737.5,
+    762,
+    28.5
+  ],
+  "sampleRegionPixels": [
+    270,
+    1475,
+    380,
+    58
+  ],
+  "mostCommonBackgroundRGB": [
+    245,
+    245,
+    245
+  ],
+  "mostCommonFullGlyphRGB": [
+    173,
+    25,
+    18
+  ],
+  "sampledPairRatio": 6.586113745640472,
+  "limitation": "Sampled same-build candidate image, not failing-audit attachment. Full-glyph pair passes; does not override twice-failed actual automatic audit for fully exposed target. No native report root cause established.",
+  "nextAction": "Use explicit semantic primary text color in native Chart scope disclosure label, retaining native disclosure/chevron; verify actual phone and tablet audits and recapture exact final source."
+}

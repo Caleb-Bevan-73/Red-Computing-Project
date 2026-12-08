@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-08",
+  "request": "Thorough reviewer-focused comments wherever function or reasoning would raise questions.",
+  "reviewAngles": [
+    "Responsibilities, ownership, typed inputs, and prepared presentation data.",
+    "Unavailable data, asynchronous lifecycle, recovery, test assumptions, and offline algorithms.",
+    "Accuracy against actual code and primary references, then source-diff/AST/build verification."
+  ],
+  "coverage": "All 88 app/test Swift files were inventoried; targeted bodies, helpers, and utilities were inspected across this and preceding passes. This is not a claim of three independent line-by-line audits of every historical file.",
+  "newExplanationBlocks": 87,
+  "xcodeSwiftInsertions": 72,
+  "supportingUtilityInsertions": 15,
+  "snapshotFilesCompared": 95,
+  "changedFiles": 45,
+  "addedCommentLines": 170,
+  "removedSourceLines": 0,
+  "commentOnlyFiles": 45,
+  "pythonASTsUnchanged": 6,
+  "files": [
+    {
+      "path": "Design/AppIcon/Source/PrepareExports.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "b811554b2bd20faa052d4c74f1bcb5429af7f1f7f115deb966c3664b7605a469",
+      "afterSHA256": "4eeebea493ca376a4a8cd3cc3251882ae794bce7e4083fdcc0b1c3c5ab5654de"
+    },
+    {
+      "path": "Documentation/AppStore/Screenshots/Evidence/remove_opaque_alpha.py",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "88002d4bb09c04af785670bbc1cb729d6e051984fdc575f455828a1d13c5e66b",
+      "afterSHA256": "73531fb841440ed457c8a5342ab23f339d5ff013fe5d15fe85ea09cf4ec7f1a5",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Red Computing/Models/ComponentSpecifications.swift",
+      "commentOnly": true,
+      "addedLines": 9,
+      "removedLines": 0,
+      "beforeSHA256": "1ff4f4912ea45a0c4643b993fd643e46db99fff21fb776d5341812e9b8ed0ba7",
+      "afterSHA256": "a26d51fd1ca82066bab5b5dee673f49a1026a29931c7a2ebc5418809cc713960"
+    },
+    {
+      "path": "Red Computing/Models/FilterAdapters.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "d77b48a8e5a14ca8bef2caa306ce9213bfa589c47a3c131b70376509273508ad",
+      "afterSHA256": "728447f3bdedc819ecea4fe85cce8ce27d5f3cc7ceb1c3025d2dc1cf0ac6b4f0"
+    },
+    {
+      "path": "Red Computing/Models/Filters.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "e0a628a5d7600b936f21d2ebb3cd3ba19fd823e5fe89ea82e5efef296b4a778f",
+      "afterSHA256": "7191393cf790874622a916883f705a9b37394744e6831c9e1114ff3ea64498f1"
+    },
+    {
+      "path": "Red Computing/Models/LocalSearch.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "cf7b647d01dd2d9c328a045e72340a067924e5057118977ed8969a512c21fd0a",
+      "afterSHA256": "23f055bca9cb7cf3ba5ad37fc2a4fc78591f8cd730246fb1307503dc0914b042"
+    },
+    {
+      "path": "Red Computing/Models/Onboarding.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "8262bf6552745f19aed498be48c28f1b3ee49ad96851bf4f80c50ce85a40fc56",
+      "afterSHA256": "4fced4ca30ae4e393a966b1fbe33aaa3070ac5e99deb8417e6da7c69e8ff6fad"
+    },
+    {
+      "path": "Red Computing/Models/PartOption.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "8fa7e288f3a2dfc94661780af21f28331813f6f5673b47c6201a92254628a653",
+      "afterSHA256": "a899eb73170e34a1724dccf0f24172971e7b4c0ce39f40ea7f3c4f47ac715cf8"
+    },
+    {
+      "path": "Red Computing/Models/SearchAdapters.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "266564ea821d49a6f9b27b479093b6da047702364ca80c8785ee5ad7c28931fd",
+      "afterSHA256": "7ede3eea3f102592288f00e9e9acfe34d90e40278ec16f25933b37270962e137"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "e3792c35d796e0c7ff9fc0c5dc4125b690ff0c3917509e202e8e690e6b1bcccc",
+      "afterSHA256": "4b13ca6e27971156ff0fcba50e1024368492f305b9b874f84eace6df7d1ed013"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "0d8d4aaf4e81243c78d74d213f3b2dde0208255df758cb23eeff15166da8b9e5",
+      "afterSHA256": "b4a99ce1d16153b9dff7d6213cfb7add8ed1e64efebd02f31a9017d4e1d2e51c"
+    },
+    {
+      "path": "Red Computing/Persistence/OnboardingSettings.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "8987e997dd82be166e769c3894a62e55709b2e1a476f11937bbca5300d861402",
+      "afterSHA256": "2860c09e4d47d8488162746f166c5bbaf55f7fb31897286897053f535c0f83d9"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopTheme.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "fb5664c3f7ec4c35426f105a71d7dbacda5c4ce3f72736f7bbfc7b42c2de50f7",
+      "afterSHA256": "0af6015cbd40aada22dbade2ad28e2533c4189a40ebc2db6e64dd400a1c611a4"
+    },
+    {
+      "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 3,
+      "removedLines": 0,
+      "beforeSHA256": "83197477edaa3e5e53d79a9b98e0984b491147e0c50bf176ab7221d65796f49b",
+      "afterSHA256": "0c2ddaa69bc31f207866a769162fd03eb1f2b88d85d8549ce6a8fcebab33285e"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "fc0664dece2c2237839c7724e3f1f30bbad8e20ec91a6198c768a09ed211c8a3",
+      "afterSHA256": "e2d417a45b24ccfa8823085b94b09caf11a808de8be7452b8a030ec346042a81"
+    },
+    {
+      "path": "Red Computing/ViewModels/GPULearningViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "094192253fa8f0df72c0c3611688817484f0f465cc24848761048b1ab13f2579",
+      "afterSHA256": "284f51c9793e901313f812503e127a0c2e50e5942bfa998f2ed0fa3a34bd9822"
+    },
+    {
+      "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "d3c6ec7de14ab9aed227f669cf382a8ae0437fe75b79865f60c492acc2bf3ac9",
+      "afterSHA256": "9d5b9a57c7275a77ce7f863e0af9cc71cb3f8270d0eeafb1e0b958457b3b71e2"
+    },
+    {
+      "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 10,
+      "removedLines": 0,
+      "beforeSHA256": "8e9be6f5b0929d8c8cb045856c80ff2763ceab2dde55690c84fa2bf2c9a15587",
+      "afterSHA256": "85d214105df04bce41dc115d82e9cf4c7acd42b0c699d202eb5b5edb5a6eedca"
+    },
+    {
+      "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "25fa719253d21ea4f7df8cd6759e33b07ef57e5ae707cfa8edf5f1554b55e7f6",
+      "afterSHA256": "e0c9f59811852a15a675690fa87dbcf46e3122dde1fc87fba2038976548f5a33"
+    },
+    {
+      "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "0c8711eb33403d6a585ee659f71e79ef37fc2d2060c4e0f96ff9c2d342ecf92f",
+      "afterSHA256": "beb41247895d811c75ac0b0738f7d188d114636b79d9f3b529bc131e1cc1777a"
+    },
+    {
+      "path": "Red Computing/Views/ArticleLinkView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "e3a452d79c9278286aa06f1521d6e3a4da1126098549d5c35d45773a6cd96422",
+      "afterSHA256": "918ca3490920f65463258d76ccd2c60339d3478211e72312109c9e075b475954"
+    },
+    {
+      "path": "Red Computing/Views/BuildNameView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "089779f46e7edac9afcaed86ccef5dcfa7d15c4f890ac965f0e713ebdbc79f30",
+      "afterSHA256": "0b4a78639e164d2137eaf44b47a1fccc1fff6f228e55b096234f6089322a766e"
+    },
+    {
+      "path": "Red Computing/Views/BuildSectionHeading.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "2e98807a6eaaff1556802a1fcd9d23f4a05850b22c88c3833eac12bf91799afc",
+      "afterSHA256": "31ca9554f72ea74c66d5072adce37b5f9e975c65aaf450d9bfcff46413625df1"
+    },
+    {
+      "path": "Red Computing/Views/BuildStorageStatusView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "42d65219f574cd70b76ed1fb589e503abad9359baf7c4f46ab34610d6ed85f66",
+      "afterSHA256": "d3f8316993b788648a8b997420230e680201941f34c7f592f9b9419988b46ee5"
+    },
+    {
+      "path": "Red Computing/Views/BuildTransferViews.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "0b12d68281f815efc202e882abd4c7e621b6101b1957ca0be2a03e1a4a74e6f1",
+      "afterSHA256": "1cf1f59eebc7e08bb6339e486d2bee5f919990ee48eb48e42696fb76fac94e4e"
+    },
+    {
+      "path": "Red Computing/Views/GPUComparisonChartView.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "b46ad726629c7beb95a416c10e057c2268d03efef284e6091e3992c6ddcfae52",
+      "afterSHA256": "5fa79557a00eba5ebc29573430843f05c1968a38148509f89489b7a2b786031c"
+    },
+    {
+      "path": "Red Computing/Views/GuideDestinationView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "a43aabc33c15cdf65bbcc11728e8bc70802dfde2e6b103ee76ba3a8ed5d8d4eb",
+      "afterSHA256": "20c8d99fe9f07f70f4332a76ed2fd8372b4dbd8cba34d425be28d80ea9b802cc"
+    },
+    {
+      "path": "Red Computing/Views/KnowledgeView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "b284c5262f4d85cccd5164ee448a67aa5198361725df92b18319ce4a041f38c9",
+      "afterSHA256": "41cda381c5739b1d3df1f4dcf4d425fb864c416d3552a7414c8fe0bae9604fa1"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingMediaView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "94d6822ad94a3d3938b89f0e27375b42af6a46f03c61843bd6902bb8a1d60e8b",
+      "afterSHA256": "3cffd384aa0114a4ab29444c35cf4130f3fd3d1a47ef8db81bbdeb75c9c6847a"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingViews.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "6695cdae40366a152b9537c47803a3448fd4d00b0175122fe2a3d63691959af7",
+      "afterSHA256": "650f913e4c14edaea046a9dd2f405706745ecfc580c77c5e554e470cf8d34ffb"
+    },
+    {
+      "path": "Red Computing/Views/PartPickerView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "2810594aec1096415ef6d2f99153e14095053f079bee2cc0a76cc2d4713a5a42",
+      "afterSHA256": "84fd1f994910e03f1e9cd5a58b828cba72c3ade58ca7b592f1a009ca8aa4738e"
+    },
+    {
+      "path": "Red Computing/Views/PartSelectionView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "79c1665745a26c31a1b67b865835e9ad600df9e2c094849d97d2bdb93d9bc1b8",
+      "afterSHA256": "e8490275b49b7a3c9d8a00f64fc9486c1a1b62fb573e1fbe2533cf7c66980456"
+    },
+    {
+      "path": "Red Computing/Views/SavedBuildsView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "95cce3aa89637daf4089adbb0633ca6330e30725f12feaaa1337f79c61a2ef78",
+      "afterSHA256": "c34fa1333b5af1ee03f3dd0f7340eca1cfddff6e371cb63bb32dd617b44716f9"
+    },
+    {
+      "path": "Red Computing/Views/ScopedSearchField.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "2f795783b375d2af1ac065b9545f20dab505587171af8af5b255333b60fb00a1",
+      "afterSHA256": "8cbd0201dafde65d75256e2b84819781b081a0d2ef3418df94c6367829c9cedb"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "a9dc596f9daee71940c7abf5d5ab1503cbf1c9f4a498f4e623dcb86fa5aed13c",
+      "afterSHA256": "d1107ac4c898d88d8241f0e2d39892ae6549e8f9111c9ff8f9c9d57d303f1268"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "709276a99429f39bd23fe300bea98347fac516461e43a0471c8c54fcfab1c8ac",
+      "afterSHA256": "0cbd274029504306ff1382909f700fcbdcc0f7484ad27ba610e22c779f80caff"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "bc9518381fbe2d971c6c14e94f74ee0f1932b46940713c7a726940f1c71c0f39",
+      "afterSHA256": "008eaa1f7f1c20bc5ded87c782a15b3388747427b304416bcfbd2f2825fa9ddf"
+    },
+    {
+      "path": "Red ComputingTests/FilterTests.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "cf9711ed6d5cddae6c5228f95be377adbf7786eea9e2046fbd7463159b0b91a2",
+      "afterSHA256": "025100fe6c3cb817ea8d7948527fbaa2821c894983e9dc1994b4551d421ba702"
+    },
+    {
+      "path": "Red ComputingTests/GPUScoreFixture.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "a3e34df0d7118cc9b2bad2598eb28938e0d40cd5d060167c4b0d30b3ae3d3b2b",
+      "afterSHA256": "a89774a8793d0f1cac4862413dcbafdd7990f5ae789a5947d5569b858f47ed90"
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+      "commentOnly": true,
+      "addedLines": 8,
+      "removedLines": 0,
+      "beforeSHA256": "5cc155dc4ea626440925bff14a573fce29fc20dc2c16dc027d431c3d2d9b6e43",
+      "afterSHA256": "5c7cd9df2faddca865fc59a8e56527fec6c155ad2f90d52aa591e6c0a31a764a"
+    },
+    {
+      "path": "Tools/gpu_average.py",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "dd78ea1c3496520cb47db3c15c1cb8909b91675eaf0efa6337f6d4972836ffe9",
+      "afterSHA256": "d628d24c0bdc3cb0d07cff3e2621c7d9bf0073cfc44b5618bc7a6e06a5949b6d",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_estimates.py",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "c1ead500c0be74d461c22c203fc96c38ea49833ba50a273898c7d6ac00d8b807",
+      "afterSHA256": "1fa3b194f2f063b7de9ee58b2e31639824f9cbb738aca7b69420068019612bb1",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_mobile_workstation.py",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "33f70d21c317d31c1d0be25f3e724ef510bca4e8fa15a7cbd355f500e2f0c292",
+      "afterSHA256": "a80c1f6af60f7765a41f9eff48a00ea3fc58dbe1c6a83919e861360b2074226f",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_sqlite.py",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "c84a665925117b5d717992c7d38429392970f65b15dc2ffe613a0c991513d204",
+      "afterSHA256": "0729da3036f6c274b3d466123e34ec9bae413fa1ec1974d68e6d757dcfc38990",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/import_gpu_data.py",
+      "commentOnly": true,
+      "addedLines": 8,
+      "removedLines": 0,
+      "beforeSHA256": "258b19d6a05811788dce8b1adfe4188bc205904f7f048d275d6941908771c761",
+      "afterSHA256": "6b1036bd73f66322f8fc4f1e50d36b7e9312a74cd22f29b5a2c109d370c66d7e",
+      "syntaxTreeUnchanged": true
+    }
+  ],
+  "builds": {
+    "uiBuild": {
+      "buildResult": "The project built successfully.",
+      "elapsedTime": 17.499,
+      "errors": [],
+      "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7D086BE9-8A3F-404D-9E43-DCAE13611C5C/BuildProject/BuildProject-Log-20261208-010845.txt"
+    },
+    "unitBuild": {
+      "buildResult": "The project built successfully.",
+      "elapsedTime": 7.18,
+      "errors": [],
+      "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7D086BE9-8A3F-404D-9E43-DCAE13611C5C/BuildProject/BuildProject-Log-20261208-010907.txt"
+    }
+  },
+  "selectionRestored": {
+    "scheme": "Red ComputingAccessibilityTests",
+    "destination": "Red Computing Accessibility iPhone Disposable"
+  },
+  "navigatorAtClose": {
+    "issues": [
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"NavigationUITests\", \"testCompareShortcutRetainsControlsAndDirtyBuildContext\"]>)",
+        "line": 161,
+        "message": "testCompareShortcutRetainsControlsAndDirtyBuildContext(): Failed to tap \"GeForce RTX 4090\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"GeForce RTX 4090\" IN identifiers'`, given input App element pid: 75927\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/GuideDestinationView.swift, origin: live)",
+        "line": 19,
+        "message": "Cannot find 'GPULearnCatalogView' in scope",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/GuideDestinationView.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "CommandInvocation(toolName: CompileSourceCode, path: /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/GuideDestinationView.swift, origin: live)",
+        "line": 17,
+        "message": "Cannot find 'GPULearningView' in scope",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red Computing/Views/GuideDestinationView.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"SearchUITests\", \"testGPURankingsKeepChartHighlightAndQueryAcrossResolution\"]>)",
+        "line": 289,
+        "message": "testGPURankingsKeepChartHighlightAndQueryAcrossResolution(): Failed to tap \"4K\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"4K\" IN identifiers'`, given input App element pid: 71384\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs Key from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 20;\n    \"XC_kAXXCAttributeElementBaseType\" = UIAccessibilityElement;\n    \"XC_kAXXCAttributeElementType\" = UIAccessibilityElementKBKey;\n    \"XC_kAXXCAttributeTraits\" = 8589934641;\n}\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"SearchUITests\", \"testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight\"]>)",
+        "line": 430,
+        "message": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight(): Failed to tap \"4K\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"4K\" IN identifiers'`, given input App element pid: 70267\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      }
+    ],
+    "totalFound": 5,
+    "truncated": false
+  },
+  "verificationLimits": [
+    "No behavioral tests or offline generators executed for comment-only changes.",
+    "Existing raw App Intents metadata extraction warning persists.",
+    "Two live editor errors in GuideDestinationView still report missing GPU learning views despite both successful builds and confirmed current declarations. Cache/tooling inconsistency suspected, not established as a root cause.",
+    "GPULearningView diagnostic retrieval failed with SourceEditor.SourceEditorCallableDiagnosticError error 5.",
+    "Separate integration UI failures remain: navigation selection of GeForce RTX 4090 and two search workflows selecting 4K. No claims of correction or passing reruns by this pass."
+  ],
+  "references": [
+    "https://www.swift.org/documentation/api-design-guidelines/",
+    "https://developer.apple.com/documentation/xcode/writing-symbol-documentation-in-your-source-files",
+    "https://www.sqlite.org/c3ref/step.html",
+    "https://www.w3.org/TR/png-3/#9Filter-type-4-Paeth"
+  ]
+}

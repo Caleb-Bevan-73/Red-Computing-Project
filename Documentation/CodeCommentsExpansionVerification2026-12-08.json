@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-08",
+  "scope": "Follow-up expansion of internal comments; distinct from the earlier 98-file purpose-comment pass.",
+  "inlineExplanationBlocksAdded": 80,
+  "existingCommentCorrections": 1,
+  "snapshotFilesCompared": 93,
+  "changedFiles": 21,
+  "commentOnlyFiles": 21,
+  "addedCommentLines": 162,
+  "removedOldCommentLines": 1,
+  "verification": "Every added and removed source line in this follow-up is a Swift comment; executable statements, signatures, imports, and assertions match the fresh baseline.",
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 8.188,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/7D086BE9-8A3F-404D-9E43-DCAE13611C5C/BuildProject/BuildProject-Log-20261208-005703.txt"
+  },
+  "selectionUnchanged": {
+    "scheme": "Red ComputingAccessibilityTests",
+    "destination": "Red Computing Accessibility iPhone Disposable"
+  },
+  "navigatorAtCheck": {
+    "issues": [
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"NavigationUITests\", \"testCompareShortcutRetainsControlsAndDirtyBuildContext\"]>)",
+        "line": 159,
+        "message": "testCompareShortcutRetainsControlsAndDirtyBuildContext(): Failed to tap \"4K\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"4K\" IN identifiers'`, given input App element pid: 67809\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"SearchUITests\", \"testGPURankingsKeepChartHighlightAndQueryAcrossResolution\"]>)",
+        "line": 289,
+        "message": "testGPURankingsKeepChartHighlightAndQueryAcrossResolution(): Failed to tap \"4K\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"4K\" IN identifiers'`, given input App element pid: 71384\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs Key from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 20;\n    \"XC_kAXXCAttributeElementBaseType\" = UIAccessibilityElement;\n    \"XC_kAXXCAttributeElementType\" = UIAccessibilityElementKBKey;\n    \"XC_kAXXCAttributeTraits\" = 8589934641;\n}\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      },
+      {
+        "category": "Test(<XCTTestIdentifier leaf, method, swift [\"SearchUITests\", \"testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight\"]>)",
+        "line": 430,
+        "message": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight(): Failed to tap \"4K\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"4K\" IN identifiers'`, given input App element pid: 70267\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+        "path": "/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift",
+        "severity": "error",
+        "vitality": "fresh"
+      }
+    ],
+    "totalFound": 3,
+    "truncated": false
+  },
+  "limitations": [
+    "No behavioral tests were executed for this comments-only task.",
+    "Existing raw App Intents metadata extraction warning remains.",
+    "Three visible failures from separate integration UI runs concern tapping the 4K option. They are not test runs or behavioral edits by this pass."
+  ],
+  "files": [
+    {
+      "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "31fa6d22f4b73bfdc480992d13111155737a637ea5b826bceb384cb449512f0e",
+      "afterSHA256": "4d7421665fe7c239f8dc5661c209d3afcf931feb4b2a376bb40a330af4772e85"
+    },
+    {
+      "path": "Red Computing/Models/BuildConfiguration.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "9e7547d3cd83752698bb02424e88701f09ce8e7bccc39dfb31c49824aba9be4b",
+      "afterSHA256": "3f2c0cb9c2190578a1d8695b3e8ebfed0a718bedfe344c234c4bf5fa18369a49"
+    },
+    {
+      "path": "Red Computing/Models/BuildShareSnapshot.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "ddd10467055b53a10d53f9f656668c357b0dbfb151f868cefd9c27e06dfc09e9",
+      "afterSHA256": "3e3454e33d330271c55256dbb0250d912c0840776185cb3e739bd39ddbeffa70"
+    },
+    {
+      "path": "Red Computing/Models/BuildTransferCodec.swift",
+      "commentOnly": true,
+      "addedLines": 10,
+      "removedLines": 0,
+      "beforeSHA256": "6657d6d25dee1d1b4329e91fa4ff7ab4e61b5ab24934502a925c222a5a7d09a4",
+      "afterSHA256": "e57a125ece8d94fcd9a1540af7a0da78f51ae1c4fbf1b22dc1360e7c266a7ed1"
+    },
+    {
+      "path": "Red Computing/Models/Filters.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "878e7204abbfa187c87765b96ab829fc18fddd3997aacf5b00a63e0534f6bdd7",
+      "afterSHA256": "e0a628a5d7600b936f21d2ebb3cd3ba19fd823e5fe89ea82e5efef296b4a778f"
+    },
+    {
+      "path": "Red Computing/Models/GPUComparisonData.swift",
+      "commentOnly": true,
+      "addedLines": 8,
+      "removedLines": 0,
+      "beforeSHA256": "b1807d2fd46e12cd0a24b0d2746d53dd589a462c38152535015bbfaf84d91d7c",
+      "afterSHA256": "97a184f57a276809e88830b7d9b6b4059a8d326933be5a84bf73f1a068a8755e"
+    },
+    {
+      "path": "Red Computing/Models/PortableBuild.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "a1594a7f8d33742bf8ac5d5038658290d678cb2311c12809ca489460a3234af9",
+      "afterSHA256": "d313226bcc2005b0da1f630fb784e1189371957a4fd09020c0cf7a49f50a71b6"
+    },
+    {
+      "path": "Red Computing/Models/TransferJSON.swift",
+      "commentOnly": true,
+      "addedLines": 10,
+      "removedLines": 0,
+      "beforeSHA256": "e986bd692483cdfd1085c13572ee6adbf0e5d1c5bf301f2a2e59baab98bc7fdc",
+      "afterSHA256": "d3f24f5dd7d1dea0c896ec94e1bb32342ffd6baf9ce16f14d61393f2e76f72f8"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceStorageState.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "c0e6d96affd0218e891099fb8c2d40224cd8d2135ffeff2b77cf6d85153bffe4",
+      "afterSHA256": "f4320b5298b33adaf05b26d5590b43f0c5e2a11ac3e7dc031bd28e5b5ff0ab71"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStore.swift",
+      "commentOnly": true,
+      "addedLines": 12,
+      "removedLines": 0,
+      "beforeSHA256": "85a6b5aba58da28ada87418bc28ef38fb60d0767cd339741204356633aaf8509",
+      "afterSHA256": "36adf39c331067d4c6245ac62313af7862bc16807e9e7ab73f309cba33c1d082"
+    },
+    {
+      "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "d5559e071959d31608dd6e658f674f92b6d5d495b9a8a6bee8fb9150d5122d53",
+      "afterSHA256": "30f631b061569acd480d31aa1a4d437b2dd7a2ec3bb85fa59a1c27a6f443a9bd"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "c9833972bbdd9f58967660540d670e7d38755e03628af2d646991615f93b8cfb",
+      "afterSHA256": "7aeddfb589ad561047b0e1b2c8d0295acb15d72863cbd50755ad0174fc11fbcb"
+    },
+    {
+      "path": "Red Computing/ViewModels/FilterViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "e39fde6c5f9ebb61f4b0ed4257261be36bf8fe05a20f0a1a2623cff4f664666c",
+      "afterSHA256": "e1277bee12b442c2c0647423c74d0aca1355d1d1b53621c8fc65509d25fc709a"
+    },
+    {
+      "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 20,
+      "removedLines": 0,
+      "beforeSHA256": "fcd265658822970b39bf1b36fb435c5404c2b4ca90c13e033e6b3c927252c36c",
+      "afterSHA256": "ff9356b793352092e1a503ea8de16433b04f7c48c09febc5c97c08d7ff3cc8a5"
+    },
+    {
+      "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 22,
+      "removedLines": 1,
+      "beforeSHA256": "4140af2bf0d6f11b158dafc79bc900856c8f4e226a393c06799990877e619a98",
+      "afterSHA256": "8e9be6f5b0929d8c8cb045856c80ff2763ceab2dde55690c84fa2bf2c9a15587"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "279d509f993664473adfc08c6f615a50041949d9c5169608bdf6ed9a97c92d9e",
+      "afterSHA256": "14549193f1092f8fc9c66ac24b5731b2b81ca4d3eb9179983d5a2dedf6fd3b74"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 12,
+      "removedLines": 0,
+      "beforeSHA256": "479b59a161459ab69b97e080106c2fffd9efc42c371d9b669fec3ddfaa18699c",
+      "afterSHA256": "3107fe1645dd885c9cef00b8d57bab81702232a165c551ef1653231ad876b9a7"
+    },
+    {
+      "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "f3659dc4955a410a19505ae3514718a770df6279a78d727b398169f5d60b8866",
+      "afterSHA256": "215e6b0343812800a4867bc01db3a7f40ee0a624fcb4928b2b10ab570e708003"
+    },
+    {
+      "path": "Red Computing/Views/ContentView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "e162caaf59f4224e98463a2585f73a9b9b739ee9df96321bf82140f04d61d242",
+      "afterSHA256": "5f5e192c01efa9f296a93261be5e708bc48c61cfc7b94484ed6b288698001f95"
+    },
+    {
+      "path": "Red Computing/Views/FilterViews.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "1b2a2951210f43789f8eb1740d48d892d3156f00607fcebe2c310f248fc67625",
+      "afterSHA256": "c5403a59083d0ccbbf05ab8924475f72a327c3246be1848f4aa9610ae8815290"
+    },
+    {
+      "path": "Red Computing/Views/MyBuildsView.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "158f1e69a2f94d5e9916a0689d239dc27ce3551a6ab946cf6abc139b9340bb2f",
+      "afterSHA256": "ecf3f565da43027e55e3fac8a9da182ae2676077b34a5104b0084f90d4675cf7"
+    }
+  ]
+}

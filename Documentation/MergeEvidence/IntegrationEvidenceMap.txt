@@ -1,0 +1,14 @@
+Red Computing — current integration evidence map, December 8, 2026
+
+Start with ../PublishReadiness.txt and ../IntegrationResolution2026-12-08.txt. Older files in this directory describe earlier checkpoints and failed attempts; they are retained as evidence, not all current success claims.
+
+Models/services: IntegratedFinalModels.json (157 executions) and IntegratedFinalModelsPublic.json (154 functions), all pass.
+Full phone baseline for this integration: IntegratedFullPhoneUIFirst*.json, 44/49 pass. IntegratedPhoneUIRerun*.json records 12/12 repaired/affected cases. These precede the last Chart scope presentation style; no fresh full 49/49 is claimed.
+Final style phone: IntegratedPhoneDisclosureFinal*.json, 3/3 navigation, Compare audit and AX5 filter/keyboard/reset pass.
+Final style iPad: IntegratedTabletDisclosureAudit*.json, exact Compare audit 1/1; IntegratedTabletDisclosureFinal*.json, navigation and functional AX5 filter/keyboard 2/2. Normal numeric/resolution/hidden-highlight case also passes in IntegratedTabletRegressionsFirst*.json, whose separate contrast failure was subsequently fixed.
+Actual rendered control checks: IntegratedUIRepairExposure (phone occlusion), IntegratedTabletContrastFirst and IntegratedTabletContrastLabelAttempt (failed native row/unsuccessful primary-text attempt), IntegratedTabletDisclosurePass (final 44-point control and passing audit). No new audit exclusions.
+Final Release archive/signature/resources: IntegratedFinalDisclosureArchive.json and IntegratedFinalDisclosureArchiveInputHashes.json (99 unchanged inputs). Development signing only; distribution validation/upload not performed. Earlier archive receipts are historical.
+Closing builds/restore/cleanup: IntegratedClosingBuilds.json. Navigator 0; all 89 per-file query results and limitations in IntegratedClosingSourceDiagnostics.json. Builds/tests succeed despite live tool stale-declaration reports/retrieval failures; not all queries clean.
+Current screenshots: ../AppStore/Screenshots/Integrated-2026-12-08/index.html, manifest.json and CaptureReport.txt; ../AppStore/IntegratedScreenshotFormatVerification.json independently verifies all four exact native files. Eight older baseline captures and pre-style images remain historical.
+IncomingFileDisposition.json accounts for David-side paths and legacy-model/test migration. Personal Xcode window layout is the only intentionally excluded incoming file; functional code/data/media are reconciled.
+Git receipt: IntegrationGitReceipt.json is written after the authorized actual main push. Contributor branch tips and backup stash are preserved. No App Store submission/site deployment is part of this integration.

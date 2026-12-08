@@ -1,0 +1,1314 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project "Red Computing.xcodeproj" -scheme "Red Computing" -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/red-appstore-baseline-derived CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.2
+
+2026-12-08 00:22:15.509 xcodebuild[60284:8353930] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x798dd95cc0 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Red Computing' in project 'Red Computing' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /tmp/red-appstore-baseline-ab18029/Red Computing/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 24091351f7b20d4bf13a578899367cbf
+Build description path: /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/XCBuildData/24091351f7b20d4bf13a578899367cbf.xcbuilddata
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/ModuleCache.noindex
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/ModuleCache.noindex
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/CompilationCache.noindex
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/CompilationCache.noindex
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Products
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Products
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing-2405758ecb7553e3add9ebe79d299a59-VFS-iphonesimulator/all-product-headers.yaml
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing-2405758ecb7553e3add9ebe79d299a59-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /tmp/red-appstore-baseline-ab18029/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-non-framework-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-x86_64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-x86_64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftConstValuesFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.LinkFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.LinkFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList
+
+WriteAuxiliaryFile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    write-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json
+
+MkDir /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /bin/mkdir -p /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib
+
+MkDir /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /bin/mkdir -p /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned
+
+MkDir /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /bin/mkdir -p /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /tmp/red-appstore-baseline-ab18029/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/red-appstore-baseline-ab18029/Red\ Computing/Assets.xcassets --compile /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies --output-partial-info-plist /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 27.2 --platform iphonesimulator --bundle-identifier com.red-apps.red-computing --generate-swift-asset-symbols /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols.h
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/TourSelection.mp4 /tmp/red-appstore-baseline-ab18029/Red\ Computing/TourSelection.mp4 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-appstore-baseline-ab18029/Red\ Computing/TourSelection.mp4 /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PrivacyInfo.xcprivacy /tmp/red-appstore-baseline-ab18029/Red\ Computing/PrivacyInfo.xcprivacy (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-appstore-baseline-ab18029/Red\ Computing/PrivacyInfo.xcprivacy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/GPUDataNotice.txt /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUDataNotice.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUDataNotice.txt /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/GPUData.sqlite /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUData.sqlite (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUData.sqlite /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CompileAssetCatalogVariant thinned /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app /tmp/red-appstore-baseline-ab18029/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/red-appstore-baseline-ab18029/Red\ Computing/Assets.xcassets --compile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_thinned --output-partial-info-plist /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 27.2 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_generated_info.plist_thinned
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/Assets.car
+
+
+CreateUniversalBinary /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/__preview.dylib /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/__preview.dylib -output /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib
+
+SwiftDriver Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/DeveloperToolsSupport-1BIKGHSP9WSLXZZSYDTN31COS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ptrauth-CABBVI98Z3IMGJUYP01Q24NWJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdbool-34LNZF4W0Z3DK28CQ6RA1CMWH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftShims-9F23RV0TTLB197Q0AGHHWL6J0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stddef-AC567TTSFJATGU8HOUB6B11D8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_AvailabilityInternal-3I6VBDXJLZZQJ2THIVJCGFGJ5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-A2CFJCX5OX682TKTQV9F60T5O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stddef-7PTM8WUIQS1D18MESK71G14DG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-3AWDUNAIK71AFUQGIF7LLW55M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdarg-EZDE2KPSF816TWDADIBFJ3WNN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftShims-F4M2CBKK0S7Q0GCMVHNJ0NFMR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_float-2O6Q9YOEBOUZSST8C0BVPV2OM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_AvailabilityInternal-7OPNHNUAZHTFKVICSMFIBO5TL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ptrcheck-7AIAJG777QFGA0BQWPL8KM2XR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/DeveloperToolsSupport-27YPB2S143Q2CBC0QOD7ARH2A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_float-D9TY1BBTIAX0H6W7ILD04TPSZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ptrauth-E3E48GMC9HXO6WNO3XOF0ZFBQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdbool-8X3XRMPRTT1XC4CQN1QHOMYP4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdarg-7N6U5I4SP0EJWF96D1SVSMMMV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ptrcheck-CIYKX4HQCGAMTWXHL1K9KR6QC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation1-UBOYWM9LNBKBV5BDUD8QRA7E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation1-EMAGRJBTBQVJK4FWX27JSVV0M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_limits-CFY66QAYLK910ZFD0HS8YATYA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SQLite3-8BMIHPXIV4VMST3R0UA4DZ7NK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation2-5T7UT96D5NNJ17U3EV5K5EMK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation2-3N2T4G29I4NJDH6JGDYAV6KL8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SQLite3-C9I9H1RAPLFJQ19JGHD5E0S2O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_limits-5P9XBSDJJ6JYH9DQJLAIFEGG0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_tgmath-A47LOENWHI7XJZNE2I9DQD94E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdint-E7ERRA6LS63CGF7S5RBWJILFM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/string_h-EB0WVDUSDIYODV521PMA0KJNF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/sys_types-CGFZKN3BQ6NNXQULP91P08PRH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_tgmath-1FQHU8N1YN318MQVXJOWZ3X57.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/sys_types-6XENR5ECG9NA6TWCP4FAXKF5W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/string_h-DTH4T3M8G5C7BV2KKMZUOVUGK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdint-3ON6GRD0ZLUQ7PJWBJB6ZBWXF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdatomic-BSABR7SZQES2II04E8M9BK8W4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation3-AA1SDEDHHH91FH8ZDADARN7FQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_intrinsics-AENTA0PT7C47MESWO2SFWAS5E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_DarwinFoundation3-E8AKLCTWH5N23D6NYBYW9N1LP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_stdatomic-64I0LFUXM6Q7Z1W0FV1MBSAV6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_inttypes-W1D31U7XZC3Q39P13T1OC0K5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_intrinsics-C5MDC134WLU47JGTESOJPV73U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_Builtin_inttypes-8542QRJJTGB770LUZQ2I5NJCB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Darwin-2I516OGF2J4PNW0H6MFEMPC72.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Darwin-2IL8NCMPWK18JU5XAMFPDFU3I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/simd-98Y2HPY4HFQUC1R3PJN7JMB7L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/simd-7NGCE38BXRB3B4E7ADVL8KOPD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/MachO-CRIZU9L48D270XQHSY1VFO3AO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ObjectiveC-4SQ6H1VNCS39SOAJGMIX5NDIR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ObjectiveC-9W8TSFC2TB9A65IEEV9MF979Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/MachO-4E8WNAJ3B1Y7PSQUS8G1ELQ09.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os_object-UI5S0GOWFTUL8I0U00CUDUEI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os_object-73E77UQ4FB8RS17KPZHHWJ7F6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os_workgroup-DBH2UZCC1QLZ6X3VYIAHNH2JS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os_workgroup-2D8M2H6BOXT3U40MDSXSX7GJM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Dispatch-87S6SYTPA5U089K63KHW689NC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Spatial-8MHJKJ0M9OWMQ99CWEQN1L1X7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Dispatch-DQRH17SBQ1YODQJAGMOC50JTB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreFoundation-AWNUTE1HRS24MYRQTI0HO4K48.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/XPC-7MLBQ34OR98X3NVBCBYF0ZFW0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/dnssd-DDUZXUZNBQQN1Q1SBOJ3ZZCC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/XPC-AK7SNLBMYLSJNKFLS8EI6UPR8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreFoundation-6A1H4DFECZJS9H6BS03T0Y8GR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/dnssd-AL96JY0CGFC3EPV6AYI9X9Q5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Spatial-CEUBSPJQ7DHNWKSE5CV719XBY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os-DCU3UTBA0176OAX97TGSWIGZX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/os-F4PX1KCIH09WBCM0XFSHDGHQ6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Security-AUUCKAEAK0WLBF7J08HNT9AQX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreGraphics-9TD1AKADZT0RXALF7MU0G3PY3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CFNetwork-C8909IYKHHXNTGQM7U2TDXTBG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreGraphics-EQ3VYNNW0ZTHQOFNF2VDFK0TC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreAudioTypes-AZK8UTS8IVWF3Y3Q23R0VFYTW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreAudioTypes-RG0O1LBH8G269X17M85Q8Y3P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Security-D5SN072IMYJUR57YNLHEBIST2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CFNetwork-2AC3Z4A9KL0SETSO2VTIOD8SG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Foundation-BH2XRRC1WZE3L291HYHJNOD9T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ImageIO-5LRCW8IW9IK4YDEY75S0H96VL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreAudio-16F2VMLZXI5TI5QFQO326J49X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreAudio-8PTC7D2OA31AT6DHZFSKKBRI7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreText-8FBFA297Y2ZQZSQKEC8W5W5WO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/ImageIO-3GRJSJMKGFDZUWXXATKHDWJL2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreText-65HT00TFUPH82K5VIVA56GW0B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Foundation-77DDOI8QK8GI0MW931GFIKPY6.pcm
+
+LinkAssetCatalog /tmp/red-appstore-baseline-ab18029/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-linkAssetCatalog --thinned /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned --thinned-dependencies /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_thinned --unthinned /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned --unthinned-dependencies /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_unthinned --output /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app --plist-output /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist
+note: Emplaced /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red Computing.app/Assets.car (in target 'Red Computing' from project 'Red Computing')
+note: Emplaced /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red Computing.app/AppIcon76x76@2x~ipad.png (in target 'Red Computing' from project 'Red Computing')
+note: Emplaced /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red Computing.app/AppIcon60x60@2x.png (in target 'Red Computing' from project 'Red Computing')
+
+ProcessInfoPlistFile /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist /tmp/red-appstore-baseline-ab18029/BuildTransfer-Info.plist (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-infoPlistUtility /tmp/red-appstore-baseline-ab18029/BuildTransfer-Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist -o /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/OpenGLES-3RLGI0IRZVCIVE5RVY3X2EF3U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UserNotifications-68LJ93ML945LXJ130AKVGLZ4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Accessibility-ELV2SPCVV4OVVQQFJ25PABNE9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Network-6OFQIV4BRJ14T7LQQ80M3IY0Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreData-2HKT1UCPLYZWLANS1QTIWPGHS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/IOSurface-7WXRIOHFUAL9U2SRP5JZOUR0D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-D1KJ3KRHP239JRRLD307Z23ZK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreTransferable-AR7Z6EY20XAFCBCLDHK2AOZPP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/DataDetection-4XUZJE9Y2XQGFOIQVQSH2NS7C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Metal-CA82EFMZLQ019L3Z8BCOF8QOT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Symbols-9H1C3NZPV23IYCPUL44RGMTFK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_LocationEssentials-9H02JBUSA3BGICSSM76BH9Y8I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVRouting-3ZMS491ITGU2VZLPNY5H7XWVK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UIUtilities-59AT2K2Y6U2NB41SWEQQRSRLL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMIDI-KDXYD2GAXCMVSYJQCXKA9GI3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/OSLog-9QQIM5POZ93OFVLSY3T39PWZ1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/FileProvider-ASEORPC804R2NBXCEBN0ESM2U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreLocation-9WK4EDLQ4E5RF9N73S5G193N9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/_LocationEssentials-6E0JXA6DLW0WB89P5I012CRFG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/IOSurface-9JC1POWC0GZODLLQEWZVUIDVT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Symbols-1DYC8JA73Y4QQNYUBUK1GKWE1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UserNotifications-8O6KALJMJC36BHOY73FBIBNNH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Accessibility-A6EG9O2VZQ2I6AWL2DO02XGZB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/DataDetection-AWDYEZ11TO2BVSZKQZ2XX66WI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Network-24SM0CH71SRC28ESRVSHE238B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMIDI-EJ7SWX4383TI4ROTS2TI73RYV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-2OUUE176DBRG2ODUAW66B24BO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UIUtilities-4W6LRRO84UFQSEPZ2W9E200WS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/Metal-5G0N4FLBC95IFTC3Q6V70P0AJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreData-98CS8MSUC9WSETWCQIHBAN8WP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreVideo-C2JJIK5WHYAG60DVMU1Q76NP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMotion-7BQRGPVI5DWOZZA3UMYUMXS6K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/OSLog-A16US6LCWULLMJT5SHVQZ7NAX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVRouting-ASN9DZQNP4EWLZ5RRGFN2ZTQ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreTransferable-BGPVJXUF7V0UXZUR62E76D7OW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/FileProvider-3G624JYY2PPTWBW7IPHAJBDJL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AudioToolbox-9U9NV5WNC74N087IX9N3CTZXI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/QuartzCore-9T9WXB96OOR1A6F8R3C0E6SYB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMedia-DO39SFVSASVMA1T05SWXM8BCK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreImage-6UJI0J0GUMRDB9FJNXY88NRMH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/OpenGLES-93OT5FPV4K1BJT6AAYPZM5WGS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreLocation-3RZ8JPDF2RMV460GUUBFABKJC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AudioToolbox-EP31KT77ASB9Z8J380AH8FRC3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftUICore-DA6ESBOB8JJUWROQVJC27ETK8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMotion-4EWN9HBAMR28K3CBFL2IDVWW0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/VideoToolbox-17AMX52UCWC287VU0QJKKRA3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreVideo-F0QTWAS3FU0OH01HPS951CMUW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UIKit-7C5CIYRX5VF2X3EE5U7ZT6DFB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVFAudio-9YJ54YB0X4BKFD09NW3MG03Y9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/MediaToolbox-FOCUCUZJ3AVYK8T64F2FHHLE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreImage-D12H2S6P4LK14GYL4YR3P7HQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/CoreMedia-22LE2UTUPXO5NHF59S2WYB8JX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/QuartzCore-3S64MRYSW6785DD8YMDUGD8ZK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftUICore-4GGSASVR96L33K56F8116021W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/UIKit-49AWL9BTRK7TLGK54AG4D3AE9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVFoundation-98MTWWQJOG8VMI57MCAA3UKY2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/VideoToolbox-65S85H0QUIOAXRE2HLJLCZ6FG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVFAudio-AS3V2E0ODRRQUU8DLX5HK7829.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/MediaToolbox-DX0MNSFBR8CWSVTJXITN1SNNV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVFoundation-4NE1RXGY1H8ZGEF2BO58T528F.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftUI-9HFV6EU8OY8YS1BFY2G0VTZZN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVKit-F50X2EBBPO4RFSWJ1RT9DB64F.pcm
+
+SwiftCompile normal x86_64 Compiling\ PageIntroView.swift,\ PartPickerView.swift,\ PartResourceView.swift,\ PartSelectionView.swift,\ SavedBuildsView.swift,\ ScopedSearchField.swift,\ Red_ComputingApp.swift,\ GeneratedAssetSymbols.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PageIntroView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartPickerView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartResourceView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartSelectionView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/SavedBuildsView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ScopedSearchField.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Red_ComputingApp.swift /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PageIntroView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PageIntroView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartPickerView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartPickerView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartResourceView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartResourceView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartSelectionView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartSelectionView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/SavedBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuildsView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ScopedSearchField.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ScopedSearchField.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Red_ComputingApp.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Red_ComputingApp.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal x86_64 Compiling\ PartKind.swift,\ PartOption.swift,\ PortableBuild.swift,\ SavedBuild.swift,\ SearchAdapters.swift,\ TransferJSON.swift,\ WorkspaceNavigation.swift,\ WorkspaceStorageState.swift,\ BuildStore.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartKind.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartOption.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PortableBuild.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SavedBuild.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SearchAdapters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/TransferJSON.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceNavigation.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceStorageState.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartKind.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartOption.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartOption.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PortableBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PortableBuild.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SavedBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuild.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SearchAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SearchAdapters.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/TransferJSON.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile TransferJSON.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceNavigation.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceNavigation.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceStorageState.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceStorageState.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStore.swift
+
+SwiftCompile normal x86_64 Compiling\ BuildStoreFactory.swift,\ BuildTransferFiles.swift,\ OnboardingSettings.swift,\ WorkshopCardModifier.swift,\ WorkshopTheme.swift,\ ArticleDetailViewModel.swift,\ BuildTransferViewModel.swift,\ ComparisonViewModel.swift,\ ComponentSearchViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStoreFactory.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildTransferFiles.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/OnboardingSettings.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopCardModifier.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopTheme.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ArticleDetailViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/BuildTransferViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComparisonViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStoreFactory.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildTransferFiles.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferFiles.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/OnboardingSettings.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingSettings.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopCardModifier.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkshopCardModifier.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopTheme.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkshopTheme.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ArticleDetailViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleDetailViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/BuildTransferViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComparisonViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentSearchViewModel.swift
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    
+
+SwiftCompile normal x86_64 Compiling\ DemoResult.swift,\ FilterAdapters.swift,\ Filters.swift,\ GPUBenchmark.swift,\ GPUComparisonData.swift,\ GuideArticle.swift,\ LocalSearch.swift,\ Onboarding.swift,\ Part.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/DemoResult.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/FilterAdapters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Filters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUBenchmark.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUComparisonData.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GuideArticle.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/LocalSearch.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Onboarding.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/DemoResult.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile DemoResult.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/FilterAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterAdapters.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Filters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Filters.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUBenchmark.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUBenchmark.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUComparisonData.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonData.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GuideArticle.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GuideArticle.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/LocalSearch.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile LocalSearch.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Onboarding.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Part.swift
+
+SwiftCompile normal x86_64 Compiling\ BuildCompatibility.swift,\ BuildConfiguration.swift,\ BuildEditorDestination.swift,\ BuildShareSnapshot.swift,\ BuildTransferCodec.swift,\ BuildWorkspace.swift,\ CompatibilityCheck.swift,\ ComponentCatalog.swift,\ ComponentSpecifications.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Compatibility/BuildCompatibility.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildConfiguration.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildEditorDestination.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildShareSnapshot.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildTransferCodec.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildWorkspace.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/CompatibilityCheck.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentCatalog.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Compatibility/BuildCompatibility.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildCompatibility.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildConfiguration.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildConfiguration.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildEditorDestination.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildEditorDestination.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildShareSnapshot.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildShareSnapshot.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildTransferCodec.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferCodec.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildWorkspace.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildWorkspace.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/CompatibilityCheck.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile CompatibilityCheck.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentCatalog.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentCatalog.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentSpecifications.swift
+
+SwiftCompile normal x86_64 Compiling\ ContentView.swift,\ FilterViews.swift,\ GPUComparisonChartView.swift,\ GuideDestinationView.swift,\ KnowledgeView.swift,\ MyBuildsView.swift,\ OnboardingMediaView.swift,\ OnboardingViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ContentView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/FilterViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GPUComparisonChartView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GuideDestinationView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/KnowledgeView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/MyBuildsView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingMediaView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ContentView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ContentView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/FilterViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterViews.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GPUComparisonChartView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonChartView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GuideDestinationView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GuideDestinationView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/KnowledgeView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile KnowledgeView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/MyBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile MyBuildsView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingMediaView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingMediaView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingViews.swift
+
+SwiftCompile normal x86_64 Compiling\ FilterViewModel.swift,\ GPUComparisonViewModel.swift,\ KnowledgeViewModel.swift,\ MyBuildsViewModel.swift,\ OnboardingPlaybackViewModel.swift,\ OnboardingViewModel.swift,\ PartResourceViewModel.swift,\ SavedBuildSearchViewModel.swift,\ WorkspaceNavigationViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/FilterViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/GPUComparisonViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/KnowledgeViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/MyBuildsViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/PartResourceViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/GPUComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/KnowledgeViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile KnowledgeViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/MyBuildsViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile MyBuildsViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingPlaybackViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/PartResourceViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartResourceViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuildSearchViewModel.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceNavigationViewModel.swift
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/AVKit-18TIUHTH9U42T6TIJV0DQ4F55.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules/SwiftUI-D7RWLZ8PMY6AUPB7ZC0EE553O.pcm
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftdoc (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftdoc /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.abi.json /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.abi.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.abi.json /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftsourceinfo (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftsourceinfo /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    
+
+SwiftCompile normal arm64 Compiling\ PageIntroView.swift,\ PartPickerView.swift,\ PartResourceView.swift,\ PartSelectionView.swift,\ SavedBuildsView.swift,\ ScopedSearchField.swift,\ Red_ComputingApp.swift,\ GeneratedAssetSymbols.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PageIntroView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartPickerView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartResourceView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartSelectionView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/SavedBuildsView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ScopedSearchField.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Red_ComputingApp.swift /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PageIntroView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PageIntroView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartPickerView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartPickerView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartResourceView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartResourceView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/PartSelectionView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartSelectionView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/SavedBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuildsView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ScopedSearchField.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ScopedSearchField.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Red_ComputingApp.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Red_ComputingApp.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PartKind.swift, PartOption.swift, PortableBuild.swift, SavedBuild.swift, SearchAdapters.swift, TransferJSON.swift, WorkspaceNavigation.swift, WorkspaceStorageState.swift, BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ ArticleDetailView.swift,\ ArticleLinkView.swift,\ BuildCompatibilityView.swift,\ BuildNameView.swift,\ BuildSectionHeading.swift,\ BuildStorageStatusView.swift,\ BuildTransferViews.swift,\ ComparisonView.swift,\ CompatibilityCheckView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleDetailView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleLinkView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildCompatibilityView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildNameView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildSectionHeading.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildStorageStatusView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildTransferViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ComparisonView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleDetailView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleLinkView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleLinkView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildCompatibilityView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildCompatibilityView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildNameView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildNameView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildSectionHeading.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildSectionHeading.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildStorageStatusView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStorageStatusView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildTransferViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferViews.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ComparisonView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComparisonView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile CompatibilityCheckView.swift
+
+SwiftCompile normal arm64 Compiling\ BuildCompatibility.swift,\ BuildConfiguration.swift,\ BuildEditorDestination.swift,\ BuildShareSnapshot.swift,\ BuildTransferCodec.swift,\ BuildWorkspace.swift,\ CompatibilityCheck.swift,\ ComponentCatalog.swift,\ ComponentSpecifications.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Compatibility/BuildCompatibility.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildConfiguration.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildEditorDestination.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildShareSnapshot.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildTransferCodec.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildWorkspace.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/CompatibilityCheck.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentCatalog.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Compatibility/BuildCompatibility.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildCompatibility.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildConfiguration.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildConfiguration.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildEditorDestination.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildEditorDestination.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildShareSnapshot.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildShareSnapshot.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildTransferCodec.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferCodec.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/BuildWorkspace.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildWorkspace.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/CompatibilityCheck.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile CompatibilityCheck.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentCatalog.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentCatalog.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentSpecifications.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling DemoResult.swift, FilterAdapters.swift, Filters.swift, GPUBenchmark.swift, GPUComparisonData.swift, GuideArticle.swift, LocalSearch.swift, Onboarding.swift, Part.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BuildCompatibility.swift, BuildConfiguration.swift, BuildEditorDestination.swift, BuildShareSnapshot.swift, BuildTransferCodec.swift, BuildWorkspace.swift, CompatibilityCheck.swift, ComponentCatalog.swift, ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ DemoResult.swift,\ FilterAdapters.swift,\ Filters.swift,\ GPUBenchmark.swift,\ GPUComparisonData.swift,\ GuideArticle.swift,\ LocalSearch.swift,\ Onboarding.swift,\ Part.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/DemoResult.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/FilterAdapters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Filters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUBenchmark.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUComparisonData.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GuideArticle.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/LocalSearch.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Onboarding.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/DemoResult.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile DemoResult.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/FilterAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterAdapters.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Filters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Filters.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUBenchmark.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUBenchmark.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GPUComparisonData.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonData.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/GuideArticle.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GuideArticle.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/LocalSearch.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile LocalSearch.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Onboarding.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile Part.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling FilterViewModel.swift, GPUComparisonViewModel.swift, KnowledgeViewModel.swift, MyBuildsViewModel.swift, OnboardingPlaybackViewModel.swift, OnboardingViewModel.swift, PartResourceViewModel.swift, SavedBuildSearchViewModel.swift, WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ PartKind.swift,\ PartOption.swift,\ PortableBuild.swift,\ SavedBuild.swift,\ SearchAdapters.swift,\ TransferJSON.swift,\ WorkspaceNavigation.swift,\ WorkspaceStorageState.swift,\ BuildStore.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartKind.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartOption.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PortableBuild.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SavedBuild.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SearchAdapters.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/TransferJSON.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceNavigation.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceStorageState.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartKind.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PartOption.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartOption.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/PortableBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PortableBuild.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SavedBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuild.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/SearchAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SearchAdapters.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/TransferJSON.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile TransferJSON.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceNavigation.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceNavigation.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Models/WorkspaceStorageState.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceStorageState.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStore.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PageIntroView.swift, PartPickerView.swift, PartResourceView.swift, PartSelectionView.swift, SavedBuildsView.swift, ScopedSearchField.swift, Red_ComputingApp.swift, GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ FilterViewModel.swift,\ GPUComparisonViewModel.swift,\ KnowledgeViewModel.swift,\ MyBuildsViewModel.swift,\ OnboardingPlaybackViewModel.swift,\ OnboardingViewModel.swift,\ PartResourceViewModel.swift,\ SavedBuildSearchViewModel.swift,\ WorkspaceNavigationViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/FilterViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/GPUComparisonViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/KnowledgeViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/MyBuildsViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/PartResourceViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/GPUComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/KnowledgeViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile KnowledgeViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/MyBuildsViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile MyBuildsViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingPlaybackViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/OnboardingViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/PartResourceViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile PartResourceViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile SavedBuildSearchViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkspaceNavigationViewModel.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BuildStoreFactory.swift, BuildTransferFiles.swift, OnboardingSettings.swift, WorkshopCardModifier.swift, WorkshopTheme.swift, ArticleDetailViewModel.swift, BuildTransferViewModel.swift, ComparisonViewModel.swift, ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 Compiling\ ArticleDetailView.swift,\ ArticleLinkView.swift,\ BuildCompatibilityView.swift,\ BuildNameView.swift,\ BuildSectionHeading.swift,\ BuildStorageStatusView.swift,\ BuildTransferViews.swift,\ ComparisonView.swift,\ CompatibilityCheckView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleDetailView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleLinkView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildCompatibilityView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildNameView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildSectionHeading.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildStorageStatusView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildTransferViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ComparisonView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleDetailView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ArticleLinkView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleLinkView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildCompatibilityView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildCompatibilityView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildNameView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildNameView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildSectionHeading.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildSectionHeading.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildStorageStatusView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStorageStatusView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/BuildTransferViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferViews.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ComparisonView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComparisonView.swift
+
+SwiftCompile normal x86_64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile CompatibilityCheckView.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildCompatibility.swift, BuildConfiguration.swift, BuildEditorDestination.swift, BuildShareSnapshot.swift, BuildTransferCodec.swift, BuildWorkspace.swift, CompatibilityCheck.swift, ComponentCatalog.swift, ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift,\ FilterViews.swift,\ GPUComparisonChartView.swift,\ GuideDestinationView.swift,\ KnowledgeView.swift,\ MyBuildsView.swift,\ OnboardingMediaView.swift,\ OnboardingViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ContentView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/FilterViews.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GPUComparisonChartView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GuideDestinationView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/KnowledgeView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/MyBuildsView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingMediaView.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/ContentView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ContentView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/FilterViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile FilterViews.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GPUComparisonChartView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GPUComparisonChartView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/GuideDestinationView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile GuideDestinationView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/KnowledgeView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile KnowledgeView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/MyBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile MyBuildsView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingMediaView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingMediaView.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingViews.swift
+
+SwiftMergeGeneratedHeaders /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-swiftHeaderTool -arch arm64 /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -arch x86_64 /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling DemoResult.swift, FilterAdapters.swift, Filters.swift, GPUBenchmark.swift, GPUComparisonData.swift, GuideArticle.swift, LocalSearch.swift, Onboarding.swift, Part.swift (in target 'Red Computing' from project 'Red Computing')
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ BuildStoreFactory.swift,\ BuildTransferFiles.swift,\ OnboardingSettings.swift,\ WorkshopCardModifier.swift,\ WorkshopTheme.swift,\ ArticleDetailViewModel.swift,\ BuildTransferViewModel.swift,\ ComparisonViewModel.swift,\ ComponentSearchViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStoreFactory.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildTransferFiles.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/OnboardingSettings.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopCardModifier.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopTheme.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ArticleDetailViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/BuildTransferViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComparisonViewModel.swift /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildStoreFactory.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/BuildTransferFiles.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferFiles.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Persistence/OnboardingSettings.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile OnboardingSettings.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopCardModifier.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkshopCardModifier.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/Styling/WorkshopTheme.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile WorkshopTheme.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ArticleDetailViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ArticleDetailViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/BuildTransferViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile BuildTransferViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComparisonViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-appstore-baseline-ab18029/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-SwiftPerFileCompile ComponentSearchViewModel.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling PartKind.swift, PartOption.swift, PortableBuild.swift, SavedBuild.swift, SearchAdapters.swift, TransferJSON.swift, WorkspaceNavigation.swift, WorkspaceStorageState.swift, BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling PageIntroView.swift, PartPickerView.swift, PartResourceView.swift, PartSelectionView.swift, SavedBuildsView.swift, ScopedSearchField.swift, Red_ComputingApp.swift, GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ArticleDetailView.swift, ArticleLinkView.swift, BuildCompatibilityView.swift, BuildNameView.swift, BuildSectionHeading.swift, BuildStorageStatusView.swift, BuildTransferViews.swift, ComparisonView.swift, CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildStoreFactory.swift, BuildTransferFiles.swift, OnboardingSettings.swift, WorkshopCardModifier.swift, WorkshopTheme.swift, ArticleDetailViewModel.swift, BuildTransferViewModel.swift, ComparisonViewModel.swift, ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ContentView.swift, FilterViews.swift, GPUComparisonChartView.swift, GuideDestinationView.swift, KnowledgeView.swift, MyBuildsView.swift, OnboardingMediaView.swift, OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ArticleDetailView.swift, ArticleLinkView.swift, BuildCompatibilityView.swift, BuildNameView.swift, BuildSectionHeading.swift, BuildStorageStatusView.swift, BuildTransferViews.swift, ComparisonView.swift, CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ Computing normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/x86_64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -filelist /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.LinkFileList -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red_Computing.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling FilterViewModel.swift, GPUComparisonViewModel.swift, KnowledgeViewModel.swift, MyBuildsViewModel.swift, OnboardingPlaybackViewModel.swift, OnboardingViewModel.swift, PartResourceViewModel.swift, SavedBuildSearchViewModel.swift, WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+ConstructStubExecutorLinkFileList /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    construct-stub-executor-link-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ContentView.swift, FilterViews.swift, GPUComparisonChartView.swift, GuideDestinationView.swift, KnowledgeView.swift, MyBuildsView.swift, OnboardingMediaView.swift, OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /tmp/red-appstore-baseline-derived/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-appstore-baseline-derived/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-appstore-baseline-derived/ModuleCache.noindex -sdk-module-cache-path /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-appstore-baseline-derived/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-appstore-baseline-ab18029 -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -filelist /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib
+
+CreateUniversalBinary /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib -output /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    construct-stub-executor-link-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Red Computing' from project 'Red Computing')
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing.debug.dylib -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing
+
+Ld /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing normal x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios27.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -F/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-x86_64.txt /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing.debug.dylib -o /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing
+
+CreateUniversalBinary /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing normal arm64\ x86_64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Binary/Red\ Computing /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Binary/Red\ Computing -output /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing
+
+CopySwiftLibs /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib --scan-folder /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --scan-folder /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PlugIns --scan-folder /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/SystemExtensions --scan-folder /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --module-name Red_Computing --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 27.2 --bundle-identifier com.red-apps.red-computing --output /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app --target-triple arm64-apple-ios27.2-simulator --target-triple x86_64-apple-ios27.2-simulator --binary-file /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing --dependency-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat --dependency-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing_dependency_info.dat --stringsdata-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList --source-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftFileList --metadata-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList --static-metadata-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList --swift-const-vals-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/x86_64/Red\ Computing.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-08 00:22:45.866 appintentsmetadataprocessor[61025:8356459] Starting App Intents metadata extraction
+2026-12-08 00:22:45.874 appintentsmetadataprocessor[61025:8356459] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+AppIntentsSSUTraining (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist --temp-dir-path /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/ssu --bundle-id com.red-apps.red-computing --product-path /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app --extracted-metadata-path /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Metadata.appintents --metadata-file-list /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList --source-file /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist --archive-ssu-assets
+2026-12-08 00:22:45.916 appintentsnltrainingprocessor[61026:8356462] Parsing options for appintentsnltrainingprocessor
+2026-12-08 00:22:45.917 appintentsnltrainingprocessor[61026:8356462] Starting AppIntents SSU YAML Generation
+2026-12-08 00:22:45.919 appintentsnltrainingprocessor[61026:8356462] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-RegisterExecutionPolicyException /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+Validate /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    builtin-validationUtility /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-appstore-baseline-ab18029
+    /usr/bin/touch -c /tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+PruneExplicitPrecompiledModules /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-appstore-baseline-derived/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-appstore-baseline-derived/SDKExplicitPrecompiledModules
+
+note: Disabling hardened runtime with ad-hoc codesigning. (in target 'Red Computing' from project 'Red Computing')
+** BUILD SUCCEEDED **
+

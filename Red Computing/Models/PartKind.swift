@@ -1,3 +1,5 @@
+// Separates stable component category identifiers from their user-facing labels and symbols.
+
 import Foundation
 
 nonisolated enum PartKind: String, CaseIterable, Identifiable, Codable {

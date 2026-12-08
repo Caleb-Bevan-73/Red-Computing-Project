@@ -1,0 +1,71 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+      "data": {
+        "content": "Current issues in 'Red Computing/Red Computing/Views/GuideDestinationView.swift' (2 total):\n\n1. [Error] [Line: 17] Cannot find 'GPULearningView' in scope\n2. [Error] [Line: 19] Cannot find 'GPULearnCatalogView' in scope\n",
+        "diagnosticsCount": 2,
+        "filePath": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+        "success": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/ViewModels/GPULearningViewModel.swift",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/GPULearningViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red ComputingTests/GPUComparisonTests.swift",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/GPUComparisonTests.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\",\"type\":\"error\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red ComputingTests/SearchTests.swift",
+      "data": {
+        "content": "Current issues in 'Red Computing/Red ComputingTests/SearchTests.swift' (13 total):\n\n1. [Error] [Line: 151] Argument passed to call that takes no arguments\n2. [Error] [Line: 259] Argument passed to call that takes no arguments\n3. [Error] [Line: 260] Cannot find 'GPUScoreFixture' in scope\n4. [Error] [Line: 261] Cannot find 'GPUScoreFixture' in scope\n5. [Error] [Line: 262] Cannot find 'GPUScoreFixture' in scope\n6. [Error] [Line: 282] Argument passed to call that takes no arguments\n7. [Error] [Line: 282] Cannot find 'GPUScoreFixture' in scope\n8. [Error] [Line: 285] Cannot find 'GPUScoreFixture' in scope\n9. [Error] [Line: 289] Argument passed to call that takes no arguments\n10. [Error] [Line: 290] Cannot find 'GPUScoreFixture' in scope\n11. [Error] [Line: 301] Type 'GPUComparisonDataset' has no member 'fixture'\n12. [Error] [Line: 301] Cannot find 'GPUScoreFixture' in scope\n13. [Error] [Line: 307] Generic parameter 'Item' could not be inferred\n",
+        "diagnosticsCount": 13,
+        "filePath": "Red Computing/Red ComputingTests/SearchTests.swift",
+        "success": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red ComputingTests/GPUScoreFixture.swift",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red ComputingTests\\/GPUScoreFixture.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  }
+]

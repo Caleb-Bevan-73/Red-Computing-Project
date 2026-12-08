@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-08",
+  "scope": "Independent parent verification of four current final-disclosure-style native candidates, not App Store Connect image acceptance",
+  "images": [
+    {
+      "file": "Screenshots/Integrated-2026-12-08/iPad-13/01-merged-relative-index.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2,
+      "alpha": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "originalBytesExactlyEqual": true,
+      "sha256": "fad063561ee07da11de027236b3f5042088762a193dfd0985e230a9d6f31a58c"
+    },
+    {
+      "file": "Screenshots/Integrated-2026-12-08/iPad-13/02-gpu-learning.png",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2,
+      "alpha": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "originalBytesExactlyEqual": true,
+      "sha256": "cee145d6a6d78ed1bff737d1976b5eccf4654e9d66f64e2148d6c50f1c7e4a2f"
+    },
+    {
+      "file": "Screenshots/Integrated-2026-12-08/iPhone-Medium/01-merged-relative-index.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "alpha": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "originalBytesExactlyEqual": true,
+      "sha256": "18561c1016c35e66518f132f040e8186606a8a92673174906223476cd8285693"
+    },
+    {
+      "file": "Screenshots/Integrated-2026-12-08/iPhone-Medium/02-gpu-learning.png",
+      "width": 1206,
+      "height": 2622,
+      "bitDepth": 8,
+      "colorType": 2,
+      "alpha": false,
+      "transparencyChunk": false,
+      "allChunkCRCsValid": true,
+      "originalBytesExactlyEqual": true,
+      "sha256": "98154b27835e85a5369eed7400821dbc0b76704f95f346b2e93a45ede88be816"
+    }
+  ],
+  "allPass": true,
+  "releaseApproved": false,
+  "sourceSnapshot": "../MergeEvidence/IntegratedFinalDisclosureArchiveInputHashes.json",
+  "limitations": "Compare and GPU learning only; normal text/light appearance; physical-device and exact processed distribution build confirmation remain."
+}

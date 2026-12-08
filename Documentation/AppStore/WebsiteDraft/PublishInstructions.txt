@@ -1,0 +1,10 @@
+These pages are source drafts, not live websites or approved legal statements.
+
+1. Owner supplies actual publisher identity, privacy/support email and intended host/domain. Confirm support-message handling, website logs/cookies/providers/retention, deletion contact process, final app data practices, and Apple-service analytics actually accessed by the publisher. Complete every bracketed field; do not simply delete unresolved facts to hide them.
+2. Confirm copyright/permission for the app, assets and bundled datasets separately. A privacy policy does not grant data redistribution rights.
+3. Review privacy.html against the final app and actual service practices. Review support.html against real navigation. No account/signup form, analytics script, external font, tracking pixel or JavaScript is included in these drafts.
+4. Add a real privacy-policy link on the support page and appropriate support navigation on the hosted site. Replace draft titles, remove draft notices and noindex tags only after all facts are resolved. Keep text accessible at narrow widths and with text enlargement.
+5. Publish both to stable public HTTPS URLs using a host the owner chooses. No site has been created or deployed by this task. Host infrastructure may log requests even though these HTML files contain no tracking code; disclose the actual host's relevant practices.
+6. Open both URLs signed out on iPhone/iPad and desktop: verify successful page load, visible contact details, working links, no login/paywall/cookie wall blocking the policy, no placeholder fields, and no certificate warnings.
+7. Enter the support URL in version metadata and policy URL in App Privacy. Add easily accessible Privacy Policy and support contact access in the app through the existing MVVM structure, once URLs are real. Current merge files remain owned by the code-merger; coordinate the source change, then build/test/inspect it.
+8. Retain the final policy text/effective date, deployed URLs and verification evidence in the submission record. Revisit all declarations if data collection, sharing, support providers or dependencies change.

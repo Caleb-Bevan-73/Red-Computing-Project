@@ -1,0 +1,106 @@
+Red Computing — source comment pass
+2026-12-08
+
+Request and completed scope
+Add easy-to-read comments in every maintained code file, with more help around difficult logic and without excessive narration. Preserve mandatory MVVM and concurrent integration work.
+
+Added a brief purpose comment to all 88 current app/test Swift files: 70 app, 13 unit/support, and 5 UI-test files. Added 34 focused Swift documentation/inline explanations around non-obvious contracts and algorithms. Also expanded comments in the offline icon exporter, all five GPU import/model/database Python tools, the screenshot alpha conversion utility, and three maintained App Store HTML drafts/index files. Total: 98 code files touched. Existing useful documentation was retained. Generated resources, asset metadata, databases, project settings, and the screenshot gallery output created by the separate App Store thread were excluded.
+
+Comment conventions and rationale
+- Short file-purpose comments explain each file's role. Existing declaration documentation remains adjacent to its symbol.
+- Triple-slash documentation describes meaningful method/type contracts for Xcode Quick Help. Inline comments explain reasoning, units, ownership, or failure boundaries rather than narrating obvious assignments.
+- No requirement to comment every property or assertion: that would obscure readable code and repeat names without explaining intent.
+- No runtime statements, signatures, MVVM responsibilities, imports, assertions, or build settings were changed by this pass.
+
+Where the deeper explanations are
+- MyBuildsViewModel: disk commit identity versus in-memory edit revisions, ordered whole-workspace commits, old asynchronous completions, recovery choices, and backup warnings after primary success.
+- BuildStore: expected commit IDs, current/previous backup identity, preservation before explicit restore, and refusal to downgrade unknown schemas.
+- BuildTransferCodec, TransferJSON, BuildTransferFiles: required-feature rejection, unknown metadata retention, export headroom, JSON byte/escape handling, and bounded reads.
+- GPUComparisonData: hardware versus study/result identity, per-study units, read-only SQLite decoding, integer-to-Boolean conversion, and relationship validation.
+- GPUComparisonViewModel and chart: chart scope versus searchable rankings, preserved search/highlight on reset, stable cycling of tied hits, and plot-relative tap coordinates.
+- ComponentSearchViewModel, FilterViewModel, LocalSearch: compatibility cache invalidation, retained unavailable criteria, localized input, and matching terms across approved fields.
+- Playback/export presentation: page lifetime tokens and rejecting obsolete asynchronous results.
+- Offline utilities: normalized benchmark averages, fixed prediction input pools, heuristic assumptions, nearest-peer weighting, ordered SQLite options, source hashes, borrowed pixel buffers, and lossless opaque-alpha removal.
+
+Verification and evidence
+Documentation/CodeCommentsVerification2026-12-08.json records the inventory, before/after SHA-256 values, checks, build results, and limitations.
+Initial comparison of all 98 files against fresh pre-edit copies: only comment/blank-line additions, zero removed lines. All six Python abstract syntax trees were identical; all three HTML files were identical outside comments. This confirms task-authored source edits preserve executable behavior.
+At the final comparison, 97 files still matched that strict check. The concurrently edited App Store index had gained a screenshot gallery link and updated integration wording after the initial 98/98 pass. Those separate changes and this pass's comment were preserved; they are identified in the evidence rather than misattributed or reverted.
+
+BuildProject(buildForTesting:true), Red ComputingAccessibilityTests / Red Computing Accessibility iPhone Disposable: PASS, 10.884 seconds, structured errors[]. Includes app and UI-test targets.
+BuildProject(buildForTesting:true), Red ComputingTests / same disposable destination: PASS, 19.102 seconds, structured errors[]. Includes app and unit-test targets.
+Previous AccessibilityTests scheme/destination restored. No app launch or developer-workspace interaction was requested by this pass. No behavioral tests were executed for comments alone.
+
+Diagnostics and remaining limitations
+Raw logs retain the existing appintentsmetadataprocessor warning: metadata extraction skipped because there is no AppIntents.framework dependency. No unused framework or suppression was added.
+Issue Navigator initially showed 41 live unit-file errors referencing APIs that exist in current source. After the unit-target build and asynchronous refresh, those compiler entries cleared from the Navigator. Per-file diagnostic responses continued to return older messages, so those responses are not reported as clean. Both actual builds succeeded.
+One separate integration UI-run failure remained visible: NavigationUITests.testCompareShortcutRetainsControlsAndDirtyBuildContext could not tap the 4K resolution option, with native automation-type mismatch messages. This pass neither ran that test nor changed its statements or app behavior. Integration follow-up remains necessary; no all-tests-pass claim is made.
+
+Research and handoff
+Read the project agreement and current history/index/integration context, inspected the maintained source inventory, and reviewed the complex storage, transfer, filtering, chart, playback, and utility implementations before describing them. Historical filters documents retain their original scope and limits; current multi-study GPU behavior supersedes their older FPS-only descriptions. Research is scoped, not exhaustive.
+Swift API Design Guidelines: https://www.swift.org/documentation/api-design-guidelines/
+Apple Writing symbol documentation: https://developer.apple.com/documentation/xcode/writing-symbol-documentation-in-your-source-files
+Apple Quick Help comments: https://developer.apple.com/documentation/xcode/editing-source-files-in-xcode#Add-Quick-Help-comments-to-your-code
+The Apple references were refreshed with Xcode DocumentationSearch. Keep comments synchronized with future implementation changes. No new feature, source refactor, commit, merge, push, or publication was performed by this pass.
+
+
+2026-12-08 — Follow-up: deeper comments inside implementations
+The user asked for more internal detail than the first pass, still prioritizing difficult sections. This follow-up adds 80 inline explanation blocks (160 lines) across 21 app Swift files, plus a two-line correction replacing one misleading outcome comment: 162 added comment lines, one removed old comment line. The existing file-purpose comments remain; straightforward files did not need another generic introduction.
+
+Added explanations beside actual decisions and calculations:
+- Workspace editing: why tasks need an explicit previous-task chain despite running on the main actor; why an imported foreign reference can be cleared with an empty local ID; how the import continuation resumes after a queued commit; why Save and Continue uses one candidate workspace; and how revision 4 finishing after revision 5 cannot mark the newer draft as kept.
+- Storage: invalidating an old load token, resuming identical migration bytes, the incomplete-initialization marker, checking both remembered and on-disk commit identities, backup rotation after the primary commit, and fresh identities after restoration. Comments do not claim a cross-process lock or device-loss guarantee.
+- Portable builds: preserving unknown fields while clearing sender name hints, explicit null versus deleting an entry, catalog names versus unverified hints, regenerating reserved root fields, and retaining opaque extensions during export.
+- JSON reader: trailing input, encoded versus decoded string limits, depth versus breadth limits, duplicate keys after unescaping, punctuation bytes, and complete scalar-token boundaries.
+- GPU data and chart: SQL statement lifetime, NULL handling and DONE status, uniqueness before dictionary construction, measurement versus hardware selection, screen-point hit radius, study-specific filter ownership, measured-result joins, hidden highlights, descending clusters, spacing caps, centering arithmetic, and unchanged vertical performance values.
+- Filters/search: extracting typed choices rather than parsing labels, unknown values failing active minimums, unavailable definitions remaining restrictive, editable text versus parsed criteria, remembered facet metadata, stable base choices, and authoritative selection revalidation.
+- Onboarding/playback: inspection eligibility, one-time automatic welcome, consuming operation identities, deferring New Build until sheet dismissal, completion only from a matching committed snapshot, cancellation versus an obsolete player request, and callbacks rechecking page identity on the main actor.
+- Views/navigation: retained comparison ownership, deferred opening after import preview dismissal, the destination binding's shared mutual-exclusion rule, one completion announcement after naming dismissal, generic facet controls, safe-area footer layout, decimal-keyboard focus completion, and repeated shortcut reveal requests.
+- Compatibility arithmetic: how adding 99 performs ceiling division for the positive planning budget, why guidance remains conditional, and alternative GPU cable paths.
+
+Corrected BuildOperation's existing documentation: the type also reports canceled and failed actions; only successful save/open outcomes follow a completed workspace transaction. No behavior or outcome contract was altered.
+
+Verification
+Fresh baseline copies of 93 maintained Swift/Python files were taken before this follow-up. Final comparison: exactly 21 changed files; every added/removed source line is a comment. No executable statements, signatures, imports, test assertions, architecture, assets, databases, or project settings changed. No concurrent code difference was present in this snapshot comparison. Documentation/CodeCommentsExpansionVerification2026-12-08.json records the hashes, counts, actual build, and diagnostic state separately from the first pass's evidence.
+BuildProject(buildForTesting:true): PASS in 8.188 seconds, errors[], app plus UI-test targets. Existing AccessibilityTests / Red Computing Accessibility iPhone Disposable selection retained; no scheme/destination switch, app launch, or behavioral test execution by this follow-up. git diff --check passes.
+The raw existing App Intents metadata-extraction warning persists; no new compiler error or warning was reported. Issue Navigator has no compiler entries at this check, but shows three separate integration UI-run failures tapping 4K: NavigationUITests.testCompareShortcutRetainsControlsAndDirtyBuildContext, SearchUITests.testGPURankingsKeepChartHighlightAndQueryAcrossResolution, and SearchUITests.testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight. Those runs belong to ongoing integration work; this comment pass did not execute them, edit their assertions, or claim they pass. Prior first-pass notes remain historical evidence.
+
+No new API or algorithm was introduced; the official Swift/Apple comment-style sources indexed above remain applicable. No extra context was needed, no MVVM deviation occurred, and no commit, merge, push, or publication was performed. Keep these explanations aligned when later implementation changes.
+
+
+2026-12-08 — Final requested addition: reviewer-focused explanations
+The user requested another thorough pass over places a reviewer would question function or reasoning, asking that the code be considered multiple times. Applied three review angles: responsibility/ownership, edge and failure/lifecycle/test behavior, and comment accuracy plus verification. Inventoried all 88 current app/test Swift files, inspected targeted implementations/helpers and supporting utilities in this and earlier passes, retained adequate existing explanations, and added comments where they answered a concrete question. This does not claim three independent line-by-line audits of every historical file or predict every future reviewer question.
+
+Added 87 explanation blocks across 45 maintained source files: 32 app Swift, 3 unit/support Swift, 3 UI-test Swift, the offline Swift artwork exporter, five GPU Python tools, and the Python screenshot-format utility. Total: 170 added comment lines, zero removed source lines. No extra generic purpose headers or narration of each obvious label/assignment.
+
+New reviewer questions answered
+- Why article resolution can fail without substituting a different guide; why article paragraphs and related links are prepared as a snapshot.
+- Why CPU example identities cannot act as real catalog hardware; how learning uses the shared study dataset and a separately looked-up source notice.
+- Why article search prepares normalized records outside typing updates, and why saved-build search invalidates for saved snapshots/catalog/locale rather than draft edits.
+- Why exact motherboard CPU-support references need typed source data; how test paths and one-shot failure markers remain isolated.
+- What unknown specifications, whole-kit RAM capacity, MT/s transfer rates, decimal storage capacity, exact CPU support IDs, and BIOS requirements mean to compatibility rules.
+- How adapter closures expose approved fields, how search primary/secondary relevance differs, and why unknown/conditional/incompatible states have explicit presentation precedence.
+- Why adaptive colors use drawing-environment traits and palette order must match category domains.
+- Why candidate selection revalidates, lazy browser preparation preserves category state, form actions change layout with available space, saved searches track snapshots, and navigation links use different ownership paths.
+- How tour media/page identities cancel obsolete work, foreground preparation differs from playback, and sheet dismissal precedes opening imported work.
+- Why scratch edits can be allowed with blocked primary storage, named-build dirtiness differs from disk persistence, unreadable recovery is left untouched, and recovery alternatives are removed only after a primary commit.
+- What JSON minimum validation and search relevance stages actually mean; how chart rows identify individual measurements, adapt layout, and paginate already prepared matches.
+- Why memory test stores enforce commit IDs, fixture directories/defaults are unique, unchecked Sendable test controls need a lock, and failure ordinals count attempts.
+- Why product-like score fixtures are simplified metadata, workload tests count compatibility calls, timing samples do not measure rendered/device performance, native text inputs are found by identifiers, and the helper called clear simply taps a named button.
+- What true means in the existing accessibility issue handler, and why child share-sheet cancellation must preserve its parent task. No audit category, exclusion, test assertion, or readiness behavior changed.
+- How import identity aliases fail explicitly, sequence suffixes distinguish system measurements, average/1%-low columns stay paired, model-family medians get separate identities, and the historical variable named measured also includes earlier labeled Arc projections.
+- How normalized peer weights, fixed derivation inputs, architecture fallback maps, SQL schema column ordering/transaction publication, indexed pixel queues, coordinate flips, and PNG byte predictors/Paeth tie ordering work.
+
+Accuracy checks and supporting references
+Re-read the planned explanations against current code, including the distinction between partially visible contrast targets and all offscreen findings, shared benchmark loading versus the notice bundle argument, and labeled projections versus measured input terminology. Consulted SQLite's official step documentation for ROW/DONE/error behavior and the W3C PNG specification for byte filtering and Paeth comparison order; those confirm comments about existing implementation, not new algorithms. Earlier indexed Swift/Apple documentation conventions remain applicable. No API adoption or runtime refactor was necessary.
+
+Verification
+Documentation/CodeCommentsReviewerVerification2026-12-08.json contains per-file SHA-256 values, actual build results, coverage limits, and closing Navigator reports.
+Fresh baseline: 95 maintained source files. Initial and final comparisons both found exactly 45 changed files, all changes added comment lines only, zero removed source lines and no concurrent executable difference. All six Python ASTs are identical. git diff --check passed.
+BuildProject(buildForTesting:true), app/UI-test targets: PASS 17.499 seconds, errors[].
+BuildProject(buildForTesting:true), app/unit-test targets: PASS 7.180 seconds, errors[].
+Original AccessibilityTests / Red Computing Accessibility iPhone Disposable scheme/destination restored. No app launch, behavioral test execution, generator run, artwork/database regeneration, commit, merge, push, or publication by this task. Mandatory MVVM and executable code remain unchanged.
+
+Closing diagnostic limits
+Existing raw App Intents metadata-extraction warning remains; no new compiler warning appears in either actual build. Issue Navigator still has three separate integration UI-run failures: the navigation workflow selecting GeForce RTX 4090 and two search workflows selecting 4K. The newer navigation failure supersedes the earlier run's 4K failure as the currently visible report; none of these runs was executed by this comment pass.
+Two live editor reports in GuideDestinationView say GPULearningView and GPULearnCatalogView are missing, despite both builds succeeding and a fresh read confirming both declarations in GPULearningView.swift. Refreshing the destination retained those reports; refreshing the defining file failed with SourceEditor.SourceEditorCallableDiagnosticError error 5. A cache/tooling inconsistency is suspected, not proven. These reports remain unresolved and are not described as a clean Navigator or fixed by changing valid runtime code. The recorded source comparison rules out an executable source alteration by this pass.

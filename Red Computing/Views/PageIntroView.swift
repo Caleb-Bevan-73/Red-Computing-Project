@@ -1,3 +1,5 @@
+// Provides a consistent page introduction with scalable title and supporting text.
+
 import SwiftUI
 
 struct PageIntroView: View {

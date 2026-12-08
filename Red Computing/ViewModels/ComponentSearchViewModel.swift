@@ -1,3 +1,5 @@
+// Combines category search, typed filters, and cached compatibility checks for candidate browsing.
+
 import Foundation
 import Observation
 
@@ -49,6 +51,7 @@ final class ComponentSearchViewModel {
             records = catalog.filter { $0.kind == kind }.map { SearchAdapters.component($0, locale: locale) }
         }
         if sourceChanged { catalogIndex = BuildCompatibility.CatalogIndex(catalog) }
+        // Typing changes result matching only. Recheck compatibility only when its actual inputs change.
         if sourceChanged || checkedConfiguration != configuration {
             options = [:]
             for record in records {
@@ -58,6 +61,8 @@ final class ComponentSearchViewModel {
             checkedConfiguration = configuration
         }
         if sourceChanged || localeChanged {
+            // Derive available filter choices from the full category, not the current
+            // search results. Typing a query must not make the filter's own options disappear.
             let baseOptions = records.compactMap { options[$0.item.id] }
             filters.synchronize(filterDefinitions.map { $0.facet(in: baseOptions, locale: locale) }, locale: locale)
         }
@@ -81,6 +86,8 @@ final class ComponentSearchViewModel {
     }
 
     func select(_ id: String) {
+        // Browsing results may be older than the editor. The workspace revalidates
+        // the selection against its current configuration before accepting any change.
         workspace.select(id, for: kind)
         synchronize(locale: locale)
     }

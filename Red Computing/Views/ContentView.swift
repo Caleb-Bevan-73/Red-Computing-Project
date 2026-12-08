@@ -1,3 +1,5 @@
+// Composes the main tabs and coordinates shared presentation and incoming build-file requests.
+
 import SwiftUI
 
 struct ContentView: View {
@@ -7,6 +9,8 @@ struct ContentView: View {
     @State private var transfer = BuildTransferViewModel()
     @State private var pendingOpen: UUID?
     @State private var navigation = WorkspaceNavigationViewModel()
+    // Retain comparison state at the tab container's lifetime. Recreating its
+    // view model inside a tab's body would lose user choices when views are reconstructed.
     @State private var comparison = ComparisonViewModel()
 
     private var focusedTaskActive: Bool {
@@ -79,6 +83,8 @@ struct ContentView: View {
         }
         .sheet(item: $transfer.incoming, onDismiss: {
             transfer.didDismiss()
+            // Opening the imported build waits until its preview sheet has disappeared.
+            // The ordinary open action can then present unsaved-change protection without competing sheets.
             if let id = pendingOpen {
                 pendingOpen = nil
                 // Reveal the existing editor and its unsaved-change protection.

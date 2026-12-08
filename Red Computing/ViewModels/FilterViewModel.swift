@@ -1,3 +1,5 @@
+// Owns active filter criteria and localized input while preserving choices that become unavailable.
+
 import Foundation
 import Observation
 
@@ -21,6 +23,7 @@ final class FilterViewModel {
 
     var activeCount: Int { criteria.count }
 
+    /// Refreshes available controls and number formatting without silently removing active requirements.
     func synchronize(_ facets: [FilterFacet], locale: Locale) {
         if self.locale.identifier != locale.identifier {
             for (id, criterion) in criteria {
@@ -68,6 +71,8 @@ final class FilterViewModel {
     }
 
     func setMinimum(_ text: String, for id: FilterID) {
+        // Keep exactly what the user typed for editing, alongside a separately parsed
+        // criterion. Invalid text remains active and can show an explanation instead of vanishing.
         minimumInputs[id] = text
         criteria[id] = FilterEngine.minimum(text, locale: locale)
         onChange?()
@@ -86,11 +91,15 @@ final class FilterViewModel {
     }
 
     var summaries: [ActiveFilterSummary] {
+        // List current controls first, then any active controls missing from this
+        // source. The latter still need visible summaries so the user can remove them.
         let ordered = facets.map(\.id) + criteria.keys.filter { id in !facets.contains { $0.id == id } }
             .sorted { $0.rawValue < $1.rawValue }
         return ordered.compactMap { id in
             guard let criterion = criteria[id] else { return nil }
             let facet = facets.first { $0.id == id }
+            // A removed facet no longer describes available data, but its remembered label
+            // and unit still explain the active requirement without relaxing the predicate.
             let metadata = facet ?? rememberedFacets[id]
             let title = metadata?.title ?? "Unavailable filter"
             let detail: String

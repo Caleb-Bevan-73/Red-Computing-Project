@@ -1,0 +1,12 @@
+{
+  "maintainedSourceAndDocumentsExitCode": 0,
+  "rawMachineLogsPreservedExactly": [
+    "Documentation/AppStore/Screenshots/Evidence/BaselineBuild.log",
+    "Documentation/AppStore/Screenshots/Integrated-2026-12-08/Evidence/Build.log",
+    "Documentation/AppStore/Screenshots/Integrated-2026-12-08/Evidence/CaptureInitialCopyBuildFailure.log",
+    "Documentation/AppStore/Screenshots/Integrated-2026-12-08/Evidence/CaptureRunnerPermissionFailure.log"
+  ],
+  "rawLogGitWhitespaceExitCode": 2,
+  "reason": "Original Xcode output includes blank-line spaces/terminal newlines. Retain provenance bytes, rather than editing machine evidence to change a source-format check. No app build warning, code diagnostic, audit exclusion or repository checker configuration is changed.",
+  "scope": "All staged paths except the listed raw screenshot/build logs pass git diff --check."
+}

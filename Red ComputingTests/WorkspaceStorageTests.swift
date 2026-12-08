@@ -1,3 +1,5 @@
+// Checks migration, atomic workspace commits, backup handling, and recovery persistence.
+
 import Foundation
 import Testing
 @testable import Red_Computing

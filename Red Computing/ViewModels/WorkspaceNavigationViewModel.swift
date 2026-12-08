@@ -1,3 +1,5 @@
+// Coordinates tab and editor navigation, including guarded requests to reveal comparison content.
+
 import Observation
 
 /// In-session presentation coordination only. Storage and replacement guards stay
@@ -18,12 +20,16 @@ final class WorkspaceNavigationViewModel {
     func openCompare(presentationActive: Bool) -> Bool {
         guard !presentationActive else { return false }
         comparisonPath.removeAll()
+        // A tab already selected would not signal a new reveal request. Incrementing
+        // this value also lets the existing Compare view respond to a repeated shortcut.
         comparisonSurfaceRequest += 1
         selectedTab = .compare
         return true
     }
 
     func revealEditor() {
+        // Clear covering editor destinations before selecting its tab. The editor's
+        // workspace and unsaved-change checks are retained by their existing owner.
         editor.returnToEditor()
         selectedTab = .builds
     }

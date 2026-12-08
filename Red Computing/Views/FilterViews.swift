@@ -1,3 +1,5 @@
+// Presents typed filter controls; criteria belong to the view model and keyboard focus stays local.
+
 import SwiftUI
 
 /// Reused by each scoped browser. Sheet visibility is view-local; criteria are
@@ -75,6 +77,8 @@ private struct FilterSheetView: View {
                         .accessibilityIdentifier("filterSheetResults")
                     Text("Choose any values within a group. Different groups and search must all match. Items with unspecified values may be excluded by active requirements.")
                         .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
+                    // Each facet carries a typed control description from the view model.
+                    // The same view can render choices, minimums, and flags without knowing the product category.
                     ForEach(filters.facets) { facet in
                         FilterFacetControls(facet: facet, filters: filters)
                     }
@@ -90,6 +94,8 @@ private struct FilterSheetView: View {
             }
             .navigationTitle("Filters")
             .navigationBarTitleDisplayMode(.inline)
+            // Keep the scalable Done action outside the scrolling controls, with safe-area
+            // space reserved for it so the final filter is not hidden underneath the footer.
             .safeAreaInset(edge: .bottom) {
                 Button("Done") { dismiss() }
                     .font(.body)
@@ -168,6 +174,8 @@ private struct MinimumFilterField: View {
                 .onSubmit { focused = false }
                 .accessibilityLabel(Text("\(Text(facet.title)), \(Text(unit.accessibilityTitle))"))
                 .accessibilityIdentifier("filterMinimum-" + facet.id.rawValue)
+            // A decimal keyboard may not offer a Return key. This action ends local
+            // focus only; the typed text and live criterion remain in the filter view model.
             if focused {
                 Button("Done Editing Minimum") { focused = false }
                     .buttonStyle(WorkshopButtonStyle())

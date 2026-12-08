@@ -1,3 +1,5 @@
+// Provides isolated storage and controllable failures for deterministic workspace tests.
+
 import Foundation
 import Testing
 @testable import Red_Computing
@@ -25,9 +27,12 @@ final class MemoryBuildStore: BuildStoring {
     @MainActor func save(_ workspace: BuildWorkspace, replacing id: UUID) async throws -> WorkspaceCommit {
         if pauseNextWrite {
             pauseNextWrite = false
+            // Tests resume this write explicitly to reproduce edits made while persistence is suspended.
             await withCheckedContinuation { suspendedWrite = $0 }
         }
         if failWrites { throw BuildStoreError.writeFailed }
+        // Keep the fake's conflict contract consistent with disk storage. Even a
+        // memory-only test must not accept a save carrying an obsolete commit identity.
         guard id == self.id else { throw BuildStoreError.changedOnDisk }
         self.workspace = workspace
         self.id = UUID()
@@ -54,6 +59,8 @@ final class MemoryBuildStore: BuildStoring {
 
 @MainActor
 final class WorkspaceTestFixture {
+    // Each fixture owns its directory and defaults suite. Parallel tests can mutate
+    // storage without sharing migration markers, backups, or the developer's workspace.
     let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString, isDirectory: true)
     let suite = "RedComputing-StorageTests-" + UUID().uuidString
     let defaults: UserDefaults
@@ -74,6 +81,8 @@ final class WorkspaceTestFixture {
 
 /// Failure switches are synchronized because the disk service runs off-main.
 nonisolated final class FaultWorkspaceFiles: WorkspaceFileAccess, @unchecked Sendable {
+    // The unchecked Sendable conformance relies on this lock for every mutable
+    // failure switch/counter. Actual file operations run after releasing the control-state lock.
     private let lock = NSLock()
     private var failingNames: Set<String> = []
     private var failingReads: Set<String> = []
@@ -105,6 +114,8 @@ nonisolated final class FaultWorkspaceFiles: WorkspaceFileAccess, @unchecked Sen
     func write(_ data: Data, to url: URL) throws {
         let fail = lock.withLock {
             let name = url.lastPathComponent
+            // Count attempted writes, including injected failures, so an ordinal can target
+            // a precise transaction stage such as recovery bookkeeping after a successful primary save.
             writeCounts[name, default: 0] += 1
             return failingNames.contains(where: { name.hasPrefix($0) }) || failAtCount[name] == writeCounts[name]
         }

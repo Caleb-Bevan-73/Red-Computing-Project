@@ -1,3 +1,5 @@
+// Composes the searchable learning library and article navigation.
+
 import SwiftUI
 
 struct KnowledgeView: View {
@@ -51,6 +53,8 @@ struct KnowledgeView: View {
                 .workshopCard()
                 FilterBarView(filters: viewModel.filters, scope: String(localized: "Learn articles"), identifier: "articleFilters",
                               resultCount: viewModel.articles.count, totalCount: viewModel.totalCount)
+                // These empty states reflect different stages of the pipeline: no library,
+                // no text matches, or matches excluded by active categories.
                 if viewModel.libraryIsEmpty {
                     ContentUnavailableView("No guides available", systemImage: "books.vertical",
                                            description: Text("The bundled guide library is empty."))

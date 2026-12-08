@@ -1,0 +1,1013 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project "Red Computing.xcodeproj" -scheme "Red ComputingAccessibilityTests" -destination "platform=iOS Simulator,id=8D9DD82E-F33D-482E-8BD4-B661F903BEAE" -derivedDataPath /tmp/red-integrated-capture-test-derived-2026-12-08 -resultBundlePath /tmp/red-integrated-capture-phone-2026-12-08.xcresult "-only-testing:Red ComputingAccessibilityTests/IntegratedStoreCaptureTests/testCaptureFourScenes" test
+
+Writing result bundle at path:
+	/tmp/red-integrated-capture-phone-2026-12-08.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'Red ComputingAccessibilityTests' in project 'Red Computing'
+        ➜ Explicit dependency on target 'Red Computing' in project 'Red Computing'
+    Target 'Red Computing' in project 'Red Computing' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /tmp/red-integrated-capture-project-2026-12-08/Red Computing/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 41a1f98720e08073b1b2319028cf7ba9
+Build description path: /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/XCBuildData/41a1f98720e08073b1b2319028cf7ba9.xcbuilddata
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/CompilationCache.noindex
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/CompilationCache.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    builtin-create-build-directory /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing-2405758ecb7553e3add9ebe79d299a59-VFS-iphonesimulator/all-product-headers.yaml
+    cd /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing.xcodeproj
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing-2405758ecb7553e3add9ebe79d299a59-VFS-iphonesimulator/all-product-headers.yaml
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/empty-Red\ ComputingAccessibilityTests.plist (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/empty-Red\ ComputingAccessibilityTests.plist
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyStaticMetadataFileList (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyMetadataFileList (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-project-headers.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-own-target-headers.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-generated-files.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-target-headers.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-non-framework-target-headers.hmap (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/ProductTypeInfoPlistAdditions.plist (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.LinkFileList (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.LinkFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_const_extract_protocols.json (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests-OutputFileMap.json (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftConstValuesFileList (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/Entitlements-Simulated.plist (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/Entitlements-Simulated.plist
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-non-framework-target-headers.hmap (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Entitlements-Simulated.plist (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    write-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Entitlements-Simulated.plist
+
+MkDir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /bin/mkdir -p /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+MkDir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /bin/mkdir -p /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest
+
+ProcessProductPackaging "" /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "85MF8674VG.com.red-apps.red-computing";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /usr/bin/derq query -f xml -i /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der --raw
+
+Ld /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib normal (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib
+
+MkDir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /bin/mkdir -p /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned
+
+MkDir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /bin/mkdir -p /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Assets.xcassets --compile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies --output-partial-info-plist /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 27.2 --platform iphonesimulator --bundle-identifier com.red-apps.red-computing --generate-swift-asset-symbols /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols.h
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/TourSelection.mp4 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/TourSelection.mp4 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/TourSelection.mp4 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PrivacyInfo.xcprivacy /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/PrivacyInfo.xcprivacy (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/PrivacyInfo.xcprivacy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/GPUDataNotice.txt /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUDataNotice.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUDataNotice.txt /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CpResource /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/GPUData.sqlite /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUData.sqlite (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUData.sqlite /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+CompileAssetCatalogVariant thinned /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Assets.xcassets --compile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_thinned --output-partial-info-plist /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone19,2 --filter-for-device-os-version 27.2 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 27.2 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_generated_info.plist_thinned
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red Computing.build/Debug-iphonesimulator/Red Computing.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/ptrcheck-8PGYU5U8TYLUNBIFUYOU18PL3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_AvailabilityInternal-4EZALFYFCMTY3Q8TGHEWDFHSI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_stddef-16LVSXGGJML58OIFID89XOG33.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_float-EU5W2MP2R483OB5EM66NZ48DV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/DeveloperToolsSupport-1T2JA5IAVXR54SN8KXVYJI9LD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_stdbool-AUKDHT4NIMC7KMKC7FT0NBVB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/ptrauth-95MS1L8N4106GQ7EH2CHK7O56.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/SwiftShims-E0ZSHZA4ERYTJK3GAV8S6TFX4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-5VOQDHTU9CWFFRWJRNLK7PRKP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_stdarg-4FTGRS732XXUVYHXCUZW3TICB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_DarwinFoundation1-E7UZ5WXJS4UK0HZLPZKBPAZ3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/SQLite3-7G4J115MWW5EL5FX50S6TFPEW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_limits-EC2YNT0SIZH5SWJOVE7B39LCV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_DarwinFoundation2-B8PMM57X46VJQ5IWSU6OI17ZC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/string_h-4RD222PC9F36YHA3FZ1Y20G46.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_tgmath-A1O5ESFWNEE5QP5RVV2CQPIPB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/sys_types-A6TRQEMXMRTDT71279686RZ17.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_stdint-CWDJRBOWJBEAWVJ7WFD6BGYAB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_intrinsics-4NM5P0QNK7RWZD6V9F6QB8S20.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_stdatomic-62WF65FZ32M92QLA7PHVKA0D0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_DarwinFoundation3-1F192RL4RXC6HDOCUD92UU98.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_Builtin_inttypes-2TB1OVLGOCYNE1QDZAFVJHLG9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Darwin-8O1WKQ7PL25KWZSW5BUALJXB5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/simd-ADB3WI083GU5AD6HHF4K7H0J7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/ObjectiveC-BJSPVPFSHFT975RYI4IQWBPFU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/MachO-5CLXAUCLSJ1Y09NEOAU9SGE73.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/os_object-68WVL2VX0WKK4NM4F6SFZZZCY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Spatial-BFIX1Y2JUBMELO1E9CGK43HEX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/os_workgroup-BAC981GK3H7YWGJ4ZIC89V8QE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Dispatch-43L2GUZGAGZRM2WR072FIBBW0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/XPC-9YFUAABWQ6T5YV3J9ZZ7YUS0V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreFoundation-D6Y175YRJIMYPC5L63FRWISZK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/dnssd-2AVREBB8SPTTOB6X1FCB1WTA9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/os-7MLCJ1GB4DMPPQMIVCQHETJHH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Security-G9Y0O5TDDN7G8QMGB5ZOWV6T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CFNetwork-270H3TRYPDLK21J5KWEIDR8XY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreAudioTypes-8SWMD8DRCY1CYKL20GTHZB2ZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreGraphics-2V30IZWLUM08U27YSR0DTWQDO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreAudio-81Y972ZXQTHKE7XIT0ERD4L7W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Foundation-7XOOSJDXKHBIKMNHHPJT6UBZ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/ImageIO-5NMU5ZCEO9Y8N57PDLYS2A04O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreText-1HA3TZHL0IW4O8E0EUXD8WUYL.pcm
+
+LinkAssetCatalog /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Assets.xcassets (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-linkAssetCatalog --thinned /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/thinned --thinned-dependencies /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_thinned --unthinned /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_output/unthinned --unthinned-dependencies /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist_unthinned --output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app --plist-output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist
+note: Emplaced /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red Computing.app/AppIcon76x76@2x~ipad.png (in target 'Red Computing' from project 'Red Computing')
+note: Emplaced /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red Computing.app/Assets.car (in target 'Red Computing' from project 'Red Computing')
+note: Emplaced /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red Computing.app/AppIcon60x60@2x.png (in target 'Red Computing' from project 'Red Computing')
+
+ProcessInfoPlistFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist /tmp/red-integrated-capture-project-2026-12-08/BuildTransfer-Info.plist (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-infoPlistUtility /tmp/red-integrated-capture-project-2026-12-08/BuildTransfer-Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/assetcatalog_generated_info.plist -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist
+error: Build input file cannot be found: '/tmp/red-integrated-capture-project-2026-12-08/BuildTransfer-Info.plist'. Did you forget to declare this file as an output of a script phase or custom build rule which produces it? (in target 'Red Computing' from project 'Red Computing')
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreTransferable-CUTW77EMEJRZ4XFJMQQZV63MM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/DataDetection-8873ZEGTKU4N31CJUPYZ90563.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/UserNotifications-8LL3BJBVGWLMQIS1VPC65HWOI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/IOSurface-C8I0FZ3C91FBS5P2R075K8MXK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/UIUtilities-5HBLKA1M9PT6XP7VLV3LUL7H5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/_LocationEssentials-B4NA4U987DLZZKM7DDCQZ4PUE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Network-E7H3WV90IDBGZHR87WA7GRM0U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Symbols-DYERLZ2PHNJSKSL55L2Z3SJI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/OpenGLES-62H99HVHBYDUAFV73GNRO8QBE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/OSLog-3XME6CIDHCVSWSXTM8W9ZCJ09.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Accessibility-D0VIDS94S6Q68I4IFXTV1D52U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-4GFJWXFUD8YAJLMYNZ3UMT4MZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreMIDI-8ML4XH140ABGNTODHPF6WRF5Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/Metal-8LP3VL1CEBNTDV5QKJTKT4DF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreLocation-DYV1YPA3MQO8S521BYXBL5HB2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/FileProvider-9LYV14QRMRBH11J7PJFP1ATEX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreData-6X35AJXKBBSZQLLR4IS92BVPS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/AVRouting-7NIJ4FVENXCGTCDU219CI73RS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/AudioToolbox-D2CB8N5VOOD93ACSPW6K3R9S6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreMotion-40RRM7WSTKAROKQOLNCQ3VYAI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreVideo-7Q4AT8USDXX694R25REHTWTE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreImage-5X11T9NGDD5U48YLMXKK4RQ24.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/QuartzCore-DY6OL8FR1T3MHJR4A2VXRQTIJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/CoreMedia-5XNXZKLZT0C7YYG7HUTWLSCBL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/SwiftUICore-3OR95HC8HF2WRQCNKFAVV5ZWM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/UIKit-60KMWC4GM6MF2HWNTAQON0VUU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/VideoToolbox-AOM2YU36PEEJ8WDFCM746V55H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/MediaToolbox-7KKW57WZMS7SJQEBM4KB65Y4B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/AVFAudio-CXHK8LE5L8CX5OL0ANK4AHB9W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/AVFoundation-AWDEAVY6LN2IQ1T4VDEHH0P4I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/SwiftUI-7KNWVMUOSW8JZW77TZEZZW8SI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules/AVKit-CFD9WP9BNAGBAIL916IZV86B1.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+
+SwiftCompile normal arm64 Compiling\ GPUComparisonViewModel.swift,\ GPULearningViewModel.swift,\ KnowledgeViewModel.swift,\ MyBuildsViewModel.swift,\ OnboardingPlaybackViewModel.swift,\ OnboardingViewModel.swift,\ PartResourceViewModel.swift,\ SavedBuildSearchViewModel.swift,\ WorkspaceNavigationViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/GPUComparisonViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/GPULearningViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/KnowledgeViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/MyBuildsViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/OnboardingViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/PartResourceViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/GPUComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GPUComparisonViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/GPULearningViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GPULearningViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/KnowledgeViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile KnowledgeViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/MyBuildsViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile MyBuildsViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/OnboardingPlaybackViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile OnboardingPlaybackViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/OnboardingViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile OnboardingViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/PartResourceViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartResourceViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/SavedBuildSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile SavedBuildSearchViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile WorkspaceNavigationViewModel.swift
+
+SwiftCompile normal arm64 Compiling\ BuildTransferFiles.swift,\ OnboardingSettings.swift,\ WorkshopCardModifier.swift,\ WorkshopTheme.swift,\ ArticleDetailViewModel.swift,\ BuildTransferViewModel.swift,\ ComparisonViewModel.swift,\ ComponentSearchViewModel.swift,\ FilterViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildTransferFiles.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/OnboardingSettings.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Styling/WorkshopCardModifier.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Styling/WorkshopTheme.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ArticleDetailViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/BuildTransferViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ComparisonViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ComponentSearchViewModel.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildTransferFiles.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildTransferFiles.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/OnboardingSettings.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile OnboardingSettings.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Styling/WorkshopCardModifier.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile WorkshopCardModifier.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Styling/WorkshopTheme.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile WorkshopTheme.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ArticleDetailViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ArticleDetailViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/BuildTransferViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildTransferViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ComparisonViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ComparisonViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/ComponentSearchViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ComponentSearchViewModel.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/ViewModels/FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile FilterViewModel.swift
+
+SwiftCompile normal arm64 Compiling\ PageIntroView.swift,\ PartPickerView.swift,\ PartResourceView.swift,\ PartSelectionView.swift,\ SavedBuildsView.swift,\ ScopedSearchField.swift,\ Red_ComputingApp.swift,\ GeneratedAssetSymbols.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PageIntroView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartPickerView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartResourceView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartSelectionView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/SavedBuildsView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ScopedSearchField.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Red_ComputingApp.swift /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PageIntroView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PageIntroView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartPickerView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartPickerView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartResourceView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartResourceView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/PartSelectionView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartSelectionView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/SavedBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile SavedBuildsView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ScopedSearchField.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ScopedSearchField.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Red_ComputingApp.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile Red_ComputingApp.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+SwiftCompile normal arm64 Compiling\ ArticleDetailView.swift,\ ArticleLinkView.swift,\ BuildCompatibilityView.swift,\ BuildNameView.swift,\ BuildSectionHeading.swift,\ BuildStorageStatusView.swift,\ BuildTransferViews.swift,\ ComparisonView.swift,\ CompatibilityCheckView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ArticleDetailView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ArticleLinkView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildCompatibilityView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildNameView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildSectionHeading.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildStorageStatusView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildTransferViews.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ComparisonView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ArticleDetailView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ArticleDetailView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ArticleLinkView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ArticleLinkView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildCompatibilityView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildCompatibilityView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildNameView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildNameView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildSectionHeading.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildSectionHeading.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildStorageStatusView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildStorageStatusView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/BuildTransferViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildTransferViews.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ComparisonView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ComparisonView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile CompatibilityCheckView.swift
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift,\ FilterViews.swift,\ GPUComparisonChartView.swift,\ GPULearningView.swift,\ GuideDestinationView.swift,\ KnowledgeView.swift,\ MyBuildsView.swift,\ OnboardingMediaView.swift,\ OnboardingViews.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ContentView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/FilterViews.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GPUComparisonChartView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GPULearningView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GuideDestinationView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/KnowledgeView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/MyBuildsView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/OnboardingMediaView.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/ContentView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ContentView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/FilterViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile FilterViews.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GPUComparisonChartView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GPUComparisonChartView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GPULearningView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GPULearningView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/GuideDestinationView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GuideDestinationView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/KnowledgeView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile KnowledgeView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/MyBuildsView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile MyBuildsView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/OnboardingMediaView.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile OnboardingMediaView.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Views/OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile OnboardingViews.swift
+
+SwiftCompile normal arm64 Compiling\ PartOption.swift,\ PortableBuild.swift,\ SavedBuild.swift,\ SearchAdapters.swift,\ TransferJSON.swift,\ WorkspaceNavigation.swift,\ WorkspaceStorageState.swift,\ BuildStore.swift,\ BuildStoreFactory.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PartOption.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PortableBuild.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/SavedBuild.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/SearchAdapters.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/TransferJSON.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/WorkspaceNavigation.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/WorkspaceStorageState.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildStore.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PartOption.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartOption.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PortableBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PortableBuild.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/SavedBuild.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile SavedBuild.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/SearchAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile SearchAdapters.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/TransferJSON.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile TransferJSON.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/WorkspaceNavigation.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile WorkspaceNavigation.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/WorkspaceStorageState.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile WorkspaceStorageState.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildStore.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildStore.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Persistence/BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildStoreFactory.swift
+
+SwiftCompile normal arm64 Compiling\ BuildCompatibility.swift,\ BuildConfiguration.swift,\ BuildEditorDestination.swift,\ BuildShareSnapshot.swift,\ BuildTransferCodec.swift,\ BuildWorkspace.swift,\ CompatibilityCheck.swift,\ ComponentCatalog.swift,\ ComponentSpecifications.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Compatibility/BuildCompatibility.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildConfiguration.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildEditorDestination.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildShareSnapshot.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildTransferCodec.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildWorkspace.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/CompatibilityCheck.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/ComponentCatalog.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Compatibility/BuildCompatibility.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildCompatibility.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildConfiguration.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildConfiguration.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildEditorDestination.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildEditorDestination.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildShareSnapshot.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildShareSnapshot.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildTransferCodec.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildTransferCodec.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/BuildWorkspace.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile BuildWorkspace.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/CompatibilityCheck.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile CompatibilityCheck.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/ComponentCatalog.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ComponentCatalog.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile ComponentSpecifications.swift
+
+SwiftCompile normal arm64 Compiling\ DemoResult.swift,\ FilterAdapters.swift,\ Filters.swift,\ GPUComparisonData.swift,\ GuideArticle.swift,\ LocalSearch.swift,\ Onboarding.swift,\ Part.swift,\ PartKind.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/DemoResult.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/FilterAdapters.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Filters.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUComparisonData.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GuideArticle.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/LocalSearch.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Onboarding.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Part.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/DemoResult.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile DemoResult.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/FilterAdapters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile FilterAdapters.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Filters.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile Filters.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GPUComparisonData.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GPUComparisonData.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/GuideArticle.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile GuideArticle.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/LocalSearch.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile LocalSearch.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Onboarding.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile Onboarding.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/Part.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile Part.swift
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ Computing/Models/PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile PartKind.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Red_Computing (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling PartOption.swift, PortableBuild.swift, SavedBuild.swift, SearchAdapters.swift, TransferJSON.swift, WorkspaceNavigation.swift, WorkspaceStorageState.swift, BuildStore.swift, BuildStoreFactory.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildCompatibility.swift, BuildConfiguration.swift, BuildEditorDestination.swift, BuildShareSnapshot.swift, BuildTransferCodec.swift, BuildWorkspace.swift, CompatibilityCheck.swift, ComponentCatalog.swift, ComponentSpecifications.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftMergeGeneratedHeaders /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-swiftHeaderTool -arch arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/Red_Computing-Swift.h
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftdoc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.abi.json /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftsourceinfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_Computing.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+ProcessProductPackaging "" /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "7APWPU2L7Q.com.red-apps.Red-ComputingAccessibilityTests.xctrunner";
+    "keychain-access-groups" =     (
+        "7APWPU2L7Q.com.red-apps.Red-ComputingAccessibilityTests.xctrunner"
+    );
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent
+
+ProcessProductPackagingDER /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent.der (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /usr/bin/derq query -f xml -i /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent.der --raw
+
+SwiftDriver Red\ ComputingAccessibilityTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_ComputingAccessibilityTests -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-4JQC40YPY3J2HW9KITXZJI4EG.pcm
+
+SwiftDriverJobDiscovery normal arm64 Compiling DemoResult.swift, FilterAdapters.swift, Filters.swift, GPUComparisonData.swift, GuideArticle.swift, LocalSearch.swift, Onboarding.swift, Part.swift, PartKind.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-1KNGEGO40IHXJ.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-7P2TAHYTIH2LVE0D90P3IKT6F.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-17PO2BMBRQMFV.swiftmodule
+
+SwiftDriverJobDiscovery normal arm64 Compiling GPUComparisonViewModel.swift, GPULearningViewModel.swift, KnowledgeViewModel.swift, MyBuildsViewModel.swift, OnboardingPlaybackViewModel.swift, OnboardingViewModel.swift, PartResourceViewModel.swift, SavedBuildSearchViewModel.swift, WorkspaceNavigationViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Red_ComputingAccessibilityTests (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+
+SwiftCompile normal arm64 (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+
+SwiftCompile normal arm64 Compiling\ IntegratedStoreCaptureTests.swift /tmp/red-integrated-capture-project-2026-12-08/Red\ ComputingAccessibilityTests/IntegratedStoreCaptureTests.swift (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+
+SwiftCompile normal arm64 /tmp/red-integrated-capture-project-2026-12-08/Red\ ComputingAccessibilityTests/IntegratedStoreCaptureTests.swift (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-SwiftPerFileCompile IntegratedStoreCaptureTests.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Red_ComputingAccessibilityTests (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+
+SwiftDriver\ Compilation\ Requirements Red\ ComputingAccessibilityTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_ComputingAccessibilityTests -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/Red_ComputingAccessibilityTests-Swift.h /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-Swift.h (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-swiftHeaderTool -arch arm64 /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-Swift.h -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/Red_ComputingAccessibilityTests-Swift.h
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftdoc (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftdoc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.abi.json (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.abi.json /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftsourceinfo (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftsourceinfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red_ComputingAccessibilityTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling IntegratedStoreCaptureTests.swift (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ ComputingAccessibilityTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_ComputingAccessibilityTests -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -parse-as-library -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling PageIntroView.swift, PartPickerView.swift, PartResourceView.swift, PartSelectionView.swift, SavedBuildsView.swift, ScopedSearchField.swift, Red_ComputingApp.swift, GeneratedAssetSymbols.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ArticleDetailView.swift, ArticleLinkView.swift, BuildCompatibilityView.swift, BuildNameView.swift, BuildSectionHeading.swift, BuildStorageStatusView.swift, BuildTransferViews.swift, ComparisonView.swift, CompatibilityCheckView.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildTransferFiles.swift, OnboardingSettings.swift, WorkshopCardModifier.swift, WorkshopTheme.swift, ArticleDetailViewModel.swift, BuildTransferViewModel.swift, ComparisonViewModel.swift, ComponentSearchViewModel.swift, FilterViewModel.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ContentView.swift, FilterViews.swift, GPUComparisonChartView.swift, GPULearningView.swift, GuideDestinationView.swift, KnowledgeView.swift, MyBuildsView.swift, OnboardingMediaView.swift, OnboardingViews.swift (in target 'Red Computing' from project 'Red Computing')
+
+SwiftDriver\ Compilation Red\ Computing normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Red_Computing -Onone @/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios27.2-simulator -g -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/red-integrated-capture-test-derived-2026-12-08/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-9aa026f88bf9ed31cff8761912ac5bd1cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex -sdk-module-cache-path /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/red-integrated-capture-test-derived-2026-12-08/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-generated-files.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-own-target-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-project-headers.hmap -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources-normal/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources/arm64 -Xcc -I/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing-Swift.h -working-directory /tmp/red-integrated-capture-project-2026-12-08 -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib normal (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -filelist /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.LinkFileList -install_name @rpath/Red\ Computing.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red_Computing.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib
+
+ConstructStubExecutorLinkFileList /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    construct-stub-executor-link-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Red Computing' from project 'Red Computing')
+
+Ld /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing normal (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.app-Simulated.xcent.der /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib -Xlinker -no_adhoc_codesign -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing
+
+ExtractAppIntentsMetadata (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --module-name Red_Computing --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 27.2 --bundle-identifier com.red-apps.red-computing --output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app --target-triple arm64-apple-ios27.2-simulator --binary-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing --dependency-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing_dependency_info.dat --stringsdata-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftFileList --metadata-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyMetadataFileList --static-metadata-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Red\ Computing.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/Objects-normal/arm64/Red\ Computing.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-08 02:28:43.075 appintentsmetadataprocessor[93344:8658215] Starting App Intents metadata extraction
+2026-12-08 02:28:43.101 appintentsmetadataprocessor[93344:8658215] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopySwiftLibs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/PlugIns --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/SystemExtensions --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ Computing.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+CodeSign /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Red\ Computing.debug.dylib
+
+CodeSign /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/__preview.dylib
+
+CodeSign /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+RegisterExecutionPolicyException /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-RegisterExecutionPolicyException /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+Touch /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app (in target 'Red Computing' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /usr/bin/touch -c /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app
+
+Ld /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Red\ ComputingAccessibilityTests normal (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios27.2-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red_ComputingAccessibilityTests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.xctest-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Red\ ComputingAccessibilityTests
+
+ProcessInfoPlistFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Info.plist /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/empty-Red\ ComputingAccessibilityTests.plist (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-infoPlistUtility /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/empty-Red\ ComputingAccessibilityTests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/ProductTypeInfoPlistAdditions.plist -o /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Info.plist
+
+CopySwiftLibs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Red\ ComputingAccessibilityTests --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Frameworks --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/PlugIns --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/SystemExtensions --scan-folder /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.1Kc7sp/Metal.xctoolchain --module-name Red_ComputingAccessibilityTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 27.2 --bundle-identifier com.red-apps.Red-ComputingAccessibilityTests --output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest --target-triple arm64-apple-ios27.2-simulator --binary-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Red\ ComputingAccessibilityTests --dependency-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests_dependency_info.dat --stringsdata-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftFileList --metadata-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyMetadataFileList --static-metadata-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Objects-normal/arm64/Red\ ComputingAccessibilityTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-08 02:28:44.282 appintentsmetadataprocessor[93359:8658322] Starting App Intents metadata extraction
+2026-12-08 02:28:44.286 appintentsmetadataprocessor[93359:8658322] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+AppIntentsSSUTraining (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Info.plist --temp-dir-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/ssu --bundle-id com.red-apps.Red-ComputingAccessibilityTests --product-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest --extracted-metadata-path /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Metadata.appintents --metadata-file-list /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/Red\ Computing.build/Debug-iphonesimulator/Red\ ComputingAccessibilityTests.build/Red\ ComputingAccessibilityTests.DependencyMetadataFileList --source-file /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Info.plist --archive-ssu-assets
+2026-12-08 02:28:44.373 appintentsnltrainingprocessor[93360:8658325] Parsing options for appintentsnltrainingprocessor
+2026-12-08 02:28:44.374 appintentsnltrainingprocessor[93360:8658325] Starting AppIntents SSU YAML Generation
+2026-12-08 02:28:44.378 appintentsnltrainingprocessor[93360:8658325] No AppShortcuts found - Skipping.
+
+MkDir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /bin/mkdir -p /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app
+
+CopyPlistFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/Info.plist /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME Red\ ComputingAccessibilityTests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.red-apps.Red-ComputingAccessibilityTests.xctrunner --macro-expansion TESTPRODUCTNAME Red\ ComputingAccessibilityTests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.red-apps.Red-ComputingAccessibilityTests --copy-value UIDeviceFamily /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest/Info.plist --outdir /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app -- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+CopyAndPreserveArchs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/Red\ ComputingAccessibilityTests-Runner (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/Red\ ComputingAccessibilityTests-Runner -extract arm64
+
+Copy /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PkgInfo /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app
+
+CodeSign /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest
+
+CodeSign /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app
+/tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red ComputingAccessibilityTests-Runner.app: replacing existing signature
+
+RegisterExecutionPolicyException /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    builtin-RegisterExecutionPolicyException /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest
+
+Touch /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest (in target 'Red ComputingAccessibilityTests' from project 'Red Computing')
+    cd /tmp/red-integrated-capture-project-2026-12-08
+    /usr/bin/touch -c /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ ComputingAccessibilityTests-Runner.app/PlugIns/Red\ ComputingAccessibilityTests.xctest
+
+PruneExplicitPrecompiledModules /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/red-integrated-capture-test-derived-2026-12-08/SDKExplicitPrecompiledModules
+
+note: Disabling hardened runtime with ad-hoc codesigning. (in target 'Red Computing' from project 'Red Computing')
+
+Test session results, code coverage, and logs:
+	/tmp/red-integrated-capture-phone-2026-12-08.xcresult
+
+Testing failed:
+	Build input file cannot be found: '/tmp/red-integrated-capture-project-2026-12-08/BuildTransfer-Info.plist'. Did you forget to declare this file as an output of a script phase or custom build rule which produces it?
+	Testing cancelled because the build failed.
+
+** TEST FAILED **
+
+
+The following build commands failed:
+	ProcessInfoPlistFile /tmp/red-integrated-capture-test-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red\ Computing.app/Info.plist /tmp/red-integrated-capture-project-2026-12-08/BuildTransfer-Info.plist (in target 'Red Computing' from project 'Red Computing')
+	Testing project Red Computing with scheme Red ComputingAccessibilityTests
+(2 failures)

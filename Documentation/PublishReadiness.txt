@@ -1,3 +1,23 @@
+CURRENT INTEGRATION / PUBLICATION HANDOFF — 2026-12-08
+This current section supersedes pending D1–D3/full-integration wording in the historical report below.
+
+Integration is resolved on main, with the genuine merge commit and authorized push pending the last checks. Contributor tips remain unchanged. D1 uses relative Index / estimates on, clearly labeled not FPS. D2 keeps chart scope separate from rankings text/minimum, preserves hidden selection and query on Reset Filters, and isolates minimums by test suite/unit. D3 removes manufacturer actions from part details; BIOS support/provenance citations remain. MVVM, workspace identity, storage, sharing, assets and import contracts are preserved. Read IntegrationResolution2026-12-08.txt for reconciliation and reasons.
+
+Verified evidence
+- Models/services: 157 passing executions / 154 functions; independent public summary agrees, no failures/skips.
+- Full phone UI: 44/49 first run; focused repair batch 12/12 passes all five failed cases and affected audit-helper contexts. These precede the final Chart scope presentation style; do not call this a fresh uninterrupted 49/49 run on final source.
+- Final Chart scope style: standard DisclosureGroupStyle, existing adaptive WorkshopButtonStyle, SwiftUI-owned expansion, explicit Expanded/Collapsed accessibility value. Exact 13-inch iPad Compare audit passes; final navigation and AX5 keyboard/filter open/close/validation/reset passes 2/2. Phone final navigation/audit/AX5 filter passes 3/3. Independent public summaries agree; no failures/skips and empty runtimeWarnings. No new audit exceptions, skips or weakened assertions.
+- Final local Release archive: /tmp/red-integrated-release-2026-12-08/RedComputing-PublishPreparation.xcarchive. Build and strict signature verification pass, 99 recorded inputs unchanged, database/notice/privacy manifest/movie match source. Evidence: MergeEvidence/IntegratedFinalDisclosureArchive.json. Existing development signing team 85MF8674VG / David, not App Store distribution validation.
+- Native current screenshots: Compare and GPU learning on medium phone 1206×2622 and 13-inch iPad 2064×2752. All four final-style images are verified against the exact current source, unchanged native RGB without transparency. AppStore/Screenshots/Integrated-2026-12-08/index.html and manifest separate these from eight historical baseline images. No resized/generated store screenshots.
+
+Remaining diagnostics and limits
+Apple's raw App Intents metadata-extraction warning remains because no AppIntents framework is used. Compiler builds and tests succeed; some live SourceKit queries still report missing new declarations/retrieval errors. Closing app build passes 9.605s, unchanged-project notification rebuild passes 1.133s; unit-target build passes 9.064s. Issue Navigator is empty (0). Of 89 per-file queries, 84 retrieve: 77 report zero, 7 report 45 inconsistent older declarations; 5 fail retrieval. These same declarations compile and execute successfully. Exact reports are in IntegratedClosingSourceDiagnostics.json; root cause is not proven. Do not claim every live diagnostic query is clean. Native simulator AX messages remain distinct from app runtime errors. Original Red Computing / iPhone 18 Pro Max selection is restored, build-only; developer workspace not launched. All four task-owned disposable devices are shut down without erasure. Human assistive-technology, physical-device and broader rendered-workload/memory/energy checks are not certified.
+
+Owner and App Store gates
+David membership, your Admin role and the existing Connect record are confirmed. Still needed: intended Team ID/provider confirmation; real legal publisher and monitored contact; chosen host and actual website/support data handling; verified public policy/support URLs and accessible in-app links; content/data/media redistribution rights; hide or intentionally retain the fictional CPU example for release; actual privacy/age rating, review contact, pricing/tax/territories/release decisions. Prepared drafts must not be published with placeholders. See PublicationOwnerSteps.txt and AppStore/FinalSubmissionRunbook.txt. No account change, live-site deployment, distribution validation, upload, or App Store submission has occurred.
+
+HISTORICAL REPAIR REPORT — 2026-12-07; results apply to that checkpoint
+
 Red Computing — repair and publication readiness handoff
 2026-12-07
 Status: Demonstrated compilation/test failures repaired. Full David integration and publication are NOT complete; owner decisions below remain required.

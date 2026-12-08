@@ -1,0 +1,637 @@
+{
+  "date": "2026-12-08",
+  "scope": "Comments only. Snapshots taken immediately before the edits preserve existing integration work.",
+  "initialCommentOnlyCheck": {
+    "files": 98,
+    "passed": 98,
+    "pythonASTsEqual": 6,
+    "htmlEqualOutsideComments": 3
+  },
+  "finalCommentOnlyCheck": {
+    "passed": 97,
+    "concurrentSourceEdits": [
+      "Documentation/AppStore/index.html"
+    ]
+  },
+  "builds": {
+    "uiBuild": {
+      "buildResult": "The project built successfully.",
+      "elapsedTime": 10.884,
+      "errors": [],
+      "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/90258D60-1C17-44CB-8446-0D194FF58316/BuildProject/BuildProject-Log-20261208-004314.txt"
+    },
+    "unitBuild": {
+      "buildResult": "The project built successfully.",
+      "elapsedTime": 19.102,
+      "errors": [],
+      "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/90258D60-1C17-44CB-8446-0D194FF58316/BuildProject/BuildProject-Log-20261208-004419.txt"
+    }
+  },
+  "limits": [
+    "Builds compile app, UI-test, and unit-test targets; this pass ran no behavioral tests.",
+    "Existing raw App Intents metadata extraction warning persists.",
+    "Issue Navigator compiler diagnostics cleared after unit build and asynchronous refresh; per-file diagnostic responses still reported older API errors.",
+    "Separate integration NavigationUITests.testCompareShortcutRetainsControlsAndDirtyBuildContext failure tapping 4K remains visible; not executed or behaviorally edited by this pass.",
+    "A screenshot gallery HTML output appeared during concurrent App Store work and is excluded as generated output."
+  ],
+  "files": [
+    {
+      "path": "Design/AppIcon/Source/PrepareExports.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "658e37f55fb300de056120095916cabb93c2f61154f24b1a4eb1d31c53871d9b",
+      "afterSHA256": "b811554b2bd20faa052d4c74f1bcb5429af7f1f7f115deb966c3664b7605a469"
+    },
+    {
+      "path": "Documentation/AppStore/Screenshots/Evidence/remove_opaque_alpha.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "321a037b76b04c818411e6cb512534c6220b778da61f60b5df895c4c9739a6ab",
+      "afterSHA256": "88002d4bb09c04af785670bbc1cb729d6e051984fdc575f455828a1d13c5e66b",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Documentation/AppStore/WebsiteDraft/privacy.html",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "54cd01bf4fa6446fab3ad3634f83efca5f5ec96d422109d3e0b41d7ea16e7ac6",
+      "afterSHA256": "57ef87f77e97aeae42850b5fff7ec25fc03cb0bc5fee20ece7717a9584db88a2",
+      "nonCommentHTMLUnchanged": true
+    },
+    {
+      "path": "Documentation/AppStore/WebsiteDraft/support.html",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "5f4681ae683b0a08dbd4490d95e64eb8138376eb2fe89eb9bd711e64b3ec1265",
+      "afterSHA256": "ca8d82e9b41d084191e193cd4395e9eaafe1621387dc46971f5588901b1e859b",
+      "nonCommentHTMLUnchanged": true
+    },
+    {
+      "path": "Documentation/AppStore/index.html",
+      "commentOnlyAtFinalCheck": false,
+      "beforeSHA256": "0fa96236696569899bb2f5925bd7d8360e881002014e9019ab1771219d5069b5",
+      "afterSHA256": "e6e988166615c22c7c347ad74d44c063c9fbb293694219e7a49b4fabf1869c84",
+      "concurrentChange": "After the initial 98/98 comment-only check, the App Store index gained its screenshot gallery link and updated final-integration wording. Preserved; not authored by this pass.",
+      "nonCommentHTMLUnchanged": false
+    },
+    {
+      "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "5f05e4cc72a038fde71991cc3c485f45938155f04e991337954320230da70e52",
+      "afterSHA256": "31fa6d22f4b73bfdc480992d13111155737a637ea5b826bceb384cb449512f0e"
+    },
+    {
+      "path": "Red Computing/Models/BuildConfiguration.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "d17da281baf89e8e7a1435450d1a1720a80f131c7a31c7e0e85c1870ab39961e",
+      "afterSHA256": "9e7547d3cd83752698bb02424e88701f09ce8e7bccc39dfb31c49824aba9be4b"
+    },
+    {
+      "path": "Red Computing/Models/BuildEditorDestination.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6fd642c550b9eb8906897bad32c5f6825985a170ed4b586ea32d7deca4633c55",
+      "afterSHA256": "546d6b11390d8f9cbd873cbb0fd6ebfb39dbcc1564393b4c1b8cb9bbfcee7a54"
+    },
+    {
+      "path": "Red Computing/Models/BuildShareSnapshot.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6dec73804e23054bc843f1ffdd91f98ae7a31dcb054cd855dfdaaaaa58631bfd",
+      "afterSHA256": "ddd10467055b53a10d53f9f656668c357b0dbfb151f868cefd9c27e06dfc09e9"
+    },
+    {
+      "path": "Red Computing/Models/BuildTransferCodec.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "1fedbf7bfe0bd5102153a6286ced3d52dd4c8be8a72d6c7005a414bf67c95fac",
+      "afterSHA256": "6657d6d25dee1d1b4329e91fa4ff7ab4e61b5ab24934502a925c222a5a7d09a4"
+    },
+    {
+      "path": "Red Computing/Models/BuildWorkspace.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "cec38ea6154239cadd2c5b3e89982c9464530b0e6f3e53cb6594d4c5e64f3e7c",
+      "afterSHA256": "8a363b0963267fe3fba07d5d02b7384d50a638e4c2fc8911438c9a470814caa8"
+    },
+    {
+      "path": "Red Computing/Models/CompatibilityCheck.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "384f204e7a474252a32f567965c852a6f1f4cf5f08ff3e84f08dd6ac92b3a327",
+      "afterSHA256": "a35737499e8a4e0d0dd9254ebb97387379abeaa29f9e086b42d28961ff5e51a1"
+    },
+    {
+      "path": "Red Computing/Models/ComponentCatalog.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "84dd4747ceecf195b399c55b46c00e68c3562340fe9b6aae7e467effcc915e6a",
+      "afterSHA256": "865f88da401a548f9907eee5915bc913b1b7f4f1a829a2dbe03e49ec740bb30b"
+    },
+    {
+      "path": "Red Computing/Models/ComponentSpecifications.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "2cad26c98af84f142f28ff31b0d2b59142ff98c677c4318a9286c88be7fef12c",
+      "afterSHA256": "1ff4f4912ea45a0c4643b993fd643e46db99fff21fb776d5341812e9b8ed0ba7"
+    },
+    {
+      "path": "Red Computing/Models/DemoResult.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "4eadbff99a4a03ce727ead6d7a5eb15988f98c6bd2757809b796cda5b6ee14a4",
+      "afterSHA256": "80d5665480eb02068be5e4678f8649623211451a07d26b52bee43ea1c8303b70"
+    },
+    {
+      "path": "Red Computing/Models/FilterAdapters.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "dd3ec99236f448e4465e124e13fd63b20bbb9bf40ba9d348bbc8a9505bfa34ac",
+      "afterSHA256": "d77b48a8e5a14ca8bef2caa306ce9213bfa589c47a3c131b70376509273508ad"
+    },
+    {
+      "path": "Red Computing/Models/Filters.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "611ee41fa5f379d83dd5c16ae8def508b323144bea1718154d539912ea2f5363",
+      "afterSHA256": "878e7204abbfa187c87765b96ab829fc18fddd3997aacf5b00a63e0534f6bdd7"
+    },
+    {
+      "path": "Red Computing/Models/GPUComparisonData.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "bcbc46a3a9138b9908b9d659eb790efbca2ec8be082f2891291f78910539db9e",
+      "afterSHA256": "b1807d2fd46e12cd0a24b0d2746d53dd589a462c38152535015bbfaf84d91d7c"
+    },
+    {
+      "path": "Red Computing/Models/GuideArticle.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "cdbbed88933b57888710909631e8aeadaaa99ced55cb8606872353a15c2ff686",
+      "afterSHA256": "b0a7c3479bc57ea25f1d0ebd2f483770ba67cdb3029d6e98491ef4375b7ee037"
+    },
+    {
+      "path": "Red Computing/Models/LocalSearch.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "163dac3101a02555b898ebfe66a3b9c7780afa22d2f5e79ec2444a30ad8c4a98",
+      "afterSHA256": "cf7b647d01dd2d9c328a045e72340a067924e5057118977ed8969a512c21fd0a"
+    },
+    {
+      "path": "Red Computing/Models/Onboarding.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "b4f68062e484fdd22f008639cb305e4638e792f6e209a88c97b2bd474323335e",
+      "afterSHA256": "8262bf6552745f19aed498be48c28f1b3ee49ad96851bf4f80c50ce85a40fc56"
+    },
+    {
+      "path": "Red Computing/Models/Part.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "88f5a236cc0ee78db9f687b604edf49c67cd60c8d2b332099e6f2555537b0067",
+      "afterSHA256": "57449972d74a920abde137688eab27d05d026442015d378fdc13be9ee05a9a95"
+    },
+    {
+      "path": "Red Computing/Models/PartKind.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6397a0ba722f9eb444ce0fa0d9bb3cae65ed22181be700a4051c7e960508fedb",
+      "afterSHA256": "bb725a7b1260724e5bcfa3ab9895f3351305a7998aaee987a042dc5fce8abfe8"
+    },
+    {
+      "path": "Red Computing/Models/PartOption.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0e96ff92a5a08d70722c8c259222c34b8d57f65ff8e3ac0cfe208b0f110258f7",
+      "afterSHA256": "8fa7e288f3a2dfc94661780af21f28331813f6f5673b47c6201a92254628a653"
+    },
+    {
+      "path": "Red Computing/Models/PortableBuild.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "9323248ff0b9016533101b8e0967f0a33c6f51128caaa53783503a1fddd36511",
+      "afterSHA256": "a1594a7f8d33742bf8ac5d5038658290d678cb2311c12809ca489460a3234af9"
+    },
+    {
+      "path": "Red Computing/Models/SavedBuild.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "1812f3ed3db4bd0597490950e0a0db3f5f4629767c2494e30f8a1678a600a102",
+      "afterSHA256": "05c962d0b11bea19a472208efed2115440e7df916573d2df76cf77e27fd9a8ae"
+    },
+    {
+      "path": "Red Computing/Models/SearchAdapters.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "29dcb52bfc581c3f5886444fee09f1ab3cad8474a09cd887481b127ee68e8513",
+      "afterSHA256": "266564ea821d49a6f9b27b479093b6da047702364ca80c8785ee5ad7c28931fd"
+    },
+    {
+      "path": "Red Computing/Models/TransferJSON.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "db9918ae43701d5e8fd04ecb4a0b797d58961f26ea7c892d6199ade133bf300a",
+      "afterSHA256": "e986bd692483cdfd1085c13572ee6adbf0e5d1c5bf301f2a2e59baab98bc7fdc"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceNavigation.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "08e17c10022b23c392a04f8f6f748ae0515e7b3d47303dcbae0ae63faa197a01",
+      "afterSHA256": "f8b0c8dc3859205f22ccb000f9bce6a59d23174e88278e471dbc608d052aa3f1"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceStorageState.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "33d885a8b81f2a5c1a123f56c3f11480e4bb3a56696d6bc948a3dedd6de0b6f3",
+      "afterSHA256": "c0e6d96affd0218e891099fb8c2d40224cd8d2135ffeff2b77cf6d85153bffe4"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStore.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "43c88c9777c8e23f676a334ca410888c2117059709544a0876773d986395de4b",
+      "afterSHA256": "85a6b5aba58da28ada87418bc28ef38fb60d0767cd339741204356633aaf8509"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0f33d8827c66457afdf778063d7e4eddf02fae41dd42a06eb7bf107c09641c83",
+      "afterSHA256": "e3792c35d796e0c7ff9fc0c5dc4125b690ff0c3917509e202e8e690e6b1bcccc"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0075467c302ce82858f5edb9a8d01da7cd8c530dd86b093577d3740c8c47a48e",
+      "afterSHA256": "0d8d4aaf4e81243c78d74d213f3b2dde0208255df758cb23eeff15166da8b9e5"
+    },
+    {
+      "path": "Red Computing/Persistence/OnboardingSettings.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "db634bed82b3cabc435545e2de6ef813325ae44d5b4055f49e7c236b237a9654",
+      "afterSHA256": "8987e997dd82be166e769c3894a62e55709b2e1a476f11937bbca5300d861402"
+    },
+    {
+      "path": "Red Computing/Red_ComputingApp.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "62927f569d8eeeeb374c04afdbfc5fbb6f0fbab897a4928b4d826ba9ce0dd9c6",
+      "afterSHA256": "7eac125be4fdbdab85790eae358ebfc3c992c956d0521c6f6253a336f3adb09f"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "10f56e00c60f7280b3d7bae24a30cd6d2b60aecb64550c85742e64dd348c4414",
+      "afterSHA256": "4b3aafb36cc649a8ad7447204e5e0ee5451954e0677d9b57bedef2ce9d273104"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopTheme.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0d75b6327bc01e8c52ac296b8c3432569fa0684b21e460ce7c9109f7dd0aa46d",
+      "afterSHA256": "fb5664c3f7ec4c35426f105a71d7dbacda5c4ce3f72736f7bbfc7b42c2de50f7"
+    },
+    {
+      "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6f5e71b8c923d385e6282498551f5a6ce14177fc736a9ec02a03fa55b6be5485",
+      "afterSHA256": "83197477edaa3e5e53d79a9b98e0984b491147e0c50bf176ab7221d65796f49b"
+    },
+    {
+      "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "e7c372b9403706aeac165516ee2785c12c7f036e7fd8d4ce2518f1f6ed5cfcc9",
+      "afterSHA256": "d5559e071959d31608dd6e658f674f92b6d5d495b9a8a6bee8fb9150d5122d53"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "1cd8963297c4362f4c4d964abd7013b4b62aa698dad9e1c206be14b8dbf78074",
+      "afterSHA256": "fc0664dece2c2237839c7724e3f1f30bbad8e20ec91a6198c768a09ed211c8a3"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6bf1c4a5cd7f00a72cc730193e490da7e3115ff9ae23f6e7f04aaf4c510a2ae8",
+      "afterSHA256": "c9833972bbdd9f58967660540d670e7d38755e03628af2d646991615f93b8cfb"
+    },
+    {
+      "path": "Red Computing/ViewModels/FilterViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "990a6a2f0bc659bd9613df1ecdd35ff52152c29ee1f6bdc4f0641b4fbd87f12d",
+      "afterSHA256": "e39fde6c5f9ebb61f4b0ed4257261be36bf8fe05a20f0a1a2623cff4f664666c"
+    },
+    {
+      "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "50ea77099cf277f8132a88557a2fc93d4ef5be2caff68a4dc2f6f0078354b377",
+      "afterSHA256": "fcd265658822970b39bf1b36fb435c5404c2b4ca90c13e033e6b3c927252c36c"
+    },
+    {
+      "path": "Red Computing/ViewModels/GPULearningViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "775f9c9acfc16556330faec7d0dc1b25b048c557067015641c7fc71e5a7eb30f",
+      "afterSHA256": "094192253fa8f0df72c0c3611688817484f0f465cc24848761048b1ab13f2579"
+    },
+    {
+      "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6e3a4d8ea0e93e224ff67e0e0b170fc4976ab1f7c9f88c8cbe5ac0d9c53419ca",
+      "afterSHA256": "d3c6ec7de14ab9aed227f669cf382a8ae0437fe75b79865f60c492acc2bf3ac9"
+    },
+    {
+      "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "617e4b4d71b9b8b8f6ce07ed2f85aa9d3a8aa5455c14c88db32cb0ca9f5853e4",
+      "afterSHA256": "4140af2bf0d6f11b158dafc79bc900856c8f4e226a393c06799990877e619a98"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "61ff011c8f6131d67e118e973f8f934d68776cbb3b9d8cb97de263bf00897d6e",
+      "afterSHA256": "279d509f993664473adfc08c6f615a50041949d9c5169608bdf6ed9a97c92d9e"
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "fbbb86ff5ccf7b3e35e257f5ef5a9556774dd1e51b91dc2ac02fc0e69e7074a9",
+      "afterSHA256": "479b59a161459ab69b97e080106c2fffd9efc42c371d9b669fec3ddfaa18699c"
+    },
+    {
+      "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "2c889508ebc84d4548cc5a0c895fd809e50a99f4649a183f9575f8dd820e7e48",
+      "afterSHA256": "25fa719253d21ea4f7df8cd6759e33b07ef57e5ae707cfa8edf5f1554b55e7f6"
+    },
+    {
+      "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "40fec5784b1c3dd3260efd58d530f3606b1d6a3aa209e3df02ee113b63af3e42",
+      "afterSHA256": "0c8711eb33403d6a585ee659f71e79ef37fc2d2060c4e0f96ff9c2d342ecf92f"
+    },
+    {
+      "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "141546f6825201c19d454508e74a5e967bcc60c2605cf8b9bc199ceb9ab1b416",
+      "afterSHA256": "f3659dc4955a410a19505ae3514718a770df6279a78d727b398169f5d60b8866"
+    },
+    {
+      "path": "Red Computing/Views/ArticleDetailView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "9686fb827abd7191ab3e457cd86e84bbf80aecdd02700ae496333686ef1180a3",
+      "afterSHA256": "0c5e9771fb933aaab0bf784e09fc8494697585cd3a07236f2d494c5544ca12da"
+    },
+    {
+      "path": "Red Computing/Views/ArticleLinkView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "4ff9154ea1c5242e5ad7f035d47839862a01593b5f3928cfe954716f24280be5",
+      "afterSHA256": "e3a452d79c9278286aa06f1521d6e3a4da1126098549d5c35d45773a6cd96422"
+    },
+    {
+      "path": "Red Computing/Views/BuildCompatibilityView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "11d884d223d31fdbba5797d8740969ee38a3137583bfa2ab1d7b5f7ba2a80347",
+      "afterSHA256": "42526c50db45d031a7ea002294b806ce949106b54c148938cecf4bcbf76dfaf9"
+    },
+    {
+      "path": "Red Computing/Views/BuildNameView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "5e55097e5243a8c46cf1b3c6f6400574db4ef9ee892e8080ba3cd2b3247e4531",
+      "afterSHA256": "089779f46e7edac9afcaed86ccef5dcfa7d15c4f890ac965f0e713ebdbc79f30"
+    },
+    {
+      "path": "Red Computing/Views/BuildSectionHeading.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "e317e6befb9c1ef8572a92c6bc7a49bc3207d91cf364101b453550ce6a6280e4",
+      "afterSHA256": "2e98807a6eaaff1556802a1fcd9d23f4a05850b22c88c3833eac12bf91799afc"
+    },
+    {
+      "path": "Red Computing/Views/BuildStorageStatusView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "6d5458448d615e0d424096e86b55dded5a8a761dd6bf82336cb4755716cdb5fe",
+      "afterSHA256": "42d65219f574cd70b76ed1fb589e503abad9359baf7c4f46ab34610d6ed85f66"
+    },
+    {
+      "path": "Red Computing/Views/BuildTransferViews.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "bab2d5992e966182070da8b93edfcf011a02af98c6e421ab4cb92d7e9fea4288",
+      "afterSHA256": "0b12d68281f815efc202e882abd4c7e621b6101b1957ca0be2a03e1a4a74e6f1"
+    },
+    {
+      "path": "Red Computing/Views/ComparisonView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "b413dc7de9e09e11345ae988b64085569570603a58e1a8983afa0bd1c9886642",
+      "afterSHA256": "491faf046d75ef95b93bad2257e215d50ef7a99bcd1703e7cf9877fcd88ed62a"
+    },
+    {
+      "path": "Red Computing/Views/CompatibilityCheckView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "8ad0f562eae43a46f66d18541982b7b603654716711607fdde32ed8703024971",
+      "afterSHA256": "7cff48c1fbc80cfd87cd88ffc7cec07721fd884b1bf05b0b2388960d3eeb944c"
+    },
+    {
+      "path": "Red Computing/Views/ContentView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "48463c061d60ef259cb6f18bb37b9e29ea8ce12a2b360e794bc91ed06016cc9e",
+      "afterSHA256": "e162caaf59f4224e98463a2585f73a9b9b739ee9df96321bf82140f04d61d242"
+    },
+    {
+      "path": "Red Computing/Views/FilterViews.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "726dff2a23cd54f1d4feda1a067afd8d446ade22f46b936d07f174a880447cc9",
+      "afterSHA256": "1b2a2951210f43789f8eb1740d48d892d3156f00607fcebe2c310f248fc67625"
+    },
+    {
+      "path": "Red Computing/Views/GPUComparisonChartView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "01eda9ff2e8a8217a10b487d3a5c2409dea11827c7772e9fbea5ae99bfbacef1",
+      "afterSHA256": "484ecb9153964b04e02e0e1221f0666c97fce6f71f02463feb95b020b7f6f12d"
+    },
+    {
+      "path": "Red Computing/Views/GPULearningView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "e7378d5102d7ccb6ae525e063f325b1694432408ede1230e7502ad121b3db3ee",
+      "afterSHA256": "35a30a7d32002ecd91770f2082703a62788c695a9d3ee8d57d87b27fb7515347"
+    },
+    {
+      "path": "Red Computing/Views/GuideDestinationView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "89b4943cfc5fc261dee4b79e0d2d151221e6a756bb30b992a464cc23345a033c",
+      "afterSHA256": "a43aabc33c15cdf65bbcc11728e8bc70802dfde2e6b103ee76ba3a8ed5d8d4eb"
+    },
+    {
+      "path": "Red Computing/Views/KnowledgeView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "a83a09d90a71e5ff79a23994c797b60856cc55a8a7aba56972707f5d166e1d94",
+      "afterSHA256": "b284c5262f4d85cccd5164ee448a67aa5198361725df92b18319ce4a041f38c9"
+    },
+    {
+      "path": "Red Computing/Views/MyBuildsView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "070ced046a5fb4d614077de7a67ef82f4e449ab555d36787eebb244c4c9c0afe",
+      "afterSHA256": "158f1e69a2f94d5e9916a0689d239dc27ce3551a6ab946cf6abc139b9340bb2f"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingMediaView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "54ec2cb5d36f6aa9c68a685ba59f7fca6e7724d9aecba1e852c88ccd30f8443f",
+      "afterSHA256": "94d6822ad94a3d3938b89f0e27375b42af6a46f03c61843bd6902bb8a1d60e8b"
+    },
+    {
+      "path": "Red Computing/Views/OnboardingViews.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "1e8a4a29c812d1560e306e7e8914c1420b9922d1218b0452fe95d85e4fe689a7",
+      "afterSHA256": "6695cdae40366a152b9537c47803a3448fd4d00b0175122fe2a3d63691959af7"
+    },
+    {
+      "path": "Red Computing/Views/PageIntroView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "080933199527d7265de7088c27e676e6caca93d4ba342e1bb62d9116179f9e69",
+      "afterSHA256": "c417bee2d73eb66b0181309814a8f628621935d32526eee79cd74423ff1d7772"
+    },
+    {
+      "path": "Red Computing/Views/PartPickerView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "fd68d29917161e5816f20f52ab33d44264901d5d90d6df68d3340201a72dad6c",
+      "afterSHA256": "2810594aec1096415ef6d2f99153e14095053f079bee2cc0a76cc2d4713a5a42"
+    },
+    {
+      "path": "Red Computing/Views/PartResourceView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "2e5389d14cff1db664626b5e04852eb0957cacead5930b6dfc8847e5a824e7dd",
+      "afterSHA256": "bf27ccf48c33b7b9a166aa9bcb3f416423586d40c1608edcc432f61dc049a4c0"
+    },
+    {
+      "path": "Red Computing/Views/PartSelectionView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "7bf01a45705d0381c1b2c4a184fc77df7728cd32161a90b4f9dde49d519265e3",
+      "afterSHA256": "79c1665745a26c31a1b67b865835e9ad600df9e2c094849d97d2bdb93d9bc1b8"
+    },
+    {
+      "path": "Red Computing/Views/SavedBuildsView.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "8d4af6e456a57d444745f6eeedc6170759c269954bc66b40298225586b75d458",
+      "afterSHA256": "95cce3aa89637daf4089adbb0633ca6330e30725f12feaaa1337f79c61a2ef78"
+    },
+    {
+      "path": "Red Computing/Views/ScopedSearchField.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "2584c702b12ed31493f6f30866fdc86cf3469f8bdd2db23310d10d7985b6e94c",
+      "afterSHA256": "2f795783b375d2af1ac065b9545f20dab505587171af8af5b255333b60fb00a1"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "8f01cfb073f32a3af163daad98367ff88a566c46fd9867a177997e57adf75ec0",
+      "afterSHA256": "a9dc596f9daee71940c7abf5d5ab1503cbf1c9f4a498f4e623dcb86fa5aed13c"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "d17cdf5be75fe137bf53ca921623ec5e12e87ff57b1021c9d5ea0919eb5522c1",
+      "afterSHA256": "4ae6999bb1f7f1374d182536db6180f1959ff1dae69fefb1875e550cc99823ea"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "c2bc45fa44954e317435f1a32cf0fcf8fd84cea462c219f229fa3285996a932f",
+      "afterSHA256": "7aba9244cd127342fe8464a0635adbf8f489bf76a3f7a15c2754ae80634be977"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "d714c87a2f32ff0480a4d1dd186df1ae644eed1ee3925a5964a3381f3516c2cd",
+      "afterSHA256": "709276a99429f39bd23fe300bea98347fac516461e43a0471c8c54fcfab1c8ac"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "551c033ad052e824c430209eac42f80e70b11826d3b0eb99b5b521184e3c028f",
+      "afterSHA256": "bc9518381fbe2d971c6c14e94f74ee0f1932b46940713c7a726940f1c71c0f39"
+    },
+    {
+      "path": "Red ComputingTests/BuildSharingTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "fb3f1d8cc72f7908c8dd07507f423a7d8f814969a5ce5a722f726cd3f0f3b839",
+      "afterSHA256": "c8d91fc2eae5a8118c1d9c909f43af8390aaf426735c1c330b25f022fcfcab26"
+    },
+    {
+      "path": "Red ComputingTests/ComponentBuildTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "c9865b7ccdad56f5fb780538fa714ddc858f4f0e567d3967cdf00209ca3c275c",
+      "afterSHA256": "f75e0d2028815863a05f869c49092a65c95c9d09bae2cc34caf1810e5d8a7936"
+    },
+    {
+      "path": "Red ComputingTests/FilterTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "205590d3249643fe1f63928d30baa6c3f89bee9798066918f310d3ba342c120a",
+      "afterSHA256": "cf9711ed6d5cddae6c5228f95be377adbf7786eea9e2046fbd7463159b0b91a2"
+    },
+    {
+      "path": "Red ComputingTests/GPUComparisonTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "9ee186ea06fbb4726fda8b2eb1c88a535738b70fe0acb01cdb2aa631cc08c877",
+      "afterSHA256": "e1bebe7dbe98af796e014133c043eb07c2abf3146b7f766ce361189943d68b04"
+    },
+    {
+      "path": "Red ComputingTests/GPUScoreFixture.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "d9c46bb3f4bedc24fbcda240963fc05d3e8d9b869c65e04350efa2849038354d",
+      "afterSHA256": "a3e34df0d7118cc9b2bad2598eb28938e0d40cd5d060167c4b0d30b3ae3d3b2b"
+    },
+    {
+      "path": "Red ComputingTests/NavigationTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "812c12826c645d3fcefacfeabd5b86d72ea2d62575ecb45fde2c6845d3da64a4",
+      "afterSHA256": "bdb3bf4fdd70e5ea5485e4c86cc7e99b0194f995781afb83a6dc4c022e8c5ebf"
+    },
+    {
+      "path": "Red ComputingTests/OnboardingTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "b9defefe38b9c3a45cdcc99b55b57998bfecd1aa464d047822665457e85b0d23",
+      "afterSHA256": "d7a134dcb083d67b43d4a93af721533a9df0c117d867cebc0c6e0e69bf5d1740"
+    },
+    {
+      "path": "Red ComputingTests/ReliableStateTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "c497f8fe7bc0daab4bf022243ab33c5c5d23ca4905a835545683afc80796ccad",
+      "afterSHA256": "a4ebf3b13bc38791d1fa39a259ab7395c2a862668aaa20f4835b689750b8192e"
+    },
+    {
+      "path": "Red ComputingTests/SavedBuildsTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "cfb80bb3a4a844fc983eea16acff05507097366c07dec6a2516626d2bc672464",
+      "afterSHA256": "cd7968f8a892381fc06f2d4f17a5d90eba2a54e1e37a80e89d991791679c825b"
+    },
+    {
+      "path": "Red ComputingTests/SearchTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "50636eec75c17879812b83e11fe9e1efbc8ff1044b1df12cef42ce377e39c101",
+      "afterSHA256": "f6263c6557c83d7214b523981045f984637e143b15475b134bb3503a75fe873f"
+    },
+    {
+      "path": "Red ComputingTests/ViewModelTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "25790abeb961903e336d37f541a6dc7b07b0f0a30bdb93b4de54f20c18f5b4ea",
+      "afterSHA256": "4fc23d63c13bc0b153d90b1b0dd20411b9f5ee17dbb29532c371b44c3c553df5"
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "866d59e51321e0743b5734cbb8226c2f6557a45b1fcdb5d6311b074a28f3a568",
+      "afterSHA256": "3aabbca8a35d1184ea06e9961e042b4fe5a4b8f4dd8e0a8e69cae6980c1d01bf"
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0ffee1256ae9fda3668aaf32c5fdc43050cc3850d1d83586ba4f46d6f6cd47fb",
+      "afterSHA256": "5cc155dc4ea626440925bff14a573fce29fc20dc2c16dc027d431c3d2d9b6e43"
+    },
+    {
+      "path": "Tools/gpu_average.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "81fa04cce8801453a39c5bf8c594d8511f93cc274a0b01051b298298056f4dee",
+      "afterSHA256": "dd78ea1c3496520cb47db3c15c1cb8909b91675eaf0efa6337f6d4972836ffe9",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_estimates.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "a56565c1c4357214d40ac04eb7764982cab09b714e880c826565e952ec98a984",
+      "afterSHA256": "c1ead500c0be74d461c22c203fc96c38ea49833ba50a273898c7d6ac00d8b807",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_mobile_workstation.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "840f5520051412812aaa4546df5ab18bea66c73a318ea8b77df74c18af8bee4b",
+      "afterSHA256": "33f70d21c317d31c1d0be25f3e724ef510bca4e8fa15a7cbd355f500e2f0c292",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/gpu_sqlite.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "cf34acdd4ba16d06c828ee4693ef9ca003f2aa0a0a09b3d732e5273f895a09d6",
+      "afterSHA256": "c84a665925117b5d717992c7d38429392970f65b15dc2ffe613a0c991513d204",
+      "syntaxTreeUnchanged": true
+    },
+    {
+      "path": "Tools/import_gpu_data.py",
+      "commentOnlyAtFinalCheck": true,
+      "beforeSHA256": "0ab8b9143de234f6d5cd0bb490fe85dd6dbbebf3070532d6baa850cd8199fdaa",
+      "afterSHA256": "258b19d6a05811788dce8b1adfe4188bc205904f7f048d275d6941908771c761",
+      "syntaxTreeUnchanged": true
+    }
+  ]
+}

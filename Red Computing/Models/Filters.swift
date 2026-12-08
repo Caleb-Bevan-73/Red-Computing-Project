@@ -1,3 +1,5 @@
+// Defines filter values and matching rules shared by component browsing and GPU rankings.
+
 import Foundation
 
 /// Stable capability identity, independent of localized labels or product IDs.
@@ -12,7 +14,7 @@ struct FilterID: RawRepresentable, Hashable, Sendable {
     static let storageInterface = Self(rawValue: "storage-interface")
     static let formFactor = Self(rawValue: "form-factor")
     static let minimumWatts = Self(rawValue: "minimum-watts")
-    static let minimumFPS = Self(rawValue: "minimum-fps")
+    static let minimumBenchmark = Self(rawValue: "minimum-benchmark")
     static let articleCategory = Self(rawValue: "article-category")
     static let hideKnownIncompatible = Self(rawValue: "hide-known-incompatible")
 }
@@ -50,6 +52,7 @@ enum FilterChoiceValue: Hashable, Sendable {
 
 enum FilterUnit: Hashable {
     case gigabytes, storageGigabytes, megatransfersPerSecond, watts, framesPerSecond
+    case benchmark(String)
 
     var title: LocalizedStringResource {
         switch self {
@@ -57,6 +60,7 @@ enum FilterUnit: Hashable {
         case .megatransfersPerSecond: "MT/s"
         case .watts: "W"
         case .framesPerSecond: "FPS"
+        case .benchmark(let unit): "\(unit)"
         }
     }
 
@@ -67,6 +71,7 @@ enum FilterUnit: Hashable {
         case .megatransfersPerSecond: "megatransfers per second"
         case .watts: "watts"
         case .framesPerSecond: "frames per second"
+        case .benchmark(let unit): "\(unit)"
         }
     }
 
@@ -75,6 +80,8 @@ enum FilterUnit: Hashable {
         switch self {
         case .gigabytes: return String(localized: "\(number) GB", locale: locale)
         case .storageGigabytes:
+            // Use TB only for exact decimal multiples, preserving the same underlying GB
+            // value for filtering. This presentation choice performs no GiB conversion.
             if value >= 1_000, value.truncatingRemainder(dividingBy: 1_000) == 0 {
                 let terabytes = (value / 1_000).formatted(.number.grouping(.never).precision(.significantDigits(1...17)).locale(locale))
                 return String(localized: "\(terabytes) TB", locale: locale)
@@ -83,10 +90,13 @@ enum FilterUnit: Hashable {
         case .megatransfersPerSecond: return String(localized: "\(number) MT/s", locale: locale)
         case .watts: return String(localized: "\(number) W", locale: locale)
         case .framesPerSecond: return String(localized: "\(number) FPS", locale: locale)
+        case .benchmark(let unit): return "\(number) \(unit)"
         }
     }
 }
 
+// invalidMinimum differs from no criterion: malformed input must remain visible
+// and restrictive until corrected, rather than silently removing the requirement.
 enum FilterCriterion: Equatable {
     case choices(Set<FilterChoiceValue>)
     case minimum(Double)
@@ -133,6 +143,8 @@ struct FilterDefinition<Item> {
     func facet(in items: [Item], locale: Locale) -> FilterFacet {
         switch attribute {
         case .choices(let unit, let extract):
+            // compactMap omits unknown attributes; Set removes duplicates. These are
+            // available choices from source data, not guesses extracted from display names.
             let values = Set(items.compactMap(extract)).sorted { $0.precedes($1, unit: unit, locale: locale) }
             return FilterFacet(id: id, title: title, control: .choices,
                 choices: values.map { FilterChoice(value: $0, title: $0.label(unit: unit, locale: locale)) }, unit: unit, explanation: explanation, maximum: nil)
@@ -148,6 +160,8 @@ struct FilterDefinition<Item> {
         switch (attribute, criterion) {
         case (.choices(_, let extract), .choices(let selected)):
             return selected.isEmpty || extract(item).map(selected.contains) == true
+        // A selected minimum is a real requirement. Missing or non-finite source
+        // values cannot satisfy it, even if their display label looks like a number.
         case (.minimum(_, let extract), .minimum(let minimum)):
             guard minimum.isFinite, minimum >= 0, let value = extract(item), value.isFinite else { return false }
             return value >= minimum
@@ -163,6 +177,8 @@ enum FilterEngine {
     static func matches<Item>(_ item: Item, definitions: [FilterDefinition<Item>],
                               criteria: [FilterID: FilterCriterion]) -> Bool {
         criteria.allSatisfy { id, criterion in
+            // No checked choices means no restriction for this group. Otherwise, an
+            // unavailable definition returns false so removing a capability cannot broaden results.
             if case .choices(let selected) = criterion, selected.isEmpty { return true }
             return definitions.first { $0.id == id }?.matches(item, criterion: criterion) == true
         }

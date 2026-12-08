@@ -1,3 +1,5 @@
+// Resolves typed guide destinations and shows a clear fallback when an article is unavailable.
+
 import SwiftUI
 
 extension EnvironmentValues {
@@ -11,7 +13,11 @@ struct GuideDestinationView: View {
     let destination: GuideDestination
 
     var body: some View {
-        if let article = ArticleDetailViewModel.resolve(destination) {
+        if destination == .gpuLearning {
+            GPULearningView()
+        } else if destination == .gpuCatalog {
+            GPULearnCatalogView()
+        } else if let article = ArticleDetailViewModel.resolve(destination) {
             ArticleDetailView(article: article)
         } else {
             ContentUnavailableView("Guide Unavailable", systemImage: "book.closed",
@@ -34,6 +40,8 @@ struct GuideLink<LabelContent: View>: View {
     }
 
     var body: some View {
+        // Value links participate in Compare's explicit path, allowing its shortcut
+        // to return to the comparison surface. Other stacks retain native local destinations.
         if tracksPath {
             NavigationLink(value: destination) { label }
         } else {

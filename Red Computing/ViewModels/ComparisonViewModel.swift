@@ -1,3 +1,5 @@
+// Retains comparison selections across CPU and GPU panels; CPU scores are illustrative.
+
 import Foundation
 import Observation
 
@@ -11,6 +13,8 @@ final class ComparisonViewModel {
     // Retain chart state when the GPU view is temporarily removed by the CPU tab.
     let gpuComparison = GPUComparisonViewModel()
 
+    // These fictional identities deliberately stay separate from catalog IDs.
+    // They demonstrate chart presentation and cannot be selected as real hardware.
     let cpuDemoResults = [
         DemoResult(id: "Example CPU A", score: 100),
         DemoResult(id: "Example CPU B", score: 91),

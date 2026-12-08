@@ -1,0 +1,28 @@
+Red Computing — App Review notes draft
+Prepared 2026-12-08. Rehearse on the final uploaded build before using.
+Status: NOT ENTERED IN APP STORE CONNECT.
+
+Suggested Notes for Review
+
+Red Computing is a PC build planning and educational reference app. It does not benchmark the iPhone or iPad. No sign-in, account, subscription, or special hardware is required to use the currently inspected app.
+
+1. On first launch, you may follow the optional Getting Started experience or skip it to use the app.
+2. In My Builds, open a component category and select a part. Repeat with other categories to see the configuration and its compatibility checks.
+3. In the saved-build area, choose Save, enter a name, and confirm. Reopen the named build to review the saved configuration. Save as New creates a separate configuration.
+4. Share Current Configuration opens a preview. You can copy/share a text summary or share an editable .redbuild file through the system share sheet. Import Build uses the system file picker and previews a selected file before it is saved.
+5. Compare opens the GPU comparison experience. The default Average relative performance index uses RTX 4060 = 100; it is not FPS. Estimates are labeled and can be disabled; measured-source suites remain selectable. Chart scope controls change the plotted set; text search and minimum filters narrow rankings while retaining the highlighted GPU. The CPU example chart remains explicitly illustrative, not measured CPU performance; its first-release visibility awaits the owner decision.
+6. Learn contains guides explaining component compatibility, rendering terminology, and checks to perform before ordering parts. External source links open the linked website when selected.
+
+Build information is saved locally. The app does not upload builds to a publisher-operated sharing service. A recipient of a shared build needs the file and a compatible version of Red Computing to edit it; a text summary can be read without the app.
+
+Compatibility results have limits. Exact motherboard BIOS support, physical fit, cooling, and other manual checks must be confirmed before purchase. Benchmark results refer to the included source/test conditions, not guaranteed performance for a user's PC.
+
+Author-only completion checklist — DO NOT PASTE BELOW INTO REVIEW NOTES
+
+- Enter an actual review contact name, email, and phone in the separate contact fields. These are not the public support fields.
+- Leave Sign-in required unchecked only after confirming the final build still has no account/login gate; do not supply invented demo credentials.
+- Rehearse every step on the actual processed build, including onboarding labels, saved-build navigation, import/share paths, and Compare controls after the merge.
+- Step 5 reflects the integrated Index/estimate/filter behavior. Resolve the CPU example release-visibility decision and revise this note to match the actual submitted build. Do not paste an unresolved author decision into Review Notes.
+- Replace this file's policy-link TODO with the actual in-app Privacy Policy navigation path after implementation and verification.
+- If review benefits from an import sample, use an actual exported .redbuild from the final app with nonpersonal sample data. No fabricated JSON sample is supplied here.
+- A silent in-app onboarding movie is not automatically a conforming App Store preview. No store preview is required for this preparation package.

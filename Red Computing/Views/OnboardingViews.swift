@@ -1,3 +1,5 @@
+// Composes the welcome, tour, and guided-build screens from onboarding presentation state.
+
 import SwiftUI
 
 struct OnboardingPresentationView: View {
@@ -21,6 +23,8 @@ struct OnboardingPresentationView: View {
                             Text(page.title).font(.largeTitle.bold()).accessibilityAddTraits(.isHeader)
                                 .accessibilityFocused($headingFocused)
                             Text(page.text).font(.body)
+                            // A new page identity gives its media a fresh view lifetime, canceling the
+                            // previous page's tasks and releasing that page's player.
                             OnboardingMediaView(page: page).id(page.id)
                             Text("Page \(onboarding.pageIndex + 1) of \(OnboardingPage.pages.count)")
                                 .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
@@ -125,6 +129,8 @@ private struct OnboardingWelcomeView: View {
             Button("Explore Red Computing", action: onboarding.finishWelcome)
                 .buttonStyle(WorkshopButtonStyle(prominent: true))
         }
+        // The task identity changes with scene phase or Reduce Motion mode, canceling
+        // an obsolete delay. The static mode below never schedules automatic advancement.
         .task(id: reduceMotion ? nil : scenePhase) {
             // Motion preference changes cancel an in-flight automatic transition as well.
             guard scenePhase == .active else { return }

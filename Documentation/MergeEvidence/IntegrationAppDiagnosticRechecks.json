@@ -1,0 +1,56 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/Views/GPULearningView.swift",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/Views\\/GPULearningView.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/ViewModels/GPULearningViewModel.swift",
+      "data": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"type\":\"error\",\"data\":\"Failed to retrieve diagnostics for 'Red Computing\\/Red Computing\\/ViewModels\\/GPULearningViewModel.swift': The operation couldn’t be completed. (SourceEditor.SourceEditorCallableDiagnosticError error 5.)\"}"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "data": {
+        "content": "No issues found in 'Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift'.",
+        "diagnosticsCount": 0,
+        "filePath": "Red Computing/Red Computing/ViewModels/BuildTransferViewModel.swift",
+        "success": true
+      }
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "filePath": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+      "data": {
+        "content": "Current issues in 'Red Computing/Red Computing/Views/GuideDestinationView.swift' (2 total):\n\n1. [Error] [Line: 17] Cannot find 'GPULearningView' in scope\n2. [Error] [Line: 19] Cannot find 'GPULearnCatalogView' in scope\n",
+        "diagnosticsCount": 2,
+        "filePath": "Red Computing/Red Computing/Views/GuideDestinationView.swift",
+        "success": true
+      }
+    }
+  }
+]

@@ -1,3 +1,5 @@
+// Exercises tab and guide navigation while checking that build editing state is preserved.
+
 import XCTest
 import XCUIAutomation
 
@@ -128,14 +130,38 @@ final class NavigationUITests: XCTestCase {
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Ryzen 5 7600")).firstMatch.tap()
     }
 
+    func testGPUIndexLearningCatalogAndCanonicalShortcut() {
+        app.launch()
+        tab("Compare")
+        capture("Merged comparison overview")
+        let index = app.staticTexts["Average relative performance · RTX 4060 = 100 · not FPS"]
+        reveal(index)
+        XCTAssertTrue(index.isHittable)
+        capture("Merged comparison relative index")
+        let learning = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "Learn why.")).firstMatch
+        reveal(learning)
+        learning.tap()
+        XCTAssertTrue(app.navigationBars["Learn about GPUs"].waitForExistence(timeout: 5))
+        capture("Merged GPU learning")
+        tap("Browse the GPU catalog")
+        XCTAssertTrue(app.navigationBars["GPU catalog"].waitForExistence(timeout: 5))
+        tab("My Builds")
+        jump("Resources")
+        tap("openCompareTab")
+        XCTAssertTrue(app.navigationBars["Compare"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["Resolution: 1440p"].isHittable)
+        XCTAssertFalse(app.navigationBars["GPU catalog"].exists)
+        capture("Index and nested GPU routes return to canonical comparison")
+    }
+
     func testCompareShortcutRetainsControlsAndDirtyBuildContext() {
         app.launch()
         chooseCPU()
         tab("Compare")
         tap("Resolution: 1440p")
         app.buttons["4K"].firstMatch.tap()
-        tap("Highlight GPU: RTX 4070 Super")
-        app.buttons["RTX 4090"].firstMatch.tap()
+        tap("Highlight GPU: GeForce RTX 4070 SUPER")
+        app.tapComparisonMenuOption("GeForce RTX 4090")
         article("Read a rasterization chart")
         tab("My Builds")
         XCTAssertTrue(app.buttons["Ryzen 5 7600"].firstMatch.exists)
@@ -143,7 +169,7 @@ final class NavigationUITests: XCTestCase {
         tap("openCompareTab")
         XCTAssertTrue(app.navigationBars["Compare"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["Resolution: 4K"].isHittable, "Explicit shortcut reveals retained controls")
-        XCTAssertTrue(app.buttons["Highlight GPU: RTX 4090"].isHittable)
+        XCTAssertTrue(app.buttons["Highlight GPU: GeForce RTX 4090"].isHittable)
         capture("Compare shortcut reveals retained controls")
         tab("My Builds")
         XCTAssertTrue(app.buttons["openCompareTab"].isHittable, "Originating scroll position should remain")
@@ -199,7 +225,7 @@ final class NavigationUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Start with the platform"].exists)
         back()
         XCTAssertEqual(input.value as? String, "platform")
-        XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 1 of 4 articles")
+        XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 1 of 5 articles")
         XCTAssertEqual(app.navigationBars.buttons["Getting Started"].label, "Getting Started")
         capture("Learn query retained")
     }

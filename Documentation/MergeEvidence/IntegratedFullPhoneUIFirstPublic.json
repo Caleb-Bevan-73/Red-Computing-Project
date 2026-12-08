@@ -1,0 +1,89 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceId": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName": "Red Computing Accessibility iPhone Disposable",
+        "modelName": "iPhone 17e",
+        "osBuildNumber": "24B8117",
+        "osVersion": "27.2",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 5,
+      "passedTests": 44,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "Red ComputingAccessibilityTests \u00b7 Built with macOS 27.2.1",
+  "expectedFailures": 0,
+  "failedTests": 5,
+  "finishTime": 1796713232.084,
+  "passedTests": 44,
+  "result": "Failed",
+  "runtimeWarnings": [],
+  "skippedTests": 0,
+  "startTime": 1796709270.327,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "XCTAssertTrue failed",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 22,
+      "testIdentifierString": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testArticleAccessibilityAudit",
+      "testName": "testArticleAccessibilityAudit()"
+    },
+    {
+      "failureText": "Contrast failed",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 24,
+      "testIdentifierString": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testCompareAccessibilityAudit",
+      "testName": "testCompareAccessibilityAudit()"
+    },
+    {
+      "failureText": "Failed to tap \"GeForce RTX 4090\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"GeForce RTX 4090\" IN identifiers'`, given input App element pid: 75927\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 7,
+      "testIdentifierString": "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext",
+      "testName": "testCompareShortcutRetainsControlsAndDirtyBuildContext()"
+    },
+    {
+      "failureText": "Failed to tap \"2026 published raster table\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"2026 published raster table\" IN identifiers'`, given input App element pid: 85753\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 44,
+      "testIdentifierString": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks",
+      "testName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()"
+    },
+    {
+      "failureText": "Failed to tap \"2026 published raster table\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"2026 published raster table\" IN identifiers'`, given input App element pid: 85819\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail.",
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": 45,
+      "testIdentifierString": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "testIdentifierURL": "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes",
+      "testName": "testLargestTextInputsClearAndKeyboardAcrossScopes()"
+    }
+  ],
+  "title": "Test - Red ComputingAccessibilityTests",
+  "topInsights": [
+    {
+      "category": "Common Failures",
+      "impact": "20% of failures",
+      "text": "2 runs of 1 test failed with Contrast failed"
+    },
+    {
+      "category": "Longest Test Runs",
+      "impact": "18% of duration",
+      "text": "2 longest test runs with outlier durations exceeding 309.47s (three standard deviations)"
+    }
+  ],
+  "totalTestCount": 49
+}

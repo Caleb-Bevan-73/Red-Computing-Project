@@ -1,3 +1,5 @@
+// Validates portable build files and preserves supported unknown fields without executing them.
+
 import Foundation
 
 /// Public wire format, deliberately independent of private workspace envelopes.
@@ -6,6 +8,7 @@ nonisolated enum BuildTransferCodec {
     static let maximumRetentionBytes = 196_608
     private static let reserved = ["format", "version", "sourceAppVersion", "exportedAt", "name", "components", "requiredFeatures"]
 
+    /// Checks resource limits before decoding and rejects required features this app cannot honor.
     static func decode(_ data: Data) throws -> PortableBuild {
         do {
             var guarder = try TransferJSONGuard(data: data)
@@ -26,6 +29,8 @@ nonisolated enum BuildTransferCodec {
             }
             try validate(entries)
             guard entries.contains(where: \.hasSelection) else { throw BuildTransferError.empty }
+            // Known control fields are regenerated on export. Keep only unfamiliar root
+            // fields here so sender metadata cannot overwrite the format, name, or selections.
             let extras = root.filter { !reserved.contains($0.key) }
             let retention = TransferRetention(rootFields: extras, entries: entries)
             try validateRetention(retention, reservingExportRoom: true)
@@ -48,6 +53,8 @@ nonisolated enum BuildTransferCodec {
             if let slot = entry.fields["slot"], slot != .string("primary") { throw BuildTransferError.unsupported }
             if let required = entry.fields["requiredFeatures"], required != .array([]) { throw BuildTransferError.unsupported }
             guard let productValue = entry.fields["product"] else { throw BuildTransferError.malformed }
+            // A null product is an explicitly empty slot. Every other product value
+            // must expose a valid namespace and ID; a name hint alone is never a selection.
             if productValue != .null {
                 guard let namespace = entry.namespace, identifier(namespace, category: true),
                       let id = entry.productID, identifier(id, category: false) else { throw BuildTransferError.malformed }
@@ -69,6 +76,7 @@ nonisolated enum BuildTransferCodec {
             && !name.unicodeScalars.contains { CharacterSet.controlCharacters.contains($0) }
     }
 
+    /// Maps only this catalog's identifiers into editable selections; foreign references remain retained data.
     static func configuration(from document: PortableBuild) -> BuildConfiguration {
         var configuration = BuildConfiguration()
         for entry in document.retention.entries {
@@ -93,6 +101,8 @@ nonisolated enum BuildTransferCodec {
             // Foreign references stay read-only until the user explicitly changes this category.
             if let index, entries[index].namespace != nil,
                entries[index].namespace != PortableBuild.catalogNamespace, id.isEmpty { continue }
+            // Start from the original entry and update only fields this version owns.
+            // Rebuilding it from scratch would silently strip optional future extensions.
             var fields = index.map { entries[$0].fields } ?? [:]
             fields["category"] = .string(kind.transferID)
             if id.isEmpty { fields["product"] = .null; fields.removeValue(forKey: "nameHint") }
@@ -117,12 +127,15 @@ nonisolated enum BuildTransferCodec {
         root["requiredFeatures"] = .array([])
         root["components"] = .array(entries.map { .object($0.fields) })
         let encoder = JSONEncoder()
+        // Stable key ordering makes exported files easier to inspect and compare.
+        // It changes presentation of JSON, not which retained fields are included.
         encoder.outputFormatting = [.sortedKeys, .withoutEscapingSlashes]
         let data = try encoder.encode(TransferJSON.object(root))
         _ = try decode(data) // The app never exports something its own bounded reader rejects.
         return data
     }
 
+    /// Budgets unknown metadata separately so later edits to known components can still be exported.
     static func validateRetention(_ retention: TransferRetention, reservingExportRoom: Bool = false) throws {
         try validate(retention.entries)
         guard !retention.rootFields.keys.contains(where: reserved.contains) else { throw BuildTransferError.malformed }
@@ -130,6 +143,8 @@ nonisolated enum BuildTransferCodec {
         // Budget opaque content separately from the six bounded known controls.
         // Adding a selected known product/name must not exhaust its own import budget.
         var optionalEntries = retention.entries.map { entry -> TransferJSON in
+            // An unsupported category is entirely opaque and counts in full. For known
+            // categories below, remove only the bounded fields this app can regenerate.
             guard PartKind.transferKind(entry.category) != nil else { return .object(entry.fields) }
             var fields = entry.fields
             fields.removeValue(forKey: "category")

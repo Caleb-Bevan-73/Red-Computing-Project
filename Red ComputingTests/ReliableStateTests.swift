@@ -1,3 +1,5 @@
+// Checks workspace state transitions under delayed saves, failures, conflicts, and recovery.
+
 import Foundation
 import Testing
 @testable import Red_Computing

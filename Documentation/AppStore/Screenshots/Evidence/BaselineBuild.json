@@ -1,0 +1,24 @@
+{
+  "commit": "ab18029a87c0103eeedd08db05b54bb0a2be922c",
+  "source": "git archive exact committed snapshot; isolated build",
+  "buildLog": "/tmp/red-appstore-baseline-build.log",
+  "buildResult": "BUILD SUCCEEDED",
+  "app": "/tmp/red-appstore-baseline-derived/Build/Products/Debug-iphonesimulator/Red Computing.app",
+  "version": "1.0",
+  "build": "1",
+  "bundleIdentifier": "com.red-apps.red-computing",
+  "files": {
+    "Info.plist": {
+      "sha256": "adaaf61eca2c44e0132549f37b0091b3b0c62f7fdb98fefb535de3e2b1f3bfda",
+      "mtime": 1796707348.2740846
+    },
+    "Red Computing": {
+      "sha256": "b2be5ee53646b2d000ff9aa5dc5714860c9821aa1042cf0af4545b1570c17807",
+      "mtime": 1796707365.741298
+    },
+    "Red Computing.debug.dylib": {
+      "sha256": "6949d42eb4b76c1161ac67edddeaba52968978c367c4000b397ceaffb94f4270",
+      "mtime": 1796707365.6958847
+    }
+  }
+}

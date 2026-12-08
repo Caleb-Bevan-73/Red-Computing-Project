@@ -1,0 +1,53 @@
+Red Computing — privacy, age rating and compliance answer worksheet
+2026-12-08 — PROPOSED ANSWERS; not declarations entered in App Store Connect
+
+Evidence and scope
+Read current privacy manifest, app link/sharing references, BuildTransferFiles, BuildShareSnapshot, saved-build UI and source ownership. Existing repair report records manifest packaging checks on earlier archives. The working tree is concurrently being merged, so repeat the final dependency/entitlement/source and archive checks. A string search is not a complete network audit. Website hosting and support operations are not configured and must not be invented.
+
+APP PRIVACY
+Proposed app answer: Data Not Collected, conditional on final behavior and publisher confirmation. Inspected implementation stores workspace and onboarding state locally, offers explicit file sharing/import and external reference links, and the source scan found no analytics/tracking/network-client or advertising SDK implementation. Check all final dependencies, Apple-service data accessed by the developer, and any future diagnostics before saving this answer.
+
+Apple defines collection in terms of off-device transmission and developer/partner access. Local builds alone do not establish collection. A required-reason privacy manifest is a separate declaration; it does not create a policy URL or complete the store questionnaire.
+Source: https://developer.apple.com/app-store/app-privacy-details/
+
+PrivacyInfo.xcprivacy currently declares tracking false, no collected-data types, UserDefaults reason CA92.1 and file-timestamp reason C617.1. Recheck these against the final archive and its generated privacy report. Do not add ATT prompts or new permissions merely to fill a checklist when the app has no corresponding access.
+
+Publisher questions: Does the publisher receive or retain app analytics/crash data through Apple services, operate any linked service, use any SDK not in this tree, or collect user information beyond voluntary support email? Explain those practices before finalizing the app disclosure and public policy. Website access logs and support email need accurate disclosure on the policy page even where they are outside the app's App Privacy scope.
+
+Policy workflow: confirm publisher/contact/hosting practices; finalize WebsiteDraft/privacy.html; publish a stable public HTTPS page; test the link while signed out on a device; add the same URL to App Store Connect > App Privacy and an easy-to-find in-app link. That app link is currently missing in the source inspected here.
+Source: https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy
+
+AGE RATING — provisional field-by-field facts
+In-app controls: no parental controls or age assurance found. Do not mark either as supported merely because the operating system has them.
+Capabilities: no in-app advertising, direct chat, or public social/community feed found. Local build titles and system sharing are present; evaluate any user-generated-content wording against Apple's exact current examples rather than treating an imported file as a public content service.
+Unrestricted web access: proposed No for the inspected implementation, which uses selected external links rather than an embedded general browser. Recheck final navigation and link handling.
+Health/medical/wellness: no such advice or functions identified.
+Sexual/nudity/profanity/horror/alcohol/tobacco/drugs/weapons/violence: proposed None for the inspected PC planning text and artwork; inspect all final guides, screenshots, movies, third-party content and imported-content display before answering. A game title in benchmark context is not itself a gameplay scene; assess actual displayed content.
+Gambling/simulated gambling/contests/loot boxes: none identified.
+Made for Kids: do not elect without an explicit product decision and separate requirements review. Educational PC guides alone do not establish Kids-category eligibility.
+Let Apple's questionnaire calculate the global/regional rating; no final rating is asserted here. Read the question examples in the live UI and adjust to actual final content.
+Sources:
+https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating
+https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
+
+EXPORT COMPLIANCE
+The existing project declares no non-exempt encryption. The inspected app uses system facilities, not a discovered custom cryptographic implementation. Revalidate dependencies and follow App Store Connect's actual encryption questions. Apple's documentation says operating-system-only encryption does not need App Store Connect encryption documentation. This does not independently establish all legal export obligations or excuse a false declaration.
+Sources:
+https://developer.apple.com/help/app-store-connect/reference/app-information/export-compliance-documentation-for-encryption
+https://developer.apple.com/help/app-store-connect/manage-app-information/determine-and-upload-app-encryption-documentation
+
+BUSINESS AND REGIONAL ANSWERS
+No IAP/subscription/payment implementation found. Launch price is still unprovided. If Digital Goods and Services questions appear, read the actual wording: do not equate no IAP with no digital goods consumed. No paid feature/unlock/subscription flow was identified, but the owner must confirm actual distribution model and answer the live form. EU answers may lock for twelve months; never invent a selection to get past the form.
+Source: https://developer.apple.com/help/app-store-connect/manage-app-information/complete-the-digital-goods-and-services-questionnaire
+
+For EU distribution, David/the publisher must determine trader status and provide the required verified information; free pricing alone does not decide it. Territories, legal identity and status have not been supplied.
+Source: https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements
+
+If the account asks about regulated medical-device functionality, no medical function is identified in this PC-planning app. Recheck final content before answering; do not import unrelated regional authorizations merely to populate a field. Other region-specific forms depend on selected territories and actual app functions.
+
+For paid download or IAP, David as Account Holder must complete the Paid Apps Agreement and applicable business/tax/banking setup. Admin access does not allow signing that agreement. Do not enter bank/tax details in chat.
+Source: https://developer.apple.com/help/app-store-connect/manage-agreements/sign-and-update-agreements/
+
+ACCESSIBILITY DECLARATIONS
+Do not translate historical automated audit passes into whole-app support claims. Prior records retain human VoiceOver/Voice Control/device and broader-layout limits; new comparison UI needs fresh evaluation. Labels are currently voluntary according to the reviewed overview. Indicate support only after all common tasks meet the per-device criteria, including new screens and imported content. No labels changed here.
+Source: https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/

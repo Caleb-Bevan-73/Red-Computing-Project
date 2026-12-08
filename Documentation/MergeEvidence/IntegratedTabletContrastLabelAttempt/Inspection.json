@@ -1,0 +1,84 @@
+{
+  "sourceResultBundle": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.08_02-50-22--0500.xcresult",
+  "testIdentifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+  "finding": "Full-appPNG3519B\u2026 and both element crops show native Chart scope row fully visible, explicit semantic primary label rendered black. Fullrowcrop includes textleft, nativechevronright and large blankmiddle; no visible focusoverlay, keyboard,popup or tabbarocclusion. Audit failure still recorded; artifacts do not reveal whether underlying algorithm targets text, chevron or emptyrowspace. No audit rootcause established or waiver.",
+  "pixelSampleEvidence": {
+    "crop": "C50A49F3-0F4F-4BBC-8735-16C98A5F8149.png",
+    "size": [
+      1524,
+      56
+    ],
+    "method": "Decode native PNG RGBsamples without altering image; count colors in left300pixels and right39pixels acrossallrows",
+    "leftTextRegion": {
+      "background245245245": 14989,
+      "black000": 755
+    },
+    "rightChevronRegion": {
+      "background245245245": 2030,
+      "black000": 64
+    },
+    "limitation": "Sample counts verify visibleblackglyphs/background, not nativeaccessibilityauditalgorithm or wholeappcontrastcompliance."
+  },
+  "files": [
+    {
+      "file": "2B010475-EAB5-42B0-BFD3-A655EDCF2D34.png",
+      "sha256": "505a16cf4327ea42a804ea435cae926465cc1d4259b36568fc3fc25ea80e33ae",
+      "width": 1524,
+      "height": 56,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "3519B47F-5B87-45D0-8B83-CEFF521C6E0B.png",
+      "sha256": "38d9b44aac13685c0a099e8388b4eeea6ddd3cf12be10df6ea7df8fdb057ad43",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "5D110A1A-4D42-4634-B59D-C545504494D2.png",
+      "sha256": "38d9b44aac13685c0a099e8388b4eeea6ddd3cf12be10df6ea7df8fdb057ad43",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "8671FD4B-3DCA-487D-A27D-64E9C0B78DB5.txt",
+      "sha256": "750caeaf494995db0894f4ca89fc118f4ac317e388ae2f72f09d741e4f5233e3"
+    },
+    {
+      "file": "A9CF9ECB-B5C6-4194-8711-4C98ED803A74.png",
+      "sha256": "38d9b44aac13685c0a099e8388b4eeea6ddd3cf12be10df6ea7df8fdb057ad43",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "C50A49F3-0F4F-4BBC-8735-16C98A5F8149.png",
+      "sha256": "505a16cf4327ea42a804ea435cae926465cc1d4259b36568fc3fc25ea80e33ae",
+      "width": 1524,
+      "height": 56,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "D5C130BC-C8E1-4786-9AE3-407C5AE39061.png",
+      "sha256": "38d9b44aac13685c0a099e8388b4eeea6ddd3cf12be10df6ea7df8fdb057ad43",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "ED1C1962-C593-4CC4-A493-50F4EF9C4EE2.txt",
+      "sha256": "750caeaf494995db0894f4ca89fc118f4ac317e388ae2f72f09d741e4f5233e3"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "e9a4a6c621c1277dbe4126fdd34d2c5262360f3cce3a31befa7097ab32ffe88d"
+    }
+  ]
+}

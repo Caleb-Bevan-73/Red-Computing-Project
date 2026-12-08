@@ -1,3 +1,5 @@
+// Composes the build editor, saved builds, and guidance around the authoritative workspace view model.
+
 import SwiftUI
 import Accessibility
 
@@ -12,6 +14,8 @@ struct MyBuildsView: View {
     @State private var namingSheetVisible = false
 
     private func destinationBinding(for route: BuildEditorDestination) -> Binding<Bool> {
+        // Project the parent's binding through its typed destination subscript.
+        // Every picker/guide route therefore uses the same mutual-exclusion rule.
         $editorNavigation[dynamicMember: \.[presenting: route]]
     }
 
@@ -142,6 +146,8 @@ struct MyBuildsView: View {
     }
 
     private func announceCompletion() {
+        // A successful save can arrive before its sheet finishes dismissing. Wait
+        // until the editor owns focus, and use the feedback ID to announce completion only once.
         guard !namingSheetVisible, !viewModel.showingNamePrompt, !viewModel.showingUnsavedChanges,
               let feedback = viewModel.operationFeedback, feedback.id != announcedFeedbackID else { return }
         announcedFeedbackID = feedback.id

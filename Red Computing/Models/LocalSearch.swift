@@ -1,3 +1,5 @@
+// Prepares searchable fields and ranks matches while preserving the original order of ties.
+
 import Foundation
 
 /// Display strings are never replaced by these internal, locale-specific values.
@@ -32,12 +34,15 @@ nonisolated struct SearchRecord<Item> {
         self.fields = self.primary + fields.map { SearchText.normalize($0, locale: locale) }
     }
 
+    /// Requires every query term, but allows different terms to match different approved fields.
     func matches(_ query: SearchQuery) -> Bool {
         query.terms.allSatisfy { term in fields.contains { $0.contains(term) } }
     }
 
     func relevance(to query: SearchQuery) -> Int? {
         guard matches(query) else { return nil }
+        // A complete primary-field match ranks first, then a primary substring, then
+        // matches across broader fields. Every bucket has already satisfied all query terms.
         if query.isEmpty || primary.contains(query.phrase) { return 0 }
         if primary.contains(where: { $0.hasPrefix(query.phrase) || $0.contains(query.phrase) }) { return 1 }
         return 2

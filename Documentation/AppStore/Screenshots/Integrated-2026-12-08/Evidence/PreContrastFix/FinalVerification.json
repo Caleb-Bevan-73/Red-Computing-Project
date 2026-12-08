@@ -1,0 +1,31 @@
+{
+  "recordedAtUTC": "2026-12-08T07:43:37.007410+00:00",
+  "sourceFilesChecked": 98,
+  "sourceMismatches": [],
+  "rootInfoPlistStillMatches": true,
+  "candidateChecks": [
+    {
+      "file": "iPhone-Medium/02-gpu-learning.png",
+      "candidateHashMatchesManifest": true,
+      "originalBytesEqual": true
+    },
+    {
+      "file": "iPhone-Medium/01-merged-relative-index.png",
+      "candidateHashMatchesManifest": true,
+      "originalBytesEqual": true
+    },
+    {
+      "file": "iPad-13/02-gpu-learning.png",
+      "candidateHashMatchesManifest": true,
+      "originalBytesEqual": true
+    },
+    {
+      "file": "iPad-13/01-merged-relative-index.png",
+      "candidateHashMatchesManifest": true,
+      "originalBytesEqual": true
+    }
+  ],
+  "runtimeAppAndProjectStillMatchFreeze": true,
+  "testSourceNote": "Root added only3keepAlways screenshot calls to existing NavigationUITests; app/project fingerprint excludes test Swift source and remains unchanged.",
+  "tabletMCPBundleCopyLimitation": "ActionArtifacts copy lacked Info.plist; public export succeeded from original DerivedData result bundle; actual original path recorded per tablet image."
+}

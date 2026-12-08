@@ -1,0 +1,24 @@
+Red Computing — App Store submission preparation
+2026-12-07 — Initial submission intake; not submitted
+
+Objective
+Help the owner prepare and submit Red Computing to the App Store while preserving approved project rules and MVVM.
+
+Starting evidence
+Read Documentation/PublishReadiness.txt and Documentation/MergeStatus.txt. Concurrent code-merger owns ongoing repairs/tests; do not duplicate or overwrite that work. Existing records report unsigned and development-signed Release archives and privacy-manifest packaging checks. This turn has not independently rerun those checks. Development signing is not App Store distribution validation.
+
+Submission sequence / open items
+1. Establish intended Apple Developer team, enrollment/account access and whether an App Store Connect app record already exists. Existing local signing identity does not establish intended ownership.
+2. Confirm release scope and resolve D1-D3 in MergeStatus before calling all contributor work complete. Track owning repair task's final UI/diagnostic results rather than replacing its work.
+3. Verify final release candidate, physical-device behavior and supported OS/device scope. Existing recorded minimum is iOS27.2; preserve unless explicitly changed.
+4. Confirm rights to bundled benchmark/catalog/media content and accuracy of product claims. Provenance alone is not proof of redistribution permission.
+5. Prepare actual store metadata, screenshots, privacy policy/support links, privacy disclosures, age rating, pricing/availability, export-compliance answers and review contact/notes from verified behavior and owner input.
+6. Validate App Store distribution archive/signing, upload intended build, inspect processing and test through TestFlight as appropriate. Do not equate a development-signed archive with App Store validation.
+7. Complete App Store Connect submission and review steps with the owner, retaining concrete version/build/team and results. No upload, account change or submission performed at intake.
+
+Research
+Apple App Review Guidelines, Before You Submit: https://developer.apple.com/app-store/review/guidelines/ — working app, compatible-device testing, complete accurate metadata, review access/contact and non-obvious-feature notes. Read relevant introductory/pre-submission text, not an exhaustive compliance audit. Two App Store Connect help page fetches failed; no claim their contents were verified. Continue targeted official research as each step is reached.
+
+2026-12-08 update: Owner confirms David active membership, user Admin and existing Red Computing record. These supersede original account-intake unknowns. Current preparation pack starts at Documentation/AppStore/README.txt; RequirementsAndStatus and screenshot report retain final-versus-baseline boundaries. Authenticated account contents, real URLs/contact/publisher details, pricing/territories, final merge policies/rights and final distribution validation remain pending. No upload/submission performed.
+
+2026-12-08 closing preparation: Documentation/AppStore/index.html/README.txt and local RedComputing-AppStorePreparation-2026-12-08.zip are the current deliverables.8native baseline candidates verified, final-source recapture pending; no Connect upload/submission. Newer history already resolves D1-D3, no need to ask again. Final integration proof, actual URLs/contact/hosting/business/rights data and distribution validation remain. See PackVerification.json, screenshot manifest/report and RequirementsAndStatus.txt.

@@ -1,0 +1,15 @@
+{
+  "appAndProjectFilesCompared": 98,
+  "mismatches": [],
+  "temporaryProject": "/tmp/red-integrated-capture-project-2026-12-08",
+  "automation": "IntegratedStoreCaptureTests.swift.txt",
+  "automationSHA256": "ee49087e8ca4f27e9bf5b26959ce6ee46de8faa83cadb26689da41b4ce2a9ddb",
+  "method": "Public XCUIAutomation tap/scroll and XCUIScreen.main native screenshot attachments; app source unchanged",
+  "reason": "Nonworkspace MCP device session cannot connect despite public boot/install/launch success.",
+  "additionalBuildInput": {
+    "path": "BuildTransfer-Info.plist",
+    "sha256": "69fa88f00e47ce010adea446fa16fe992cb722ed1fbd56a458eb0b0cff3e7959",
+    "copiedExact": true
+  },
+  "initialTemporaryBuildFailure": "Missing root BuildTransfer-Info.plist when copying app/project directories; corrected by copying exact original root build input; no app code defect."
+}

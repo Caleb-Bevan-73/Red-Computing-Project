@@ -1,3 +1,5 @@
+// Defines tab, guide, and editor-section destinations independently of their SwiftUI presentation.
+
 import Foundation
 
 nonisolated enum WorkspaceTab: String, Hashable {
@@ -7,6 +9,9 @@ nonisolated enum WorkspaceTab: String, Hashable {
 /// IDs identify destinations; routes never own a second mutable build or article.
 nonisolated struct GuideDestination: Hashable {
     let id: String
+
+    static let gpuLearning = Self(id: "gpu-learning")
+    static let gpuCatalog = Self(id: "gpu-catalog")
 }
 
 nonisolated enum BuildSection: String, CaseIterable, Identifiable {

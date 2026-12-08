@@ -1,3 +1,5 @@
+// Checks typed component compatibility rules and selection behavior for complete and incomplete builds.
+
 import Foundation
 import Testing
 @testable import Red_Computing

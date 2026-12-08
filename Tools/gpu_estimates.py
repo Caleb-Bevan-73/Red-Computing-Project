@@ -19,7 +19,11 @@ def add_estimates(catalog, measurements, raw):
                 low=None,sourceURL='https://www.tomshardware.com/pc-components/gpus/intel-arc-b580-review-the-new-usd249-gpu-champion-has-arrived/4',
                 estimated=True,context='Estimated · measured Arc game-suite ratio',
                 estimateMethod='Measured 17-game GPU/B580 ratio scaled to the current B580 result. Game suites differ; this projection is not a direct current-suite measurement.'))
+    # Despite this historical variable name, the snapshot also includes the
+    # explicitly labeled Arc projections above; their estimation flags are retained.
     measured = list(measurements)
+    # Freeze the input pool so predictions added below cannot become their own
+    # training peers during the same pass.
     def usable(g):
         return all(isinstance(g.get(k), (int, float)) and g[k] > 0 for k in ('fp32', 'memoryBandwidth'))
     def predict(target, anchors):
@@ -32,6 +36,8 @@ def add_estimates(catalog, measurements, raw):
             if not (0.125 <= compute <= 8 and 0.125 <= bandwidth <= 8):
                 continue
             distance = abs(math.log(compute)) + abs(math.log(bandwidth))
+            # Log distance treats a ratio and its reciprocal equally. The
+            # exponents are modeling assumptions, not measured hardware laws.
             scale = compute ** 0.6 * bandwidth ** 0.4
             # A conservative capacity penalty, not a claim that VRAM determines speed.
             if target.get('memorySize') and source.get('memorySize'):
@@ -41,6 +47,8 @@ def add_estimates(catalog, measurements, raw):
         nearest = candidates[:3]
         if not nearest:
             return None
+        # The offset keeps an exact specification-ratio match finite. Normalize
+        # by the total weight so the result remains a weighted average of peers.
         weights = [1 / (0.2 + c[0]) for c in nearest]
         value = sum(c[1] * w for c, w in zip(nearest, weights)) / sum(weights)
         # Keep a weaker-on-all-inputs estimate below a measured peer. This is a
@@ -72,6 +80,8 @@ def add_estimates(catalog, measurements, raw):
                     continue
                 value, names = prediction
                 if gpu['id'] in direct_ids:
+                    # Predict a known GPU without using itself as an anchor;
+                    # collect error for validation instead of replacing its score.
                     actual = next(m['value'] for m in direct if m['gpuID'] == gpu['id'])
                     errors.append(abs(value / actual - 1))
                     continue
@@ -107,6 +117,8 @@ def add_estimates(catalog, measurements, raw):
                     resolution=resolution, configuration='Standard', context='Estimated · historical game-suite projection',
                     low=None, sourceURL='https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html', estimated=True,
                     estimateMethod=f'Historical raster result {source["value"]} × {factor:.3f}; median ratio of {len(shared)} exact {vendor.upper()} GPUs measured in both suites at {resolution}. Assumes this vendor-wide relationship extends to older architectures; game compatibility and driver differences may invalidate it. '+(source.get('estimateMethod') or 'Historical input is measured.')))
+                # Later filling stages must see this slot as occupied too, so
+                # they cannot append a second projection for the same conditions.
                 existing.add(identity)
     # Older source tables sometimes publish only 1080p. Project missing higher
     # resolutions using a disclosed vendor-wide measured resolution ratio.

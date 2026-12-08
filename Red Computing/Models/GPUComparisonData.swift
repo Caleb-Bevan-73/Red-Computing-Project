@@ -1,6 +1,9 @@
+// Loads and validates bundled GPU records, studies, and measurements from read-only SQLite.
+
 import Foundation
 import SQLite3
 
+/// Groups consumer desktop, consumer laptop, and professional hardware for browsing.
 enum GPUCategory: String, Codable, CaseIterable, Identifiable {
     case desktop, laptop, workstation
     var id: String { rawValue }
@@ -27,6 +30,7 @@ enum GPUWorkload: String, Codable, CaseIterable, Identifiable {
     }
 }
 
+/// Identifies a hardware variant independently of the tests that happen to include it.
 struct GPURecord: Codable, Identifiable {
     let id: String
     let name: String
@@ -51,6 +55,7 @@ struct GPURecord: Codable, Identifiable {
     }
 }
 
+/// Describes one test's units and conditions; scores from different studies are not interchangeable.
 struct GPUStudy: Codable, Identifiable {
     let id: String
     let mode: GPUWorkload
@@ -66,6 +71,7 @@ struct GPUStudy: Codable, Identifiable {
     let published: String
 }
 
+/// Stores one result and its provenance, including whether it is an estimate.
 struct GPUMeasurement: Codable, Identifiable {
     let id: String
     let gpuID: String
@@ -80,6 +86,7 @@ struct GPUMeasurement: Codable, Identifiable {
     var estimateMethod: String? = nil
 }
 
+/// Joins a measurement to its hardware record for chart and ranking presentation.
 struct GPUComparisonPoint: Identifiable {
     let gpu: GPURecord
     let measurement: GPUMeasurement
@@ -113,6 +120,7 @@ struct GPUComparisonDataset {
         return try load(databaseURL: url)
     }
 
+    /// Opens the bundled schema read-only, reconstructs ordered study options, and validates relationships.
     static func load(databaseURL: URL) throws -> GPUComparisonDataset {
         var database: OpaquePointer?
         guard sqlite3_open_v2(databaseURL.path, &database, SQLITE_OPEN_READONLY, nil) == SQLITE_OK else {
@@ -125,6 +133,8 @@ struct GPUComparisonDataset {
             guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else {
                 throw DataError.invalidData
             }
+            // Finalize the prepared statement on success or throw, before the enclosing
+            // database closes. Each step below advances this statement's row cursor.
             defer { sqlite3_finalize(statement) }
             var result: [[String: Any]] = []
             var status = sqlite3_step(statement)
@@ -135,17 +145,22 @@ struct GPUComparisonDataset {
                     switch sqlite3_column_type(statement, column) {
                     case SQLITE_INTEGER:
                         let value = sqlite3_column_int64(statement, column)
+                        // SQLite stores these flags as integers; Codable expects JSON booleans.
                         if name == "mobile" || name == "aggregate" || name == "estimated" { row[name] = value != 0 }
                         else { row[name] = value }
                     case SQLITE_FLOAT: row[name] = sqlite3_column_double(statement, column)
                     case SQLITE_TEXT:
                         if let text = sqlite3_column_text(statement, column) { row[name] = String(cString: text) }
+                    // SQL NULL contributes no dictionary value, allowing optional Codable
+                    // properties to stay nil instead of replacing unknown specifications with zero.
                     default: break
                     }
                 }
                 result.append(row)
                 status = sqlite3_step(statement)
             }
+            // No more rows is success only when SQLite reports DONE. An I/O or query
+            // error must reject the load rather than return a plausible-looking partial catalog.
             guard status == SQLITE_DONE else { throw DataError.invalidData }
             return result
         }
@@ -173,6 +188,7 @@ struct GPUComparisonDataset {
         return data
     }
 
+    /// Rejects duplicate IDs, dangling references, invalid scores, and unsupported test conditions.
     func validate() throws {
         let gpuIDs = Set(catalog.map(\.id))
         let studyIDs = Set(studies.map(\.id))
@@ -181,6 +197,8 @@ struct GPUComparisonDataset {
               Set(measurements.map(\.id)).count == measurements.count else {
             throw DataError.invalidData
         }
+        // The uniqueness check above must run first: this initializer assumes unique
+        // keys. The map then lets every measurement validate against its exact study.
         let studyMap = Dictionary(uniqueKeysWithValues: studies.map { ($0.id, $0) })
         for measurement in measurements {
             guard gpuIDs.contains(measurement.gpuID),

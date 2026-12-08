@@ -1,0 +1,46 @@
+{
+  "bundle": "Test-Red ComputingAccessibilityTests-2026.12.08_00-54-30--0500.xcresult",
+  "scope": "Selected original failed-run artifacts; not final screenshots or distribution evidence. Agent inspected all listed failure contexts; root independently viewed CompareBeforeExposure.",
+  "files": [
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/60AC8AF7-B4FD-4339-BDAA-376BB32A55B7.txt",
+      "file": "DefaultHighlightMenuHierarchy.txt",
+      "sha256": "a23d1366fdeda4e99cf6a227ca8769a72f72126472233c1981d2f283f5a46f64"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/3D0BDB38-EEC0-4636-9A42-4EA0C21F7B39.txt",
+      "file": "AX5FilterSuiteMenuHierarchy.txt",
+      "sha256": "5d58688e2a4a41d2d753b49ad11d0843e19c46c144497fd9ed9ca203584c5b0a"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/F85B5727-802A-4381-8117-04B7CF7A9973.txt",
+      "file": "AX5InputsSuiteMenuHierarchy.txt",
+      "sha256": "b49363f0c120c814856797789e8816f4f008c35bc5789059784324af558692f5"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/EC4C64C4-7835-4066-B064-FB63C54043BC.png",
+      "file": "CompareBeforeExposure.png",
+      "sha256": "852ac9870dfe86ef249bd69664529270d5eb1ffc7533bfb1a7e453d6cc134699"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/902FC846-944F-441A-9C4B-C5F2C9E40AEF.png",
+      "file": "OccludedHighlightCrop.png",
+      "sha256": "60b27dbece5cc8bdc63ef61ca4a4f9671235d3f69b209a67e3cc33a573e3886b"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/article/7F3C089B-D959-482E-B393-239EA486333B.png",
+      "file": "ArticleAfterFixedSwipe.png",
+      "sha256": "ebe02ee7de027d5953c001be740e00a373a09a5d14d85b31ce01f7d62ceb8c9e"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/manifest.json",
+      "file": "ExportedFailureAttachments.json",
+      "sha256": "df2d875c03a227585ded78308373fef0989dbf9b7b7dccae6628436769285a0e"
+    },
+    {
+      "source": "/tmp/red-integration-ui-failures-2026-12-08/article/manifest.json",
+      "file": "ExportedArticleAttachments.json",
+      "sha256": "fba0c924eb719bc3b922843342b287c6d999bb91d92c32395b7d3e247d876476"
+    }
+  ]
+}

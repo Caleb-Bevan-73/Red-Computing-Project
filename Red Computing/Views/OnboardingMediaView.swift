@@ -1,3 +1,5 @@
+// Presents local tour media with a static fallback and page-scoped playback lifetime.
+
 import SwiftUI
 import AVKit
 import AVFoundation
@@ -33,6 +35,8 @@ struct OnboardingMediaView: View {
                     .font(.subheadline)
             }
         }
+        // Prepare media only while active. Returning to the foreground prepares a
+        // missing player but does not resume playback without an explicit user action.
         .task(id: scenePhase) {
             guard let name = page.video?.resource, scenePhase == .active else { playback.pause(); return }
             if playback.player == nil {
@@ -41,6 +45,8 @@ struct OnboardingMediaView: View {
         }
         .onChange(of: scenePhase) { _, phase in if phase != .active { playback.pause() } }
         .task {
+            // The async sequence lives with this view task and stops when the task is
+            // canceled. An audio-session interruption pauses even this silent demonstration.
             for await _ in NotificationCenter.default.notifications(named: AVAudioSession.interruptionNotification).map({ _ in true }) {
                 playback.pause()
             }

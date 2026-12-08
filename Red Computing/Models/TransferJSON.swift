@@ -1,3 +1,5 @@
+// Preserves optional JSON extensions and checks input limits before recursive decoding.
+
 import Foundation
 
 /// Bounded, inert JSON values retained for optional transfer extensions.
@@ -56,6 +58,8 @@ nonisolated struct TransferJSONGuard {
     mutating func validate() throws {
         try value(depth: 0)
         whitespace()
+        // One complete JSON value is allowed. After trailing whitespace, any extra
+        // bytes (including a second document) make the input malformed.
         guard index == bytes.count else { throw BuildTransferError.malformed }
     }
 
@@ -78,10 +82,14 @@ nonisolated struct TransferJSONGuard {
         while index < bytes.count {
             let byte = bytes[index]
             index += 1
+            // Skip the escaped byte so an escaped quote cannot end the string.
+            // JSONDecoder below performs the full escape and Unicode validation.
             if byte == 92 {
                 guard index < bytes.count else { throw BuildTransferError.malformed }
                 index += 1
             } else if byte == 34 {
+                // An escaped character can occupy six source bytes, plus two outer quotes.
+                // Check that encoded bound first, then check the actual decoded UTF-8 size below.
                 guard index - start <= Self.maximumStringBytes * 6 + 2 else { throw BuildTransferError.limit }
                 let result = try JSONDecoder().decode(String.self, from: Data(bytes[start..<index]))
                 guard result.utf8.count <= Self.maximumStringBytes else { throw BuildTransferError.limit }
@@ -92,10 +100,14 @@ nonisolated struct TransferJSONGuard {
     }
 
     private mutating func value(depth: Int) throws {
+        // Depth bounds recursive nesting; the node count also bounds very wide,
+        // shallow arrays and objects. A byte-size limit alone does not cover both shapes.
         nodes += 1
         guard depth <= 16, nodes <= maximumNodes else { throw BuildTransferError.limit }
         whitespace()
         guard index < bytes.count else { throw BuildTransferError.malformed }
+        // Read JSON punctuation directly as UTF-8 bytes: 123/125 are braces,
+        // 91/93 are brackets, and 34 is a quotation mark.
         switch bytes[index] {
         case 123:
             index += 1
@@ -103,6 +115,8 @@ nonisolated struct TransferJSONGuard {
             if consume(125) { return }
             repeat {
                 let key = try string()
+                // Keys are checked after unescaping, so equivalent escaped spellings cannot
+                // hide a duplicate. Byte 58 is the colon required before the associated value.
                 guard keys.insert(key).inserted, consume(58) else { throw BuildTransferError.malformed }
                 try value(depth: depth + 1)
                 if consume(125) { return }
@@ -120,6 +134,8 @@ nonisolated struct TransferJSONGuard {
             _ = try string()
         default:
             let start = index
+            // A scalar token ends at JSON whitespace, a comma, or its container's closing
+            // bracket/brace. Decimal decoding below validates the complete numeric token.
             while index < bytes.count, ![9, 10, 13, 32, 44, 93, 125].contains(bytes[index]) { index += 1 }
             guard index > start, index - start <= 128 else { throw BuildTransferError.malformed }
             let token = Data(bytes[start..<index])

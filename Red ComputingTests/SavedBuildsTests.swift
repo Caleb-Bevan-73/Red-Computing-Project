@@ -1,3 +1,5 @@
+// Checks named snapshot operations and protection of unsaved draft changes.
+
 import Foundation
 import Testing
 @testable import Red_Computing

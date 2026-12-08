@@ -1,3 +1,5 @@
+// Checks destination coordination and preservation of editor state during navigation.
+
 import Foundation
 import Testing
 import UIKit
@@ -16,8 +18,8 @@ struct NavigationTests {
         let navigation = WorkspaceNavigationViewModel()
         let comparison = ComparisonViewModel()
         comparison.kind = .cpu
-        comparison.gpuComparison.resolution = .ultraHD
-        comparison.gpuComparison.selectedGPU = "RTX 4090"
+        comparison.gpuComparison.resolution = "4K"
+        comparison.gpuComparison.selectedGPU = "nvidia-geforce-rtx-4090"
         comparison.gpuComparison.query = "Radeon"
         navigation.editor[presenting: .component(.cpu)] = true
         navigation.comparisonPath = [.init(id: "raster"), .init(id: "features"), .init(id: "raster")]
@@ -26,8 +28,8 @@ struct NavigationTests {
         #expect(navigation.comparisonPath.isEmpty)
         #expect(navigation.editor[presenting: .component(.cpu)])
         #expect(comparison.kind == .cpu)
-        #expect(comparison.gpuComparison.resolution == .ultraHD)
-        #expect(comparison.gpuComparison.selectedGPU == "RTX 4090")
+        #expect(comparison.gpuComparison.resolution == "4K")
+        #expect(comparison.gpuComparison.selectedGPU == "nvidia-geforce-rtx-4090")
         #expect(comparison.gpuComparison.query == "Radeon")
         #expect(navigation.openCompare(presentationActive: false))
         #expect(navigation.comparisonPath.isEmpty)

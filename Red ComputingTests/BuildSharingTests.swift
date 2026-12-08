@@ -1,3 +1,5 @@
+// Checks portable build validation, retained metadata, and immutable sharing snapshots.
+
 import Foundation
 import Testing
 @testable import Red_Computing

@@ -1,0 +1,374 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 5,
+    "notRun": 0,
+    "passed": 44,
+    "skipped": 0,
+    "total": 49
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunAllTests/test-console-log-2026-12-08T00-54-30-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunAllTests/73581215-EDAC-4A1C-8EF6-C25D769F4179.txt",
+  "results": [
+    {
+      "displayName": "testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:161 NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext(): Failed to tap \"GeForce RTX 4090\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"GeForce RTX 4090\" IN identifiers'`, given input App element pid: 75927\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail."
+      ],
+      "identifier": "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompareAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:581 RedComputingAccessibilityTests/testCompareAccessibilityAudit(): Contrast failed",
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:581 RedComputingAccessibilityTests/testCompareAccessibilityAudit(): Contrast failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testArticleAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:102 RedComputingAccessibilityTests/testArticleAccessibilityAudit(): XCTAssertTrue failed"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:267 SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes(): Failed to tap \"2026 published raster table\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"2026 published raster table\" IN identifiers'`, given input App element pid: 85819\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail."
+      ],
+      "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:267 SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks(): Failed to tap \"2026 published raster table\" Button: No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate '\"2026 published raster table\" IN identifiers'`, given input App element pid: 85753\nPossibly caused by runtime issues:\nAutomation type mismatch: computed Button from legacy attributes vs PopUpButton from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 14;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 1108101562369;\n}\nAutomation type mismatch: computed Button from legacy attributes vs DisclosureTriangle from modern attribute. Input attributes and values: {\n    \"XC_kAXXCAttributeAutomationType\" = 13;\n    \"XC_kAXXCAttributeElementBaseType\" = NSObject;\n    \"XC_kAXXCAttributeElementType\" = \"SwiftUI.AccessibilityNode\";\n    \"XC_kAXXCAttributeTraits\" = 8589934593;\n}\nSee test report attachments for more detail."
+      ],
+      "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testEmptySharingAndFilePickerCancellation()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCurrentSummaryCopyAndNativeShareSheets()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testOpenImportedBuildFromAnotherTabProtectsDraft()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testUnsupportedIncomingFileDoesNotChangeWorkspace()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testUnsupportedIncomingFileDoesNotChangeWorkspace()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextShareAndImportPreview()",
+      "errorMessages": [],
+      "identifier": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testGPUIndexLearningCatalogAndCanonicalShortcut()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testGPUIndexLearningCatalogAndCanonicalShortcut()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnQueryAndArticlePathSurviveTabs()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNewOpenCancelNamingAndDismissalPreserveWork()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextGuideTitleAndExternalLabel()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testKeyboardVisibleNamingActions()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testKeyboardVisibleNamingActions()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFailedStorageDoesNotOfferAutomaticOnboarding()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testFailedStorageDoesNotOfferAutomaticOnboarding()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargeTextTourAndKeyboardNaming()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+      "errorMessages": [],
+      "identifier": "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testOnboardingTourAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testMyBuildsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCompatibilityDisclosureAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFilterSheetsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testProcessorSelectionAndRemoval()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNamingSheetAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testNamingFieldHitRegion()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testNamingFieldHitRegion()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPartialBuildNamingCopyAndCancel()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnSearchAndEmptyResults()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextNamingActionsAndLongName()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testAppHeadingsScaleThroughLargestTextSize()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLoadFailureRemainsDiscoverable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testStorageSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testBackupWarningDoesNotHideCommittedSnapshot()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testFutureStorageKeepsOtherTabsUsable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testComponentScopeFilteringValidationAndHiddenSelection()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnCategoryMultiwordNavigationAndClear()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testRAMFiltersLiveORANDDismissalAndReset()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testRAMFiltersLiveORANDDismissalAndReset()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "49 tests: 44 passed, 5 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 49,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunAllTests/Test-Red ComputingAccessibilityTests-2026.12.08_00-54-30--0500.xcresult"
+}

@@ -1,3 +1,5 @@
+// Connects a component category to candidate browsing and workspace-validated selection.
+
 import SwiftUI
 
 struct PartPickerView: View {
@@ -32,6 +34,8 @@ struct PartPickerView: View {
                 Button("None / Remove selection") {
                     viewModel.select("", for: kind)
                 }
+                // The quick menu uses the same workspace compatibility result as the detailed
+                // browser. Its disabled state is guidance; select() also validates the action.
                 ForEach(viewModel.options(for: kind)) { option in
                     Button {
                         viewModel.select(option.id, for: kind)

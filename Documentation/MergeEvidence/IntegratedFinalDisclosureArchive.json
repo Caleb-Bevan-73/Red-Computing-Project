@@ -1,0 +1,63 @@
+{
+  "archive": "/tmp/red-integrated-release-2026-12-08/RedComputing-PublishPreparation.xcarchive",
+  "buildResult": "ARCHIVE SUCCEEDED",
+  "signatureVerification": {
+    "exitCode": 0,
+    "output": ""
+  },
+  "signing": "Executable=/private/tmp/red-integrated-release-2026-12-08/RedComputing-PublishPreparation.xcarchive/Products/Applications/Red Computing.app/Red Computing\nIdentifier=com.red-apps.red-computing\nFormat=app bundle with Mach-O thin (arm64)\nCodeDirectory v=20500 size=4134 flags=0x10000(runtime) hashes=118+7 location=embedded\nSignature size=4791\nAuthority=Apple Development: DAVID JOHN DELANO (7LFQV53AKK)\nAuthority=Apple Worldwide Developer Relations Certification Authority\nAuthority=Apple Root CA\nSigned Time=Dec 8, 2026 at 02:59:42\nInfo.plist entries=34\nTeamIdentifier=85MF8674VG\nRuntime Version=27.2.0\nSealed Resources version=2 rules=10 files=8\nInternal requirements count=1 size=196\nTotal signatures=1\nChosen signature=1\n",
+  "info": {
+    "CFBundleIdentifier": "com.red-apps.red-computing",
+    "CFBundleShortVersionString": "1.0",
+    "CFBundleVersion": "1",
+    "MinimumOSVersion": "27.2",
+    "ITSAppUsesNonExemptEncryption": false,
+    "UILaunchScreen": {},
+    "CFBundleDocumentTypes": [
+      {
+        "CFBundleTypeName": "Red Computing Build",
+        "CFBundleTypeRole": "Viewer",
+        "LSHandlerRank": "Owner",
+        "LSItemContentTypes": [
+          "com.red-apps.red-computing.build"
+        ]
+      }
+    ]
+  },
+  "resources": [
+    {
+      "file": "GPUData.sqlite",
+      "sha256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+      "source": "Red Computing/Models/GPUData.sqlite",
+      "sourceMatches": true
+    },
+    {
+      "file": "GPUDataNotice.txt",
+      "sha256": "eee9ac2a4d7d36171f3f89c7e1ee9563cdb883b82d2763c0097a4d7ad98ae0fe",
+      "source": "Red Computing/Models/GPUDataNotice.txt",
+      "sourceMatches": true
+    },
+    {
+      "file": "PrivacyInfo.xcprivacy",
+      "sha256": "83e5c9dda797c95714c5316921f09861e020c5a90c0110ffaf8a894106fc6640",
+      "source": "Red Computing/PrivacyInfo.xcprivacy",
+      "sourceMatches": true
+    },
+    {
+      "file": "TourSelection.mp4",
+      "sha256": "2e78dd91b618d797b1ba4888e82b339db2bbab2edeb9d925a1f725decd881f18",
+      "source": "Red Computing/TourSelection.mp4",
+      "sourceMatches": true
+    }
+  ],
+  "inputSnapshot": "IntegratedFinalDisclosureArchiveInputHashes.json",
+  "inputCount": 99,
+  "sourceChangesDuringArchive": [],
+  "log": "/tmp/red-integrated-final-disclosure-archive.log",
+  "logSHA256": "c98cc3dfa88356e1cb34b7938cd63a7bf86b6cd5e0c54516b2b91cb052c10b54",
+  "warnings": [
+    "2026-12-08 02:59:41.629 appintentsmetadataprocessor[1198:8745224] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+  ],
+  "distributionValidation": "Not performed; this is a development-signed local Release archive, not an App Store upload/acceptance",
+  "scope": "Final standard disclosure style that passes tablet audit; onlyGPUComparisonChartView differs from earlier integrated archive."
+}

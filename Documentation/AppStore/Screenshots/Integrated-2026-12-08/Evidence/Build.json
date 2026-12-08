@@ -1,0 +1,32 @@
+{
+  "buildResult": "BUILD SUCCEEDED",
+  "buildLog": "Build.log",
+  "app": "/tmp/red-integrated-screenshot-derived-2026-12-08/Build/Products/Debug-iphonesimulator/Red Computing.app",
+  "version": "1.0",
+  "build": "1",
+  "bundleIdentifier": "com.red-apps.red-computing",
+  "builtAtUTC": "2026-12-08T07:19:43.166608+00:00",
+  "configuration": "Debug simulator, generic platform, CODE_SIGNING_ALLOWED=NO",
+  "files": {
+    "Info.plist": {
+      "sha256": "adaaf61eca2c44e0132549f37b0091b3b0c62f7fdb98fefb535de3e2b1f3bfda",
+      "bytes": 2025
+    },
+    "Red Computing": {
+      "sha256": "b2be5ee53646b2d000ff9aa5dc5714860c9821aa1042cf0af4545b1570c17807",
+      "bytes": 72912
+    },
+    "Red Computing.debug.dylib": {
+      "sha256": "6121125547993bc02c1f12e6f8c941b9a89823ffd2cab43ae7275c7552926982",
+      "bytes": 16030488
+    },
+    "GPUData.sqlite": {
+      "sha256": "62dc7a7b2ab4dd59e2311692374b51815b1c4dd6d2a221424f95567aa2af787e",
+      "bytes": 6656000
+    },
+    "PrivacyInfo.xcprivacy": {
+      "sha256": "83e5c9dda797c95714c5316921f09861e020c5a90c0110ffaf8a894106fc6640",
+      "bytes": 980
+    }
+  }
+}

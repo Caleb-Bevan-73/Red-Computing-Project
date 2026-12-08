@@ -1,3 +1,5 @@
+// Exercises editor controls and adaptive layouts through accessibility identifiers and visible outcomes.
+
 import XCTest
 import XCUIAutomation
 import UIKit
@@ -62,6 +64,10 @@ final class RedComputingAccessibilityTests: XCTestCase {
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         try audit("Compare")
+        let scope = app.buttons["Chart scope"].firstMatch
+        reveal(scope)
+        revealFully(scope)
+        try audit("Compare chart controls fully exposed")
     }
 
     func testLearnAccessibilityAudit() throws {
@@ -97,6 +103,7 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Article")
         app.swipeUp()
         let heading = app.staticTexts["Keep learning"]
+        revealFully(heading)
         XCTAssertTrue(app.scrollViews.firstMatch.frame.contains(heading.frame))
         try audit("Article source and related guides")
     }
@@ -516,6 +523,26 @@ final class RedComputingAccessibilityTests: XCTestCase {
                     let bottom = skip.exists ? min(viewport.maxY, skip.frame.minY - 16) : viewport.maxY
                     viewport = CGRect(x: viewport.minX, y: top, width: viewport.width, height: max(0, bottom - top))
                 }
+                // Native bars can overlay the scroll view's AX frame. Measure only
+                // exposed content; partial findings still receive the strict recheck.
+                let screen = app.windows.firstMatch.frame
+                viewport = viewport.intersection(screen)
+                for bar in app.navigationBars.allElementsBoundByIndex
+                    where bar.isHittable && bar.frame.intersects(viewport) && bar.frame.midY < screen.midY {
+                    let top = max(viewport.minY, bar.frame.maxY)
+                    viewport.size.height = max(0, viewport.maxY - top)
+                    viewport.origin.y = top
+                }
+                for bar in app.tabBars.allElementsBoundByIndex
+                    where bar.isHittable && bar.frame.intersects(viewport) {
+                    if bar.frame.midY > screen.midY {
+                        viewport.size.height = max(0, min(viewport.maxY, bar.frame.minY) - viewport.minY)
+                    } else {
+                        let top = max(viewport.minY, bar.frame.maxY)
+                        viewport.size.height = max(0, viewport.maxY - top)
+                        viewport.origin.y = top
+                    }
+                }
                 return viewport
             }.filter { !$0.isEmpty }
     }
@@ -551,6 +578,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(viewports.allSatisfy { $0.contains(element.frame) }, "Expose all of \(element.label) before measuring contrast")
     }
 
+    // The issue handler's true means handled/ignored, not passed.
+    // Initially partially visible contrast targets are rechecked after full exposure.
     private func audit(_ screen: String) throws {
         let screenshot = XCTAttachment(screenshot: app.screenshot())
         screenshot.name = screen

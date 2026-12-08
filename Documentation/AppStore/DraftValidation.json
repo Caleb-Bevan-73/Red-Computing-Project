@@ -1,0 +1,59 @@
+{
+  "name": {
+    "characters": 13,
+    "limit": 30,
+    "passes": true
+  },
+  "subtitle": {
+    "characters": 23,
+    "limit": 30,
+    "passes": true
+  },
+  "promotionalText": {
+    "characters": 111,
+    "limit": 170,
+    "passes": true
+  },
+  "description": {
+    "characters": 1359,
+    "limit": 4000,
+    "passes": true
+  },
+  "keywords": {
+    "utf8Bytes": 99,
+    "limit": 100,
+    "passes": true,
+    "allTermsLongerThanTwoCharacters": true
+  },
+  "unresolvedOwnerFields": [
+    "copyright",
+    "supportURL",
+    "privacyPolicyURL",
+    "price",
+    "territories"
+  ],
+  "websiteDrafts": {
+    "support.html": {
+      "parsesWithHTMLParser": true,
+      "hasHeading": true,
+      "language": "en",
+      "viewport": true,
+      "scriptCount": 0,
+      "formCount": 0,
+      "publicationReady": false
+    },
+    "privacy.html": {
+      "parsesWithHTMLParser": true,
+      "hasHeading": true,
+      "language": "en",
+      "viewport": true,
+      "scriptCount": 0,
+      "formCount": 0,
+      "publicationReady": false
+    }
+  },
+  "scope": "Artifact structural checks only. No live website, browser rendering, account validation, final app build, device-release test, or legal certification.",
+  "plainTextListingMatchesStructuredFields": true,
+  "ownerAndReleaseGatesResolved": false,
+  "integrationCopyUpdate": "Measured results/labeled estimates and relative index units explicitly stated; owner gates unchanged."
+}

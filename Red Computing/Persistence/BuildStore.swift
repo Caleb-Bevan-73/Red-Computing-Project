@@ -1,3 +1,5 @@
+// Serializes workspace transactions and protects prior data during migration, conflict, and recovery.
+
 import Foundation
 
 nonisolated protocol BuildStoring: Sendable {
@@ -184,6 +186,8 @@ actor BuildStore: BuildStoring {
     }
 
     func load() throws -> WorkspaceCommit {
+        // Forget the previous load's write permission before inspecting disk.
+        // If this load fails, callers must not continue saving with an obsolete token.
         loadedID = nil
         let manifestData = try read("manifest.json")
         var manifest: Manifest?
@@ -212,6 +216,8 @@ actor BuildStore: BuildStoring {
                 throw BuildStoreError.missingWorkspace
             }
             _ = try decode(pending)
+            // Resume the same interrupted migration bytes, including their commit ID.
+            // Re-reading legacy defaults here could import a different or stale workspace.
             bootstrap = pending
         } else {
             guard try read("backup.json") == nil, manifest == nil else { throw BuildStoreError.missingWorkspace }
@@ -219,6 +225,8 @@ actor BuildStore: BuildStoring {
             bootstrap = try encode(legacy.workspace())
             try write(bootstrap, "migration.json")
         }
+        // This marker separates an incomplete first setup from an established
+        // workspace whose primary file later disappears; only the former may finish bootstrap.
         try write(JSONEncoder().encode(Manifest(ready: false)), "manifest.json")
         try write(bootstrap, "workspace.json")
         // No editor may save until initialization is durably marked complete.
@@ -241,13 +249,18 @@ actor BuildStore: BuildStoring {
         try write(JSONEncoder().encode(Manifest(ready: true)), "migration.json")
     }
 
+    /// Requires the caller's last commit ID to still match disk before replacing the primary file.
     func save(_ workspace: BuildWorkspace, replacing id: UUID) throws -> WorkspaceCommit {
         guard loadedID == id, let prior = try read("workspace.json") else { throw BuildStoreError.changedOnDisk }
         let previous = try decode(prior)
+        // The actor's remembered token is not enough: another store instance may
+        // have written since load. Compare the on-disk token too before this replacement.
         guard previous.id == id else { throw BuildStoreError.changedOnDisk }
         let next = try encode(workspace, previousID: id)
         try write(next, "workspace.json") // Commit point: later backup failure is a warning.
         var warning = false
+        // Rotate the previous validated primary into backup only after the new
+        // primary commits. Backup failure must not turn an already completed save into a retry.
         do { try refreshBackup(prior) } catch { warning = true }
         return try result(next, backupNeedsRepair: warning)
     }
@@ -257,6 +270,7 @@ actor BuildStore: BuildStoring {
         return true
     }
 
+    /// Preserves original bytes before explicit restoration and refuses to downgrade future schemas.
     func restoreBackup() throws -> WorkspaceCommit {
         // Never downgrade a newer primary or storage manifest, even explicitly.
         guard let backup = try read("backup.json") else { throw BuildStoreError.missingWorkspace }
@@ -285,6 +299,8 @@ actor BuildStore: BuildStoring {
             catch BuildStoreError.unsupportedVersion(let version) { throw BuildStoreError.unsupportedVersion(version) }
             catch { try write(journal, "preserved-migration-\(UUID().uuidString).json") }
         }
+        // Restoration creates a new commit identity rather than reviving the old one.
+        // Editors holding a pre-restore token will have to reload before writing again.
         let data = try encode(restored.workspace, previousID: restored.id)
         try write(JSONEncoder().encode(Manifest(ready: true)), "migration.json")
         // Mark initialization before replacement; missing primary remains blocked if interrupted.
@@ -299,6 +315,7 @@ actor BuildStore: BuildStoring {
         try refreshBackup(data)
     }
 
+    /// Accepts either the current snapshot or its immediate predecessor as a healthy backup.
     private func backupMatches(_ primary: Data) -> Bool {
         guard let current = try? decode(primary), let backup = try? read("backup.json"),
               let prior = try? decode(backup) else { return false }

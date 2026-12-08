@@ -1,3 +1,5 @@
+// Collects a build name and presents save progress using the workspace view model.
+
 import SwiftUI
 
 struct BuildNameView: View {
@@ -47,6 +49,8 @@ struct BuildNameView: View {
             .navigationTitle("Save Build")
             .navigationBarTitleDisplayMode(.inline)
             .safeAreaInset(edge: .bottom) {
+                // Try a single action row first, then stack the same actions when text or
+                // window width needs more room. Neither layout shrinks the labels to make them fit.
                 ViewThatFits(in: .horizontal) {
                     HStack(spacing: 16) { namingActions }
                     VStack(alignment: .leading, spacing: 12) { namingActions }
@@ -56,6 +60,8 @@ struct BuildNameView: View {
                 .background(WorkshopTheme.cardBackground)
             }
         }
+        // Keep this naming task present while its transaction is pending. A failed
+        // save can then show its error and retain the entered name for an explicit retry.
         .interactiveDismissDisabled(viewModel.isCommitting)
     }
 

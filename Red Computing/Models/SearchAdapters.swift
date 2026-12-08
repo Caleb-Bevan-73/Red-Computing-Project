@@ -1,3 +1,5 @@
+// Chooses approved search fields for each model, without inventing missing hardware information.
+
 import Foundation
 
 struct SavedBuildSearchRow: Identifiable {
@@ -19,14 +21,17 @@ enum SearchAdapters {
             fields: [article.category, article.summary, article.body], locale: locale)
     }
 
-    static func benchmark(_ benchmark: GPUBenchmark, locale: Locale) -> SearchRecord<GPUBenchmark> {
-        SearchRecord(benchmark, primary: [benchmark.id], fields: [benchmark.architecture], locale: locale)
+    static func gpu(_ gpu: GPURecord, locale: Locale) -> SearchRecord<GPURecord> {
+        SearchRecord(gpu, primary: [gpu.name, gpu.id],
+                     fields: [gpu.architecture, gpu.detail], locale: locale)
     }
 
     static func savedBuild(_ build: SavedBuild, catalog: [PartKind: [String: Part]], locale: Locale) -> SearchRecord<SavedBuildSearchRow> {
         var fields: [String] = []
         var descriptions: [String] = []
         let retained = build.configuration.transferRetention?.entries ?? []
+        // Use the saved configuration's IDs, not the mutable editor. Missing catalog
+        // entries still contribute their explicit IDs and remain visible as unavailable.
         for kind in PartKind.allCases {
             let id = build.configuration[kind]
             if !id.isEmpty {
@@ -47,12 +52,16 @@ enum SearchAdapters {
             descriptions.append(String(localized: "Unverified \(entry.category): \(entry.namespace ?? "") / \(entry.productID ?? "") · Sender hint: \(entry.hint ?? "—")"))
         }
         let summary = descriptions.isEmpty ? String(localized: "No components selected.") : descriptions.joined(separator: " · ")
+        // Only the saved build's name is a primary relevance field. Component matches
+        // remain searchable secondary fields and the summary explains which snapshot matched.
         return SearchRecord(SavedBuildSearchRow(build: build, selectionSummary: summary),
                             primary: [build.name], fields: fields, locale: locale)
     }
 
     static func catalogLookup(_ catalog: [Part]) -> [PartKind: [String: Part]] {
         var result: [PartKind: [String: Part]] = [:]
+        // Resolve names within their component category as well as ID; identical
+        // identifier text in another category must not supply the displayed part.
         for part in catalog { result[part.kind, default: [:]][part.id] = part }
         return result
     }

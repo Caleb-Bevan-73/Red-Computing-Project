@@ -1,6 +1,10 @@
+// Defines typed hardware specifications so compatibility rules compare explicit values and units.
+
 import Foundation
 
 enum ComponentSpecifications: Hashable {
+    // Unknown is a real state, not a default specification with zero-valued facts.
+    // Compatibility evaluators must explicitly obtain the required typed specification.
     case unknown
     case cpu(CPUSpecifications)
     case gpu(GPUSpecifications)
@@ -14,6 +18,8 @@ struct CPUSpecifications: Hashable {
     let socket: String
     let memoryGeneration: String
     let maximumMemoryGB: Int
+    // Transfer rate is stored in MT/s for the documented two-module configuration;
+    // this is not a universal maximum for every DIMM count or overclocked profile.
     let twoModuleSpeed: Int
     let powerBudgetWatts: Int
     let powerBudgetNote: String
@@ -29,6 +35,7 @@ struct GPUSpecifications: Hashable {
     let supports16PinCable: Bool
 }
 
+/// Expresses manufacturer-listed support, not the BIOS currently installed on a user's board.
 enum BIOSRequirement: Hashable {
     case allVersions
     case minimum(String)
@@ -37,6 +44,8 @@ enum BIOSRequirement: Hashable {
 struct MotherboardSpecifications: Hashable {
     let socket: String
     let chipset: String
+    // Keys are exact catalog CPU IDs. Socket equality alone cannot establish
+    // support; the evaluator must also find this CPU in the board's support table.
     let supportedCPUs: [String: BIOSRequirement]
     let cpuSupportURL: String
     let memoryGeneration: String
@@ -54,6 +63,7 @@ struct MotherboardSpecifications: Hashable {
     let powerConnectionNote: String
 }
 
+/// Describes the whole kit: capacity is total GB, modules is DIMM count, and speed is MT/s.
 struct MemorySpecifications: Hashable {
     let generation: String
     let modules: Int
@@ -62,6 +72,7 @@ struct MemorySpecifications: Hashable {
     let profile: String
 }
 
+/// Uses advertised decimal capacity in GB, independently of filesystem capacity or binary GiB.
 struct StorageSpecifications: Hashable {
     let interface: String
     let formFactor: String

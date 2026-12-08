@@ -1,3 +1,5 @@
+// Represents a catalog component; missing specifications remain explicitly unknown.
+
 import Foundation
 
 struct Part: Identifiable, Hashable {

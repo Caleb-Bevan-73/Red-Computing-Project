@@ -1,3 +1,5 @@
+// Defines mutually exclusive editor destinations so competing sheets cannot open together.
+
 /// Presentation destinations that can cover the editor when guidance is requested.
 /// Clearing these routes changes navigation only, never component or saved-build data.
 nonisolated enum BuildEditorDestination: Hashable {

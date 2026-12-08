@@ -1,3 +1,5 @@
+// Describes one compatibility finding, including uncertainty and the component categories it affects.
+
 import Foundation
 
 import Foundation

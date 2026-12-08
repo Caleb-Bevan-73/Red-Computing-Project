@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "localXcode": "27.2",
+  "localXcodeBuild": "27B52",
+  "evidence": "xcodebuild -version exit0",
+  "appleReleaseListing": "https://developer.apple.com/news/releases/",
+  "appleSystemRequirements": "https://developer.apple.com/xcode/system-requirements",
+  "finding": "Local version/build matches Apple public Xcode27.2 release listing; final archive and App Store validation still required.",
+  "distributionValidationPerformed": false,
+  "localIPhoneOSSDK": "27.2",
+  "sdkQueryEvidence": "xcrun --sdk iphoneos --show-sdk-version returned27.2,exit0; query was slow and logged DVTFilePathFSEvents failure to start fs event stream.",
+  "toolingLimit": "A read-only ps inspection during the delayed query was denied by the sandbox; no process was signaled. Query later returned successfully. This was not an app-source/build failure."
+}

@@ -1,3 +1,5 @@
+// Exercises welcome, tour, and guided-build flows using isolated app state.
+
 import XCTest
 import XCUIAutomation
 

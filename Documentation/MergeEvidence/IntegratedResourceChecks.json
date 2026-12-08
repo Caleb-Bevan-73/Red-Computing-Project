@@ -1,0 +1,11 @@
+{
+  "scope": "asset catalog JSON parsing/referenced file existence and privacy plist parsing",
+  "assetManifests": 9,
+  "fileReferences": 10,
+  "issues": [],
+  "privacyScopeReview": {
+    "scope": "App Swift symbol/literal inspection for known network/analytics/cloud/tracking APIs; not a runtime traffic audit or legal assessment",
+    "newNetworkAnalyticsClientFound": false,
+    "externalReferences": "User-initiated SwiftUI links, bundled source/catalog URLs and optional shared-summary references; policy still needs actual publisher hosting/support practices."
+  }
+}

@@ -1,3 +1,5 @@
+// Checks presentation models for article content and contextual part resources.
+
 import Foundation
 import Testing
 @testable import Red_Computing
@@ -7,29 +9,16 @@ struct ViewModelTests {
     @Test func comparisonKeepsGPUStateWhenSwitchingCategories() {
         let model = ComparisonViewModel()
         #expect(model.comparisonKinds == [.cpu, .gpu])
-        model.gpuComparison.resolution = .ultraHD
-        model.gpuComparison.selectedGPU = "RX 7800 XT"
+        model.gpuComparison.resolution = "4K"
+        model.gpuComparison.selectedGPU = "amd-radeon-rx-7800-xt"
         model.gpuComparison.query = "RX"
         model.kind = .cpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .cpu })
         model.kind = .gpu
         #expect(model.parts.count == 2 && model.parts.allSatisfy { $0.kind == .gpu })
-        #expect(model.gpuComparison.resolution == .ultraHD)
-        #expect(model.gpuComparison.selectedGPU == "RX 7800 XT")
+        #expect(model.gpuComparison.resolution == "4K")
+        #expect(model.gpuComparison.selectedGPU == "amd-radeon-rx-7800-xt")
         #expect(model.gpuComparison.query == "RX")
-    }
-
-    @Test func rankingsFollowResolutionAndHandleEmptyData() {
-        let model = GPUComparisonViewModel(benchmarks: [
-            GPUBenchmark(id: "A", fullHD: 80, quadHD: 40, ultraHD: 20),
-            GPUBenchmark(id: "B", fullHD: 60, quadHD: 40, ultraHD: 30)
-        ])
-        #expect(model.rankedResults.map(\.id) == ["A", "B"])
-        model.resolution = .ultraHD
-        #expect(model.rankedResults.map(\.id) == ["B", "A"])
-        #expect(model.selectedGPU == "A")
-        let empty = GPUComparisonViewModel(benchmarks: [])
-        #expect(empty.rankedResults.isEmpty && empty.selectedGPU.isEmpty)
     }
 
     @Test func knowledgeSearchAndArticleNavigationRemainConsistent() {
@@ -52,7 +41,6 @@ struct ViewModelTests {
         for part in ComponentCatalog.parts {
             let model = PartResourceViewModel(part: part)
             #expect(model.part == part)
-            #expect(model.manufacturerURL?.absoluteString == part.resource)
             #expect(model.guideArticle.id == (part.kind == .gpu ? "features" : "compatibility"))
             if case .motherboard(let specs) = part.specifications {
                 #expect(model.cpuSupportURL?.absoluteString == specs.cpuSupportURL)

@@ -1,3 +1,5 @@
+// Composes comparison panels and handles explicit requests to reveal the GPU section.
+
 import SwiftUI
 import Charts
 
@@ -17,7 +19,7 @@ struct ComparisonView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
                     PageIntroView(eyebrow: "THE PERFORMANCE LAB", title: "An equal playing field.",
-                              subtitle: "Native rendering first. Technology features explained separately.", icon: "chart.bar.xaxis")
+                              subtitle: "Compare like workloads. Understand the measurements and estimates.", icon: "chart.bar.xaxis")
                     Menu {
                         Picker("Component type", selection: $viewModel.kind) {
                             ForEach(viewModel.comparisonKinds) { kind in
@@ -92,6 +94,9 @@ struct ComparisonView: View {
                     ArticleLinkView(article: .raster)
                     Text("Component technology notes").font(.title2.bold())
                         .accessibilityAddTraits(.isHeader)
+                    if viewModel.kind == .gpu {
+                        ArticleLinkView(article: .gpuComparisons)
+                    }
                     ForEach(viewModel.parts) { part in
                         PartResourceView(part: part)
                     }

@@ -1,3 +1,5 @@
+// Coordinates welcome, tour, and build guidance using actual workspace operation outcomes.
+
 import Foundation
 import Observation
 
@@ -44,6 +46,8 @@ final class OnboardingViewModel {
     var canAdvanceLesson: Bool {
         switch lesson {
         case .select: !workspace.selectedParts.isEmpty
+        // Inspection should explore beyond an already selected category. With a
+        // selection present, require an inspected category different from at least one selected part.
         case .inspect: inspectedKinds.contains { kind in
             workspace.selectedParts.isEmpty || workspace.selectedParts.contains { $0.kind != kind }
         }
@@ -63,6 +67,8 @@ final class OnboardingViewModel {
 
     func evaluateEligibility() {
         guard !evaluated, workspace.availability != .loading else { return }
+        // Evaluate automatic welcome once after storage finishes loading. A later
+        // view refresh must not reopen a welcome that the user has already dismissed.
         evaluated = true
         guard progress.introduction == .unseen else { return }
         guard workspace.isNewInstallation, !hasExistingWork, canPresent, workspace.errorMessage == nil else {
@@ -131,6 +137,8 @@ final class OnboardingViewModel {
         guard canPresent else { return }
         awaitingNewBuild = false
         submitNewAfterDismiss = false
+        // Ignore operations that happened before this guidance session began;
+        // only a new committed operation should advance or complete the current session.
         lastOperationID = workspace.buildOperation?.id
         if !resume || progress.lesson.map({ lessons.contains($0) }) != true { progress.lesson = lessons.first }
         guideActive = true
@@ -149,6 +157,8 @@ final class OnboardingViewModel {
     }
 
     func presentationDidDismiss() {
+        // Wait for the chooser sheet to finish dismissing before opening the editor's
+        // normal unsaved-changes or naming UI. Consume the flag so dismissal cannot submit twice.
         guard submitNewAfterDismiss else { return }
         submitNewAfterDismiss = false
         guard canPresent else { awaitingNewBuild = false; return }
@@ -156,6 +166,8 @@ final class OnboardingViewModel {
     }
 
     func consumeBuildOperation() {
+        // SwiftUI may notify more than once while state changes. Consume each operation
+        // identity once; a repeated observation must not restart guidance or completion.
         guard let operation = workspace.buildOperation, operation.id != lastOperationID else { return }
         lastOperationID = operation.id
         if operation.outcome == .canceled || operation.outcome == .failed { awaitingNewBuild = false; return }
@@ -167,6 +179,8 @@ final class OnboardingViewModel {
             persist()
             return
         }
+        // A save click or an unrelated saved build is insufficient. Completion requires
+        // a committed snapshot that still matches this draft and exists in saved builds.
         guard guideActive, lesson == .save,
               case .saved(let saved) = operation.outcome,
               saved.configuration == workspace.configuration,

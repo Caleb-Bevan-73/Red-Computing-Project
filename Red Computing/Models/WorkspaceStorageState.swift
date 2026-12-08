@@ -1,3 +1,5 @@
+// Distinguishes primary commits, backup health, and recoverable drafts in the storage state.
+
 import Foundation
 
 /// Value types crossing the storage actor boundary contain no UI state.
@@ -22,6 +24,8 @@ nonisolated struct WorkspaceRecovery: Codable, Equatable, Sendable {
     var needsChoice = true
 
     mutating func retain(_ workspace: BuildWorkspace, label: String) -> UUID {
+        // Keep one alternative per complete workspace value. Repeated protection
+        // of identical work should reuse its recovery identity rather than multiply choices.
         if let existing = drafts.first(where: { $0.workspace == workspace }) { return existing.id }
         let entry = RecoveryDraft(id: UUID(), label: label, workspace: workspace)
         drafts.append(entry)
@@ -29,6 +33,8 @@ nonisolated struct WorkspaceRecovery: Codable, Equatable, Sendable {
     }
 
     mutating func updateCurrent(_ workspace: BuildWorkspace) {
+        // Only the active recovery draft follows ongoing edits. Other alternatives
+        // remain separate until the user explicitly resumes or discards them.
         if let index = drafts.firstIndex(where: { $0.id == activeID }) {
             drafts[index].workspace = workspace
         } else {

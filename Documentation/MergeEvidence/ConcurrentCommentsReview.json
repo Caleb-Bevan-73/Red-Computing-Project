@@ -1,0 +1,9 @@
+{
+  "scope": "Source paths outside merger-owned functional files",
+  "checked": 73,
+  "unexpectedChanges": [],
+  "note": "All 73 changed existing source/tool paths outside merger-owned functional files contain only added comment/blank lines. New submission artifacts are separately owned and excluded. Commit ownership remains pending clarification.",
+  "excludedNewSubmissionArtifacts": [
+    "Documentation/AppStore/Screenshots/Evidence/remove_opaque_alpha.py"
+  ]
+}

@@ -1,3 +1,5 @@
+// Centralizes adaptive colors and typography used throughout the workshop interface.
+
 import SwiftUI
 import UIKit
 
@@ -15,6 +17,8 @@ enum WorkshopTheme {
             : UIColor(red: 0.68, green: 0.10, blue: 0.07, alpha: 1)
     })
 
+    // A dynamic provider re-evaluates for the drawing environment's appearance and
+    // contrast. A one-time check of global appearance would freeze the wrong color.
     static let secondaryText = Color(uiColor: UIColor { traits in
         let level: CGFloat
         if traits.userInterfaceStyle == .dark {
@@ -25,6 +29,8 @@ enum WorkshopTheme {
         return UIColor(white: level, alpha: 1)
     })
 
+    // Charts assign these positions to explicit category domains. Keep palette
+    // order aligned with those domains when adding or rearranging series.
     static let chartColors: [Color] = [
         chartColor(light: (0.30, 0.38, 0), dark: (0.79, 0.87, 0.42)),
         accent,
@@ -66,6 +72,8 @@ struct WorkshopButtonStyle: ButtonStyle {
                 RoundedRectangle(cornerRadius: 12)
                     .strokeBorder(!isEnabled ? WorkshopTheme.secondaryText : (prominent ? WorkshopTheme.actionFill : WorkshopTheme.accent), lineWidth: 1)
             }
+            // Pressed feedback changes styling only. Read the environment's enabled state
+            // so a disabled prominent action does not retain the enabled filled appearance.
             .opacity(isEnabled && configuration.isPressed ? 0.8 : 1)
     }
 }

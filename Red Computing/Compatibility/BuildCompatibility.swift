@@ -1,3 +1,5 @@
+// Checks documented component relationships without treating missing specifications as a pass.
+
 import Foundation
 
 /// Evaluates the catalog's documented installation path, not a complete physical PC.
@@ -139,13 +141,19 @@ enum BuildCompatibility {
            case .psu(let supply) = psu.specifications {
             // Planning policy, not a manufacturer measurement: 100 W for board, one kit,
             // one drive, fans and USB, plus 25% reserve. Never undercut GPU PSU guidance.
+            // This is integer ceiling arithmetic: add 99 before dividing by 100 so a
+            // fractional watt in the positive 125% planning budget rounds up rather than down.
             let estimated = ((processor.powerBudgetWatts + graphics.boardPowerWatts + 100) * 125 + 99) / 100
             let target = max(estimated, graphics.recommendedPSUWatts)
             let meetsGuidance = supply.watts >= graphics.recommendedPSUWatts
                 && (graphics.minimum12VAmps == 0 || supply.twelveVoltAmps > graphics.minimum12VAmps)
+            // Meeting documented watt/current guidance is still conditional, not full
+            // verification. The separate planning target and exact hardware assumptions remain visible.
             result.append(check("power-budget", powerKinds, meetsGuidance ? .conditional : .incompatible,
                                 "\(supply.watts) W PSU; planning target \(target) W. GPU guidance: at least \(graphics.recommendedPSUWatts) W\(graphics.minimum12VAmps > 0 ? " and >54 A on +12 V" : ""). Estimate: (\(processor.powerBudgetWatts) W CPU + \(graphics.boardPowerWatts) W GPU + 100 W other parts) × 1.25, rounded up, or GPU guidance if higher. \(processor.powerBudgetNote) \(supply.watts < target ? "Below the planning target; choose more capacity." : "Meets the planning target.") Reference GPU specifications only; partner cards, extra devices and tuning require a fresh check."))
             let native = graphics.supports16PinCable && supply.native16PinWatts >= 300
+            // Native 16-pin and the documented 8-pin cable path are alternatives.
+            // The following check accepts either path rather than requiring both at once.
             let eightPin = supply.eightPinGPUConnectors >= graphics.eightPinConnectors
             result.append(check("gpu-power", [.gpu, .psu], native || eightPin ? .conditional : .incompatible,
                                 native

@@ -1,3 +1,5 @@
+// Provides consistent editor section headings and controls for jumping between sections.
+
 import SwiftUI
 
 struct BuildSectionHeading: View {
@@ -11,6 +13,8 @@ struct BuildSectionHeading: View {
             .accessibilityAddTraits(.isHeader)
             .accessibilityFocused(focus, equals: section)
             .accessibilityIdentifier(section == .components ? "coreComponentsHeading" : "buildSection-" + section.rawValue)
+            // Use the same typed section identity for scrolling and accessibility focus.
+            // Display-label changes should not break Jump to Section targets.
             .id(section)
     }
 }

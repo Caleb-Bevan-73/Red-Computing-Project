@@ -1,3 +1,5 @@
+// Defines introduction preferences and milestones for guidance through the real build editor.
+
 import Foundation
 
 nonisolated enum OnboardingPresentation: String { case welcome, tour, chooseDraft }
@@ -24,6 +26,8 @@ nonisolated enum BuildLesson: String, Codable, CaseIterable, Identifiable {
     }
     static func available(catalog: [Part]) -> [Self] {
         let kinds = Set(catalog.map(\.kind))
+        // Keep the declared lesson order while omitting steps the catalog cannot
+        // support. Inspecting a related category requires more than one available kind.
         return allCases.filter { lesson in
             switch lesson {
             case .select: !kinds.isEmpty

@@ -1,3 +1,5 @@
+// Provides a labeled search field with consistent clearing and accessibility behavior.
+
 import SwiftUI
 
 /// Mirrors Learn's expanding accessible input; query state belongs to its screen model.
@@ -31,6 +33,8 @@ struct ScopedSearchField: View {
                     .buttonStyle(WorkshopButtonStyle())
                     .accessibilityIdentifier(identifier + "Clear")
             }
+            // Ending editing changes focus only. Keep Clear Search separate so keyboard
+            // dismissal never silently deletes the query or resets the screen's filter state.
             if focused {
                 Button("Done") { focused = false }
                     .font(.body)

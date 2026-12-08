@@ -10,6 +10,8 @@ def extend_mobile_workstation(catalog, measurements, raw):
     # across unrelated architectures (in particular, no Intel A/B generation jump).
     related = {'Maxwell': 'Maxwell 2.0', 'GCN 1.0': 'GCN 2.0'}
     original = list(measurements)
+    # Use a fixed source snapshot so new mobile/pro estimates do not recursively
+    # seed more predictions. Every appended row retains its estimation method.
     for resolution in ['1080p', '1440p', '4K']:
         averages = {m['gpuID']: m for m in original if m['studyID'] == 'raster-average' and m['resolution'] == resolution}
         # Volta has a historical measured index but no modern FPS table. Calibrate
@@ -33,6 +35,8 @@ def extend_mobile_workstation(catalog, measurements, raw):
                 continue
             architecture = gpu['architecture']
             has_peers = any(records[i]['architecture'] == architecture for i in averages)
+            # Prefer the exact architecture when present; only the explicit map
+            # above permits an adjacent-revision fallback. No generic generation jump.
             peer_architecture = architecture if has_peers else related.get(architecture)
             if not peer_architecture:
                 continue
@@ -58,6 +62,8 @@ def extend_mobile_workstation(catalog, measurements, raw):
             if not peers:
                 continue
             weights = [1 / (0.2 + p[0]) for p in peers]
+            # Nearby specification ratios receive more weight; the offset keeps
+            # an exact ratio match from producing a division by zero.
             value = sum(p[1] * w for p, w in zip(peers, weights)) / sum(weights)
             method = ('Same architecture. ' if architecture == peer_architecture else f'Adjacent revision assumption: {architecture} uses {peer_architecture} efficiency. ')
             method += 'Nominal FP32 ratio^0.6 × memory bandwidth ratio^0.4, reduced for lower VRAM; nearest peers: '+', '.join(p[2] for p in peers)+'. '

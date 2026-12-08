@@ -1,3 +1,5 @@
+// Defines stable learning destinations and the articles available in the in-app library.
+
 import Foundation
 
 struct GuideArticle: Identifiable, Hashable {
@@ -42,6 +44,13 @@ struct GuideArticle: Identifiable, Hashable {
         sourceTitle: "Explore the Ryzen and Radeon platform"
     )
 
+    static let gpuComparisons = GuideArticle(
+        id: GuideDestination.gpuLearning.id, title: "GPU catalog & understanding comparisons", category: "PERFORMANCE",
+        icon: "chart.xyaxis.line", summary: "Graphics workloads, benchmarks, estimates, sources, and GPU generations.",
+        body: "Compare GPU performance within the same study, resolution, and configuration. Explore the GPU catalog and the assumptions behind measured inputs and estimated results.",
+        source: "", sourceTitle: ""
+    )
+
     // Named guides retain their identity when library ordering/content expands.
-    static let library: [GuideArticle] = [compatibility, raster, features, checklist]
+    static let library: [GuideArticle] = [compatibility, raster, features, checklist, gpuComparisons]
 }

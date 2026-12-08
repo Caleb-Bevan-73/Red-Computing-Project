@@ -1,3 +1,5 @@
+// Checks typed filter matching, numeric input, unavailable values, and filter state synchronization.
+
 import Foundation
 import Testing
 @testable import Red_Computing
@@ -51,7 +53,7 @@ struct FilterTests {
     }
 
     @Test func minimumParsingLocaleAndInvalidInput() {
-        let measured = FilterDefinition<Double>(id: .minimumFPS, title: "Minimum", attribute: .minimum(unit: .framesPerSecond, value: { $0 }))
+        let measured = FilterDefinition<Double>(id: .minimumBenchmark, title: "Minimum", attribute: .minimum(unit: .framesPerSecond, value: { $0 }))
         #expect(!measured.matches(.nan, criterion: .minimum(0)))
         #expect(!measured.matches(.infinity, criterion: .minimum(0)))
         #expect(FilterEngine.minimum(" \n ", locale: english) == nil)
@@ -92,16 +94,16 @@ struct FilterTests {
         storage.filters.setChoice(.text("Future form"), for: .formFactor, selected: true)
         storage.filters.setChoice(.integer(4_000), for: .capacity, selected: true)
         #expect(storage.results.map(\.id) == [future.id])
-        let definition = FilterDefinition<Double>(id: .minimumFPS, title: "Minimum", attribute: .minimum(unit: .framesPerSecond, value: { $0 }))
+        let definition = FilterDefinition<Double>(id: .minimumBenchmark, title: "Minimum", attribute: .minimum(unit: .framesPerSecond, value: { $0 }))
         let filters = FilterViewModel()
         filters.synchronize([definition.facet(in: [10], locale: english)], locale: english)
-        filters.setMinimum("1.23456", for: .minimumFPS)
+        filters.setMinimum("1.23456", for: .minimumBenchmark)
         filters.synchronize([definition.facet(in: [10], locale: Locale(identifier: "fr_FR"))], locale: Locale(identifier: "fr_FR"))
-        #expect(filters.criteria[.minimumFPS] == .minimum(1.23456))
-        #expect(FilterEngine.minimum(filters.minimumInputs[.minimumFPS] ?? "", locale: Locale(identifier: "fr_FR")) == .minimum(1.23456))
+        #expect(filters.criteria[.minimumBenchmark] == .minimum(1.23456))
+        #expect(FilterEngine.minimum(filters.minimumInputs[.minimumBenchmark] ?? "", locale: Locale(identifier: "fr_FR")) == .minimum(1.23456))
         let arabic = Locale(identifier: "ar_SA")
         filters.synchronize([definition.facet(in: [10], locale: arabic)], locale: arabic)
-        #expect(FilterEngine.minimum(filters.minimumInputs[.minimumFPS] ?? "", locale: arabic) == .minimum(1.23456))
+        #expect(FilterEngine.minimum(filters.minimumInputs[.minimumBenchmark] ?? "", locale: arabic) == .minimum(1.23456))
     }
 
     @Test func unavailableChoiceRetainedWithUnitsUntilExplicitReset() {
@@ -217,41 +219,41 @@ struct FilterTests {
     }
 
     @Test func benchmarkThresholdResolutionTiesChartAndHighlight() {
-        let model = GPUComparisonViewModel(benchmarks: [
-            GPUBenchmark(id: "Beta987", fullHD: 100, quadHD: 40, ultraHD: 20),
-            GPUBenchmark(id: "A", fullHD: 100, quadHD: 60, ultraHD: 30),
-            GPUBenchmark(id: "C", fullHD: 80, quadHD: 60, ultraHD: 25)
+        let model = GPUComparisonViewModel(scores: [
+            GPUScoreFixture(id: "Beta987", fullHD: 100, quadHD: 40, ultraHD: 20),
+            GPUScoreFixture(id: "A", fullHD: 100, quadHD: 60, ultraHD: 30),
+            GPUScoreFixture(id: "C", fullHD: 80, quadHD: 60, ultraHD: 25)
         ], locale: english)
         model.selectedGPU = "Beta987"
-        model.filters.setMinimum("60", for: .minimumFPS)
-        #expect(model.filteredResults.map(\.id) == ["A", "C"])
+        model.filters.setMinimum("60", for: .minimumBenchmark)
+        #expect(model.filteredResults.map { $0.gpu.id } == ["A", "C"])
         #expect(model.highlightIsHidden && model.selectedGPU == "Beta987")
-        #expect(model.rankedResults.count == 3 && model.benchmarks.count == 3)
-        model.resolution = .fullHD
-        #expect(model.filteredResults.map(\.id) == ["A", "Beta987", "C"])
-        #expect(model.filters.criteria[.minimumFPS] == .minimum(60) && model.selectedGPU == "Beta987")
+        #expect(model.plottedResults.count == 3 && model.catalog.count == 3)
+        model.resolution = "1080p"
+        #expect(model.filteredResults.map { $0.gpu.id } == ["A", "Beta987", "C"])
+        #expect(model.filters.criteria[.minimumBenchmark] == .minimum(60) && model.selectedGPU == "Beta987")
         model.query = "Beta987"
-        #expect(model.filteredResults.map(\.id) == ["Beta987"])
-        model.resolution = .ultraHD
+        #expect(model.filteredResults.map { $0.gpu.id } == ["Beta987"])
+        model.resolution = "4K"
         #expect(model.filteredResults.isEmpty && model.textMatchCount == 1 && model.highlightIsHidden)
         model.filters.reset()
-        #expect(model.query == "Beta987" && model.filteredResults.map(\.id) == ["Beta987"])
-        model.filters.setMinimum("invalid", for: .minimumFPS)
+        #expect(model.query == "Beta987" && model.filteredResults.map { $0.gpu.id } == ["Beta987"])
+        model.filters.setMinimum("invalid", for: .minimumBenchmark)
         #expect(model.filteredResults.isEmpty)
         model.query = ""
         #expect(model.filters.activeCount == 1 && model.filteredResults.isEmpty)
     }
 
     @Test func benchmarkRefreshKeepsUnavailableMinimumAndHighlight() {
-        let model = GPUComparisonViewModel(benchmarks: GPUBenchmark.snapshot, locale: english)
+        let model = GPUComparisonViewModel(scores: GPUScoreFixture.sample, locale: english)
         let selected = model.selectedGPU
-        model.filters.setMinimum("150", for: .minimumFPS)
-        model.replaceBenchmarks([GPUBenchmark(id: "Future GPU", fullHD: 10, quadHD: 8, ultraHD: 5)])
+        model.filters.setMinimum("150", for: .minimumBenchmark)
+        model.replaceDataset(.fixture([GPUScoreFixture(id: "Future GPU", fullHD: 10, quadHD: 8, ultraHD: 5)]))
         #expect(model.filteredResults.isEmpty && model.selectedGPU == selected)
-        #expect(model.filters.criteria[.minimumFPS] == .minimum(150))
+        #expect(model.filters.criteria[.minimumBenchmark] == .minimum(150))
         #expect(model.filters.minimumNotice(for: model.filters.facets[0]) != nil)
         model.updateLocale(Locale(identifier: "fr_FR"))
-        #expect(model.filters.criteria[.minimumFPS] == .minimum(150))
+        #expect(model.filters.criteria[.minimumBenchmark] == .minimum(150))
     }
 
     @Test func learnCategorySearchResetAndSourceRefresh() {
@@ -321,6 +323,8 @@ struct FilterTests {
             #expect(model.results.map(\.id) == ["fixture-ram-998"])
         }
         let queried = ProcessInfo.processInfo.systemUptime
+        // The scoped category has 1,000 synthetic plus two curated RAM options.
+        // All query/filter changes above must reuse those initial compatibility evaluations.
         #expect(checks == 1_002)
         owner.cpuID = "14600k"
         await owner.waitForIdle()
@@ -336,6 +340,8 @@ struct FilterTests {
             GuideArticle(id: "filter-\(index)", title: "Cooling guide \(index)", category: index.isMultiple(of: 2) ? "Mounting" : "Power",
                          icon: "book", summary: "AM5 installation", body: "Read exact manuals.", source: "", sourceTitle: "")
         }
+        // These timings observe in-memory preparation/matching plus assertions. They
+        // are not frame-rate, scrolling, memory, energy, or physical-device performance measurements.
         let start = ProcessInfo.processInfo.systemUptime
         let model = KnowledgeViewModel(library: fixtures, locale: english)
         let prepared = ProcessInfo.processInfo.systemUptime

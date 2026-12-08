@@ -1,3 +1,5 @@
+// Exercises build sharing and import flows through the app's visible controls.
+
 import XCTest
 import XCUIAutomation
 
@@ -99,6 +101,8 @@ final class BuildSharingUITests: XCTestCase {
             capture("Native share cancellation failed")
         }
         XCTAssertTrue(dismissed, "Dismiss the activity UI before continuing its parent task")
+        // Checking the child share sheet disappeared is not sufficient: the parent
+        // Share Build task must remain open, proving cancellation did not dismiss both layers.
         XCTAssertTrue(app.navigationBars["Share Build"].waitForExistence(timeout: 5),
                       "Canceling system sharing must preserve the Share Build task")
     }

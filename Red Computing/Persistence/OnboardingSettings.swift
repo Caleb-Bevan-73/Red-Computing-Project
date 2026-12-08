@@ -1,3 +1,5 @@
+// Persists introduction preferences separately from saved builds and workspace recovery.
+
 import Foundation
 
 @MainActor
@@ -51,6 +53,8 @@ final class OnboardingSettings: OnboardingProgressStoring {
     }
 
     func save(_ progress: OnboardingProgress) throws {
+        // Encode before replacing the preference. If encoding throws, the existing
+        // progress value remains available; this operation never writes workspace files.
         defaults.set(try JSONEncoder().encode(progress), forKey: key)
     }
 }

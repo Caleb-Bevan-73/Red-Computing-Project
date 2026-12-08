@@ -1,0 +1,39 @@
+{
+  "sourceResultBundle": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/D1D90803-C3DF-4B53-BD6E-D5F616268619/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.08_02-54-55--0500.xcresult",
+  "testIdentifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+  "testResult": "Parent reports1/1PASS/0skip; screenshot exported from that passingresult",
+  "finding": "Exposed native screenshot shows complete bordered Chart scope button with red text/decorative downchevron, fully visible above studytitle/unit/count and chart. No overlappingtabbar/popup/keyboard. No unreadable/croppedtarget label observed.",
+  "targetSizeEvidence": {
+    "method": "Native2064x2752PNGdecoded without alteration; long horizontal redoutline rows detected1475,1476,1561,1562. Device2xscale means88nativepixeloutlineextent/2=44points. Existing WorkshopButtonStyle source separately specifies minHeight44. Screenshot is visualsize evidence, not hitregion/humanAT certification.",
+    "outlineNativeYRange": [
+      1475,
+      1562
+    ],
+    "nativePixelHeight": 88,
+    "scale": 2,
+    "outlinePointHeight": 44
+  },
+  "limits": "Passing native audit + visualtargetcheck does not establish previous nativeauditrootcause, all layouts, humanAT, or physicaldevice behavior. Root separately verifying expansion/collapse/resultcontracts.",
+  "files": [
+    {
+      "file": "394D4308-FE90-4C54-B698-F38C1DE04489.png",
+      "sha256": "fad063561ee07da11de027236b3f5042088762a193dfd0985e230a9d6f31a58c",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "46A77F29-89AE-4E35-8D5D-0B80C68A13FF.png",
+      "sha256": "fad063561ee07da11de027236b3f5042088762a193dfd0985e230a9d6f31a58c",
+      "width": 2064,
+      "height": 2752,
+      "bitDepth": 8,
+      "colorType": 2
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "2da333aadf25c4ca3eb809f16acd19abfaa587f1540ed46f558380ff5cbbe9f1"
+    }
+  ]
+}

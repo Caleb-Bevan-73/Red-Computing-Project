@@ -1,3 +1,5 @@
+// Captures a fixed export preview; later edits to the live build cannot change this snapshot.
+
 import Foundation
 
 struct BuildShareRow: Identifiable {
@@ -34,6 +36,8 @@ struct BuildShareSnapshot {
             let entry = retained.first { $0.category == kind.transferID }
             let part = catalog.first { $0.kind == kind && $0.id == id }
             let text: String
+            // Resolve names from this app's catalog first. Sender hints are only a
+            // fallback for unresolved references and must stay visibly unverified.
             if let part { text = part.name }
             else if !id.isEmpty {
                 if let hint = entry?.hint {
@@ -52,6 +56,8 @@ struct BuildShareSnapshot {
                           selection: String(localized: "Unverified, read-only: \(entry.namespace ?? "—") / \(entry.productID ?? "—") · Sender hint: \(entry.hint ?? "—")"),
                           resource: nil, unverified: true)
         }
+        // Evaluate the captured configuration now, so the preview's warnings
+        // cannot drift if the user later changes the live editor.
         outstandingChecks = BuildCompatibility.evaluate(configuration, catalog: catalog)
             .filter { $0.status != .compatible }
             .map { "\($0.status.localizedTitle): \($0.message)" }

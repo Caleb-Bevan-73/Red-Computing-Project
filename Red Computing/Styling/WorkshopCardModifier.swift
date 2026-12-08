@@ -1,3 +1,5 @@
+// Applies consistent workshop card styling while keeping content and behavior in the calling view.
+
 import SwiftUI
 
 struct WorkshopCardModifier: ViewModifier {

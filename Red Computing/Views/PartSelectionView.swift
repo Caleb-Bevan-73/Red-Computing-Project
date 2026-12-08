@@ -1,3 +1,5 @@
+// Presents searchable component candidates while retaining access to the current selection.
+
 import SwiftUI
 
 struct PartSelectionView: View {
@@ -27,6 +29,8 @@ struct PartSelectionView: View {
                     Button("Remove selected \(kind.title)") { search.select("") }
                         .buttonStyle(WorkshopButtonStyle()).disabled(!viewModel.canEdit)
                 }
+                // Distinguish unavailable source data, zero text matches, and matches removed
+                // by filters; each case calls for a different user correction.
                 if search.totalCount == 0 {
                     Text("No catalog options are available in this category.")
                 } else if search.textMatchCount == 0 {
@@ -44,6 +48,8 @@ struct PartSelectionView: View {
         }
         .padding(.vertical, 16)
         .navigationTitle(kind.title)
+        // Initial synchronization prepares the lazily opened browser. Later changes
+        // refresh cached candidates without replacing this category's query or filters.
         .onChange(of: viewModel.configuration, initial: true) { search.synchronize(locale: locale) }
         .onChange(of: viewModel.catalogParts) { search.synchronize(locale: locale) }
         .onChange(of: locale.identifier, initial: true) { search.synchronize(locale: locale) }

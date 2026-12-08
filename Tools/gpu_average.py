@@ -3,12 +3,16 @@ import statistics
 
 
 def add_raster_average(catalog, studies, measurements):
+    # Normalize each suite against its own RTX 4060 result before combining
+    # scores: raw FPS from different game mixes would not share a fair baseline.
     source_ids = ['raster-2022', 'raster-current', 'raster-b580']
     reference = next(g['id'] for g in catalog if g['name'] == 'GeForce RTX 4060')
     studies.append(dict(id='raster-average', mode='raster', title='Average raster performance', unit='Index',
         sourceURL='https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html',
         notes='Each contributing game-suite geometric mean is divided by that suite’s RTX 4060 result at the same resolution (RTX 4060 = 100). The arithmetic mean of available normalized suite scores is shown. Measured inputs take precedence; estimates are used only for GPUs with no measured input. Different GPUs may have different suite coverage, so this is an approximate comparison, not measured FPS. Suites receive equal weight; shared games are not independent samples.',
         resolutions=['1080p','1440p','4K'], configurations=['Standard'], published='Compiled 2026-12-06'))
+    # Derived averages read a fixed input snapshot, never rows this pass appends.
+    # Study IDs also keep this relative index separate from its contributing suites.
     original = list(measurements)
     for resolution in ['1080p','1440p','4K']:
         baselines = {m['studyID']: m['value'] for m in original if m['gpuID'] == reference
@@ -17,6 +21,7 @@ def add_raster_average(catalog, studies, measurements):
             rows = [m for m in original if m['gpuID'] == gpu['id'] and m['studyID'] in baselines
                     and m['resolution'] == resolution]
             direct = [m for m in rows if not m.get('estimated')]
+            # A measured input takes precedence over all estimates for this GPU.
             inputs = direct or rows
             if not inputs:
                 continue

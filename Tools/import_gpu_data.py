@@ -30,6 +30,8 @@ NOTEBOOK = 'https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.8
 
 
 class Tables(HTMLParser):
+    # Collect table cells as plain text; source-specific interpretation happens
+    # later so this parser does not guess which column represents a GPU score.
     def __init__(self):
         super().__init__()
         self.tables, self.table, self.row, self.cell = [], None, None, None
@@ -78,6 +80,8 @@ def main():
     provenance = []
 
     def fetch(name, url):
+        # Reuse cached bytes and record their hashes for provenance. Published
+        # benchmark pages can change even when their URLs remain the same.
         path = args.cache / name
         if not path.exists():
             with urllib.request.urlopen(url, timeout=45) as response:
@@ -167,6 +171,8 @@ def main():
     failures = []
 
     def resolve(name):
+        # Match explicit aliases and normalized names only. Unresolved identities
+        # accumulate for the final failure instead of borrowing a similar GPU's score.
         normalized = re.sub(r'^(Nvidia |AMD |Intel |GeForce |Radeon )', '', name, flags=re.I)
         normalized = re.sub(r'^(GeForce |Radeon )', '', normalized, flags=re.I)
         target = aliases.get(normalized, name)
@@ -189,6 +195,8 @@ def main():
         gpu = resolve(name)
         if gpu is None:
             return
+        # The sequence suffix distinguishes separate tested systems with matching
+        # GPU/test/settings. It is stable only for a fixed source and import order.
         measurements.append(dict(id=f'{study_id}:{gpu["id"]}:{resolution}:{configuration}:{len(measurements)}',
                                  gpuID=gpu['id'], studyID=study_id, value=float(value), resolution=resolution,
                                  configuration=configuration, context=context, low=low, sourceURL=source))
@@ -255,6 +263,8 @@ def main():
         ('Arc A750',22.8,18,33.9,27,58.0,29),
     ]
     for row in avatar:
+        # Each setting contributes adjacent average/1%-low columns. Stepping by
+        # two preserves that pairing instead of treating lows as another setting.
         for i, config in enumerate(['Native','FSR 3 Quality','FSR 3 Quality + FG']):
             measure('avatar-2023', row[0], row[1+i*2], '1440p', config, low=row[2+i*2])
 
@@ -352,6 +362,8 @@ def main():
         arch = re.search(r'<td class="specs sorttable_codename">([^<]*)</td>',row)
         identity = re.search(r'\.(\d+)\.0\.html',url)
         assert identity, url
+        # A separate identity prevents a mixed-system median from masquerading as
+        # a measurement of an exact catalog memory/power variant with a similar name.
         gid = 'notebookcheck-'+identity[1]
         aggregate_name = name+' (tested model family)'
         original_name = re.sub(r'^(NVIDIA |AMD |ATI |Intel )','',name)
@@ -372,6 +384,8 @@ def main():
     assert len(ids)==len(catalog)
     assert all(m['gpuID'] in ids and m['value']>0 for m in measurements)
     estimate_validation = add_estimates(catalog, measurements, raw)
+    # Order matters: form the desktop relative index before extending it with
+    # separately labeled mobile/workstation projections.
     add_raster_average(catalog, studies, measurements)
     extend_mobile_workstation(catalog, measurements, raw)
     write_database(OUTPUT / 'GPUData.sqlite', sorted(catalog,key=lambda g:(g['vendor'],g['name'])), studies, measurements)

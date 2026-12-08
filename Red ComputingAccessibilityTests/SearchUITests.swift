@@ -1,3 +1,5 @@
+// Exercises search and filter flows, including keyboard entry and accessible result feedback.
+
 import XCTest
 import XCUIAutomation
 
@@ -89,6 +91,8 @@ final class SearchUITests: XCTestCase {
             if element.isHittable && visibleArea.contains(frame)
                 && (!filterDone.exists || element.identifier == "filtersDone")
                 && (frame.maxY <= viewport.minY || frame.minY >= viewport.maxY) { return }
+            // Move toward the target's center but clamp each gesture to the current
+            // viewport. Reacquire geometry on the next iteration instead of trusting an old frame.
             let distance = min(max(frame.midY - viewport.midY, -viewport.height * 0.45), viewport.height * 0.45)
             let origin = app.coordinate(withNormalizedOffset: .zero)
             // Pan in the outer gutter rather than dragging a focused native
@@ -111,12 +115,14 @@ final class SearchUITests: XCTestCase {
         XCTFail("Could not expose \(element.label)")
     }
 
+    // Vertical SwiftUI inputs can expose different native text-control types.
+    // Find the stable app identifier across element types instead of assuming UITextField.
     private func field(_ id: String) -> XCUIElement { app.descendants(matching: .any)[id].firstMatch }
 
     private func enter(_ query: String, in id: String) {
         let input = field(id)
         reveal(input)
-        if id == "filterMinimum-minimum-fps" {
+        if id == "filterMinimum-minimum-benchmark" {
             let navigation = app.navigationBars["Filters"]
             XCTAssertTrue(navigation.exists)
             let frame = navigation.frame
@@ -126,7 +132,7 @@ final class SearchUITests: XCTestCase {
         let keyboard = app.keyboards.firstMatch
         var keyboardReady = keyboard.waitForExistence(timeout: 5)
         let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
-        if !keyboardReady, device.contains("iPad"), id == "filterMinimum-minimum-fps" {
+        if !keyboardReady, device.contains("iPad"), id == "filterMinimum-minimum-benchmark" {
             // iPad can retain focus with only its native input assistant after
             // reopening/clearing this field. Explicitly request onscreen input;
             // a focused field alone must not satisfy this keyboard test.
@@ -150,7 +156,7 @@ final class SearchUITests: XCTestCase {
         }
         XCTAssertTrue(keyboardReady, "Expected onscreen keyboard for " + id)
         input.typeText(query)
-        if id == "filterMinimum-minimum-fps" {
+        if id == "filterMinimum-minimum-benchmark" {
             XCTAssertEqual(input.value as? String, query,
                            "Numeric entry must match the requested value before dismissal")
         }
@@ -164,7 +170,7 @@ final class SearchUITests: XCTestCase {
     }
 
     private func finishMinimumEditing() {
-        let input = field("filterMinimum-minimum-fps")
+        let input = field("filterMinimum-minimum-benchmark")
         let originalValue = input.value as? String
         dismissMinimumKeypadIfPresent()
         let done = app.buttons["Done Editing Minimum"]
@@ -188,6 +194,8 @@ final class SearchUITests: XCTestCase {
         control.tap()
     }
 
+    // This helper taps a named button; the button determines reset, dismissal,
+    // or editing completion. The helper does not erase text by itself.
     private func clear(_ id: String) {
         let button = app.buttons[id]
         reveal(button)
@@ -258,9 +266,25 @@ final class SearchUITests: XCTestCase {
         capture("Component search clear preserves selection")
     }
 
+    private func chooseMeasuredRasterStudy() {
+        let suite = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Test suite")).firstMatch
+        reveal(suite)
+        suite.tap()
+        app.tapComparisonMenuOption("2026 published raster table")
+        let scope = app.buttons["Chart scope"].firstMatch
+        reveal(scope)
+        scope.tap()
+        let estimates = app.switches["Include estimated results (2014 onward)"].firstMatch
+        reveal(estimates)
+        if estimates.value as? String == "1" { estimates.tap() }
+        reveal(scope)
+        scope.tap()
+    }
+
     func testGPURankingsKeepChartHighlightAndQueryAcrossResolution() {
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
+        chooseMeasuredRasterStudy()
         enter("5090", in: "gpuSearchField")
         XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("1 of 48"))
         XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].exists)
@@ -271,7 +295,7 @@ final class SearchUITests: XCTestCase {
         app.buttons["4K"].firstMatch.tap()
         XCTAssertTrue((field("gpuSearchField").value as? String)?.contains("5090") == true)
         XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("1 of 48"))
-        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 Super"))
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 SUPER"))
         clear("gpuSearchFieldClear")
         XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("48 of 48"))
         XCTAssertFalse(app.staticTexts["hiddenGPUHighlight"].exists)
@@ -318,7 +342,7 @@ final class SearchUITests: XCTestCase {
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         enter("DDR5 essentials", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         reveal(match)
         match.tap()
@@ -326,9 +350,9 @@ final class SearchUITests: XCTestCase {
         XCTAssertTrue((field("articleSearchField").value as? String)?.contains("DDR5 essentials") == true)
         clear("articleSearchClear")
         enter("no-such-guide", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 5"))
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("4 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("5 of 5"))
         capture("Learn search clear restores library")
     }
 
@@ -350,6 +374,7 @@ final class SearchUITests: XCTestCase {
         finishSearchEditing("componentSearchField")
         app.navigationBars.buttons.firstMatch.tap()
         app.buttons["Compare"].firstMatch.tap()
+        chooseMeasuredRasterStudy()
         enter("5090", in: "gpuSearchField")
         capture("AX5 GPU search keyboard")
         clear("gpuSearchFieldClear")
@@ -359,7 +384,7 @@ final class SearchUITests: XCTestCase {
         enter("essentials DDR5", in: "articleSearchField")
         capture("AX5 Learn search keyboard")
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("4 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("5 of 5"))
     }
 
     func testRAMFiltersLiveORANDDismissalAndReset() {
@@ -395,8 +420,9 @@ final class SearchUITests: XCTestCase {
     func testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight() {
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
+        chooseMeasuredRasterStudy()
         clear("gpuFilters")
-        enter("150", in: "filterMinimum-minimum-fps")
+        enter("150", in: "filterMinimum-minimum-benchmark")
         finishMinimumEditing()
         XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 5))
         capture("Benchmark minimum live results")
@@ -410,13 +436,13 @@ final class SearchUITests: XCTestCase {
         app.buttons["4K"].firstMatch.tap()
         XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("0 of 48"))
         XCTAssertNotEqual(app.staticTexts["gpuSearchCount"].label, countBefore)
-        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 Super"))
+        XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].label.contains("RTX 4070 SUPER"))
         clear("gpuFilters")
-        XCTAssertTrue((field("filterMinimum-minimum-fps").value as? String)?.contains("150") == true)
-        clear("clearFilter-minimum-fps")
-        enter("-1", in: "filterMinimum-minimum-fps")
+        XCTAssertTrue((field("filterMinimum-minimum-benchmark").value as? String)?.contains("150") == true)
+        clear("clearFilter-minimum-benchmark")
+        enter("-1", in: "filterMinimum-minimum-benchmark")
         finishMinimumEditing()
-        XCTAssertTrue(app.staticTexts["filterValidation-minimum-fps"].exists)
+        XCTAssertTrue(app.staticTexts["filterValidation-minimum-benchmark"].exists)
         clear("filtersDone")
         clear("gpuFiltersReset")
         XCTAssertTrue(app.staticTexts["gpuSearchCount"].label.contains("48 of 48"))
@@ -429,27 +455,27 @@ final class SearchUITests: XCTestCase {
         app.buttons["Learn"].firstMatch.tap()
         clear("articleFilters")
         toggle("filterChoice-article-category-text-BUILD ESSENTIALS")
-        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 4"))
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 5"))
         // Dismissing the live sheet must preserve criteria.
         let sheetBar = app.navigationBars["Filters"]
         sheetBar.swipeDown()
         XCTAssertTrue(app.buttons["filtersDone"].waitForNonExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
         enter("DDR5", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         reveal(match)
         match.tap()
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 5"))
         enter("raster", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 5"))
         finishSearchEditing("articleSearchField")
         clear("articleFiltersReset")
         XCTAssertTrue((field("articleSearchField").value as? String)?.contains("raster") == true)
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
         capture("Learn reset preserves search")
     }
 
@@ -457,13 +483,14 @@ final class SearchUITests: XCTestCase {
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
+        chooseMeasuredRasterStudy()
         clear("gpuFilters")
-        let input = field("filterMinimum-minimum-fps")
-        enter("999", in: "filterMinimum-minimum-fps")
+        let input = field("filterMinimum-minimum-benchmark")
+        enter("999", in: "filterMinimum-minimum-benchmark")
         XCTAssertGreaterThanOrEqual(input.frame.height, 44)
         XCTAssertLessThanOrEqual(input.frame.maxX, app.frame.maxX)
         finishMinimumEditing()
-        let notice = app.staticTexts["filterValidation-minimum-fps"]
+        let notice = app.staticTexts["filterValidation-minimum-benchmark"]
         reveal(notice)
         XCTAssertLessThanOrEqual(notice.frame.maxX, app.frame.maxX)
         capture("AX5 minimum field and wrapping validation")
@@ -478,6 +505,6 @@ final class SearchUITests: XCTestCase {
         category.tap()
         capture("AX5 article choices")
         clear("filtersDone")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 4"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 5"))
     }
 }

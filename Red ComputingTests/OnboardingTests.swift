@@ -1,3 +1,5 @@
+// Checks introduction eligibility and guidance progress against real workspace operations.
+
 import Foundation
 import Testing
 import UIKit

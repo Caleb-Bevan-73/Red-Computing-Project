@@ -1,0 +1,65 @@
+Red Computing — App Store screenshot preparation
+2026-12-08 — Eight native baseline screenshot candidates completed; final merged-app recapture required
+
+FINAL STATUS (supersedes initial attempt notes below)
+Four iPhone18Pro1206x2622 and four iPadPro13-inch(M5)2064x2752 screenshots captured through real UI actions and native public simctl exports. RGB PNG candidates:Baseline-RecaptureRequired/{iPhone-Medium,iPad-13}/. Native RGBA originals and matching UI hierarchies:Evidence/NativeOriginals/. All eight full native images visually inspected; image formats,fullyopaque source alpha,and exact RGB pixel equality verified in manifest.json. formatEligible=true is a local technical check; releaseApproved=false because these portray exact committed baseline ab18029,not the concurrent incoming integration. No App Store Connect upload/acceptance claimed.
+
+Build provenance
+Used git archive ab18029a87c0103eeedd08db05b54bb0a2be922c into/tmp/red-appstore-baseline-ab18029 without changing refs/index/live source. Isolated xcodebuild Debug simulator build via/tmp/red-appstore-baseline-derived succeeded; MCP BuildProject cannot target this independent archived tree,so CLI fallback avoided building the live conflict tree. Evidence/BaselineBuild.json and BaselineBuild.log record binary hashes and build result. Both devices installed this same exact baseline.
+
+Capture devices/data
+iPhone18Pro,iOS27.2,UUID0A979977-9883-41FA-B365-2350BBC3C43C; isolated workspace81250109-7C38-409C-8316-9AAFA01EFDD7. iPadPro13-inch(M5),iOS27.2,UUIDE66E788F-124F-4C64-BB03-4E1878D88AE5; workspace4EA33F14-6856-40D8-8C88-44E59D6F93AE. Both newly created disposable simulators. Light appearance,default simulator text size,English UI; locale not independently overridden. Native status bar9:41,WiFi,battery100; actual UTC file timestamps in manifest. Baseline ordinary first-use onboarding skipped using existing Debug UUID isolation; no failure fixture or screenshot-specific app UI introduced. Selected real Ryzen5 7600,RadeonRX7800XT,ASUSTUFGAMINGB650-PLUSWIFI through normal menus. Phone saved AM5 Gaming Build via actual naming/save UI. Incomplete memory/storage/PSU explicitly visible/represented rather than invented as complete.
+
+Scenes/visual inspection
+Phone:01components;02share saved build with real preview;03Start with the platform article;04baseline Compare chart with real RTX4070Super highlight,1440p91.2FPS,actual source/footer context. iPad:01components(3of6selected);02Processor catalog browser with actual compatible/unknown checks;03platform article;04baseline Compare whole hierarchy chart/source. Browser is not an article-detail screen. No overlap/unreadable text observed in inspected key content. Scrollable bottom continuations are expected. Phone Compare source footer extends below the translucent bottom tab,top resolution selector is above scroll viewport and can appear blurred through native nav; highlighted selector/status/chart are readable. This composition is a baseline candidate,not a full-page rendering or layout certification. Better final Compare framing may be selected after integration. No human AT,physical-device,DarkMode or broader-layout verification by this task.
+
+Technical export correction
+MCP screenshotPath returned logical402x874 phone images,not full1206x2622 pixels. Initial claim that those files were native was incorrect; all reduced files moved to Evidence/LogicalCaptures and excluded from candidate set. Every candidate was recaptured at native resolution with simctl after corresponding UI state was verified. Native PNGs had RGBA channels with alpha255 for every pixel. Evidence/remove_opaque_alpha.py removes only the fullyopaque channel,re-encodes scanlines and preserves original RGB samples/color metadata; manifest decoder compares every output RGB sample with source and records matching RGB hash. No resize,crop,overlay,color correction,compositing or generated UI used.
+
+Cleanup
+All device-interaction sessions ended. Both screenshot-owned simulators and initial iPhone18Pro availability-check simulator returned to shutdown without erase. Fresh public booted-device listing shows only concurrent merger-owned Accessibility iPhone Disposable;left untouched. Original Xcode selection restored after initial session changed it to iPhone18Pro. At final check concurrent merger owns Red ComputingTests/Red Computing Accessibility iPhone Disposable selection; left it unchanged rather than override its newer selection. No application/test/source/settings edits,distribution archive,upload,submission,commit or developer-data launch by this task. Only screenshot artifacts/report/script written.
+
+RESEARCH AND EARLY ATTEMPT DETAILS
+
+Scope and source state
+User authorized preparation of submission materials, including screenshots. Read the device-interaction skill, PublishReadiness.txt, AppStoreSubmission.txt, history and documentation index. Production source was read only. Current HEAD at inspection: ab18029a87c0103eeedd08db05b54bb0a2be922c. Concurrent integration has unresolved Git conflicts in five comparison/learning/detail Swift files, deletes GPUBenchmark.swift and modifies other files. Therefore earlier successful build/test records do not certify the live source or a final screenshot candidate. Do not present historical screenshots as the final integrated app.
+
+Official specifications checked live
+https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/
+- Current required phone class: iPhone with Dynamic Island (medium display). Portrait accepted:1179x2556 or1206x2622; landscape reverses these dimensions.
+- Required tablet class for this iPad-supporting app:iPad13-inch. Portrait accepted:2064x2752 or2048x2732; landscape reverses these dimensions.
+- Optional phone Dynamic Island large class accepts1260x2736,1290x2796,1320x2868 portrait. Historical advice that a6.9-inch set alone is the sole required phone class should not replace the current official required-device section. Confirm actual App Store Connect slots when uploading.
+- One through ten screenshots per device size; PNG/JPG/JPEG, no alpha channels/transparency.
+- Apple currently describes an iPhone Duo screenshot requirement starting April2027 for apps using iOS27.1 SDK or later; it is a future requirement on this report's date.
+
+Presentation guidance
+https://developer.apple.com/app-store/product-page/
+Apple recommends actual app UI, leading images that explain the core experience, later images focused on individual benefits, and considering a Dark Mode example. Up to the first three images can appear in search depending on orientation and app-preview availability. These are recommendations, not evidence that the app passes review.
+https://developer.apple.com/app-store/review/guidelines/#accurate-metadata
+Use current app-in-use imagery that accurately represents the released product. Do not fabricate data, capabilities, rankings or unavailable comparison UI. Capture genuine representative ordinary catalog selections; the UI can legitimately show user-created sample build names.
+
+Proposed capture order — repeat on medium iPhone and13-inch iPad
+01-build-editor.png: a user-created, clearly named sample build with genuine selected catalog parts and actual compatibility feedback. Avoid unsupported claims of guaranteed compatibility or live pricing.
+02-component-selection.png: actual component picker with useful category/search/filter results and visible specification context.
+03-saved-builds.png: saved sample builds created through real app controls, showing edit/resume behavior. Avoid an empty library as a lead screenshot.
+04-compare.png: finalized integrated Compare screen, using its real default study/unit/estimates and explicit data/source labels. Pending merger completion; do not invent this screen from incoming source.
+05-learn.png: finalized Learn hub or substantive actual article. Recheck navigation after integration.
+06-build-sharing-or-dark.png: optional actual share summary or a clean Dark Mode example. Avoid system share-sheet personal suggestions/contacts. Do not show a generated marketing overlay as if it were app UI.
+
+Capture and evidence procedure after integration is stable
+1.Record HEAD, dirty state/source fingerprint, app binary hash,version/build,simulator UUID/model/OS,locale,appearance,text size and UTC time. Reuse neither private user data nor developer workspace.
+2.Use a newly created disposable simulator or an explicit UUID RED_COMPUTING_TEST_WORKSPACE namespace (Debug-only supported isolation); record that Debug isolation skips first-use onboarding but uses ordinary production screens/storage behavior. Do not enable failure fixtures or reduced-motion overrides unless specifically desired/recorded.
+3.Perform real UI actions, reading current hierarchy hit points before taps and inspecting the resulting hierarchy/full-resolution screenshot after actions. Build sample selections through app controls.
+4.Export native PNGs without cropping,resizing or invented artwork. Verify exact accepted width/height,opaque channel format and visual legibility. Capture on required device classes directly; do not stretch smaller-screen images.
+5.Save screenshot scene/date/device/source in manifest.json with SHA256 and adjacent hierarchy/console evidence. Review no keyboard/spinner/popup/transient animation hides key content; inspect for clipping/overlap/truncation. Keep originals.
+6.Recheck product accuracy against the final candidate. A screenshot file satisfying dimensions is not proof App Store Connect accepted it or Apple approved content.
+7.End device sessions and restore original Xcode scheme/destination. Never launch developer data to obtain store materials.
+
+Attempt and limits
+Original Xcode selection:Red Computing/iPhone18ProMax; all listed simulators initially shutdown. Existing iPhone18Pro UUID A60AD2A3-8225-43A2-A93A-FF6FC3AC8D02 was selected for its accepted medium class. A request for a dedicated named screenshot disposable failed exact matching and returned eligible devices; no new simulator was created. Workspace session App Store Screenshot Phone successfully prepared, then InstallAndRun with isolated UUID81250109-7C38-409C-8316-9AAFA01EFDD7 failed with: 'The device simulator cannot be connected. Make sure the simulator is available and booted. For recently booted devices, try again in a while.' No successful install,launch,compilation or image capture is claimed. That call was already pending when live merge conflicts were communicated; it should have been preceded by a fresh Git status check. No further installation was requested against the conflicted tree.
+Command-line xcrun simctl list devices available --json failed CoreSimulatorService connection invalid/connection refused in this execution context. No bypass,service restart,erase or device-data modification was attempted. The workspace device session ended successfully. Red Computing/iPhone18ProMax selection restored and confirmed. A single nonworkspace observation-only availability check follows separately; it does not install or launch an app.
+
+Early attempt status (historical)
+The initial attempt had no native candidates. Subsequent scoped public simctl access,isolated committed-baseline build and native capture completed as recorded at the top. Final release recapture and upload remain pending.
+
+Parent closing integration context: a fresh live Git check returns no unmerged entries; newer history records D1-D3 already decided and157model executions passing, with integration UI verification still active. The candidate images remain deliberately tied to baseline ab18029. The baseline iPad Processor browser includes a manufacturer link that the new owner-approved integration removes; that scene must be recaptured. Compare and changed Learn surfaces also need final recapture.

@@ -1,0 +1,42 @@
+Red Computing — public pages and publishing team
+2026-12-08
+
+What the two URLs mean
+The Privacy Policy URL opens a public document explaining the publisher's actual app, website and support data practices. Apple requires a privacy-policy link in App Store Connect and easily accessible policy access inside the app. PrivacyInfo.xcprivacy describes specified API reasons and related privacy declarations; it does not replace this policy or App Privacy answers.
+The Support URL opens a public help/contact page for customers. Apple's version-information reference requires actual contact information so customers can reach support. A repository homepage alone is insufficient unless it provides that information. The policy and support pages can share one website, but each needs a stable destination and accurate content.
+
+Prepared materials
+Review Documentation/AppStore/WebsiteDraft/privacy.html and support.html locally. They deliberately contain factual placeholders and draft notices. Before publication supply the actual publisher name, monitored support/privacy email, host/domain and actual support-message/website data handling. Confirm the support provider, recipients, retention/deletion practices and whether publisher-accessed Apple analytics are used. Do not invent retention periods or promise practices you cannot operate. Confirm rights to distribute bundled data/media separately.
+No placeholder URL has been added to the app. Once approved pages are live, implement accessible policy/support links in the existing MVVM structure, then verify them on device and add the exact URLs to Connect. No live site, account configuration or App Store submission has been performed here.
+
+One optional hosting route: GitHub Pages
+The owner can use another suitable HTTPS host. GitHub Pages is an option, not a configured service or a requirement. Check the repository's visibility and account plan first; do not make a private repository public just to host these pages. Pages websites are generally publicly accessible even when their source repository is private. GitHub also logs visitor IP addresses for security; reflect the actual selected provider's practices in the policy.
+After the text is approved, place only the ready public site in a dedicated docs directory (or repository root), with an index.html at that publishing root and privacy.html/support.html alongside it. Do not enable deployment of the current WebsiteDraft folder or the internal submission pack.
+In the repository open Settings > Pages > Build and deployment > Deploy from a branch; select main and /docs if that is the chosen site directory, then Save. Branch publishing accepts the repository root or /docs; the existing capitalized Documentation directory is not the same source choice. This workflow need not change contributor branches. Repository administration permission and a compatible plan are required.
+Use the URL actually reported by Settings > Pages > Visit site. A derived owner.github.io/repository address is only a candidate until verified. Allow deployment to finish; check both pages signed out on phone/tablet and desktop, HTTPS, readable contact details, working links and no unresolved placeholders/login requirement. Record the verified URLs before in-app integration.
+
+Verify the publishing team
+David's active membership, your Admin role and the existing App Store Connect app record have already been confirmed in the submission chat. Do not create a duplicate membership or app record.
+1. Sign in at developer.apple.com/account using your own account. Select the intended organization/team if more than one appears. Under Membership details, compare the legal entity/team name and Team ID with the intended publisher. Never send account credentials or private signing keys in chat.
+2. In Xcode select the Red Computing project, the app target, then Signing & Capabilities. Check Team for Release as well as Debug. The integrated development-signed archive uses Team ID 85MF8674VG and Apple Development: DAVID JOHN DELANO. The project-level default is separately 7APWPU2L7Q; the app target overrides it. Compare the effective app-target setting and archive, rather than assuming the project default signed the app. No team setting was changed here. This proves which local identity signed that archive; it does not establish that this is the intended App Store publisher.
+3. In App Store Connect select the matching provider and existing Red Computing record. Verify bundle ID com.red-apps.red-computing and your permissions for the intended distribution tasks. The current local archive is development signed, not an App Store distribution validation.
+4. Once the owner confirms the matching Team ID/provider, use Xcode Organizer's Distribute App/validation workflow for App Store Connect. Resolve actual account/profile/validation findings there; do not change the bundle ID or enroll another team as a workaround. Keep existing minimum OS and version/build decisions explicit. Choose an unused build number before another upload if needed.
+If David's team does not appear in your Xcode account, check the membership type and permissions with David. Apple distinguishes an organization's Developer Program team from users invited only to an individual's App Store Connect account: an individual member's Connect users do not gain Developer Program team membership or certificate/profile access from that invitation. Your confirmed Connect Admin role alone does not establish those separate signing permissions. David can confirm the actual membership type and authorized signing workflow; do not share credentials or private keys to work around missing access.
+
+Finish with Documentation/AppStore/FinalSubmissionRunbook.txt: rights evidence, final merged screenshots, truthful privacy/age-rating declarations, review contact, price/tax/territories, validation, TestFlight review and release settings. Code compilation does not establish these external facts or guarantee acceptance.
+
+Primary references
+https://developer.apple.com/app-store/review/guidelines/ — 5.1.1(i), policy access.
+https://developer.apple.com/app-store/app-privacy-details/ — privacy URL and accurate disclosures.
+https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information — Support URL/contact requirements.
+https://developer.apple.com/help/account/basics/account-landing-page — membership/team details.
+https://developer.apple.com/help/account/access/roles — organization versus individual membership and resource access.
+https://developer.apple.com/help/app-store-connect/reference/account-management/role-permissions/ — Connect role permissions.
+https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases/ — distribution workflow.
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+
+Current local verification and final review
+The integrated app builds and its final local development-signed Release archive verifies. Four genuine current screenshot candidates (Compare and GPU learning, two per required device class) are in AppStore/Screenshots/Integrated-2026-12-08/index.html; review and confirm them against the actual processed distribution build. Earlier eight-image baseline gallery remains historical. No App Store upload has occurred.
+Closing Xcode Issue Navigator is empty, but the per-file diagnostic tool still reports older declarations and several retrieval errors despite successful compilation/execution. If your editor continues showing stale red items after saving, reopen the project and build before treating them as fresh compiler failures; share an actual new build log if errors persist. No global caches or Xcode services were deleted or restarted here.

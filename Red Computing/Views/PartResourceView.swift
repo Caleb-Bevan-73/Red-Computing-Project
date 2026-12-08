@@ -1,3 +1,5 @@
+// Displays contextual learning and the support reference prepared for the selected part.
+
 import SwiftUI
 
 struct PartResourceView: View {
@@ -13,14 +15,6 @@ struct PartResourceView: View {
             Text(viewModel.part.name).font(.headline)
                 .accessibilityAddTraits(.isHeader)
             Text(viewModel.part.technology).font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
-            if let url = viewModel.manufacturerURL {
-                Link(destination: url) {
-                    Label("Manufacturer Website (External)", systemImage: "arrow.up.right.square")
-                        .frame(minWidth: 44, minHeight: 44, alignment: .leading)
-                        .contentShape(Rectangle())
-                }
-                .accessibilityLabel("Manufacturer website for \(viewModel.part.name), external resource")
-            }
             if let url = viewModel.cpuSupportURL {
                 Link(destination: url) {
                     Label("Exact CPU Support and BIOS List (External)", systemImage: "arrow.up.right.square")
