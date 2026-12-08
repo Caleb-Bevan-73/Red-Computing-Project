@@ -1,0 +1,30 @@
+{
+  "branch": "main",
+  "mergeCommit": "448e90a5bbd93871844d9c64e42b64d567a41812",
+  "parents": [
+    "ab18029a87c0103eeedd08db05b54bb0a2be922c",
+    "5c21a668e58b6c1223bf26a5e035163272a4888c"
+  ],
+  "commitMessage": "Merge GPU comparisons and prepare release materials\n\nImplemented-by: Codex",
+  "contributorRefs": {
+    "CalebsWork": "3236aa336e6a533e565eac9b6ca39cc9955d695c",
+    "CalebsWorkFinished-PendingApproval": "a45de1fc124deac2877f77aa61cd04b6927e1ace",
+    "comparisondavid": "5c21a668e58b6c1223bf26a5e035163272a4888c"
+  },
+  "allContributorTipsAncestorsOfMerge": true,
+  "committedArchiveInputsMatch": 99,
+  "backupStashPreserved": true,
+  "remoteMainBeforePush": "e4efed58c5a398dc59baecbfbed1f4b8f94e51dd",
+  "reviewPackManifestFilesMatch": 111,
+  "status": "Source merge successfully pushed; remote refs independently verified",
+  "observedRemoteMain": "448e90a5bbd93871844d9c64e42b64d567a41812",
+  "authenticationPrompt": "Previous attempt failed authentication; owner-requested retry succeeded. No credential was read or entered by agent.",
+  "pushCommand": "git push origin main",
+  "forcePush": false,
+  "commitIdentification": "Implemented-by: Codex",
+  "next": "Commit and push this documentation-only receipt, then verify remote main equals local HEAD.",
+  "pushExitCode": 0,
+  "contributorLocalAndRemoteRefsUnchanged": true,
+  "repositoryRedirect": "https://github.com/Caleb-Bevan-73/Red-Computing-Project.git",
+  "worktreeCleanBeforeSourcePush": true
+}

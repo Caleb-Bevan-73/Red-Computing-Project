@@ -1,7 +1,7 @@
 CURRENT INTEGRATION / PUBLICATION HANDOFF — 2026-12-08
 This current section supersedes pending D1–D3/full-integration wording in the historical report below.
 
-Integration is resolved on main, with the genuine merge commit and authorized push pending the last checks. Contributor tips remain unchanged. D1 uses relative Index / estimates on, clearly labeled not FPS. D2 keeps chart scope separate from rankings text/minimum, preserves hidden selection and query on Reset Filters, and isolates minimums by test suite/unit. D3 removes manufacturer actions from part details; BIOS support/provenance citations remain. MVVM, workspace identity, storage, sharing, assets and import contracts are preserved. Read IntegrationResolution2026-12-08.txt for reconciliation and reasons.
+Integration is committed and successfully pushed to origin/main as genuine merge 448e90a5bbd93871844d9c64e42b64d567a41812. Actual push exit 0 and independent remote refs verify success. IntegrationGitReceipt.json records this result. Contributor local and remote tips remain unchanged. D1 uses relative Index / estimates on, clearly labeled not FPS. D2 keeps chart scope separate from rankings text/minimum, preserves hidden selection and query on Reset Filters, and isolates minimums by test suite/unit. D3 removes manufacturer actions from part details; BIOS support/provenance citations remain. MVVM, workspace identity, storage, sharing, assets and import contracts are preserved. Read IntegrationResolution2026-12-08.txt for reconciliation and reasons.
 
 Verified evidence
 - Models/services: 157 passing executions / 154 functions; independent public summary agrees, no failures/skips.

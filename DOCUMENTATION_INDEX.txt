@@ -630,3 +630,5 @@ Documentation/MergeEvidence/IntegrationEvidenceMap.txt selects current results, 
 
 2026-12-08 — Reconciled review package
 Documentation/RedComputing-AppStorePreparation-2026-12-08.zip and .sha256 now contain 112 locally verified files, including four final-style native screenshots and explicitly historical baseline evidence. All ZIP/source bytes and CRCs pass, 56 local HTML links exist. Current SHA256 c4e3f0be3b4a520a246f5a97fbfa68d8fe5c055fb71b37e3c1cb4f4b9043c4d0 supersedes earlier package hashes. AppStore/PackVerification.json and FileManifest.json record current contents. This package is drafts/evidence, not a distributable app archive, live policy site or App Store acceptance.
+
+Git completion status: MergeEvidence/IntegrationGitReceipt.json records successful actual push of merge 448e90a and independent remote verification. All three contributor local/remote tips are unchanged. The subsequent documentation-only receipt records this result; its own push is verified separately. GitHub redirects the existing origin to Red-Computing-Project; origin configuration is unchanged.
