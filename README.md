@@ -142,7 +142,7 @@ You can find your iOS or iPadOS version in Settings > General > About. Check Set
 
 Send only information needed to handle your request. Contacting support shares the message, your email address and any attachments you choose to send. For information about how those communications and website visits are handled, read the privacy policy.
 
-Privacy policy: [PRIVACY_POLICY_URL]
+Privacy policy: https://caleb-bevan-73.github.io/Red-Computing-Project/
 
 Deleting the app does not delete copies you exported, sent to other people or retained in a backup. Manage those copies with the relevant device, recipient or service. For a privacy question or a request concerning information you sent directly to support, use the contact email above.
 
