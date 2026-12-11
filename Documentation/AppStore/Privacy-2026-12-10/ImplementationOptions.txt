@@ -1,0 +1,55 @@
+RED COMPUTING — PRIVACY POLICY IMPLEMENTATION
+2026-12-10. Policy drafted; owner facts and public URL are still pending.
+
+What Apple requires for this app
+- A public Privacy Policy URL in App Store Connect, plus an easily accessible policy link inside the app.
+- An accurate explanation of collection, purposes, recipients/providers, protection, retention/deletion and user choices.
+- App Privacy answers that match actual app and partner practices. The existing PrivacyInfo.xcprivacy file is separate and does not replace the policy or questionnaire.
+- A working release build and URLs that match the information submitted for review. No login should be needed to read the public policy.
+
+Recommended scope
+Use a small static privacy/support website and an easily accessible native Privacy Policy page in the app, with a link to the same policy online. No backend, accounts, login, tracking SDK, database server or consent popup is needed merely to show this policy. Any future data collection would require a fresh review of consent, disclosures and implementation.
+
+Hosting choices
+1. Existing website: best if the publisher already controls a suitable HTTPS site. Codex can provide ready HTML and adapt it to the existing site; publishing depends on its tools/access. The policy must reflect that site's actual hosting, analytics, cookies/forms and support arrangements.
+2. Dedicated GitHub Pages site: recommended if there is no current website. Keep only public policy/support content in a separate repository. GitHub documents free Pages hosting for public repositories and HTTPS support; custom domains are optional. GitHub logs visitor IP addresses for security, so the website section must describe this. Do not make the app source repository public just to host these pages.
+3. Cloudflare static site: an alternative. Cloudflare currently recommends Workers Static Assets for new sites rather than starting a Pages project. Codex can prepare the same static files and deployment configuration; account setup/authorization is needed. Review its current provider logging/privacy terms before finalizing policy text.
+
+Current connected-tool boundary
+The GitHub connection has repository file/commit operations. Tool discovery did not expose creating a repository or configuring GitHub Pages administration. You may need to create the separate repository and enable Pages yourself; after you name the destination and approve the final content, Codex can help place the site files where authorized. Do not provide passwords or private tokens in chat. No repository/site has been created, made public or deployed by this work.
+
+In-app choices
+A. Public-link-only: add a clearly labeled Privacy Policy link to a visible location such as Learn's toolbar. Smallest change; the policy needs an internet connection.
+B. Native page plus public link (recommended): use the same approved policy content in a bundled native page, with a link to the current published version. Users can read the local copy offline. The policy content/version and web copy must be kept in sync at releases.
+
+Proposed MVVM implementation for B
+- Model: a small typed PrivacyPolicyDocument containing effective date, publisher, contact, public URL and ordered sections.
+- Supporting content resource/loader: load the approved bundled policy; no website fetch or tracking is needed to display the local page.
+- View model: presentation of the loaded document and any meaningful loading/error state; no workspace/persistence responsibility.
+- View: native text, standard navigation and an accessible external Link. Keep business logic out of the view and do not introduce a web view solely for static prose.
+- Entry: Privacy Policy in Learn's persistent toolbar. Use ordinary NavigationLink/Back rather than adding another competing sheet or modifying build/sharing state.
+- Validate the published URL signed out, verify bundled/live text/version match, build in Xcode, and check actual navigation, offline reading, large text and the external link on a disposable device. Existing source/test work by the other agent must be preserved.
+
+Information still needed
+The owner has already confirmed publisher contact details in general, but exact values were not supplied to this draft. Please provide:
+- Exact publisher name and monitored public privacy/support email.
+- Hosting choice and any existing website/domain.
+- Support/email provider, people with access, intended message retention/deletion and provider backup/trash constraints.
+- Whether/how you use Apple App Analytics, crash reports or TestFlight feedback; what is received, why it is used, who can access it and retention.
+- Confirmation of any planned ads, analytics SDKs, tracking, data sales/sharing or marketing use before this release. None were found in the searched production Swift code, but publisher practices cannot be established from source alone.
+
+Help choosing retention (proposal, not a current fact or Apple-mandated period)
+For occasional support, one manageable starting policy is to keep a conversation while its issue is open, then review and delete it after 90 days, with earlier deletion requests handled where possible. Only choose this if you will actually perform that cleanup and can describe any provider backup retention or necessary exceptions. A different real, documented schedule is better than a promise you cannot operate. No retention period is finalized in the draft.
+
+Draft/publication boundary
+SiteDraft/ is deliberately marked DRAFT, has noindex, and contains visible unresolved fields. Do not deploy it, enter its local file path in Connect, or add a guessed URL to the app. Its relative local links work for review only. The validation script's release mode must pass after all factual fields are resolved; that does not replace checking the real deployed site.
+After facts and text are approved, publish only the finished public site, verify the actual HTTPS policy/support URLs, implement the in-app policy access using those real values, then enter the privacy URL and accurate App Privacy answers in Connect. A new app build is needed if the selected build does not already contain the in-app policy link.
+
+Draft files
+PrivacyPolicyDraft.txt — readable policy draft.
+PolicyDraft.json — one structured draft source.
+SiteDraft/privacy.html — web policy draft generated from that source.
+SiteDraft/support.html and index.html — minimal companion pages, no form or analytics.
+SourceReview.json — actual inspection scope, findings and limits.
+References.txt — current primary-source references.
+validate_policy.py — draft integrity and release-blocker checks.

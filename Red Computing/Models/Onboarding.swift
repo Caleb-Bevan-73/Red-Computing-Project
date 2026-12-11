@@ -63,7 +63,7 @@ nonisolated struct OnboardingPage: Identifiable {
     static let pages: [Self] = [
         .init(id: "components", title: String(localized: "Your parts. Your decisions."),
               text: String(localized: "My Builds is your workspace. Open a component category, inspect its details and checks, then select a product. The guide uses these same controls."),
-              image: "TourComponents", imageDescription: String(localized: "The real processor browser shows a catalog product and links to its manufacturer and compatibility guide."), video: OnboardingVideo(resource: "TourSelection", aspectRatio: 592.0 / 1280)),
+              image: "TourComponents", imageDescription: String(localized: "The processor browser shows a catalog product and its contextual compatibility guide."), video: OnboardingVideo(resource: "TourSelection", aspectRatio: 592.0 / 1280)),
         .init(id: "snapshots", title: String(localized: "A draft is a work in progress."),
               text: String(localized: "Component edits update your working draft. Save keeps a named snapshot; Save updates the active named build, while Save as New makes an independent copy. New Build and opening saved work protect unsaved changes."),
               image: "TourSaved", imageDescription: String(localized: "My Builds shows a named build, its saved status, and the normal Save, Save as New and New Build controls.")),
@@ -71,10 +71,10 @@ nonisolated struct OnboardingPage: Identifiable {
               text: String(localized: "Compatible: the stated rule passes. Conditional: check the stated requirement. Unknown: more information is needed. Incompatible: the stated combination conflicts. These checks do not certify a physically complete PC; verify fit, cooling and manufacturer requirements."),
               image: "TourChecks", imageDescription: String(localized: "The real component browser shows unknown compatibility checks with their explanations and a selected product.")),
         .init(id: "compare", title: String(localized: "Compare with context."),
-              text: String(localized: "GPU benchmark entries are comparison data, not a list of selectable catalog products. Read the benchmark’s workload and source limitations. CPU chart entries are fictional examples, not measured performance. A chart is not a purchasing recommendation."),
+              text: String(localized: "Compare presents measured results and explicitly labeled estimates in separate studies. Installable desktop CPUs and separate desktop GPUs are also available in My Builds; laptop, integrated/soldered and grouped records remain comparison-only. Highlighting a chart item does not change your build. Check each workload, unit and source limitation before making a purchasing decision."),
               image: "TourCompare", imageDescription: String(localized: "The real GPU comparison chart highlights a benchmark entry and its resolution-specific frame-rate result.")),
         .init(id: "learn", title: String(localized: "Keep learning as you build."),
-              text: String(localized: "Learn explains compatibility and performance concepts. My Builds also links selected components to manufacturer resources. Check original specifications before buying. Getting Started lives in Learn whenever you want to return."),
+              text: String(localized: "Learn explains compatibility and performance concepts. My Builds shows selected component details, contextual guides and available CPU support references. Check original specifications before buying. Getting Started lives in Learn whenever you want to return."),
               image: "TourLearn", imageDescription: String(localized: "The real Learn library contains guides about compatibility, benchmarks and pre-purchase checks."))
     ]
 }

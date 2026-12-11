@@ -1,0 +1,149 @@
+2026-12-11 07:31:27.846074-0500 [61527:3020172] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+
+2026-12-11 07:31:33.716160-0500 [61527:3018894] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:31:33.716367-0500 [61527:3018894] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:31:33.793875-0500 [61527:3020502] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+
+2026-12-11 07:31:33.831043-0500 [61527:3018894] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-11 07:31:33.841687-0500 [61527:3018894] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:31:33.841789-0500 [61527:3018894] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:31:33.947655-0500 [61527:3018894] [TrackingElementWindowController] The tracking window controller is unable to get the keyboard scene from <UIWindowScene: 0x1070e5e00; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: 8FE0C1B8-0B5B-4314-8508-C221DF8ADA2F; activationState: UISceneActivationStateForegroundInactive> for conversions
+
+2026-12-11 07:31:33.952637-0500 [61527:3018894] [AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+
+2026-12-11 07:31:33.952754-0500 [61527:3018894] [AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+
+2026-12-11 07:31:34.809634-0500 [61527:3020174] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+
+objc[61527]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108618310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10866c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-11 07:31:44.902270-0500 [61527:3018894] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-11 07:31:58.724251-0500 [61527:3018894] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:31:59.175792-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:31:59.176038-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:31:59.181649-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:31:59.182046-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:31:59.485980-0500 [61527:3018894] [SystemGestureGate] <0x107908640> Gesture: System gesture gate timed out.
+
+2026-12-11 07:32:09.803621-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:09.803874-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:09.805749-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:09.806001-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:21.905034-0500 [61527:3018894] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:32:22.734333-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:22.734627-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:22.735646-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:22.735862-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:32.438152-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:32.438494-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:32.446516-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:32.446903-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:33.173295-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:33.173640-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:41.738430-0500 [61527:3018894] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:32:41.943722-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:41.943978-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:41.945111-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:41.945343-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.722089-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.722359-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.724899-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.725145-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.894404-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:48.894742-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:32:59.995464-0500 [61527:3018894] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:33:00.141407-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:00.142030-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:00.149626-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:00.149925-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:09.780070-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:09.780591-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:09.786015-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:09.786592-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:10.439079-0500 [61527:3018894] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:33:10.440263-0500 [61527:3018894] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.

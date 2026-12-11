@@ -1,0 +1,55 @@
+{
+  "catalogCheckpointComplete": true,
+  "scope": "Verified catalog checkpoint before separately authorized privacy implementation. Later privacy changes are not included in these results.",
+  "modelExecutions": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 176,
+    "skipped": 0,
+    "total": 176
+  },
+  "independentModelFunctions": 173,
+  "distinctUICasesWithPassingEvidenceAcrossBatches": 59,
+  "freshFullFinal59Run": false,
+  "finalScopedDiagnosticFiles": 26,
+  "allScopedFinalDiagnosticsZero": true,
+  "packagedResourceComparisonsPassed": 14,
+  "prePrivacyAuditInputCount": 112,
+  "prePrivacyAuditMismatches": [],
+  "sharedStoredHandoffHashesMatch": 109,
+  "nonAppToolProjectInputsStillMatching": [
+    "Red Computing.xcodeproj/project.xcproj",
+    "Tools/BuildCatalog/build_catalog.py",
+    "Tools/BuildCatalog/README.txt"
+  ],
+  "prePrivacyReceipt": "Documentation/InAppPrivacy2026-12-11/PrePrivacySource.json",
+  "prePrivacyCheckpointSHA256": "f30ce9cb1723002e3402f7ac03fda52dee975834486f035797b0c5ac7c4fd183",
+  "laterObservedChangedInputs": [
+    "Red Computing/Views/KnowledgeView.swift",
+    "Red ComputingAccessibilityTests/LearningCPUUITests.swift"
+  ],
+  "catalogScopedFilesUnchangedAtHandoff": true,
+  "gitDiffCheckPassed": true,
+  "knownRawAppleMetadataWarningRemains": true,
+  "cleanupAtCatalogHandoff": {
+    "ownedUDID": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+    "name": "Red Computing Accessibility Integrity Phone Disposable",
+    "before": "Booted",
+    "after": "Shutdown",
+    "erased": false,
+    "otherDevicesMutated": false,
+    "nativeSessionsClosedAndLightRestored": "Verifier confirmed; root opened no native sessions.",
+    "schemeAndDestination": "Red Computing / Any iOS Device (arm64); Xcode tool verified.",
+    "processAccess": "Sandbox simctl could not connect to CoreSimulator; scoped process-permission retry used, no app workaround or service restart."
+  },
+  "ideAtCatalogHandoff": {
+    "scheme": "Red Computing",
+    "destination": "Any iOS Device (arm64)",
+    "issues": {
+      "issues": [],
+      "totalFound": 0,
+      "truncated": false
+    }
+  }
+}

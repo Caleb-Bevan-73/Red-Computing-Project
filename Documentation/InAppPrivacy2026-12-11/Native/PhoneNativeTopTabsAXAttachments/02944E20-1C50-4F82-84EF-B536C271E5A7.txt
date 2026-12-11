@@ -1,0 +1,131 @@
+Policy viewport: (0.0, 117.0, 390.0, 627.9999999999999)
+Window: (0.0, 0.0, 390.0, 844.0)
+Navigation: (0.0, 47.0, 390.0, 54.0)
+Tab bar: (0.0, 761.0, 390.0, 83.0)
+Issue element exists: true; label: This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com.; frame: (12.0, 804.333333333337, 366.0, 1303.333333333333); hittable: false
+Wholly clipped policy contrast: true
+Attributes: Application, 0x11395b340, pid: 47522, label: 'Red Computing'
+Element subtree:
+ →Application, 0x11395b340, pid: 47522, label: 'Red Computing'
+    Window (Main), 0x11395b480, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x11395b5c0, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x11395b700, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x11395ae40, {{0.0, 0.0}, {390.0, 844.0}}
+          Other, 0x113959540, {{0.0, 0.0}, {390.0, 844.0}}
+            Other, 0x11395af80, {{0.0, 0.0}, {390.0, 844.0}}
+              Other, 0x114a42080, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x114c4df40, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x114c4e080, {{0.0, 0.0}, {390.0, 844.0}}
+                    Other, 0x114c4e1c0, {{0.0, 0.0}, {390.0, 844.0}}
+                      Other, 0x114c4e300, {{0.0, 0.0}, {390.0, 844.0}}
+                        Other, 0x114c4e440, {{0.0, 0.0}, {390.0, 844.0}}
+                          Other, 0x114c4e580, {{0.0, 0.0}, {390.0, 844.0}}
+                            NavigationBar, 0x114c4e6c0, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Privacy Policy'
+                              Button, 0x114b2abc0, {{16.0, 47.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Learn'
+                              StaticText, 0x114b29540, {{128.3, 56.3}, {133.0, 25.3}}, label: 'Privacy Policy'
+                            Other, 0x114b29680, {{0.0, 0.0}, {390.0, 844.0}}
+                              Other, 0x114dac000, {{0.0, 0.0}, {390.0, 844.0}}
+                                Other, 0x114dac140, {{0.0, 0.0}, {390.0, 844.0}}
+                                  Other, 0x114dac280, {{0.0, 0.0}, {390.0, 844.0}}
+                                    ScrollView, 0x114dac3c0, {{0.0, 117.0}, {390.0, 628.0}}, identifier: 'privacyPolicyScroll'
+                                      Other, 0x114dac500, {{0.0, -590.7}, {390.0, 54026.0}}
+                                        StaticText, 0x114dac640, {{12.0, -566.7}, {309.3, 273.3}}, identifier: 'privacyPolicyTitle', label: 'Red Computing Privacy Policy'
+                                        StaticText, 0x114dac780, {{12.0, -281.3}, {327.7, 187.3}}, identifier: 'privacyPolicyEffectiveDate', label: 'Effective date: December 11, 2026'
+                                        StaticText, 0x114dac8c0, {{12.0, -82.0}, {366.0, 187.3}}, label: 'Publisher: David Delano and Caleb Bevan'
+                                        StaticText, 0x114daca00, {{12.0, 117.3}, {356.3, 63.3}}, label: 'Privacy contact:'
+                                        Link, 0x114dacb40, {{12.0, 192.7}, {350.0, 145.3}}, identifier: 'privacyPolicyContactLink', label: 'Email privacy contact: daviddelano@outlook.com'
+                                        Link, 0x114dacc80, {{12.0, 362.0}, {309.7, 269.3}}, identifier: 'privacyPolicyWebsiteLink', label: 'Open Privacy Policy on Website'
+                                          Image, 0x114dacdc0, {{32.7, 379.7}, {47.7, 47.7}}, identifier: 'arrow.up.right.square', label: 'Up-Right Arrow In A Square'
+                                          StaticText, 0x114dacf00, {{32.7, 372.0}, {275.0, 249.3}}, label: 'Open Privacy Policy on Website'
+                                        StaticText, 0x114dad040, {{12.0, 655.3}, {262.3, 133.0}}, label: 'About this policy'
+                                        StaticText, 0x114dad180, {{12.0, 804.3}, {366.0, 1303.3}}, label: 'This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com.'
+                                        StaticText, 0x114dad2c0, {{12.0, 2131.7}, {309.0, 199.0}}, label: 'Information stored on your device'
+                                        StaticText, 0x114dad400, {{12.0, 2346.7}, {366.0, 1179.3}}, label: 'Red Computing works without an account. It stores build names, selected PC components, saved configurations, your current draft, local recovery information, and onboarding preferences on your device so that you can continue your work.'
+                                        StaticText, 0x114dad540, {{12.0, 3542.0}, {359.7, 993.3}}, label: 'The app includes reference information and educational content. These bundled catalogs and guides are not records of your personal hardware or information collected by scanning your computer.'
+                                        StaticText, 0x114dad680, {{12.0, 4559.3}, {321.0, 265.0}}, label: 'App data collection, advertising, and tracking'
+                                        StaticText, 0x114dad7c0, {{12.0, 4840.3}, {366.0, 1303.3}}, label: 'The app does not automatically send your build workspace to a publisher-operated server. It does not include advertising, cross-app tracking, or a third-party analytics SDK. It does not require access to your contacts, photos, camera, microphone, or location for its core features.'
+                                        StaticText, 0x114dad900, {{12.0, 6159.7}, {366.0, 1613.3}}, label: 'We use information received through support and Apple's analytics, diagnostics, and feedback tools only to improve the app experience, including responding to support requests, analyzing problems, and fixing bugs. We do not sell personal information or use it for advertising, personal use, or unrelated purposes.'
+                                        StaticText, 0x114dada40, {{12.0, 7797.0}, {336.7, 265.0}}, label: 'Sharing, copying, and importing builds'
+                                        StaticText, 0x114dadb80, {{12.0, 8078.0}, {366.0, 1861.3}}, label: 'You choose when to copy a text summary or share an editable .redbuild file. Shared content can include your build title, selected component names and identifiers, and configuration information. Editable files also include format and app-version information and an export timestamp. Additional metadata from a previously imported build file may be retained when it is exported again.'
+                                        StaticText, 0x114dadcc0, {{12.0, 9955.3}, {366.0, 1675.3}}, label: 'A recipient or service you select receives the information you share under its own practices. Copying a summary places it on the system clipboard, where it may be available to other apps or devices depending on your choices and system settings. Avoid personal information in build titles or imported metadata if you do not intend to share it.'
+                                        StaticText, 0x114dade00, {{12.0, 11646.7}, {366.0, 1427.3}}, label: 'The app reads a supported build file when you select it in the system file picker or open it with Red Computing. The file provider you choose may store or transfer that file under its own policy. Imported selections are processed locally; choosing a file does not give us access to all files in your storage provider.'
+                                        StaticText, 0x114dadf40, {{12.0, 13098.0}, {366.0, 199.0}}, label: 'Local storage, retention, and deletion'
+                                        StaticText, 0x114dae080, {{12.0, 13313.0}, {366.0, 1489.3}}, label: 'Workspace and preference information remains in the app storage until it is changed, replaced through normal app operation, or removed with the app. Local recovery copies can also remain in app storage. To remove the app and its related local data, use Delete App in iOS or iPadOS. Offload App preserves documents and data.'
+                                        StaticText, 0x114dae1c0, {{12.0, 14818.3}, {366.0, 1613.3}}, label: 'The app prepares temporary copies of exported build files for the system sharing interface. When preparing another export, it attempts to remove export folders more than seven days old. The operating system may also remove temporary files. This is not a guarantee that every temporary copy is deleted exactly seven days after creation.'
+                                        StaticText, 0x114dae300, {{12.0, 16447.7}, {366.0, 1613.3}}, label: 'Device or cloud backups, files saved to Files or another service, clipboard copies, and copies you shared with other people are separate from the app storage. Deleting the app does not necessarily remove those copies. Manage them using the relevant device, backup, file-provider, or recipient controls. Restoring a backup may restore app data.'
+                                        StaticText, 0x114dae440, {{12.0, 18085.0}, {232.7, 133.0}}, label: 'External websites'
+                                        StaticText, 0x114dae580, {{12.0, 18234.0}, {366.0, 1985.3}}, label: 'The app includes links to reference, benchmark, manufacturer, and shopping-information websites. Opening a link is optional and leaves the app content for an external website. That site and its providers may receive your IP address, browser or device information, and other information according to their own policies. Red Computing does not control those websites or their retention practices.'
+                                        StaticText, 0x114dae6c0, {{12.0, 20243.3}, {337.0, 265.0}}, label: 'Apple services and beta feedback'
+                                        StaticText, 0x114dae800, {{12.0, 20524.3}, {366.0, 869.3}}, label: 'Apple may process information in connection with App Store distribution, device analytics, crash reporting, backups, and TestFlight under its own terms and your settings.'
+                                        StaticText, 0x114dae940, {{12.0, 21409.7}, {366.0, 993.3}}, label: 'David Delano and Caleb Bevan review the analytics, diagnostic reports, and TestFlight feedback available to them through Apple's tools to analyze problems, fix bugs, and improve the app experience.'
+                                        StaticText, 0x114daea80, {{12.0, 22419.0}, {366.0, 1179.3}}, label: 'Depending on the report and how feedback is submitted, this information may include app usage and performance information, crash details, device and app versions, screenshots, written comments, and tester contact information made available by Apple.'
+                                        StaticText, 0x114daebc0, {{12.0, 23614.3}, {359.0, 745.3}}, label: 'We normally review this information within Apple's tools. We download or save copies outside those tools only when necessary for analysis or bug fixes.'
+                                        StaticText, 0x114daed00, {{12.0, 24375.7}, {366.0, 2047.3}}, label: 'Necessary analysis copies are stored on our local devices and may also be stored in iCloud. Access for our work is restricted to David Delano and Caleb Bevan. iCloud is provided by Apple and processes stored information under its applicable terms and privacy practices. This concerns our analysis copies; it does not mean Red Computing automatically uploads or synchronizes your saved build workspace.'
+                                        StaticText, 0x114daee40, {{12.0, 26439.0}, {366.0, 1675.3}}, label: 'We delete all copies saved outside Apple's analytics and feedback tools, including copies on our devices and in iCloud, once they are no longer needed for the analysis or bug-fix work. Deleted cloud files may remain temporarily recoverable under Apple's service processes; deletion is not a guarantee of immediate erasure from every provider-managed system.'
+                                        StaticText, 0x114daef80, {{12.0, 28130.3}, {366.0, 1737.3}}, label: 'After an issue is resolved, we delete the related original TestFlight feedback from App Store Connect using the deletion controls Apple makes available. Apple controls the availability and retention of its analytics and other provider-managed records; deleting feedback through our account does not guarantee immediate erasure from every Apple-managed system.'
+                                        StaticText, 0x114daf0c0, {{12.0, 29891.7}, {326.3, 199.0}}, label: 'Support communications'
+                                        StaticText, 0x114daf200, {{12.0, 30106.7}, {366.0, 869.3}}, label: 'If you contact us, we receive what you choose to send, such as your email address, message, and attachments. Please send only information needed to explain your question or problem.'
+                                        StaticText, 0x114daf340, {{12.0, 30992.0}, {366.0, 373.3}}, label: 'David Delano and Caleb Bevan both read support emails to respond to your requests.'
+                                        StaticText, 0x114daf480, {{12.0, 31381.3}, {366.0, 1985.3}}, label: 'We delete the entire support conversation, including our replies and associated attachments, as soon as reasonably practicable after the issue is resolved. We delete downloaded attachments and other working copies under our control as soon as they are no longer needed to resolve the issue. Our cleanup includes related copies in sent and deleted mail folders and uses available recovery-folder deletion controls.'
+                                        StaticText, 0x114daf5c0, {{12.0, 33382.7}, {366.0, 1675.3}}, label: 'Mail deletion does not necessarily mean immediate erasure from every system. Microsoft may temporarily retain deleted information through its recovery, backup, or other retention processes under its applicable policies. We cannot guarantee immediate removal of copies held within provider-managed systems.'
+                                        StaticText, 0x114daf700, {{12.0, 35074.0}, {366.0, 497.3}}, label: 'You can contact daviddelano@outlook.com to ask about or request deletion of information you sent to support.'
+                                        StaticText, 0x114daf840, {{12.0, 35595.3}, {310.7, 199.0}}, label: 'Privacy and support website'
+                                        StaticText, 0x114daf980, {{12.0, 35810.3}, {366.0, 745.3}}, label: 'We use GitHub Pages to host Red Computing support, privacy, and other project-support pages. These pages support Red Computing on the platforms where it is available.'
+                                        StaticText, 0x114dafac0, {{12.0, 36571.7}, {366.0, 1179.3}}, label: 'We do not add advertisements, forms, or embedded third-party content to these pages. The static pages prepared for this site do not include publisher-installed analytics scripts, tracking cookies, remote fonts, or embedded resources.'
+                                        StaticText, 0x114dafc00, {{12.0, 37767.0}, {366.0, 1985.3}}, label: 'GitHub processes information to deliver and secure the hosting service. GitHub documents that it logs and stores visitors' IP addresses for security, including when a visitor is not signed in. GitHub's service processing and log retention are governed by its applicable terms and privacy practices; our deletion of support messages does not delete GitHub's independently maintained service records.'
+                                        StaticText, 0x114dafd40, {{12.0, 39768.3}, {361.7, 1055.3}}, label: 'For information about GitHub's data handling, retention, and privacy requests, see the GitHub General Privacy Statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement .'
+                                        StaticText, 0x114dafe80, {{12.0, 40847.7}, {363.0, 265.0}}, label: 'Service providers and data protection'
+                                        StaticText, 0x114e48000, {{12.0, 41128.7}, {366.0, 1861.3}}, label: 'The services used for these activities are Microsoft Outlook.com for support email, Apple's analytics and TestFlight tools for app reports and feedback, optional iCloud storage for necessary analysis copies, and GitHub Pages for public support and privacy pages. Providers process the information needed to operate their respective services under their applicable terms and privacy practices.'
+                                        StaticText, 0x114e48140, {{12.0, 43006.0}, {366.0, 1427.3}}, label: 'Access for our support and analysis work is restricted to David Delano and Caleb Bevan. We limit saved copies to the work described in this policy and delete them according to the support and analysis retention practices above. Service-provider processing is distinct from access by the two publishers.'
+                                        StaticText, 0x114e48280, {{12.0, 44449.3}, {366.0, 1179.3}}, label: 'Devices holding support or diagnostic information are protected by passwords, passcodes, or other device-security controls. The Microsoft, Apple, and GitHub accounts we use for these activities have two-factor authentication enabled.'
+                                        StaticText, 0x114e483c0, {{12.0, 45644.7}, {366.0, 2109.3}}, label: 'Service providers processing personal information on our behalf must provide protection consistent with this policy and the applicable App Store privacy requirements. We limit the information handled through those services to their stated roles in support, analysis, storage, and website hosting. Provider-managed recovery and retention remain subject to the applicable service terms and practices described above.'
+                                        StaticText, 0x114e48500, {{12.0, 47770.0}, {358.0, 1799.3}}, label: 'The providers describe their data protection practices in the Microsoft Privacy Statement (https://www.microsoft.com/en-us/privacy/privacystatement), Apple Privacy Policy (https://www.apple.com/legal/privacy/en-ww/), and GitHub General Privacy Statement (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).'
+                                        StaticText, 0x114e48640, {{12.0, 49593.3}, {341.3, 199.0}}, label: 'Your choices and privacy requests'
+                                        StaticText, 0x114e48780, {{12.0, 49808.3}, {366.0, 1303.3}}, label: 'You can use the core app without sending a support message, exporting a build, or opening external websites. You control optional sharing through the system interfaces. Manage Apple analytics and diagnostic-sharing choices in your device and Apple-service settings.'
+                                        StaticText, 0x114e488c0, {{12.0, 51127.7}, {359.0, 1303.3}}, label: 'To ask about access, correction, or deletion of information you sent directly to us, contact daviddelano@outlook.com. We do not have remote access to your local workspace and cannot delete files held by independent recipients or services; use their controls or contact them directly.'
+                                        StaticText, 0x114e48a00, {{12.0, 52455.0}, {306.3, 133.0}}, label: 'Changes and contact'
+                                        StaticText, 0x114e48b40, {{12.0, 52604.0}, {366.0, 807.3}}, label: 'We will update this page and its effective date when our practices change. For questions about this policy or information you have sent to us, contact daviddelano@outlook.com.'
+                                      Other, 0x114e48c80, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 87 pages', value: 1%
+                                        Other, 0x114e48dc0, {{384.0, 127.7}, {3.0, 36.0}}
+                                      Other, 0x114e48f00, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 87 pages', value: 1%
+                                        Other, 0x114e49040, {{384.0, 127.7}, {3.0, 36.0}}
+                            Toolbar, 0x114e49180, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                              Other, 0x114e492c0, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x114e49400, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x114e49540, {{0.0, 761.0}, {390.0, 83.0}}
+                    Other, 0x114e49680, {{0.0, 0.0}, {390.0, 844.0}}
+                      TabBar, 0x114e497c0, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar'
+                        Other, 0x114e49900, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x114e49a40, {{58.0, 761.0}, {94.0, 54.0}}
+                          Other, 0x114e49b80, {{58.0, 761.0}, {274.0, 62.0}}
+                            Button, 0x114e49cc0, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds'
+                              Image, 0x114e49e00, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer'
+                            Button, 0x114e49f40, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare'
+                              Image, 0x114e4a080, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis'
+                            Button, 0x114e4a1c0, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', Selected
+                              Image, 0x114e4a300, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf'
+                          Other, 0x114e4a440, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x114e4a580, {{234.0, 765.0}, {94.0, 54.0}}
+                            Other, 0x114e4a6c0, {{234.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x114e4a800, {{234.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x114e4a940, {{234.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x114e4aa80, {{234.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x114e4abc0, {{234.0, 765.0}, {94.0, 54.0}}
+                                    Other, 0x114e4ad00, {{234.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x114e4ae40, {{234.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x114e4af80, {{234.0, 765.0}, {94.0, 54.0}}
+                    Other, 0x114e4b0c0, {{0.0, 761.0}, {390.0, 83.0}}
+                      Other, 0x114e4b200, {{0.0, 761.0}, {390.0, 83.0}}
+                        Other, 0x114e4b340, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x114e4b480, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x114e4b5c0, {{0.0, 761.0}, {390.0, 83.0}}
+                              Other, 0x114e4b700, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x114e4b840, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x114e4b980, {{0.0, 761.0}, {390.0, 83.0}}
+Path to element:
+ →Application, 0x11395b340, pid: 47522, label: 'Red Computing'
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  Output: {
+    Application, 0x114e4bac0, pid: 47522, label: 'Red Computing'
+  }

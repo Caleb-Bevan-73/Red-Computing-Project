@@ -1,0 +1,95 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 58464, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 106.0}}, identifier: 'Processor', hitPoint: {201.0, 115.0}
+              Button, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'My Builds', hitPoint: {38.0, 84.0}
+              StaticText, {{16.0, 119.7}, {160.0, 40.7}}, label: 'Processor', hitPoint: {96.0, 140.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, 184.0}, {402.0, 22050.7}}, hitPoint: {201.0, 529.0}
+                   StaticText, {{24.0, 208.1}, {349.7, 58.0}}, label: 'One Processor per build. Incompatible choices are unavailable; conditional and unknown checks need your attention.', hitPoint: {198.8, 237.1}
+                   StaticText, {{24.0, 290.1}, {203.7, 20.3}}, label: 'Search Processor options', hitPoint: {125.8, 300.2}
+                   SearchField, {{24.0, 329.3}, {354.0, 22.0}}, identifier: 'componentSearchField', label: 'Search Processor options', placeholderValue: 'Name, SKU or catalog descriptor', hitPoint: {201.0, 340.3}
+                    Other, {{24.0, 337.3}, {354.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 342.8}
+                     Other, {{27.0, 345.3}, {348.0, 3.0}}, hitPoint: {201.0, 346.8}
+                   Button, {{24.0, 386.3}, {130.0, 44.0}}, identifier: 'componentFilters', label: 'Filters (0)', hitPoint: {89.0, 408.3}
+                    StaticText, {{40.0, 398.2}, {100.0, 20.3}}, label: 'Filters (0)', hitPoint: {90.0, 408.4}
+                    Image, {{40.0, 403.7}, {17.0, 10.0}}, identifier: 'line.3.horizontal.decrease', label: 'Filter', hitPoint: {48.5, 408.7}
+                   StaticText, {{24.0, 454.4}, {191.3, 18.0}}, identifier: 'componentSearchCount', label: 'Results: 886 of 886 options', hitPoint: {119.7, 463.4}
+                   StaticText, {{24.0, 496.4}, {221.0, 18.0}}, label: 'Current selection: Ryzen 5 7600', hitPoint: {134.5, 505.4}
+                   StaticText, {{44.0, 558.4}, {121.3, 14.3}}, label: 'AMD · Ryzen desktop', hitPoint: {104.7, 565.6}
+                   StaticText, {{44.0, 584.7}, {109.7, 20.3}}, label: 'Ryzen 5 7600', hitPoint: {98.8, 594.9}
+                   StaticText, {{44.0, 617.1}, {294.3, 58.0}}, label: 'Explore the Ryzen platform, motherboard requirements, and memory support before selecting your board.', hitPoint: {191.2, 646.1}
+                   Button, {{44.0, 687.0}, {262.3, 44.0}}, label: 'Understand platform compatibility for Ryzen 5 7600', hitPoint: {175.2, 709.0}
+                    StaticText, {{44.0, 687.0}, {262.3, 44.0}}, label: 'Understand platform compatibility', hitPoint: {175.2, 709.0}
+                    Image, {{46.0, 702.3}, {16.3, 13.7}}, identifier: 'book', label: 'Bookmark', hitPoint: {54.2, 709.2}
+                   StaticText, {{24.0, 767.1}, {345.7, 60.0}}, label: 'Compatible, CPU/motherboard: AM5 and B650; ASUS lists this exact CPU with all BIOS versions.', hitPoint: {196.8, 797.1}
+                    Image, {{25.3, 768.3}, {15.3, 15.3}}, identifier: 'checkmark.circle', label: 'Selected', Selected, hitPoint: {33.0, 776.0}
+                    StaticText, {{25.3, 767.1}, {107.0, 18.0}}, label: 'Compatible', hitPoint: {78.8, 776.1}
+                    StaticText, {{24.0, 789.1}, {345.7, 38.0}}, label: 'CPU/motherboard: AM5 and B650; ASUS lists this exact CPU with all BIOS versions.', hitPoint: {196.8, 808.1}
+                   StaticText, {{24.0, 843.1}, {343.7, 60.0}}, label: 'Unknown, RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.', hitPoint: {195.8, 858.6}
+                    Image, {{25.3, 844.3}, {15.3, 15.3}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle', hitPoint: {33.0, 852.0}
+                    StaticText, {{25.3, 843.1}, {91.7, 18.0}}, label: 'Unknown', hitPoint: {71.2, 852.1}
+                    StaticText, {{24.0, 865.2}, {343.7, 38.0}}, label: 'RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.', hitPoint: {195.8, 869.6}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 38 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 119.0}, {3.0, 36.0}}, hitPoint: {397.5, 137.0}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 38 pages', value: 0%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 119.0}, {3.0, 36.0}}, hitPoint: {397.5, 137.0}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          TabBar, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar', hitPoint: {201.0, 832.5}
+           Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{64.0, 791.0}, {94.0, 54.0}}, hitPoint: {111.0, 818.0}
+            Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+             Button, {{68.0, 795.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected, hitPoint: {115.0, 822.0}
+              Image, {{101.0, 801.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {115.2, 814.7}
+             Button, {{154.0, 795.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {201.0, 822.0}
+              Image, {{185.3, 802.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {201.2, 815.0}
+             Button, {{240.0, 795.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {287.0, 822.0}
+              Image, {{270.3, 800.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {287.0, 814.7}
+            Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+             Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+              Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+              Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+               Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+                Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+                 Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+                Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+               Other, {{68.0, 795.0}, {94.0, 54.0}}, hitPoint: {115.0, 822.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+          Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+           Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+              Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

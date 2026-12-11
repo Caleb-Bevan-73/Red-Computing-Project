@@ -77,7 +77,7 @@ struct NavigationTests {
             #expect(ArticleDetailViewModel.resolve(.init(id: article.id)) == article)
             let detail = ArticleDetailViewModel(article: article)
             #expect(!detail.relatedArticles.contains { $0.id == article.id })
-            #expect(detail.relatedArticles.map(\.id) == GuideArticle.library.filter { $0.id != article.id }.map(\.id))
+            #expect(detail.relatedArticles.map(\.id) == Array(GuideArticle.library.filter { $0.id != article.id && $0.category == article.category }.prefix(4)).map(\.id))
         }
         let navigation = WorkspaceNavigationViewModel()
         // A → B → A is useful history, not an immediate duplicate to truncate.

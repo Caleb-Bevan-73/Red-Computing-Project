@@ -1,0 +1,59 @@
+{
+  "scope": "Independent structural checks of generated supplement and bundled SQLite; not exhaustive manufacturer verification.",
+  "supplementCounts": {
+    "CPU": 884,
+    "GPU": 814,
+    "Motherboard": 5,
+    "RAM": 7,
+    "Storage": 6,
+    "PSU": 2
+  },
+  "totalCounts": {
+    "CPU": 886,
+    "GPU": 816,
+    "Motherboard": 7,
+    "RAM": 9,
+    "Storage": 8,
+    "PSU": 4
+  },
+  "exclusionReasons": {
+    "CPU": {
+      "Laptop processor; not a desktop build component.": 827,
+      "Soldered BGA desktop processor, not a socketed replacement.": 13
+    },
+    "GPU": {
+      "Laptop/mobile hardware; not a desktop add-in card.": 926,
+      "Grouped benchmark family; not an individual hardware variant.": 82,
+      "System-integrated/soldered graphics; source does not identify a separate desktop add-in card.": 88,
+      "MXM module; requires a different mobile/embedded assembly.": 1
+    }
+  },
+  "databasesMatchRecordedSourceHashes": {
+    "CPU": true,
+    "GPU": true
+  },
+  "coverage": {
+    "CPU": {
+      "source": 1726,
+      "included": 886,
+      "excluded": 840,
+      "exactPartition": true
+    },
+    "GPU": {
+      "source": 1913,
+      "included": 816,
+      "excluded": 1097,
+      "exactPartition": true
+    }
+  },
+  "portableSupplementAndLinkedLegacyIDs": true,
+  "uniqueSupplementAndLinkedLegacyIDs": true,
+  "sourceGPUVerifiedHash": "be4f2313caac53404c2f13648e75bddc9e07a062eb2f462554ccd97922f7d4ba",
+  "supplementSHA256": "a8e0264f4f356d77ace1ed5dad193925dae69f2464bce4ceffc6c96f65c2225d",
+  "legacyOtherCategoryCounts": {
+    "Motherboard": 2,
+    "RAM": 2,
+    "Storage": 2,
+    "PSU": 2
+  }
+}

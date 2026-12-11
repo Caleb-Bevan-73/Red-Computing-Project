@@ -1,0 +1,71 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 51184, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Privacy Policy', hitPoint: {195.0, 74.0}
+              Button, {{16.0, 47.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Learn', hitPoint: {38.0, 69.0}
+              StaticText, {{139.7, 58.7}, {110.7, 20.7}}, label: 'Privacy Policy', hitPoint: {195.0, 69.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 117.0}, {390.0, 628.0}}, identifier: 'privacyPolicyScroll', hitPoint: {195.0, 431.0}
+                  Other, {{0.0, -2265.7}, {390.0, 7372.7}}, hitPoint: {195.0, 422.0}
+                   StaticText, {{24.0, -138.7}, {336.7, 174.3}}, label: 'Workspace and preference information remains in the app storage until it is changed, replaced through normal app operation, or removed with the app. Local recovery copies can also remain in app storage. To remove the app and its related local data, use Delete App in iOS or iPadOS. Offload App preserves documents and data.', hitPoint: {192.3, 17.8}
+                   StaticText, {{24.0, 51.7}, {342.0, 174.3}}, label: 'The app prepares temporary copies of exported build files for the system sharing interface. When preparing another export, it attempts to remove export folders more than seven days old. The operating system may also remove temporary files. This is not a guarantee that every temporary copy is deleted exactly seven days after creation.', hitPoint: {195.0, 138.8}
+                   StaticText, {{24.0, 242.0}, {339.7, 196.3}}, label: 'Device or cloud backups, files saved to Files or another service, clipboard copies, and copies you shared with other people are separate from the app storage. Deleting the app does not necessarily remove those copies. Manage them using the relevant device, backup, file-provider, or recipient controls. Restoring a backup may restore app data.', hitPoint: {193.8, 340.2}
+                   StaticText, {{24.0, 462.3}, {182.0, 26.3}}, label: 'External websites', hitPoint: {115.0, 475.5}
+                   StaticText, {{24.0, 504.7}, {335.7, 218.3}}, label: 'The app includes links to reference, benchmark, manufacturer, and shopping-information websites. Opening a link is optional and leaves the app content for an external website. That site and its providers may receive your IP address, browser or device information, and other information according to their own policies. Red Computing does not control those websites or their retention practices.', hitPoint: {191.8, 613.8}
+                   StaticText, {{24.0, 747.0}, {199.7, 54.3}}, label: 'Apple services and beta feedback', hitPoint: {123.8, 774.2}
+                   StaticText, {{24.0, 817.3}, {337.3, 108.3}}, label: 'Apple may process information in connection with App Store distribution, device analytics, crash reporting, backups, and TestFlight under its own terms and your settings.', hitPoint: {192.7, 830.7}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 12 pages', value: 35%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 321.0}, {3.0, 53.0}}, hitPoint: {385.5, 347.5}
+                  Other, {{357.0, 117.0}, {30.0, 628.0}}, label: 'Vertical scroll bar, 12 pages', value: 35%, hitPoint: {372.0, 431.0}
+                   Other, {{384.0, 321.0}, {3.0, 53.0}}, hitPoint: {385.5, 347.5}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, label: 'My Builds', hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, label: 'Learn', Selected, hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+             Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+              Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                 Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+                Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+               Other, {{234.0, 765.0}, {94.0, 54.0}}, hitPoint: {281.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}

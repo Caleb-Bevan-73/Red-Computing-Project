@@ -11,6 +11,7 @@ struct GuideArticle: Identifiable, Hashable {
     let body: String
     let source: String
     let sourceTitle: String
+    var subsection: String = "Guides"
 
     static let compatibility = GuideArticle(
         id: "compatibility", title: "Start with the platform", category: "BUILD ESSENTIALS",
@@ -52,5 +53,5 @@ struct GuideArticle: Identifiable, Hashable {
     )
 
     // Named guides retain their identity when library ordering/content expands.
-    static let library: [GuideArticle] = [compatibility, raster, features, checklist, gpuComparisons]
+    static let library: [GuideArticle] = [compatibility, raster, features, checklist, gpuComparisons] + expandedLibrary
 }

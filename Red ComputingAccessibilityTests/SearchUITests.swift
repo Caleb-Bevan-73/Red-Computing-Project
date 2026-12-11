@@ -238,7 +238,7 @@ final class SearchUITests: XCTestCase {
         filter.tap()
         app.buttons["filtersDone"].tap()
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Text matches are excluded")).firstMatch.waitForExistence(timeout: 5))
-        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("0 of 2"))
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("0 of 7"))
         clear("Reset Filters")
         XCTAssertTrue(blocked.waitForExistence(timeout: 5))
         XCTAssertFalse(blocked.isEnabled)
@@ -262,8 +262,92 @@ final class SearchUITests: XCTestCase {
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue((field("componentSearchField").value as? String)?.contains("Core") == true)
         clear("componentSearchFieldClear")
-        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 2"))
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("886 of 886"))
         capture("Component search clear preserves selection")
+    }
+
+    func testExpandedDesktopBuildSelectionSaveAndRelaunch() {
+        app.launch()
+        browse("CPU")
+        enter("9800X3D", in: "componentSearchField")
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 886"))
+        let cpu = app.buttons["Select Ryzen 7 9800X3D"]
+        reveal(cpu)
+        cpu.tap()
+        XCTAssertTrue(app.buttons["Remove Processor"].waitForExistence(timeout: 5))
+        app.navigationBars.buttons.firstMatch.tap()
+        browse("GPU")
+        enter("5070", in: "componentSearchField")
+        let gpu = app.buttons["Select GeForce RTX 5070"]
+        reveal(gpu)
+        gpu.tap()
+        XCTAssertTrue(app.buttons["Remove Graphics card"].waitForExistence(timeout: 5))
+        app.navigationBars.buttons.firstMatch.tap()
+        clear("Save as New")
+        let name = field("buildNameField")
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Desktop Catalog Roundtrip")
+        clear("submitBuildName")
+        XCTAssertTrue(name.waitForNonExistence(timeout: 5))
+        let saved = app.buttons["Open saved build Desktop Catalog Roundtrip"]
+        reveal(saved)
+        XCTAssertTrue(saved.exists)
+        capture("Expanded desktop build saved")
+        app.terminate()
+        app.launch()
+        XCTAssertTrue(app.buttons["Ryzen 7 9800X3D"].waitForExistence(timeout: 8))
+        XCTAssertTrue(app.buttons["GeForce RTX 5070"].exists)
+        XCTAssertTrue(app.buttons["Open saved build Desktop Catalog Roundtrip"].exists)
+        capture("Expanded desktop build survives relaunch")
+    }
+
+    func testPigtailPSUConnectorCountRemainsSelectable() {
+        app.launch()
+        chooseCPU()
+        clear("Choose Graphics card")
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "GeForce RTX 4070 SUPER")).firstMatch.tap()
+        clear("Choose Motherboard")
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ASUS TUF GAMING B650-PLUS WIFI")).firstMatch.tap()
+        clear("Choose Power supply")
+        let supply = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Corsair RM650e (2025)")).firstMatch
+        XCTAssertTrue(supply.waitForExistence(timeout: 5))
+        XCTAssertTrue(supply.isEnabled, "Two EPS ends must not be mistaken for one connector")
+        supply.tap()
+        XCTAssertTrue(app.buttons["Corsair RM650e (2025)"].exists)
+        capture("Pigtail PSU with two EPS connectors selected")
+    }
+
+    func testMemoryGenerationFiltersAndPreCPUConflict() {
+        app.launch()
+        clear("Choose Motherboard")
+        app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ASUS TUF GAMING B650-PLUS WIFI")).firstMatch.tap()
+        XCTAssertTrue(app.buttons["Choose Processor"].exists)
+        browse("RAM")
+        enter("DDR4", in: "componentSearchField")
+        finishSearchEditing("componentSearchField")
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 9"))
+        let blocked = app.buttons["Select Kingston FURY Beast 32 GB DDR4-3200 kit"]
+        reveal(blocked)
+        XCTAssertFalse(blocked.isEnabled, "The known DDR5 motherboard conflict is independent of CPU selection")
+        capture("DDR4 kit blocked on DDR5 board before CPU selection")
+        app.navigationBars.buttons.firstMatch.tap()
+        browse("CPU")
+        enter("14600K", in: "componentSearchField")
+        finishSearchEditing("componentSearchField")
+        clear("componentFilters")
+        toggle("filterChoice-memory-generation-text-DDR5")
+        clear("filtersDone")
+        // The substring also matches 14600KF; verify the exact K model as well as the total.
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 886"))
+        XCTAssertTrue(app.buttons["Select Core i5-14600K"].exists)
+        clear("componentFiltersReset")
+        clear("componentFilters")
+        toggle("filterChoice-memory-generation-text-DDR4")
+        clear("filtersDone")
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 886"))
+        XCTAssertTrue(app.buttons["Select Core i5-14600K"].exists)
+        capture("Dual-generation CPU remains in each supported memory filter")
     }
 
     private func chooseMeasuredRasterStudy() {
@@ -342,7 +426,7 @@ final class SearchUITests: XCTestCase {
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         enter("DDR5 essentials", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 73"))
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         reveal(match)
         match.tap()
@@ -350,9 +434,9 @@ final class SearchUITests: XCTestCase {
         XCTAssertTrue((field("articleSearchField").value as? String)?.contains("DDR5 essentials") == true)
         clear("articleSearchClear")
         enter("no-such-guide", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 73"))
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("5 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("73 of 73"))
         capture("Learn search clear restores library")
     }
 
@@ -384,7 +468,7 @@ final class SearchUITests: XCTestCase {
         enter("essentials DDR5", in: "articleSearchField")
         capture("AX5 Learn search keyboard")
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("5 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("73 of 73"))
     }
 
     func testRAMFiltersLiveORANDDismissalAndReset() {
@@ -392,14 +476,14 @@ final class SearchUITests: XCTestCase {
         browse("RAM")
         clear("componentFilters")
         toggle("filterChoice-capacity-integer-64")
-        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("1 of 2"))
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("3 of 9"))
         toggle("filterChoice-capacity-integer-32")
-        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 2"))
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("8 of 9"))
         toggle("filterChoice-memory-generation-text-DDR5")
         clear("filtersDone")
         XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("2"))
         enter("64", in: "componentSearchField")
-        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 2"))
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("3 of 9"))
         clear("componentSearchFieldClear")
         XCTAssertTrue(app.staticTexts["componentFiltersCount"].label.contains("2"))
         app.navigationBars.buttons.firstMatch.tap()
@@ -413,7 +497,7 @@ final class SearchUITests: XCTestCase {
         enter("64", in: "componentSearchField")
         clear("componentFiltersReset")
         XCTAssertTrue((field("componentSearchField").value as? String)?.contains("64") == true)
-        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 2"))
+        XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("3 of 9"))
         capture("RAM filters reset preserves search")
     }
 
@@ -455,27 +539,28 @@ final class SearchUITests: XCTestCase {
         app.buttons["Learn"].firstMatch.tap()
         clear("articleFilters")
         toggle("filterChoice-article-category-text-BUILD ESSENTIALS")
-        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 5"))
+        XCTAssertTrue(app.staticTexts["filterSheetResults"].label.contains("2 of 73"))
         // Dismissing the live sheet must preserve criteria.
         let sheetBar = app.navigationBars["Filters"]
         sheetBar.swipeDown()
         XCTAssertTrue(app.buttons["filtersDone"].waitForNonExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
         enter("DDR5", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 73"))
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         reveal(match)
         match.tap()
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(app.staticTexts["articleFiltersCount"].label.contains("1"))
         clear("articleSearchClear")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 73"))
         enter("raster", in: "articleSearchField")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("0 of 73"))
         finishSearchEditing("articleSearchField")
         clear("articleFiltersReset")
         XCTAssertTrue((field("articleSearchField").value as? String)?.contains("raster") == true)
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("1 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("of 73"))
+        XCTAssertFalse(app.staticTexts["articleSearchCount"].label.contains("0 of 73"))
         capture("Learn reset preserves search")
     }
 
@@ -505,6 +590,6 @@ final class SearchUITests: XCTestCase {
         category.tap()
         capture("AX5 article choices")
         clear("filtersDone")
-        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 5"))
+        XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("2 of 73"))
     }
 }

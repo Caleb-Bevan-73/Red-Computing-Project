@@ -78,6 +78,17 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Learn scrolled")
     }
 
+    func testCPUComparisonAccessibilityAudit() throws {
+        app.launch()
+        app.buttons["Compare"].firstMatch.tap()
+        app.buttons["Component type: GPU"].tap()
+        app.tapComparisonMenuOption("CPU")
+        XCTAssertTrue(app.staticTexts["cpuPlottedCount"].waitForExistence(timeout: 10))
+        try audit("CPU comparison")
+        app.swipeUp()
+        try audit("CPU comparison scrolled")
+    }
+
     func testFilterSheetsAccessibilityAudit() throws {
         continueAfterFailure = false
         app.launch()
@@ -97,6 +108,13 @@ final class RedComputingAccessibilityTests: XCTestCase {
     func testArticleAccessibilityAudit() throws {
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
+        let search = app.descendants(matching: .any)["articleSearchField"].firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 5))
+        search.tap()
+        search.typeText("Start with the platform")
+        let done = app.buttons["articleSearchFieldKeyboardDone"]
+        XCTAssertTrue(done.waitForExistence(timeout: 5))
+        done.tap()
         let article = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         XCTAssertTrue(article.waitForExistence(timeout: 5))
         article.tap()
@@ -212,6 +230,24 @@ final class RedComputingAccessibilityTests: XCTestCase {
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         let field = app.descendants(matching: .any)["articleSearchField"].firstMatch
+        func expectSearchValue(_ text: String) {
+            let input = app.descendants(matching: .any).matching(NSPredicate(
+                format: "identifier == %@ AND value == %@", "articleSearchField", text)).firstMatch
+            XCTAssertTrue(input.waitForExistence(timeout: 5), "Expected search input: \(text)")
+        }
+        func eraseUsingBackspace(_ text: String) {
+            expectSearchValue(text)
+            // A batched delete event left real characters behind in the failed recording.
+            // Send exactly one key per step and verify each edit, without retrying lost input.
+            for count in stride(from: text.count - 1, through: 0, by: -1) {
+                field.typeText(XCUIKeyboardKey.delete.rawValue)
+                if count == 0 {
+                    XCTAssertTrue(app.buttons["articleSearchClear"].waitForNonExistence(timeout: 5))
+                } else {
+                    expectSearchValue(String(text.prefix(count)))
+                }
+            }
+        }
         reveal(field)
         XCTAssertEqual(field.label, "Search articles")
         // Exercise the padded control near its lower edge, beyond the text glyph bounds.
@@ -222,9 +258,22 @@ final class RedComputingAccessibilityTests: XCTestCase {
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
         XCTAssertTrue(match.waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Read a rasterization chart")).firstMatch.exists)
-        field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: 4) + "no-matching-article")
+        eraseUsingBackspace("DDR5")
+        let noMatch = "no-matching-article"
+        field.typeText(noMatch)
+        expectSearchValue(noMatch)
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS[c] %@", "No Results")).firstMatch.waitForExistence(timeout: 5))
-        field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: 19))
+        eraseUsingBackspace(noMatch)
+        // Clearing search restores the grouped table of contents. Follow its
+        // topic to verify the original matching article remains available.
+        let restoredCount = app.staticTexts.matching(NSPredicate(format: "identifier == %@ AND label == %@",
+            "articleSearchCount", "Results: 73 of 73 articles")).firstMatch
+        XCTAssertTrue(restoredCount.waitForExistence(timeout: 5))
+        XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 73 of 73 articles")
+        let essentials = app.buttons["learnTopic-PC building essentials"]
+        reveal(essentials)
+        essentials.tap()
+        XCTAssertTrue(app.navigationBars["PC building essentials"].waitForExistence(timeout: 5))
         XCTAssertTrue(match.waitForExistence(timeout: 5))
     }
 
@@ -542,6 +591,15 @@ final class RedComputingAccessibilityTests: XCTestCase {
                         viewport.size.height = max(0, viewport.maxY - top)
                         viewport.origin.y = top
                     }
+                }
+                // iPadOS can expose native top tabs as buttons rather than a
+                // TabBar node. Their measured bounds still obscure scroll text.
+                let tabs = ["My Builds", "Compare", "Learn"].map { app.buttons[$0].firstMatch }
+                if tabs.allSatisfy({ $0.exists && $0.isHittable && $0.frame.maxY < screen.midY }),
+                   let tabBottom = tabs.map({ $0.frame.maxY }).max() {
+                    let top = max(viewport.minY, tabBottom)
+                    viewport.size.height = max(0, viewport.maxY - top)
+                    viewport.origin.y = top
                 }
                 return viewport
             }.filter { !$0.isEmpty }

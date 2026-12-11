@@ -1,0 +1,68 @@
+{
+  "fullSuiteCompiled": {
+    "passed": 55,
+    "failed": 2,
+    "executed": 57,
+    "skipped": 0,
+    "notRunCompiled": 0,
+    "publicSummary": "FullSuitePublicSummary.json",
+    "sourceHashes": "FullSuiteSourceHashes.json",
+    "note": "MCPFullSuiteResults compares59currentdiscovery andlists2newPSU/RAMtestsasnotrun; those2wereaddedafteroriginalcompiled57started. No claim59executed orfinalsource57suite."
+  },
+  "sourceAttribution": "Full57predatesPSUpigtail/RAMmissingCPU/multimemorychoice/bottomedgecorrections. OriginalLearnreplayrebuildincludescurrentcorrections, Learnassertionsunchanged.",
+  "originalResultBundle": "/Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.11_02-07-33--0500.xcresult",
+  "failureEvidence": [
+    "FullSuiteFailures/manifest.json",
+    "LearnFailureAttachments/manifest.json",
+    "LearnOriginalFailureDiagnosis.txt"
+  ],
+  "unchangedLearnReplay": {
+    "passed": 1,
+    "failed": 0,
+    "results": "LearnUnchangedReplayResults.json",
+    "publicSummary": "LearnUnchangedReplayPublicSummary.json"
+  },
+  "status": "Verifier complete: 59 distinct UI cases have passing applicable results across documented checkpoints; not a final-source complete59/59run. Final production presentation change has exact memory/CPU/RAM/filter regression PASS1/1 and native light/dark/real Select/Back/reopen evidence. Root owns remaining final model/build/diagnostic verification and cleanup.",
+  "finalAffectedInitial": {
+    "passed": 6,
+    "failed": 1,
+    "total": 7,
+    "results": "FinalAffectedInitialResults.json",
+    "publicSummary": "FinalAffectedInitialPublicSummary.json",
+    "failure": "Newmemorytestincorrect1count;genuinequery14600KmatchesKandKF",
+    "sourceHashes": "FinalAffectedSourceHashes.json"
+  },
+  "correctedMemoryOnly": {
+    "passed": 1,
+    "failed": 0,
+    "total": 1,
+    "results": "FinalMemoryOnlyResults.json",
+    "publicSummary": "FinalMemoryOnlyPublicSummary.json",
+    "delta": "FinalMemoryOnlySourceDelta.json",
+    "note": "Expected2count+exactKmembership;appsourceunchangedfromfinal7;originalfailureframepreserved."
+  },
+  "browserPresentation": {
+    "passed": 1,
+    "failed": 0,
+    "total": 1,
+    "results": "BrowserPresentationResults.json",
+    "publicSummary": "BrowserPresentationPublicSummary.json",
+    "sourceHashes": "BrowserPresentationSourceHashes.json",
+    "sourceDelta": "BrowserPresentationSourceDelta.json",
+    "nativeBefore": "NativeBrowserBefore/Manifest.json",
+    "nativeAfter": "NativeBrowserAfter/Manifest.json"
+  },
+  "cleanupHandoff": {
+    "nativeSessions": "All verifier-owned sessions closed",
+    "appearance": "Light restored",
+    "scheme": "Red ComputingTests",
+    "destination": "Red Computing Accessibility Integrity Phone Disposable",
+    "device": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D remains booted for root; not erased",
+    "rootOwns": [
+      "final model tests",
+      "closing build/diagnostics",
+      "restore Red Computing / Any iOS Device (arm64)",
+      "shutdown only task-owned phone"
+    ]
+  }
+}

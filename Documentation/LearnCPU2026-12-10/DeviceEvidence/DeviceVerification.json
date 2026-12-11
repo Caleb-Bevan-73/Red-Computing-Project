@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "agent": "verify_learn_cpu",
+  "initialScheme": "Red ComputingTests",
+  "initialDestination": "Red Computing Accessibility iPhone Disposable",
+  "requestedFinalScheme": "Red Computing",
+  "requestedFinalDestination": "Any iOS Device (arm64)",
+  "sourceEdits": false,
+  "firstSession": {
+    "key": "Verify Learn CPU Phone December 10",
+    "deviceUUID": "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+    "deviceName": "Red Computing Accessibility iPhone Disposable",
+    "isolatedWorkspace": "learn-cpu-verifier-phone-20261210",
+    "installResult": "No successful structured result available; subsequent native capture returned connection error",
+    "freshCaptureError": "The device simulator cannot be connected. Make sure the simulator is available and booted. For recently booted devices, try again in a while.",
+    "sessionClosed": true
+  },
+  "alternateSession": {
+    "key": "Verify Learn CPU Alternate Phone December 10",
+    "deviceUUID": "8D9DD82E-F33D-482E-8BD4-B661F903BEAE",
+    "deviceName": "Red Computing Accessibility Store Phone Disposable",
+    "installResult": "Failed: The device simulator cannot be connected. Make sure the simulator is available and booted. For recently booted devices, try again in a while.",
+    "sessionClosed": true
+  },
+  "fallback": {
+    "command": "xcrun simctl list devices available -j",
+    "exitCode": 1,
+    "result": "Sandbox CoreSimulatorService XPC connection invalid/refused; no runtimes/device list available. Could be sandbox visibility; no system-wide crash or app bug inferred."
+  },
+  "actualNativeScreenshots": 0,
+  "actualNativeInteractionEvents": 0,
+  "limitations": [
+    "Zero successful native screenshots/hierarchies or touch events",
+    "No runtime bug inferred from tool connectivity failure",
+    "Phone/tablet/large-text, inline links and CPU plot behavior remain unverified by this agent",
+    "Process inspection denied by sandbox; CLI CoreSimulator fallback unavailable; no escalated permission or service/global preference reset"
+  ],
+  "tabletSession": {
+    "key": "Verify Learn CPU Tablet December 10",
+    "deviceUUID": "06A90986-5008-44E3-8191-2544AB867F81",
+    "deviceName": "Red Computing Accessibility iPad Disposable",
+    "captureResult": "No screenshot. Pending readiness capture cancelled by closure; subsequent tool result Session not found. It may have already been closed, or the identifier is wrong.",
+    "cleanup": "One EndSession timed out; subsequent final EndSession confirms Session does not exist anymore. All tool calls completed."
+  },
+  "finalVerdict": "Native verification blocked by simulator connection/readiness. No app functionality, visual-layout, AX type, phone/tablet or larger-text pass is claimed.",
+  "finalScheme": "Red Computing",
+  "finalDestination": "Any iOS Device (arm64)",
+  "allSessionsClosed": true
+}

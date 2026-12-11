@@ -1,0 +1,11 @@
+Native device-interaction verification attempt — 2026-12-10
+
+Status: BLOCKED by native simulator connection/readiness. No app functional or visual failure is established and no native UI pass is claimed.
+
+Read device-interaction SKILL.md. On parent-owned runtime lane switched to app scheme. Initial phone session selected Red Computing Accessibility iPhone Disposable / F5557328-8F4B-44A7-A7A2-E3C7685F946D. Install/run did not produce a success result, and fresh empty capture returned device simulator cannot be connected. Closed session. One bounded alternate phone attempt on Red Computing Accessibility Store Phone Disposable / 8D9DD82E-F33D-482E-8BD4-B661F903BEAE also returned the same connection error. Closed alternate session.
+
+Read-only sandbox fallback xcrun simctl list devices available -j failed with CoreSimulator XPC invalid/refused; no device list or service-wide crash conclusion. Sandbox denied process listing. No escalated permission, service restart, device erasure, preference change, or developer-workspace launch attempted. Install parameters requested RED_COMPUTING_TEST_WORKSPACE=learn-cpu-verifier-phone-20261210 and normal text UICTContentSizeCategoryL; no successful app launch observed.
+
+Tablet readiness session selected Red Computing Accessibility iPad Disposable / 06A90986-5008-44E3-8191-2544AB867F81. Empty capture was stopped during readiness; it returned Session not found and no image. One EndSession timed out, then final EndSession confirms Session does not exist anymore. All calls completed. Last successful switches confirm original requested Red Computing / Any iOS Device (arm64). Runtime lane released to parent.
+
+Zero successful screenshots, hierarchies, touch events or AX-link observations. Phone/tablet/large-text layouts, inline navigation and Back, shopping links, display pages and CPU plots remain unverified by this agent. Parent may independently verify via automated Xcode UI runner. InputHashes-Initial.json is only an initial read snapshot, not proof that parent made no subsequent changes. No app/source/test/project edits by verifier; only DeviceEvidence documentation written.

@@ -1,0 +1,29 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 0,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/test-console-log-2026-12-11T05-46-18-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/4A1DE52D-B9D5-4873-A713-4DC1AEF18C7D.txt",
+  "results": [
+    {
+      "displayName": "testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): Contrast failed"
+      ],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "1 tests: 0 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_05-46-18--0500.xcresult"
+}

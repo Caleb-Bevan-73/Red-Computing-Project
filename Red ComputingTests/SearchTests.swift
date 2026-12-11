@@ -41,7 +41,7 @@ struct SearchTests {
     }
 
     @Test func componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() {
-        let records = ComponentCatalog.parts.map { SearchAdapters.component($0, locale: english) }
+        let records = ComponentCatalog.legacyParts.map { SearchAdapters.component($0, locale: english) }
         #expect(LocalSearch.results(records, query: SearchQuery("processor AM5", locale: english)).map(\.id) == ["7600"])
         #expect(LocalSearch.results(records, query: SearchQuery("KF548C38BBK2-32", locale: english)).map(\.id) == ["KF548C38BBK2-32"])
         #expect(LocalSearch.results(records, query: SearchQuery("KF548C38BBK232", locale: english)).isEmpty)
@@ -50,7 +50,7 @@ struct SearchTests {
 
     @Test func textChangesDoNotRecheckCompatibilityOrWriteWorkspace() async {
         let store = MemoryBuildStore()
-        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -91,7 +91,7 @@ struct SearchTests {
 
     @Test func hiddenSelectionIsRetainedUntilExplicitRemoval() async {
         let store = MemoryBuildStore()
-        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -109,7 +109,7 @@ struct SearchTests {
     }
 
     @Test func deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() async {
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         var evaluations = 0
         let search = ComponentSearchViewModel(kind: .motherboard, workspace: owner, locale: english, prepareImmediately: false) {
@@ -130,7 +130,7 @@ struct SearchTests {
     @Test func unknownOptionsRemainSelectableAndUnverifiedUnderFilter() async {
         let unknown = Part(id: "mystery-board", name: "Mystery board", kind: .motherboard,
                            detail: "Synthetic descriptor", technology: "Undocumented", resource: "")
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.parts + [unknown])
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts + [unknown])
         await owner.waitForIdle()
         let search = ComponentSearchViewModel(kind: .motherboard, workspace: owner, locale: english)
         search.query = "mystery"
@@ -162,7 +162,7 @@ struct SearchTests {
         let missing = SavedBuild(id: UUID(), name: "Legacy", configuration: BuildConfiguration(cpuID: "obsolete-cpu"))
         let store = MemoryBuildStore()
         store.workspace = BuildWorkspace(savedBuilds: [a, b, missing], configuration: a.configuration, activeBuildID: a.id)
-        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.gpuID = "7800xt"
         await owner.waitForIdle()
@@ -191,7 +191,7 @@ struct SearchTests {
     }
 
     @Test func savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() async throws {
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         let search = SavedBuildSearchViewModel()
         search.query = "newtoken"
@@ -228,7 +228,7 @@ struct SearchTests {
         ])
         let saved = SavedBuild(id: UUID(), name: "Future", configuration: configuration)
         let search = SavedBuildSearchViewModel()
-        search.synchronize(builds: [saved], catalog: ComponentCatalog.parts, locale: english)
+        search.synchronize(builds: [saved], catalog: ComponentCatalog.legacyParts, locale: english)
         search.query = "cooler-7 cooling"
         #expect(search.results.map(\.id) == [saved.id])
         #expect(search.results[0].selectionSummary.contains("Unverified"))
@@ -285,7 +285,7 @@ struct SearchTests {
         gpu.replaceDataset(.fixture([GPUScoreFixture(id: "RTX 4070 Ti", fullHD: 100, quadHD: 80, ultraHD: 40)]))
         #expect(gpu.query == "4070" && gpu.filteredResults.map { $0.gpu.id } == ["RTX 4070 Ti"])
         #expect(gpu.selectedGPU == selected && gpu.selectedRecord == nil)
-        #expect(!ComponentCatalog.parts.map(\.id).contains("RTX 4070 Ti"))
+        #expect(!ComponentCatalog.legacyParts.map(\.id).contains("RTX 4070 Ti"))
         let localeFixture = GPUComparisonViewModel(scores: [
             GPUScoreFixture(id: "RTX I", fullHD: 1, quadHD: 1, ultraHD: 1)
         ], locale: english)
@@ -297,7 +297,7 @@ struct SearchTests {
 
     @Test func representativeSearchWorkloads() {
         let start = ProcessInfo.processInfo.systemUptime
-        let parts = ComponentCatalog.parts.map { SearchAdapters.component($0, locale: english) }
+        let parts = ComponentCatalog.legacyParts.map { SearchAdapters.component($0, locale: english) }
         let benchmarks = GPUComparisonDataset.fixture(GPUScoreFixture.sample).catalog.map { SearchAdapters.gpu($0, locale: english) }
         let guides = GuideArticle.library.map { SearchAdapters.article($0, locale: english) }
         let currentPrepared = ProcessInfo.processInfo.systemUptime
@@ -331,7 +331,7 @@ struct SearchTests {
         }
         let savedStart = ProcessInfo.processInfo.systemUptime
         let saved = SavedBuildSearchViewModel()
-        saved.synchronize(builds: builds, catalog: ComponentCatalog.parts, locale: english)
+        saved.synchronize(builds: builds, catalog: ComponentCatalog.legacyParts, locale: english)
         let savedPrepared = ProcessInfo.processInfo.systemUptime
         saved.query = "14600k"
         let savedDone = ProcessInfo.processInfo.systemUptime

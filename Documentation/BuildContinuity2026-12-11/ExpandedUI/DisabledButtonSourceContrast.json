@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS",
+  "scope": "Source color pairs pass, and exact native phone LoadFailure and MyBuilds audits pass with bottom scroll-edge fade hidden. This is scoped verification, not universal accessibility certification.",
+  "rows": [
+    {
+      "appearance": "light",
+      "foregroundGray": 0.33,
+      "backgroundGray": 0.96,
+      "sourceRatio": 6.917520123557423,
+      "required": 4.5
+    },
+    {
+      "appearance": "dark",
+      "foregroundGray": 0.73,
+      "backgroundGray": 0.08,
+      "sourceRatio": 9.474790413497042,
+      "required": 4.5
+    },
+    {
+      "appearance": "light increased contrast",
+      "foregroundGray": 0.2,
+      "backgroundGray": 0.96,
+      "sourceRatio": 11.568620430289172,
+      "required": 4.5
+    },
+    {
+      "appearance": "dark increased contrast",
+      "foregroundGray": 0.88,
+      "backgroundGray": 0.08,
+      "sourceRatio": 13.95965293453691,
+      "required": 4.5
+    }
+  ],
+  "source": "Red Computing/Styling/WorkshopTheme.swift:22,51,68-69",
+  "renderedVerification": "Final7 first4pass/0fail: original unchanged LoadFailure and MyBuilds audits, AX5/landscape section jumps and strengthened Learn. Final result bundle/captures pending at this checkpoint.",
+  "limitations": "Native high-contrast, physical-device and human assistive-technology checks are not newly certified; source ratios alone do not measure native compositing."
+}

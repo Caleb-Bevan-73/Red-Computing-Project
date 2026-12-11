@@ -1,0 +1,1211 @@
+Test Red ComputingAccessibilityTests
+  Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+      t =     0.10s Start Test at 2026-12-11 02:05:39.151
+      t =     0.85s Set Up
+      t =     0.88s     Setting device orientation to Portrait
+      t =     0.94s         Device orientation changed to Portrait
+      t =     1.38s         Wait for com.apple.springboard to idle
+  objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+      t =     1.72s Open com.red-apps.red-computing
+      t =     1.72s     Launch com.red-apps.red-computing
+  2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+      t =     7.47s         Setting up automation session
+      t =    13.63s         Wait for com.red-apps.red-computing to idle
+      t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+      t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+      t =    20.45s         Checking existence of `"buildSectionJump" Button`
+      t =    20.88s Find the "buildSectionJump" Button
+      t =    21.29s Find the Window (First Match)
+      t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+      t =    21.75s Find the "buildSectionJump" Button
+      t =    21.82s Find the "buildSectionJump" Button
+  NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+      t =    22.10s Find the "buildSectionJump" Button
+      t =    22.22s Find the "buildSectionJump" Button
+      t =    22.31s Find the "buildSectionJump" Button
+      t =    22.41s Find the "buildSectionJump" Button
+      t =    22.51s Tap "buildSectionJump" Button
+      t =    22.51s     Wait for com.red-apps.red-computing to idle
+      t =    22.52s     Find the "buildSectionJump" Button
+      t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+      t =    23.01s     Synthesize event
+      t =    23.51s     Wait for com.red-apps.red-computing to idle
+      t =    24.60s Tap "Saved Builds" Button
+      t =    24.60s     Wait for com.red-apps.red-computing to idle
+      t =    25.50s     Find the "Saved Builds" Button
+      t =    25.56s     Check for interrupting elements affecting "folder" Button
+      t =    26.07s     Synthesize event
+      t =    26.39s     Wait for com.red-apps.red-computing to idle
+      t =    27.90s Waiting 8.0s for "Save" Button to exist
+      t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+      t =    28.94s         Checking existence of `"Save" Button`
+      t =    29.05s Find the "Save" Button
+      t =    29.14s Find the Window (First Match)
+      t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    29.55s Find the ScrollView (Element at index 0)
+      t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    30.59s Find the NavigationBar (Element at index 0)
+      t =    31.02s Find the "My Builds" NavigationBar
+      t =    31.54s Checking existence of `"buildSectionJump" Button`
+      t =    31.89s Find the "buildSectionJump" Button
+      t =    32.19s Find the "buildSectionJump" Button
+      t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+      t =    32.74s Find the TabBar (Element at index 0)
+      t =    32.99s Find the "Tab Bar" TabBar
+      t =    33.22s Checking existence of `Keyboard (First Match)`
+      t =    33.35s Find the "Save" Button
+      t =    33.47s Find the "Save" Button
+      t =    33.55s Find the "Save" Button
+      t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    33.63s     Wait for com.red-apps.red-computing to idle
+      t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+      t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+      t =    34.43s     Synthesize event
+      t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+      t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+      t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+      t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+      t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+      t =    37.21s     Wait for com.red-apps.red-computing to idle
+      t =    37.21s Find the Window (First Match)
+      t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    37.45s Find the ScrollView (Element at index 0)
+      t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    37.87s Find the NavigationBar (Element at index 0)
+      t =    38.12s Find the "My Builds" NavigationBar
+      t =    38.34s Checking existence of `"buildSectionJump" Button`
+      t =    38.63s Find the "buildSectionJump" Button
+      t =    38.94s Find the "buildSectionJump" Button
+      t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+      t =    39.56s Find the TabBar (Element at index 0)
+      t =    39.88s Find the "Tab Bar" TabBar
+      t =    40.17s Checking existence of `Keyboard (First Match)`
+      t =    40.45s Find the "Save" Button
+      t =    40.76s Find the "Save" Button
+      t =    41.51s Tap "Save" Button
+      t =    41.51s     Wait for com.red-apps.red-computing to idle
+      t =    41.82s     Find the "Save" Button
+      t =    42.18s     Check for interrupting elements affecting "Save" Button
+      t =    42.98s     Synthesize event
+      t =    43.62s     Wait for com.red-apps.red-computing to idle
+      t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+      t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+      t =    46.89s         Checking existence of `"buildNameField" Any`
+      t =    47.26s Tap "buildNameField" Any
+      t =    47.26s     Wait for com.red-apps.red-computing to idle
+      t =    47.29s     Find the "buildNameField" Any
+      t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+      t =    48.57s     Synthesize event
+      t =    49.03s     Wait for com.red-apps.red-computing to idle
+      t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+      t =    53.84s     Wait for com.red-apps.red-computing to idle
+      t =    53.97s     Find the "buildNameField" TextField
+      t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+      t =    55.00s     Synthesize event
+      t =    55.71s     Wait for com.red-apps.red-computing to idle
+      t =    55.73s Find the "buildNameField" TextField
+      t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+      t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+      t =    57.22s         Checking existence of `Keyboard (First Match)`
+      t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+      t =    58.29s     Find the Keyboard (First Match)
+      t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+      t =    58.38s Find the Window (First Match)
+      t =    58.39s Find the "cancelBuildName" Button
+      t =    59.17s Find the "cancelBuildName" Button
+      t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+      t =    59.87s Find the "submitBuildName" Button
+      t =    60.45s Find the "submitBuildName" Button
+      t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+      t =    61.45s Added attachment named 'Keyboard visible naming actions'
+      t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+      t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+      t =    62.48s         Checking existence of `"cancelBuildName" Button`
+      t =    62.64s Find the "cancelBuildName" Button
+      t =    62.75s Find the Window (First Match)
+      t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    63.18s Find the ScrollView (Element at index 0)
+      t =    63.71s Find the ScrollView (Element at index 1)
+      t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+      t =    65.06s Find the ScrollView (Element at index 2)
+      t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+      t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    66.47s Find the NavigationBar (Element at index 0)
+      t =    66.86s Find the "Save Build" NavigationBar
+      t =    67.35s Checking existence of `"buildSectionJump" Button`
+      t =    68.11s Find the "buildSectionJump" Button
+      t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+      t =    69.71s Find the TabBar (Element at index 0)
+      t =    70.17s Checking existence of `Keyboard (First Match)`
+      t =    70.20s Find the Keyboard (First Match)
+      t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+      t =    70.27s Find the "cancelBuildName" Button
+      t =    70.40s Find the "cancelBuildName" Button
+      t =    70.51s Tap "cancelBuildName" Button
+      t =    70.51s     Wait for com.red-apps.red-computing to idle
+      t =    70.53s     Find the "cancelBuildName" Button
+      t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+      t =    71.09s     Synthesize event
+      t =    71.43s     Wait for com.red-apps.red-computing to idle
+      t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+      t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+      t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+      t =    74.24s Tear Down
+      t =    74.24s     Terminate com.red-apps.red-computing:78405
+      t =    75.34s     Setting device orientation to Portrait
+      t =    75.35s         Wait for com.apple.springboard to idle
+  Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+
+  Launch actions
+    Launch Red ComputingAccessibilityTests
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 95EC2D68-0EB1-49A4-9BF2-1060C55A606D
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPhone 17e (iPhone18,5)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility Integrity Phone Disposable
+        notice:Successfully installed
+      
+      Launching Red ComputingAccessibilityTests
+        notice:Launching com.red-apps.Red-ComputingAccessibilityTests.xctrunner
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red ComputingAccessibilityTests-Runner.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red ComputingAccessibilityTests
+        notice:Process with pid 78121 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+    Launch Red Computing
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 95EC2D68-0EB1-49A4-9BF2-1060C55A606D
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPhone 17e (iPhone18,5)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility Integrity Phone Disposable
+        notice:Successfully installed
+      
+      Launching Red Computing
+        notice:Launching com.red-apps.red-computing
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red Computing.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red Computing
+        notice:Process with pid 78405 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+  Generating coverage report
+    notice:Unable to load coverage tools for toolchain 'com.apple.dt.toolchain.Metal.32023.922.4': Error Domain=XCTHLLVMCoverageToolsErrorDomain Code=2 "libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain" UserInfo={NSLocalizedDescription=libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain}
+  
+    Downloading profiles from Red Computing Accessibility Integrity Phone Disposable
+      notice:Downloading profiles for com.red-apps.red-computing from 1 directory
+      notice:Downloading profiles for com.red-apps.Red-ComputingAccessibilityTests.xctrunner from 1 directory
+    
+    Merging 2 profiles using llvm-profdata (2100.4.1.1.0)
+    
+    Pre-processing target built products
+    
+    Processing source file data
+      notice:Archived line-level coverage for 84 file(s):
+      notice:Skipped 2 file(s) with no executable lines:
+    
+    Generating target entries
+      notice:Generating entry for target Red Computing.app
+      notice:Generating entry for target Red ComputingAccessibilityTests.xctest
+    
+  Test target Red ComputingAccessibilityTests
+    Red ComputingAccessibilityTests-Runner (78121)
+      [ConsoleFoundation] Initialization successful2026-12-11 02:05:04.346352-0500 [78121:2207720] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+      2026-12-11 02:05:04.405812-0500 [78121:2206175] [Default] Running tests...
+          t =      nans Interface orientation changed to Portrait
+      Test Suite 'Selected tests' started at 2026-12-11 02:05:39.042.
+      Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 02:05:39.046.
+      Test Suite 'NavigationUITests' started at 2026-12-11 02:05:39.047.
+      Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+          t =     0.10s Start Test at 2026-12-11 02:05:39.151
+          t =     0.85s Set Up
+          t =     0.88s     Setting device orientation to Portrait
+          t =     0.94s         Device orientation changed to Portrait
+          t =     1.38s         Wait for com.apple.springboard to idle
+      objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+          t =     1.72s Open com.red-apps.red-computing
+          t =     1.72s     Launch com.red-apps.red-computing
+      2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+          t =     7.47s         Setting up automation session
+          t =    13.63s         Wait for com.red-apps.red-computing to idle
+          t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+          t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+          t =    20.45s         Checking existence of `"buildSectionJump" Button`
+          t =    20.88s Find the "buildSectionJump" Button
+          t =    21.29s Find the Window (First Match)
+          t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+          t =    21.75s Find the "buildSectionJump" Button
+          t =    21.82s Find the "buildSectionJump" Button
+      NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+          t =    22.10s Find the "buildSectionJump" Button
+          t =    22.22s Find the "buildSectionJump" Button
+          t =    22.31s Find the "buildSectionJump" Button
+          t =    22.41s Find the "buildSectionJump" Button
+          t =    22.51s Tap "buildSectionJump" Button
+          t =    22.51s     Wait for com.red-apps.red-computing to idle
+          t =    22.52s     Find the "buildSectionJump" Button
+          t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+          t =    23.01s     Synthesize event
+          t =    23.51s     Wait for com.red-apps.red-computing to idle
+          t =    24.60s Tap "Saved Builds" Button
+          t =    24.60s     Wait for com.red-apps.red-computing to idle
+          t =    25.50s     Find the "Saved Builds" Button
+          t =    25.56s     Check for interrupting elements affecting "folder" Button
+          t =    26.07s     Synthesize event
+          t =    26.39s     Wait for com.red-apps.red-computing to idle
+          t =    27.90s Waiting 8.0s for "Save" Button to exist
+          t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+          t =    28.94s         Checking existence of `"Save" Button`
+          t =    29.05s Find the "Save" Button
+          t =    29.14s Find the Window (First Match)
+          t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    29.55s Find the ScrollView (Element at index 0)
+          t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    30.59s Find the NavigationBar (Element at index 0)
+          t =    31.02s Find the "My Builds" NavigationBar
+          t =    31.54s Checking existence of `"buildSectionJump" Button`
+          t =    31.89s Find the "buildSectionJump" Button
+          t =    32.19s Find the "buildSectionJump" Button
+          t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+          t =    32.74s Find the TabBar (Element at index 0)
+          t =    32.99s Find the "Tab Bar" TabBar
+          t =    33.22s Checking existence of `Keyboard (First Match)`
+          t =    33.35s Find the "Save" Button
+          t =    33.47s Find the "Save" Button
+          t =    33.55s Find the "Save" Button
+          t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    33.63s     Wait for com.red-apps.red-computing to idle
+          t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+          t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+          t =    34.43s     Synthesize event
+          t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+          t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+          t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+          t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+          t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+          t =    37.21s     Wait for com.red-apps.red-computing to idle
+          t =    37.21s Find the Window (First Match)
+          t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    37.45s Find the ScrollView (Element at index 0)
+          t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    37.87s Find the NavigationBar (Element at index 0)
+          t =    38.12s Find the "My Builds" NavigationBar
+          t =    38.34s Checking existence of `"buildSectionJump" Button`
+          t =    38.63s Find the "buildSectionJump" Button
+          t =    38.94s Find the "buildSectionJump" Button
+          t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+          t =    39.56s Find the TabBar (Element at index 0)
+          t =    39.88s Find the "Tab Bar" TabBar
+          t =    40.17s Checking existence of `Keyboard (First Match)`
+          t =    40.45s Find the "Save" Button
+          t =    40.76s Find the "Save" Button
+          t =    41.51s Tap "Save" Button
+          t =    41.51s     Wait for com.red-apps.red-computing to idle
+          t =    41.82s     Find the "Save" Button
+          t =    42.18s     Check for interrupting elements affecting "Save" Button
+          t =    42.98s     Synthesize event
+          t =    43.62s     Wait for com.red-apps.red-computing to idle
+          t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+          t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+          t =    46.89s         Checking existence of `"buildNameField" Any`
+          t =    47.26s Tap "buildNameField" Any
+          t =    47.26s     Wait for com.red-apps.red-computing to idle
+          t =    47.29s     Find the "buildNameField" Any
+          t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+          t =    48.57s     Synthesize event
+          t =    49.03s     Wait for com.red-apps.red-computing to idle
+          t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+          t =    53.84s     Wait for com.red-apps.red-computing to idle
+          t =    53.97s     Find the "buildNameField" TextField
+          t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+          t =    55.00s     Synthesize event
+          t =    55.71s     Wait for com.red-apps.red-computing to idle
+          t =    55.73s Find the "buildNameField" TextField
+          t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+          t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+          t =    57.22s         Checking existence of `Keyboard (First Match)`
+          t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+          t =    58.29s     Find the Keyboard (First Match)
+          t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+          t =    58.38s Find the Window (First Match)
+          t =    58.39s Find the "cancelBuildName" Button
+          t =    59.17s Find the "cancelBuildName" Button
+          t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+          t =    59.87s Find the "submitBuildName" Button
+          t =    60.45s Find the "submitBuildName" Button
+          t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+          t =    61.45s Added attachment named 'Keyboard visible naming actions'
+          t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+          t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+          t =    62.48s         Checking existence of `"cancelBuildName" Button`
+          t =    62.64s Find the "cancelBuildName" Button
+          t =    62.75s Find the Window (First Match)
+          t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    63.18s Find the ScrollView (Element at index 0)
+          t =    63.71s Find the ScrollView (Element at index 1)
+          t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+          t =    65.06s Find the ScrollView (Element at index 2)
+          t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+          t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    66.47s Find the NavigationBar (Element at index 0)
+          t =    66.86s Find the "Save Build" NavigationBar
+          t =    67.35s Checking existence of `"buildSectionJump" Button`
+          t =    68.11s Find the "buildSectionJump" Button
+          t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+          t =    69.71s Find the TabBar (Element at index 0)
+          t =    70.17s Checking existence of `Keyboard (First Match)`
+          t =    70.20s Find the Keyboard (First Match)
+          t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+          t =    70.27s Find the "cancelBuildName" Button
+          t =    70.40s Find the "cancelBuildName" Button
+          t =    70.51s Tap "cancelBuildName" Button
+          t =    70.51s     Wait for com.red-apps.red-computing to idle
+          t =    70.53s     Find the "cancelBuildName" Button
+          t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+          t =    71.09s     Synthesize event
+          t =    71.43s     Wait for com.red-apps.red-computing to idle
+          t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+          t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+          t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+          t =    74.24s Tear Down
+          t =    74.24s     Terminate com.red-apps.red-computing:78405
+          t =    75.34s     Setting device orientation to Portrait
+          t =    75.35s         Wait for com.apple.springboard to idle
+      Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+      Test Suite 'NavigationUITests' passed at 2026-12-11 02:06:54.662.
+      	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.615) seconds
+      Test Suite 'Red ComputingAccessibilityTests.xctest' passed at 2026-12-11 02:06:54.665.
+      	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.619) seconds
+      Test Suite 'Selected tests' passed at 2026-12-11 02:06:54.666.
+      	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.624) seconds
+    
+      Writing diagnostic log for test runner launch.
+        /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.11_02-03-45--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-8FEEDAA2-E00F-436C-A982-2309E7605C98-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-F556F18E-3216-41C8-B76A-15BC39F5F09E/Session-Red ComputingAccessibilityTests-2026-12-11_020353-8i9Cvp.log:notice:/Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.11_02-03-45--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-8FEEDAA2-E00F-436C-A982-2309E7605C98-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-F556F18E-3216-41C8-B76A-15BC39F5F09E/Session-Red ComputingAccessibilityTests-2026-12-11_020353-8i9Cvp.log
+      
+      Run test suite Selected tests
+        Summary: Test Suite 'Selected tests' passed at 2026-12-11 02:06:54.666.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.624) seconds
+
+        [ConsoleFoundation] Initialization successful2026-12-11 02:05:04.346352-0500 [78121:2207720] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+        2026-12-11 02:05:04.405812-0500 [78121:2206175] [Default] Running tests...
+            t =      nans Interface orientation changed to Portrait
+        Test Suite 'Selected tests' started at 2026-12-11 02:05:39.042.
+        Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 02:05:39.046.
+        Test Suite 'NavigationUITests' started at 2026-12-11 02:05:39.047.
+        Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+            t =     0.10s Start Test at 2026-12-11 02:05:39.151
+            t =     0.85s Set Up
+            t =     0.88s     Setting device orientation to Portrait
+            t =     0.94s         Device orientation changed to Portrait
+            t =     1.38s         Wait for com.apple.springboard to idle
+        objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+            t =     1.72s Open com.red-apps.red-computing
+            t =     1.72s     Launch com.red-apps.red-computing
+        2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+            t =     7.47s         Setting up automation session
+            t =    13.63s         Wait for com.red-apps.red-computing to idle
+            t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+            t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+            t =    20.45s         Checking existence of `"buildSectionJump" Button`
+            t =    20.88s Find the "buildSectionJump" Button
+            t =    21.29s Find the Window (First Match)
+            t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+            t =    21.75s Find the "buildSectionJump" Button
+            t =    21.82s Find the "buildSectionJump" Button
+        NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+            t =    22.10s Find the "buildSectionJump" Button
+            t =    22.22s Find the "buildSectionJump" Button
+            t =    22.31s Find the "buildSectionJump" Button
+            t =    22.41s Find the "buildSectionJump" Button
+            t =    22.51s Tap "buildSectionJump" Button
+            t =    22.51s     Wait for com.red-apps.red-computing to idle
+            t =    22.52s     Find the "buildSectionJump" Button
+            t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+            t =    23.01s     Synthesize event
+            t =    23.51s     Wait for com.red-apps.red-computing to idle
+            t =    24.60s Tap "Saved Builds" Button
+            t =    24.60s     Wait for com.red-apps.red-computing to idle
+            t =    25.50s     Find the "Saved Builds" Button
+            t =    25.56s     Check for interrupting elements affecting "folder" Button
+            t =    26.07s     Synthesize event
+            t =    26.39s     Wait for com.red-apps.red-computing to idle
+            t =    27.90s Waiting 8.0s for "Save" Button to exist
+            t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+            t =    28.94s         Checking existence of `"Save" Button`
+            t =    29.05s Find the "Save" Button
+            t =    29.14s Find the Window (First Match)
+            t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    29.55s Find the ScrollView (Element at index 0)
+            t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    30.59s Find the NavigationBar (Element at index 0)
+            t =    31.02s Find the "My Builds" NavigationBar
+            t =    31.54s Checking existence of `"buildSectionJump" Button`
+            t =    31.89s Find the "buildSectionJump" Button
+            t =    32.19s Find the "buildSectionJump" Button
+            t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+            t =    32.74s Find the TabBar (Element at index 0)
+            t =    32.99s Find the "Tab Bar" TabBar
+            t =    33.22s Checking existence of `Keyboard (First Match)`
+            t =    33.35s Find the "Save" Button
+            t =    33.47s Find the "Save" Button
+            t =    33.55s Find the "Save" Button
+            t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    33.63s     Wait for com.red-apps.red-computing to idle
+            t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+            t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+            t =    34.43s     Synthesize event
+            t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+            t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+            t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+            t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+            t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+            t =    37.21s     Wait for com.red-apps.red-computing to idle
+            t =    37.21s Find the Window (First Match)
+            t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    37.45s Find the ScrollView (Element at index 0)
+            t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    37.87s Find the NavigationBar (Element at index 0)
+            t =    38.12s Find the "My Builds" NavigationBar
+            t =    38.34s Checking existence of `"buildSectionJump" Button`
+            t =    38.63s Find the "buildSectionJump" Button
+            t =    38.94s Find the "buildSectionJump" Button
+            t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+            t =    39.56s Find the TabBar (Element at index 0)
+            t =    39.88s Find the "Tab Bar" TabBar
+            t =    40.17s Checking existence of `Keyboard (First Match)`
+            t =    40.45s Find the "Save" Button
+            t =    40.76s Find the "Save" Button
+            t =    41.51s Tap "Save" Button
+            t =    41.51s     Wait for com.red-apps.red-computing to idle
+            t =    41.82s     Find the "Save" Button
+            t =    42.18s     Check for interrupting elements affecting "Save" Button
+            t =    42.98s     Synthesize event
+            t =    43.62s     Wait for com.red-apps.red-computing to idle
+            t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+            t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+            t =    46.89s         Checking existence of `"buildNameField" Any`
+            t =    47.26s Tap "buildNameField" Any
+            t =    47.26s     Wait for com.red-apps.red-computing to idle
+            t =    47.29s     Find the "buildNameField" Any
+            t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+            t =    48.57s     Synthesize event
+            t =    49.03s     Wait for com.red-apps.red-computing to idle
+            t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+            t =    53.84s     Wait for com.red-apps.red-computing to idle
+            t =    53.97s     Find the "buildNameField" TextField
+            t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+            t =    55.00s     Synthesize event
+            t =    55.71s     Wait for com.red-apps.red-computing to idle
+            t =    55.73s Find the "buildNameField" TextField
+            t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+            t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+            t =    57.22s         Checking existence of `Keyboard (First Match)`
+            t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+            t =    58.29s     Find the Keyboard (First Match)
+            t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+            t =    58.38s Find the Window (First Match)
+            t =    58.39s Find the "cancelBuildName" Button
+            t =    59.17s Find the "cancelBuildName" Button
+            t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+            t =    59.87s Find the "submitBuildName" Button
+            t =    60.45s Find the "submitBuildName" Button
+            t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+            t =    61.45s Added attachment named 'Keyboard visible naming actions'
+            t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+            t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+            t =    62.48s         Checking existence of `"cancelBuildName" Button`
+            t =    62.64s Find the "cancelBuildName" Button
+            t =    62.75s Find the Window (First Match)
+            t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    63.18s Find the ScrollView (Element at index 0)
+            t =    63.71s Find the ScrollView (Element at index 1)
+            t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+            t =    65.06s Find the ScrollView (Element at index 2)
+            t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+            t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    66.47s Find the NavigationBar (Element at index 0)
+            t =    66.86s Find the "Save Build" NavigationBar
+            t =    67.35s Checking existence of `"buildSectionJump" Button`
+            t =    68.11s Find the "buildSectionJump" Button
+            t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+            t =    69.71s Find the TabBar (Element at index 0)
+            t =    70.17s Checking existence of `Keyboard (First Match)`
+            t =    70.20s Find the Keyboard (First Match)
+            t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+            t =    70.27s Find the "cancelBuildName" Button
+            t =    70.40s Find the "cancelBuildName" Button
+            t =    70.51s Tap "cancelBuildName" Button
+            t =    70.51s     Wait for com.red-apps.red-computing to idle
+            t =    70.53s     Find the "cancelBuildName" Button
+            t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+            t =    71.09s     Synthesize event
+            t =    71.43s     Wait for com.red-apps.red-computing to idle
+            t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+            t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+            t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+            t =    74.24s Tear Down
+            t =    74.24s     Terminate com.red-apps.red-computing:78405
+            t =    75.34s     Setting device orientation to Portrait
+            t =    75.35s         Wait for com.apple.springboard to idle
+        Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+        Test Suite 'NavigationUITests' passed at 2026-12-11 02:06:54.662.
+        	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.615) seconds
+        Test Suite 'Red ComputingAccessibilityTests.xctest' passed at 2026-12-11 02:06:54.665.
+        	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.619) seconds
+        Test Suite 'Selected tests' passed at 2026-12-11 02:06:54.666.
+        	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.624) seconds
+      
+        Run test suite Red ComputingAccessibilityTests.xctest
+          Summary: Test Suite 'Red ComputingAccessibilityTests.xctest' passed at 2026-12-11 02:06:54.665.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.619) seconds
+
+          Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 02:05:39.046.
+          Test Suite 'NavigationUITests' started at 2026-12-11 02:05:39.047.
+          Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+              t =     0.10s Start Test at 2026-12-11 02:05:39.151
+              t =     0.85s Set Up
+              t =     0.88s     Setting device orientation to Portrait
+              t =     0.94s         Device orientation changed to Portrait
+              t =     1.38s         Wait for com.apple.springboard to idle
+          objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+              t =     1.72s Open com.red-apps.red-computing
+              t =     1.72s     Launch com.red-apps.red-computing
+          2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+              t =     7.47s         Setting up automation session
+              t =    13.63s         Wait for com.red-apps.red-computing to idle
+              t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+              t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+              t =    20.45s         Checking existence of `"buildSectionJump" Button`
+              t =    20.88s Find the "buildSectionJump" Button
+              t =    21.29s Find the Window (First Match)
+              t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+              t =    21.75s Find the "buildSectionJump" Button
+              t =    21.82s Find the "buildSectionJump" Button
+          NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+              t =    22.10s Find the "buildSectionJump" Button
+              t =    22.22s Find the "buildSectionJump" Button
+              t =    22.31s Find the "buildSectionJump" Button
+              t =    22.41s Find the "buildSectionJump" Button
+              t =    22.51s Tap "buildSectionJump" Button
+              t =    22.51s     Wait for com.red-apps.red-computing to idle
+              t =    22.52s     Find the "buildSectionJump" Button
+              t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+              t =    23.01s     Synthesize event
+              t =    23.51s     Wait for com.red-apps.red-computing to idle
+              t =    24.60s Tap "Saved Builds" Button
+              t =    24.60s     Wait for com.red-apps.red-computing to idle
+              t =    25.50s     Find the "Saved Builds" Button
+              t =    25.56s     Check for interrupting elements affecting "folder" Button
+              t =    26.07s     Synthesize event
+              t =    26.39s     Wait for com.red-apps.red-computing to idle
+              t =    27.90s Waiting 8.0s for "Save" Button to exist
+              t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+              t =    28.94s         Checking existence of `"Save" Button`
+              t =    29.05s Find the "Save" Button
+              t =    29.14s Find the Window (First Match)
+              t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    29.55s Find the ScrollView (Element at index 0)
+              t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    30.59s Find the NavigationBar (Element at index 0)
+              t =    31.02s Find the "My Builds" NavigationBar
+              t =    31.54s Checking existence of `"buildSectionJump" Button`
+              t =    31.89s Find the "buildSectionJump" Button
+              t =    32.19s Find the "buildSectionJump" Button
+              t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+              t =    32.74s Find the TabBar (Element at index 0)
+              t =    32.99s Find the "Tab Bar" TabBar
+              t =    33.22s Checking existence of `Keyboard (First Match)`
+              t =    33.35s Find the "Save" Button
+              t =    33.47s Find the "Save" Button
+              t =    33.55s Find the "Save" Button
+              t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    33.63s     Wait for com.red-apps.red-computing to idle
+              t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+              t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+              t =    34.43s     Synthesize event
+              t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+              t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+              t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+              t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+              t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+              t =    37.21s     Wait for com.red-apps.red-computing to idle
+              t =    37.21s Find the Window (First Match)
+              t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    37.45s Find the ScrollView (Element at index 0)
+              t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    37.87s Find the NavigationBar (Element at index 0)
+              t =    38.12s Find the "My Builds" NavigationBar
+              t =    38.34s Checking existence of `"buildSectionJump" Button`
+              t =    38.63s Find the "buildSectionJump" Button
+              t =    38.94s Find the "buildSectionJump" Button
+              t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+              t =    39.56s Find the TabBar (Element at index 0)
+              t =    39.88s Find the "Tab Bar" TabBar
+              t =    40.17s Checking existence of `Keyboard (First Match)`
+              t =    40.45s Find the "Save" Button
+              t =    40.76s Find the "Save" Button
+              t =    41.51s Tap "Save" Button
+              t =    41.51s     Wait for com.red-apps.red-computing to idle
+              t =    41.82s     Find the "Save" Button
+              t =    42.18s     Check for interrupting elements affecting "Save" Button
+              t =    42.98s     Synthesize event
+              t =    43.62s     Wait for com.red-apps.red-computing to idle
+              t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+              t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+              t =    46.89s         Checking existence of `"buildNameField" Any`
+              t =    47.26s Tap "buildNameField" Any
+              t =    47.26s     Wait for com.red-apps.red-computing to idle
+              t =    47.29s     Find the "buildNameField" Any
+              t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+              t =    48.57s     Synthesize event
+              t =    49.03s     Wait for com.red-apps.red-computing to idle
+              t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+              t =    53.84s     Wait for com.red-apps.red-computing to idle
+              t =    53.97s     Find the "buildNameField" TextField
+              t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+              t =    55.00s     Synthesize event
+              t =    55.71s     Wait for com.red-apps.red-computing to idle
+              t =    55.73s Find the "buildNameField" TextField
+              t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+              t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+              t =    57.22s         Checking existence of `Keyboard (First Match)`
+              t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+              t =    58.29s     Find the Keyboard (First Match)
+              t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+              t =    58.38s Find the Window (First Match)
+              t =    58.39s Find the "cancelBuildName" Button
+              t =    59.17s Find the "cancelBuildName" Button
+              t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+              t =    59.87s Find the "submitBuildName" Button
+              t =    60.45s Find the "submitBuildName" Button
+              t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+              t =    61.45s Added attachment named 'Keyboard visible naming actions'
+              t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+              t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+              t =    62.48s         Checking existence of `"cancelBuildName" Button`
+              t =    62.64s Find the "cancelBuildName" Button
+              t =    62.75s Find the Window (First Match)
+              t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    63.18s Find the ScrollView (Element at index 0)
+              t =    63.71s Find the ScrollView (Element at index 1)
+              t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+              t =    65.06s Find the ScrollView (Element at index 2)
+              t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+              t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    66.47s Find the NavigationBar (Element at index 0)
+              t =    66.86s Find the "Save Build" NavigationBar
+              t =    67.35s Checking existence of `"buildSectionJump" Button`
+              t =    68.11s Find the "buildSectionJump" Button
+              t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+              t =    69.71s Find the TabBar (Element at index 0)
+              t =    70.17s Checking existence of `Keyboard (First Match)`
+              t =    70.20s Find the Keyboard (First Match)
+              t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+              t =    70.27s Find the "cancelBuildName" Button
+              t =    70.40s Find the "cancelBuildName" Button
+              t =    70.51s Tap "cancelBuildName" Button
+              t =    70.51s     Wait for com.red-apps.red-computing to idle
+              t =    70.53s     Find the "cancelBuildName" Button
+              t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+              t =    71.09s     Synthesize event
+              t =    71.43s     Wait for com.red-apps.red-computing to idle
+              t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+              t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+              t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+              t =    74.24s Tear Down
+              t =    74.24s     Terminate com.red-apps.red-computing:78405
+              t =    75.34s     Setting device orientation to Portrait
+              t =    75.35s         Wait for com.apple.springboard to idle
+          Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+          Test Suite 'NavigationUITests' passed at 2026-12-11 02:06:54.662.
+          	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.615) seconds
+          Test Suite 'Red ComputingAccessibilityTests.xctest' passed at 2026-12-11 02:06:54.665.
+          	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.619) seconds
+        
+          Run test suite NavigationUITests
+            Summary: Test Suite 'NavigationUITests' passed at 2026-12-11 02:06:54.662.
+	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.615) seconds
+
+            Test Suite 'NavigationUITests' started at 2026-12-11 02:05:39.047.
+            Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+                t =     0.10s Start Test at 2026-12-11 02:05:39.151
+                t =     0.85s Set Up
+                t =     0.88s     Setting device orientation to Portrait
+                t =     0.94s         Device orientation changed to Portrait
+                t =     1.38s         Wait for com.apple.springboard to idle
+            objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                t =     1.72s Open com.red-apps.red-computing
+                t =     1.72s     Launch com.red-apps.red-computing
+            2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                t =     7.47s         Setting up automation session
+                t =    13.63s         Wait for com.red-apps.red-computing to idle
+                t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+                t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+                t =    20.45s         Checking existence of `"buildSectionJump" Button`
+                t =    20.88s Find the "buildSectionJump" Button
+                t =    21.29s Find the Window (First Match)
+                t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+                t =    21.75s Find the "buildSectionJump" Button
+                t =    21.82s Find the "buildSectionJump" Button
+            NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+                t =    22.10s Find the "buildSectionJump" Button
+                t =    22.22s Find the "buildSectionJump" Button
+                t =    22.31s Find the "buildSectionJump" Button
+                t =    22.41s Find the "buildSectionJump" Button
+                t =    22.51s Tap "buildSectionJump" Button
+                t =    22.51s     Wait for com.red-apps.red-computing to idle
+                t =    22.52s     Find the "buildSectionJump" Button
+                t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+                t =    23.01s     Synthesize event
+                t =    23.51s     Wait for com.red-apps.red-computing to idle
+                t =    24.60s Tap "Saved Builds" Button
+                t =    24.60s     Wait for com.red-apps.red-computing to idle
+                t =    25.50s     Find the "Saved Builds" Button
+                t =    25.56s     Check for interrupting elements affecting "folder" Button
+                t =    26.07s     Synthesize event
+                t =    26.39s     Wait for com.red-apps.red-computing to idle
+                t =    27.90s Waiting 8.0s for "Save" Button to exist
+                t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+                t =    28.94s         Checking existence of `"Save" Button`
+                t =    29.05s Find the "Save" Button
+                t =    29.14s Find the Window (First Match)
+                t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    29.55s Find the ScrollView (Element at index 0)
+                t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    30.59s Find the NavigationBar (Element at index 0)
+                t =    31.02s Find the "My Builds" NavigationBar
+                t =    31.54s Checking existence of `"buildSectionJump" Button`
+                t =    31.89s Find the "buildSectionJump" Button
+                t =    32.19s Find the "buildSectionJump" Button
+                t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+                t =    32.74s Find the TabBar (Element at index 0)
+                t =    32.99s Find the "Tab Bar" TabBar
+                t =    33.22s Checking existence of `Keyboard (First Match)`
+                t =    33.35s Find the "Save" Button
+                t =    33.47s Find the "Save" Button
+                t =    33.55s Find the "Save" Button
+                t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    33.63s     Wait for com.red-apps.red-computing to idle
+                t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+                t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+                t =    34.43s     Synthesize event
+                t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+                t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+                t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+                t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+                t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+                t =    37.21s     Wait for com.red-apps.red-computing to idle
+                t =    37.21s Find the Window (First Match)
+                t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    37.45s Find the ScrollView (Element at index 0)
+                t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    37.87s Find the NavigationBar (Element at index 0)
+                t =    38.12s Find the "My Builds" NavigationBar
+                t =    38.34s Checking existence of `"buildSectionJump" Button`
+                t =    38.63s Find the "buildSectionJump" Button
+                t =    38.94s Find the "buildSectionJump" Button
+                t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+                t =    39.56s Find the TabBar (Element at index 0)
+                t =    39.88s Find the "Tab Bar" TabBar
+                t =    40.17s Checking existence of `Keyboard (First Match)`
+                t =    40.45s Find the "Save" Button
+                t =    40.76s Find the "Save" Button
+                t =    41.51s Tap "Save" Button
+                t =    41.51s     Wait for com.red-apps.red-computing to idle
+                t =    41.82s     Find the "Save" Button
+                t =    42.18s     Check for interrupting elements affecting "Save" Button
+                t =    42.98s     Synthesize event
+                t =    43.62s     Wait for com.red-apps.red-computing to idle
+                t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+                t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+                t =    46.89s         Checking existence of `"buildNameField" Any`
+                t =    47.26s Tap "buildNameField" Any
+                t =    47.26s     Wait for com.red-apps.red-computing to idle
+                t =    47.29s     Find the "buildNameField" Any
+                t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+                t =    48.57s     Synthesize event
+                t =    49.03s     Wait for com.red-apps.red-computing to idle
+                t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+                t =    53.84s     Wait for com.red-apps.red-computing to idle
+                t =    53.97s     Find the "buildNameField" TextField
+                t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+                t =    55.00s     Synthesize event
+                t =    55.71s     Wait for com.red-apps.red-computing to idle
+                t =    55.73s Find the "buildNameField" TextField
+                t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+                t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+                t =    57.22s         Checking existence of `Keyboard (First Match)`
+                t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+                t =    58.29s     Find the Keyboard (First Match)
+                t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                t =    58.38s Find the Window (First Match)
+                t =    58.39s Find the "cancelBuildName" Button
+                t =    59.17s Find the "cancelBuildName" Button
+                t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                t =    59.87s Find the "submitBuildName" Button
+                t =    60.45s Find the "submitBuildName" Button
+                t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                t =    61.45s Added attachment named 'Keyboard visible naming actions'
+                t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+                t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+                t =    62.48s         Checking existence of `"cancelBuildName" Button`
+                t =    62.64s Find the "cancelBuildName" Button
+                t =    62.75s Find the Window (First Match)
+                t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    63.18s Find the ScrollView (Element at index 0)
+                t =    63.71s Find the ScrollView (Element at index 1)
+                t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+                t =    65.06s Find the ScrollView (Element at index 2)
+                t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+                t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    66.47s Find the NavigationBar (Element at index 0)
+                t =    66.86s Find the "Save Build" NavigationBar
+                t =    67.35s Checking existence of `"buildSectionJump" Button`
+                t =    68.11s Find the "buildSectionJump" Button
+                t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+                t =    69.71s Find the TabBar (Element at index 0)
+                t =    70.17s Checking existence of `Keyboard (First Match)`
+                t =    70.20s Find the Keyboard (First Match)
+                t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                t =    70.27s Find the "cancelBuildName" Button
+                t =    70.40s Find the "cancelBuildName" Button
+                t =    70.51s Tap "cancelBuildName" Button
+                t =    70.51s     Wait for com.red-apps.red-computing to idle
+                t =    70.53s     Find the "cancelBuildName" Button
+                t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+                t =    71.09s     Synthesize event
+                t =    71.43s     Wait for com.red-apps.red-computing to idle
+                t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+                t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+                t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+                t =    74.24s Tear Down
+                t =    74.24s     Terminate com.red-apps.red-computing:78405
+                t =    75.34s     Setting device orientation to Portrait
+                t =    75.35s         Wait for com.apple.springboard to idle
+            Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+            Test Suite 'NavigationUITests' passed at 2026-12-11 02:06:54.662.
+            	 Executed 1 test, with 0 failures (0 unexpected) in 75.511 (75.615) seconds
+          
+            Run test case testKeyboardVisibleNamingActions()
+              Summary:     t =     0.10s Start Test at 2026-12-11 02:05:39.151
+    t =     0.85s Set Up
+    t =     0.88s     Setting device orientation to Portrait
+    t =     0.94s         Device orientation changed to Portrait
+    t =     1.38s         Wait for com.apple.springboard to idle
+objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     1.72s Open com.red-apps.red-computing
+    t =     1.72s     Launch com.red-apps.red-computing
+2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+    t =     7.47s         Setting up automation session
+    t =    13.63s         Wait for com.red-apps.red-computing to idle
+    t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+    t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+    t =    20.45s         Checking existence of `"buildSectionJump" Button`
+    t =    20.88s Find the "buildSectionJump" Button
+    t =    21.29s Find the Window (First Match)
+    t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+    t =    21.75s Find the "buildSectionJump" Button
+    t =    21.82s Find the "buildSectionJump" Button
+NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+    t =    22.10s Find the "buildSectionJump" Button
+    t =    22.22s Find the "buildSectionJump" Button
+    t =    22.31s Find the "buildSectionJump" Button
+    t =    22.41s Find the "buildSectionJump" Button
+    t =    22.51s Tap "buildSectionJump" Button
+    t =    22.51s     Wait for com.red-apps.red-computing to idle
+    t =    22.52s     Find the "buildSectionJump" Button
+    t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+    t =    23.01s     Synthesize event
+    t =    23.51s     Wait for com.red-apps.red-computing to idle
+    t =    24.60s Tap "Saved Builds" Button
+    t =    24.60s     Wait for com.red-apps.red-computing to idle
+    t =    25.50s     Find the "Saved Builds" Button
+    t =    25.56s     Check for interrupting elements affecting "folder" Button
+    t =    26.07s     Synthesize event
+    t =    26.39s     Wait for com.red-apps.red-computing to idle
+    t =    27.90s Waiting 8.0s for "Save" Button to exist
+    t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+    t =    28.94s         Checking existence of `"Save" Button`
+    t =    29.05s Find the "Save" Button
+    t =    29.14s Find the Window (First Match)
+    t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+    t =    29.55s Find the ScrollView (Element at index 0)
+    t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+    t =    30.59s Find the NavigationBar (Element at index 0)
+    t =    31.02s Find the "My Builds" NavigationBar
+    t =    31.54s Checking existence of `"buildSectionJump" Button`
+    t =    31.89s Find the "buildSectionJump" Button
+    t =    32.19s Find the "buildSectionJump" Button
+    t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+    t =    32.74s Find the TabBar (Element at index 0)
+    t =    32.99s Find the "Tab Bar" TabBar
+    t =    33.22s Checking existence of `Keyboard (First Match)`
+    t =    33.35s Find the "Save" Button
+    t =    33.47s Find the "Save" Button
+    t =    33.55s Find the "Save" Button
+    t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+    t =    33.63s     Wait for com.red-apps.red-computing to idle
+    t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+    t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+    t =    34.43s     Synthesize event
+    t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+    t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+    t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+    t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+    t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+    t =    37.21s     Wait for com.red-apps.red-computing to idle
+    t =    37.21s Find the Window (First Match)
+    t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+    t =    37.45s Find the ScrollView (Element at index 0)
+    t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+    t =    37.87s Find the NavigationBar (Element at index 0)
+    t =    38.12s Find the "My Builds" NavigationBar
+    t =    38.34s Checking existence of `"buildSectionJump" Button`
+    t =    38.63s Find the "buildSectionJump" Button
+    t =    38.94s Find the "buildSectionJump" Button
+    t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+    t =    39.56s Find the TabBar (Element at index 0)
+    t =    39.88s Find the "Tab Bar" TabBar
+    t =    40.17s Checking existence of `Keyboard (First Match)`
+    t =    40.45s Find the "Save" Button
+    t =    40.76s Find the "Save" Button
+    t =    41.51s Tap "Save" Button
+    t =    41.51s     Wait for com.red-apps.red-computing to idle
+    t =    41.82s     Find the "Save" Button
+    t =    42.18s     Check for interrupting elements affecting "Save" Button
+    t =    42.98s     Synthesize event
+    t =    43.62s     Wait for com.red-apps.red-computing to idle
+    t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+    t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+    t =    46.89s         Checking existence of `"buildNameField" Any`
+    t =    47.26s Tap "buildNameField" Any
+    t =    47.26s     Wait for com.red-apps.red-computing to idle
+    t =    47.29s     Find the "buildNameField" Any
+    t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+    t =    48.57s     Synthesize event
+    t =    49.03s     Wait for com.red-apps.red-computing to idle
+    t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+    t =    53.84s     Wait for com.red-apps.red-computing to idle
+    t =    53.97s     Find the "buildNameField" TextField
+    t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+    t =    55.00s     Synthesize event
+    t =    55.71s     Wait for com.red-apps.red-computing to idle
+    t =    55.73s Find the "buildNameField" TextField
+    t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+    t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =    57.22s         Checking existence of `Keyboard (First Match)`
+    t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+    t =    58.29s     Find the Keyboard (First Match)
+    t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+    t =    58.38s Find the Window (First Match)
+    t =    58.39s Find the "cancelBuildName" Button
+    t =    59.17s Find the "cancelBuildName" Button
+    t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+    t =    59.87s Find the "submitBuildName" Button
+    t =    60.45s Find the "submitBuildName" Button
+    t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+    t =    61.45s Added attachment named 'Keyboard visible naming actions'
+    t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+    t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+    t =    62.48s         Checking existence of `"cancelBuildName" Button`
+    t =    62.64s Find the "cancelBuildName" Button
+    t =    62.75s Find the Window (First Match)
+    t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+    t =    63.18s Find the ScrollView (Element at index 0)
+    t =    63.71s Find the ScrollView (Element at index 1)
+    t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+    t =    65.06s Find the ScrollView (Element at index 2)
+    t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+    t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+    t =    66.47s Find the NavigationBar (Element at index 0)
+    t =    66.86s Find the "Save Build" NavigationBar
+    t =    67.35s Checking existence of `"buildSectionJump" Button`
+    t =    68.11s Find the "buildSectionJump" Button
+    t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+    t =    69.71s Find the TabBar (Element at index 0)
+    t =    70.17s Checking existence of `Keyboard (First Match)`
+    t =    70.20s Find the Keyboard (First Match)
+    t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+    t =    70.27s Find the "cancelBuildName" Button
+    t =    70.40s Find the "cancelBuildName" Button
+    t =    70.51s Tap "cancelBuildName" Button
+    t =    70.51s     Wait for com.red-apps.red-computing to idle
+    t =    70.53s     Find the "cancelBuildName" Button
+    t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+    t =    71.09s     Synthesize event
+    t =    71.43s     Wait for com.red-apps.red-computing to idle
+    t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+    t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+    t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+    t =    74.24s Tear Down
+    t =    74.24s     Terminate com.red-apps.red-computing:78405
+    t =    75.34s     Setting device orientation to Portrait
+    t =    75.35s         Wait for com.apple.springboard to idle
+Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+
+              Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' started.
+                  t =     0.10s Start Test at 2026-12-11 02:05:39.151
+                  t =     0.85s Set Up
+                  t =     0.88s     Setting device orientation to Portrait
+                  t =     0.94s         Device orientation changed to Portrait
+                  t =     1.38s         Wait for com.apple.springboard to idle
+              objc[78121]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1058e8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10591c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                  t =     1.72s Open com.red-apps.red-computing
+                  t =     1.72s     Launch com.red-apps.red-computing
+              2026-12-11 02:05:45.674890-0500 [78121:2206175] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                  t =     7.47s         Setting up automation session
+                  t =    13.63s         Wait for com.red-apps.red-computing to idle
+                  t =    19.41s Waiting 8.0s for "buildSectionJump" Button to exist
+                  t =    20.45s     Checking `Expect predicate `existsNoRetry == 1` for object "buildSectionJump" Button`
+                  t =    20.45s         Checking existence of `"buildSectionJump" Button`
+                  t =    20.88s Find the "buildSectionJump" Button
+                  t =    21.29s Find the Window (First Match)
+                  t =    21.36s Find the Target Application 'com.red-apps.red-computing'
+                  t =    21.75s Find the "buildSectionJump" Button
+                  t =    21.82s Find the "buildSectionJump" Button
+              NAVIGATION_PINNED_MENU app=(0.0, 0.0, 390.0, 844.0) window=(0.0, 0.0, 390.0, 844.0) frame=(24.0, 174.0, 342.0, 116.66666666666663) hittable=true
+                  t =    22.10s Find the "buildSectionJump" Button
+                  t =    22.22s Find the "buildSectionJump" Button
+                  t =    22.31s Find the "buildSectionJump" Button
+                  t =    22.41s Find the "buildSectionJump" Button
+                  t =    22.51s Tap "buildSectionJump" Button
+                  t =    22.51s     Wait for com.red-apps.red-computing to idle
+                  t =    22.52s     Find the "buildSectionJump" Button
+                  t =    22.59s     Check for interrupting elements affecting "buildSectionJump" Button
+                  t =    23.01s     Synthesize event
+                  t =    23.51s     Wait for com.red-apps.red-computing to idle
+                  t =    24.60s Tap "Saved Builds" Button
+                  t =    24.60s     Wait for com.red-apps.red-computing to idle
+                  t =    25.50s     Find the "Saved Builds" Button
+                  t =    25.56s     Check for interrupting elements affecting "folder" Button
+                  t =    26.07s     Synthesize event
+                  t =    26.39s     Wait for com.red-apps.red-computing to idle
+                  t =    27.90s Waiting 8.0s for "Save" Button to exist
+                  t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object "Save" Button`
+                  t =    28.94s         Checking existence of `"Save" Button`
+                  t =    29.05s Find the "Save" Button
+                  t =    29.14s Find the Window (First Match)
+                  t =    29.16s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    29.55s Find the ScrollView (Element at index 0)
+                  t =    30.00s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    30.59s Find the NavigationBar (Element at index 0)
+                  t =    31.02s Find the "My Builds" NavigationBar
+                  t =    31.54s Checking existence of `"buildSectionJump" Button`
+                  t =    31.89s Find the "buildSectionJump" Button
+                  t =    32.19s Find the "buildSectionJump" Button
+                  t =    32.50s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    32.74s Find the TabBar (Element at index 0)
+                  t =    32.99s Find the "Tab Bar" TabBar
+                  t =    33.22s Checking existence of `Keyboard (First Match)`
+                  t =    33.35s Find the "Save" Button
+                  t =    33.47s Find the "Save" Button
+                  t =    33.55s Find the "Save" Button
+                  t =    33.63s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (12.0, 655.2) -> (0.0, -258.7) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    33.63s     Wait for com.red-apps.red-computing to idle
+                  t =    33.64s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    34.00s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    34.43s     Synthesize event
+                  t =    34.44s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    34.68s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    34.97s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    35.20s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    35.51s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    37.21s     Wait for com.red-apps.red-computing to idle
+                  t =    37.21s Find the Window (First Match)
+                  t =    37.22s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    37.45s Find the ScrollView (Element at index 0)
+                  t =    37.66s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    37.87s Find the NavigationBar (Element at index 0)
+                  t =    38.12s Find the "My Builds" NavigationBar
+                  t =    38.34s Checking existence of `"buildSectionJump" Button`
+                  t =    38.63s Find the "buildSectionJump" Button
+                  t =    38.94s Find the "buildSectionJump" Button
+                  t =    39.23s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    39.56s Find the TabBar (Element at index 0)
+                  t =    39.88s Find the "Tab Bar" TabBar
+                  t =    40.17s Checking existence of `Keyboard (First Match)`
+                  t =    40.45s Find the "Save" Button
+                  t =    40.76s Find the "Save" Button
+                  t =    41.51s Tap "Save" Button
+                  t =    41.51s     Wait for com.red-apps.red-computing to idle
+                  t =    41.82s     Find the "Save" Button
+                  t =    42.18s     Check for interrupting elements affecting "Save" Button
+                  t =    42.98s     Synthesize event
+                  t =    43.62s     Wait for com.red-apps.red-computing to idle
+                  t =    45.80s Waiting 5.0s for "buildNameField" Any to exist
+                  t =    46.89s     Checking `Expect predicate `existsNoRetry == 1` for object "buildNameField" Any`
+                  t =    46.89s         Checking existence of `"buildNameField" Any`
+                  t =    47.26s Tap "buildNameField" Any
+                  t =    47.26s     Wait for com.red-apps.red-computing to idle
+                  t =    47.29s     Find the "buildNameField" Any
+                  t =    47.53s     Check for interrupting elements affecting "buildNameField" TextField
+                  t =    48.57s     Synthesize event
+                  t =    49.03s     Wait for com.red-apps.red-computing to idle
+                  t =    53.84s Type 'Visible Keyboard N...' into "buildNameField" TextField
+                  t =    53.84s     Wait for com.red-apps.red-computing to idle
+                  t =    53.97s     Find the "buildNameField" TextField
+                  t =    54.34s     Check for interrupting elements affecting "buildNameField" TextField
+                  t =    55.00s     Synthesize event
+                  t =    55.71s     Wait for com.red-apps.red-computing to idle
+                  t =    55.73s Find the "buildNameField" TextField
+                  t =    56.17s Waiting 5.0s for Keyboard (First Match) to exist
+                  t =    57.21s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+                  t =    57.22s         Checking existence of `Keyboard (First Match)`
+                  t =    58.29s Checking `Expect predicate `hittable == 1` for object Keyboard (First Match)`
+                  t =    58.29s     Find the Keyboard (First Match)
+                  t =    58.35s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                  t =    58.38s Find the Window (First Match)
+                  t =    58.39s Find the "cancelBuildName" Button
+                  t =    59.17s Find the "cancelBuildName" Button
+                  t =    59.83s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                  t =    59.87s Find the "submitBuildName" Button
+                  t =    60.45s Find the "submitBuildName" Button
+                  t =    61.02s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                  t =    61.45s Added attachment named 'Keyboard visible naming actions'
+                  t =    61.45s Waiting 8.0s for "cancelBuildName" Button to exist
+                  t =    62.48s     Checking `Expect predicate `existsNoRetry == 1` for object "cancelBuildName" Button`
+                  t =    62.48s         Checking existence of `"cancelBuildName" Button`
+                  t =    62.64s Find the "cancelBuildName" Button
+                  t =    62.75s Find the Window (First Match)
+                  t =    62.76s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    63.18s Find the ScrollView (Element at index 0)
+                  t =    63.71s Find the ScrollView (Element at index 1)
+                  t =    64.36s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+                  t =    65.06s Find the ScrollView (Element at index 2)
+                  t =    65.66s Find the ScrollView at {{0.0, 47.0}, {390.0, 797.0}}
+                  t =    66.12s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    66.47s Find the NavigationBar (Element at index 0)
+                  t =    66.86s Find the "Save Build" NavigationBar
+                  t =    67.35s Checking existence of `"buildSectionJump" Button`
+                  t =    68.11s Find the "buildSectionJump" Button
+                  t =    69.09s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    69.71s Find the TabBar (Element at index 0)
+                  t =    70.17s Checking existence of `Keyboard (First Match)`
+                  t =    70.20s Find the Keyboard (First Match)
+                  t =    70.24s Find the Keyboard at {{0.0, 560.0}, {390.0, 226.0}}
+                  t =    70.27s Find the "cancelBuildName" Button
+                  t =    70.40s Find the "cancelBuildName" Button
+                  t =    70.51s Tap "cancelBuildName" Button
+                  t =    70.51s     Wait for com.red-apps.red-computing to idle
+                  t =    70.53s     Find the "cancelBuildName" Button
+                  t =    70.63s     Check for interrupting elements affecting "cancelBuildName" Button
+                  t =    71.09s     Synthesize event
+                  t =    71.43s     Wait for com.red-apps.red-computing to idle
+                  t =    72.93s Waiting 5.0s for "Save Build" NavigationBar to not exist
+                  t =    73.96s     Checking `Expect predicate `existsNoRetry == 0` for object "Save Build" NavigationBar`
+                  t =    73.96s         Checking existence of `"Save Build" NavigationBar`
+                  t =    74.24s Tear Down
+                  t =    74.24s     Terminate com.red-apps.red-computing:78405
+                  t =    75.34s     Setting device orientation to Portrait
+                  t =    75.35s         Wait for com.apple.springboard to idle
+              Test Case '-[Red_ComputingAccessibilityTests.NavigationUITests testKeyboardVisibleNamingActions]' passed (75.511 seconds).
+            
+** TEST FINISHED **

@@ -1,0 +1,11 @@
+{
+  "ownedUDID": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+  "name": "Red Computing Accessibility Integrity Phone Disposable",
+  "before": "Booted",
+  "after": "Shutdown",
+  "erased": false,
+  "otherDevicesMutated": false,
+  "nativeSessionsClosedAndLightRestored": "Verifier confirmed; root opened no native sessions.",
+  "schemeAndDestination": "Red Computing / Any iOS Device (arm64); Xcode tool verified.",
+  "processAccess": "Sandbox simctl could not connect to CoreSimulator; scoped process-permission retry used, no app workaround or service restart."
+}

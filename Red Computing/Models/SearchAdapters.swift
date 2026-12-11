@@ -69,10 +69,10 @@ enum SearchAdapters {
     private static func descriptors(_ specs: ComponentSpecifications) -> [String] {
         switch specs {
         case .unknown, .gpu, .psu: []
-        case .cpu(let value): [value.socket, value.memoryGeneration, value.powerBudgetNote]
+        case .cpu(let value): [value.socket, value.memoryGeneration, value.powerBudgetNote].compactMap { $0 }
         case .motherboard(let value):
             [value.socket, value.chipset, value.memoryGeneration, value.memoryProfile, value.storageInterface,
-             value.recommendedStorageSlot, value.installationNote, value.powerConnectionNote] + value.storageFormFactors
+             value.recommendedStorageSlot, value.installationNote, value.powerConnectionNote].compactMap { $0 } + value.storageFormFactors
         case .ram(let value): [value.generation, value.profile]
         case .storage(let value): [value.interface, value.formFactor]
         }

@@ -86,7 +86,7 @@ struct FilterTests {
     @Test func newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() async {
         let future = Part(id: "fixture-storage", name: "Fixture storage", kind: .storage, detail: "", technology: "", resource: "",
                           specifications: .storage(StorageSpecifications(interface: "Future interface", formFactor: "Future form", capacityGB: 4_000)))
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.parts + [future])
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts + [future])
         await owner.waitForIdle()
         let storage = ComponentSearchViewModel(kind: .storage, workspace: owner, locale: english)
         #expect(storage.filters.facets.first { $0.id == .capacity }?.choices.contains { $0.value == .integer(4_000) && $0.title == "4 TB" } == true)
@@ -132,7 +132,7 @@ struct FilterTests {
 
     @Test func componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() async {
         let store = MemoryBuildStore()
-        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.select("KF548C38BBK2-32", for: .ram)
         await owner.waitForIdle()
@@ -161,7 +161,7 @@ struct FilterTests {
 
     @Test func buildRefreshUsesCachedChecksAndSelectionStillValidates() async {
         let store = MemoryBuildStore()
-        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -205,7 +205,7 @@ struct FilterTests {
     }
 
     @Test func psuMinimumIsInclusiveAndNotPlanningPower() async {
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         let psu = ComponentSearchViewModel(kind: .psu, workspace: owner, locale: english)
         psu.filters.setMinimum("750", for: .minimumWatts)
@@ -280,7 +280,7 @@ struct FilterTests {
     }
 
     @Test func indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() {
-        let original = ComponentCatalog.parts
+        let original = ComponentCatalog.legacyParts
         let duplicate = Part(id: "7600", name: "Duplicate must not win", kind: .cpu, detail: "", technology: "", resource: "")
         let catalog = original + [duplicate]
         let index = BuildCompatibility.CatalogIndex(catalog)
@@ -304,7 +304,7 @@ struct FilterTests {
             Part(id: "fixture-ram-\(index)", name: "Fixture RAM \(index)", kind: .ram, detail: "Synthetic memory", technology: "DDR5", resource: "",
                  specifications: .ram(MemorySpecifications(generation: "DDR5", modules: 2, capacityGB: index.isMultiple(of: 2) ? 64 : 32, speed: 4_800, profile: "JEDEC")))
         }
-        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: fixtures + ComponentCatalog.parts)
+        let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: fixtures + ComponentCatalog.legacyParts)
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()

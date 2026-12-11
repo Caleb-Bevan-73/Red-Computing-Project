@@ -1,0 +1,80 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 2,
+    "notRun": 0,
+    "passed": 6,
+    "skipped": 0,
+    "total": 8
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/test-console-log-2026-12-10T20-09-40-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/3E6B4AD8-5233-4DF6-9969-39C690183192.txt",
+  "results": [
+    {
+      "displayName": "testLearnQueryAndArticlePathSurviveTabs()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift:235 NavigationUITests/testLearnQueryAndArticlePathSurviveTabs(): XCTAssertEqual failed: (\"Results: 2 of 73 articles\") is not equal to (\"Results: 1 of 73 articles\")"
+      ],
+      "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnAccessibilityAudit()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:626 RedComputingAccessibilityTests/testLearnAccessibilityAudit(): Text clipped"
+      ],
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testTopicSubsectionsAndInlineTermReturn()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextShoppingAndPanelArticles()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testLargestTextShoppingAndPanelArticles()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testGPUIndexLearningCatalogAndCanonicalShortcut()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testGPUIndexLearningCatalogAndCanonicalShortcut()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnCategoryMultiwordNavigationAndClear()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "8 tests: 6 passed, 2 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 8,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.10_20-09-40--0500.xcresult"
+}

@@ -56,7 +56,7 @@ private struct ShareOptionsView: View {
             }
             Text("This title changes the export only. Your local build is unchanged.")
                 .font(.subheadline).foregroundStyle(WorkshopTheme.secondaryText)
-            Toggle("Include manufacturer links in summary", isOn: $viewModel.includeLinks)
+            Toggle("Include product source links in summary", isOn: $viewModel.includeLinks)
             ShareLink("Share Summary", item: viewModel.summary)
                 .buttonStyle(WorkshopButtonStyle())
                 .disabled(!viewModel.validTitle)

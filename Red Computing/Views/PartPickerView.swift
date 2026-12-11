@@ -36,7 +36,7 @@ struct PartPickerView: View {
                 }
                 // The quick menu uses the same workspace compatibility result as the detailed
                 // browser. Its disabled state is guidance; select() also validates the action.
-                ForEach(viewModel.options(for: kind)) { option in
+                ForEach(viewModel.quickOptions(for: kind)) { option in
                     Button {
                         viewModel.select(option.id, for: kind)
                     } label: {
@@ -56,7 +56,11 @@ struct PartPickerView: View {
             }
             .accessibilityLabel(viewModel.selectionLabel(for: kind))
             .disabled(!viewModel.canEdit)
-            .accessibilityValue("\(kind.title), \(viewModel.options(for: kind).first { $0.id == viewModel.configuration[kind] }?.status.rawValue ?? (viewModel.unavailableSelection(for: kind) == nil ? "No selection" : "Unavailable selection"))")
+            .accessibilityValue("\(kind.title), \(viewModel.option(for: viewModel.configuration[kind], kind: kind)?.status.rawValue ?? (viewModel.unavailableSelection(for: kind) == nil ? "No selection" : "Unavailable selection"))")
+            if viewModel.optionCount(for: kind) > 12 {
+                Text("Quick choices above. Browse and search all \(viewModel.optionCount(for: kind)) options below.")
+                    .font(.caption).foregroundStyle(WorkshopTheme.secondaryText)
+            }
             Button {
                 isBrowsing = true
             } label: {

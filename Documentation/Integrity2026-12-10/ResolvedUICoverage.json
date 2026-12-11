@@ -1,0 +1,353 @@
+{
+  "enabledCaseCount": 56,
+  "uniquePhoneCases": 56,
+  "notPassing": [],
+  "cases": [
+    {
+      "identifier": "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "BuildSharingUITests/testUnsupportedIncomingFileDoesNotChangeWorkspace()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "BuildSharingUITests/testLargestTextShareAndImportPreview()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()",
+      "state": "Passed",
+      "source": "IntegrityCPUFinalPhoneFlows",
+      "sourceReport": "CPUFinalPhoneFlows.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testCPUReferenceAndCanonicalCompareReturn()",
+      "state": "Passed",
+      "source": "IntegrityCPUFinalPhoneFlows",
+      "sourceReport": "CPUFinalPhoneFlows.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testLargestTextShoppingAndPanelArticles()",
+      "state": "Passed",
+      "source": "IntegrityIndependentRepair",
+      "sourceReport": "IndependentRepairFirst.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testLargestTextMotherboardTopicRemainsReadableAndOpens()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "LearningCPUUITests/testCPURankingTitleScalesThroughLargestTextSize()",
+      "state": "Passed",
+      "source": "IntegrityCPUEagerPage",
+      "sourceReport": "CPUEagerPageResults.json"
+    },
+    {
+      "identifier": "NavigationUITests/testGPUIndexLearningCatalogAndCanonicalShortcut()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "NavigationUITests/testKeyboardVisibleNamingActions()",
+      "state": "Passed",
+      "source": "IntegrityFreshKeyboardPreflight",
+      "sourceReport": "FreshKeyboardPreflight.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testFailedStorageDoesNotOfferAutomaticOnboarding()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testCompareAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityCPUOriginalPose",
+      "sourceReport": "CPUOriginalPoseFinal.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testArticleAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testNamingFieldHitRegion()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "source": "IntegrityIndependentRepair",
+      "sourceReport": "IndependentRepairFirst.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    },
+    {
+      "identifier": "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testRAMFiltersLiveORANDDismissalAndReset()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "source": "IntegrityAllPhoneUI",
+      "sourceReport": "PhoneFullInitial.json"
+    },
+    {
+      "identifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "state": "Passed",
+      "source": "IntegrityFreshRemaining",
+      "sourceReport": "FreshRemainingResults.json"
+    }
+  ],
+  "scope": "Initial full55phone run plus focused repairs and one added font-growth case; not a fresh full56run on finalsource. CPUaffectedflows/audits rerun after finalrankinglayoutchange; tabletCPUaudit/fontgrowth also pass.",
+  "sourceReports": {
+    "IntegrityAllPhoneUI": "PhoneFullInitial.json",
+    "IntegrityIndependentRepair": "IndependentRepairFirst.json",
+    "IntegrityCPUEagerPage": "CPUEagerPageResults.json",
+    "IntegrityCPUFinalPhoneFlows": "CPUFinalPhoneFlows.json",
+    "IntegrityCPUOriginalPose": "CPUOriginalPoseFinal.json",
+    "IntegrityFreshKeyboardPreflight": "FreshKeyboardPreflight.json",
+    "IntegrityFreshRemaining": "FreshRemainingResults.json"
+  }
+}

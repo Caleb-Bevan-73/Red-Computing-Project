@@ -1,0 +1,79 @@
+Live excerpts; final result bundle/console remain authoritative.
+
+    t =    11.20s     Wait for com.red-apps.red-computing to idle
+    t =    11.67s Waiting 5.0s for Keyboard (First Match) to exist
+    t =    12.68s     Checking `Expect predicate `existsNoRetry == 1` for object Keyboard (First Match)`
+    t =    12.68s         Checking existence of `Keyboard (First Match)`
+    t =    12.71s Type 'DDR5' into "articleSearchField" SearchField
+    t =    12.71s     Wait for com.red-apps.red-computing to idle
+    t =    12.72s     Find the "articleSearchField" SearchField
+    t =    12.98s     Check for interrupting elements affecting "articleSearchField" SearchField
+    t =    13.20s     Synthesize event
+    t =    13.48s     Wait for com.red-apps.red-computing to idle
+    t =    13.48s Waiting 5.0s for Button (First Match) to exist
+    t =    14.51s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    14.51s         Checking existence of `Button (First Match)`
+    t =    14.63s Checking existence of `Button (First Match)`
+    t =    14.77s Type 'no-matching-ar...' into "articleSearchField" SearchField
+    t =    14.77s     Wait for com.red-apps.red-computing to idle
+    t =    14.77s     Find the "articleSearchField" SearchField
+    t =    14.98s     Check for interrupting elements affecting "articleSearchField" SearchField
+    t =    15.19s     Synthesize event
+    t =    15.78s     Wait for com.red-apps.red-computing to idle
+    t =    15.79s Waiting 5.0s for StaticText (First Match) to exist
+    t =    16.82s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    16.82s         Checking existence of `StaticText (First Match)`
+    t =    16.95s Type '' into "articleSearchField" SearchField
+    t =    16.95s     Wait for com.red-apps.red-computing to idle
+    t =    16.96s     Find the "articleSearchField" SearchField
+    t =    17.20s     Check for interrupting elements affecting "articleSearchField" SearchField
+    t =    17.44s     Synthesize event
+    t =    17.97s     Wait for com.red-apps.red-computing to idle
+    t =    18.07s Find the "articleSearchCount" StaticText
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:248: error: -[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnSearchAndEmptyResults] : XCTAssertEqual failed: ("Results: 0 of 73 articles") is not equal to ("Results: 73 of 73 articles")
+    t =    18.67s Tear Down
+    t =    18.67s     Terminate com.red-apps.red-computing:91778
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLearnSearchAndEmptyResults]' failed (19.710 seconds).
+Test Case '-[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLoadFailureRemainsDiscoverable]' started.
+    t =     0.00s Start Test at 2026-12-11 03:13:30.804
+    t =     0.02s Set Up
+    t =     0.02s Open com.red-apps.red-computing
+
+     ↳Other, 0x115a2af80, {{0.0, 0.0}, {390.0, 844.0}}
+      ↳Other, 0x115a2b0c0, {{0.0, 0.0}, {390.0, 844.0}}
+       ↳Other, 0x115a2a300, {{0.0, 0.0}, {390.0, 844.0}}
+        ↳Other, 0x115a2b480, {{0.0, 0.0}, {390.0, 844.0}}
+         ↳Other, 0x115a2b340, {{0.0, 0.0}, {390.0, 844.0}}
+          ↳Other, 0x115a29e00, {{0.0, 0.0}, {390.0, 844.0}}
+           ↳Other, 0x115a2b980, {{0.0, 0.0}, {390.0, 844.0}}
+            ↳Other, 0x115a29f40, {{0.0, 0.0}, {390.0, 844.0}}
+             ↳Other, 0x115a2a080, {{0.0, 0.0}, {390.0, 844.0}}
+              ↳Other, 0x115a2b700, {{0.0, 0.0}, {390.0, 844.0}}
+               ↳Other, 0x115a28b40, {{0.0, 0.0}, {390.0, 844.0}}
+                ↳Other, 0x115a292c0, {{0.0, 0.0}, {390.0, 844.0}}
+                 ↳Other, 0x115a29400, {{0.0, 0.0}, {390.0, 844.0}}
+                  ↳ScrollView, 0x115a2b840, {{0.0, 197.0}, {390.0, 647.0}}
+                   ↳Other, 0x1183a61c0, {{0.0, 213.0}, {390.0, 3693.3}}
+                    ↳Button, 0x1183a5e00, {{44.0, 718.3}, {91.3, 44.0}}, label: 'Save', Disabled
+                     ↳StaticText, 0x1183a4f00, {{60.0, 730.2}, {61.3, 20.3}}, label: 'Save', Disabled
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  Output: {
+    Application, 0x117310500, pid: 91838, label: 'Red Computing'
+  }
+  ↪︎Find: Descendant with identity binding to AX element pid: 91838, elementOrHash.elementID: 4489413248.125
+    Output: {
+      StaticText, 0x115a28500, {{60.0, 730.2}, {61.3, 20.3}}, label: 'Save', Disabled
+    }
+
+    t =    13.07s Find the Any (Descendant with identity binding to AX element pid: 91838, elementOrHash.elementID: 4489413248.125)
+    t =    13.28s Checking existence of `"Save" StaticText`
+    t =    13.48s Find the "Save" StaticText
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift:642: error: -[Red_ComputingAccessibilityTests.RedComputingAccessibilityTests testLoadFailureRemainsDiscoverable] : Contrast failed
+    t =    13.71s Find the Any (Descendant with identity binding to AX element pid: 91838, elementOrHash.elementID: 4489423488.128)
+    t =    13.90s Find the "Save as New" StaticText
+    t =    14.10s Find the "Save as New" StaticText
+    t =    14.30s Find the "Save as New" StaticText
+    t =    14.49s Get all elements bound by index for: Elements containing elements matching predicate 'label == "Save as New"'
+    t =    14.74s Find the ScrollView (Element at index 0)
+    t =    15.02s Find the ScrollView at {{0.0, 197.0}, {390.0, 647.0}}

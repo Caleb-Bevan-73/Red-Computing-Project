@@ -1,0 +1,112 @@
+[
+  {
+    "filename": "RedComputing-ReviewGuide-Core.pdf",
+    "pages": [
+      {
+        "title": "Build, save and share",
+        "subtitle": "PC planning and educational reference for iPhone and iPad",
+        "sections": [
+          {
+            "title": "Access and purpose",
+            "body": "No account, demo credentials or external hardware is required. Complete or skip the optional Getting Started walkthrough. The app helps PC builders plan configurations and understand hardware; it does not benchmark the iPhone or iPad on which it runs."
+          },
+          {
+            "title": "1  Select parts and inspect guidance",
+            "body": "Open My Builds and choose parts from the available component categories. Review the configuration and compatibility messages. The selectable catalog is curated. Compatibility guidance does not certify a complete working PC: exact BIOS support, physical fit, cooling and power requirements need independent confirmation."
+          },
+          {
+            "title": "2  Save and reopen",
+            "body": "Save the configuration with a recognizable name, then reopen it from the saved-build area. Use Save as New to create a separate build. Builds are stored locally on the device."
+          },
+          {
+            "title": "3  Exercise sharing and import",
+            "body": "Open the build-sharing preview. Copy or share a text summary, or export an editable .redbuild file through the system share sheet. Save the exported file to Files. Return to the app, choose Import Build, select that file and inspect the import preview before saving. This provides a test document using the submitted app itself; a preloaded account or downloaded fixture is unnecessary."
+          },
+          {
+            "title": "Connectivity",
+            "body": "Core build planning, bundled comparison data and guides work without a connection to a PC or a publisher-hosted build-sharing service. External reference websites require internet access. The user chooses the destination when sharing a build."
+          }
+        ]
+      },
+      {
+        "title": "Compare and learn",
+        "subtitle": "GPU comparison and core learning workflows",
+        "sections": [
+          {
+            "title": "GPU comparisons",
+            "body": "Open Compare and select GPU if the component selector is present. Try the available test suites, resolutions, chart scope, rankings search and minimum filters. Toggle estimates to compare the displayed sets. Open a result and its source information."
+          },
+          {
+            "title": "How to interpret GPU results",
+            "body": "The default Average relative performance Index uses RTX 4060 = 100; it is not FPS. Measured-source inputs and calculated estimates are distinguished. Source conditions matter, and the results do not guarantee the performance of a planned PC. Chart scope controls the plotted set; rankings search and minimum filters are separate controls."
+          },
+          {
+            "title": "Learning guides",
+            "body": "Open Learn. Browse or search the hardware guides, open an article, and return using the normal navigation controls. External reference links open third-party websites."
+          },
+          {
+            "title": "Reference data and catalog scope",
+            "body": "The selectable PC-build catalog and the comparison reference library serve different purposes. A comparison entry does not establish that the product can be selected in a build or that it is compatible with other selected parts. Source references describe the included inputs; they do not indicate publisher sponsorship or independent benchmarking by Red Computing."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "RedComputing-ReviewGuide-Expanded.pdf",
+    "pages": [
+      {
+        "title": "Build, save and share",
+        "subtitle": "PC planning and educational reference for iPhone and iPad",
+        "sections": [
+          {
+            "title": "Access and purpose",
+            "body": "No account, demo credentials or external hardware is required. Complete or skip the optional Getting Started walkthrough. The app helps PC builders plan configurations and understand hardware; it does not benchmark the iPhone or iPad on which it runs."
+          },
+          {
+            "title": "1  Select parts and inspect guidance",
+            "body": "Open My Builds and choose parts from the available component categories. Review the configuration and compatibility messages. The selectable catalog is curated. Compatibility guidance does not certify a complete working PC: exact BIOS support, physical fit, cooling and power requirements need independent confirmation."
+          },
+          {
+            "title": "2  Save and reopen",
+            "body": "Save the configuration with a recognizable name, then reopen it from the saved-build area. Use Save as New to create a separate build. Builds are stored locally on the device."
+          },
+          {
+            "title": "3  Exercise sharing and import",
+            "body": "Open the build-sharing preview. Copy or share a text summary, or export an editable .redbuild file through the system share sheet. Save the exported file to Files. Return to the app, choose Import Build, select that file and inspect the import preview before saving. This provides a test document using the submitted app itself; a preloaded account or downloaded fixture is unnecessary."
+          },
+          {
+            "title": "Connectivity",
+            "body": "Core build planning, bundled comparison data and guides work without a connection to a PC or a publisher-hosted build-sharing service. External reference websites require internet access. The user chooses the destination when sharing a build."
+          }
+        ]
+      },
+      {
+        "title": "Compare and learn",
+        "subtitle": "GPU and CPU comparisons, topics and linked explanations",
+        "sections": [
+          {
+            "title": "GPU comparisons",
+            "body": "Open Compare and select GPU if the component selector is present. Try the available test suites, resolutions, chart scope, rankings search and minimum filters. Toggle estimates to compare the displayed sets. Open a result and its source information."
+          },
+          {
+            "title": "How to interpret GPU results",
+            "body": "The default Average relative performance Index uses RTX 4060 = 100; it is not FPS. Measured-source inputs and calculated estimates are distinguished. Source conditions matter, and the results do not guarantee the performance of a planned PC. Chart scope controls the plotted set; rankings search and minimum filters are separate controls."
+          },
+          {
+            "title": "CPU comparisons",
+            "body": "In Compare, use Component type to choose CPU. Try CPU workload, CPU test suite, CPU chart scope, rankings search and minimum filters. Open a CPU detail page and source information. The CPU reference catalog is separate from the smaller selectable PC-build catalog."
+          },
+          {
+            "title": "How to interpret CPU results",
+            "body": "CPU scores are study-relative indexes, not FPS. Separate studies are not directly comparable. Estimates are explicitly labeled and can be disabled. Entries without comparable results remain unrated rather than receiving a zero or invented score. Estimates are rough calculations and do not guarantee hardware performance."
+          },
+          {
+            "title": "Expanded learning workflows",
+            "body": "Open Learn, choose a topic and open an article. Tap a linked technical term to open its explanation, then use native Back to return. Search can locate articles across topics. Topics include selection, compatibility, new and used buying considerations, assembly and display technologies. Third-party shopping references open externally; the app does not process those purchases."
+          }
+        ]
+      }
+    ]
+  }
+]

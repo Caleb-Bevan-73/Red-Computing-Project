@@ -1,0 +1,57 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 4,
+    "skipped": 0,
+    "total": 5
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/test-console-log-2026-12-11T04-41-10-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/36586790-ABC4-40A0-9A6E-A99F13D228E8.txt",
+  "results": [
+    {
+      "displayName": "testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:31 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): Failed to get matching snapshot: No matches found for Element at index 1 from input {(\n    ScrollView\n)}"
+      ],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnSearchAndEmptyResults()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testTopicSubsectionsAndInlineTermReturn()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "5 tests: 4 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 5,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_04-41-10--0500.xcresult"
+}

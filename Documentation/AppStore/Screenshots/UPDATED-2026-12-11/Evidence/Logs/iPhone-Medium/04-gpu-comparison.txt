@@ -1,0 +1,425 @@
+2026-12-11 07:20:34.082940-0500 [58464:2979172] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-11 07:20:34.149374-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:20:34.158708-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:20:34.185897-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:20:34.185961-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+objc[58464]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106680310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108770398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-11 07:20:35.878396-0500 [58464:2979172] void * _Nullable NSMapGet(NSMapTable * _Nonnull, const void * _Nullable): map table argument is NULL
+
+2026-12-11 07:20:36.041995-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82800>
+
+2026-12-11 07:20:36.078296-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a81400>
+
+2026-12-11 07:20:36.105319-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82300>
+
+2026-12-11 07:20:36.447571-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110def160>
+
+2026-12-11 07:20:36.451040-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82c60>
+
+2026-12-11 07:20:36.485173-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82a80>
+
+2026-12-11 07:20:36.485367-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82b20>
+
+2026-12-11 07:20:36.514880-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82e40>
+
+2026-12-11 07:20:36.515079-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82ee0>
+
+2026-12-11 07:20:36.515261-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a82f80>
+
+2026-12-11 07:20:36.515429-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a830c0>
+
+2026-12-11 07:20:36.515594-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83160>
+
+2026-12-11 07:20:36.515757-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83200>
+
+2026-12-11 07:20:36.515922-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a833e0>
+
+2026-12-11 07:20:36.516087-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a835c0>
+
+2026-12-11 07:20:36.516252-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a837a0>
+
+2026-12-11 07:20:36.516417-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83980>
+
+2026-12-11 07:20:36.516583-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83b60>
+
+2026-12-11 07:20:36.516747-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83c00>
+
+2026-12-11 07:20:36.517031-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83d40>
+
+2026-12-11 07:20:36.517199-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83ca0>
+
+2026-12-11 07:20:36.517368-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83f20>
+
+2026-12-11 07:20:36.517533-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1024db200>
+
+2026-12-11 07:20:36.517697-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1024dbf20>
+
+2026-12-11 07:20:36.517859-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106d3e800>
+
+2026-12-11 07:20:36.518026-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106d3e9e0>
+
+2026-12-11 07:20:36.518196-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106d3ebc0>
+
+2026-12-11 07:20:36.518364-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x109bdc8c0>
+
+2026-12-11 07:20:36.518529-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x109bddea0>
+
+2026-12-11 07:20:36.518692-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x109bddfe0>
+
+2026-12-11 07:20:36.518861-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec000>
+
+2026-12-11 07:20:36.519026-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec0a0>
+
+2026-12-11 07:20:36.519192-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec320>
+
+2026-12-11 07:20:36.519359-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec3c0>
+
+2026-12-11 07:20:36.519525-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec460>
+
+2026-12-11 07:20:36.519690-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec6e0>
+
+2026-12-11 07:20:36.519855-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec780>
+
+2026-12-11 07:20:36.520021-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec820>
+
+2026-12-11 07:20:36.520188-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decaa0>
+
+2026-12-11 07:20:36.520354-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decb40>
+
+2026-12-11 07:20:36.520519-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decbe0>
+
+2026-12-11 07:20:36.520683-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dece60>
+
+2026-12-11 07:20:36.520932-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decf00>
+
+2026-12-11 07:20:36.521105-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decfa0>
+
+2026-12-11 07:20:36.521270-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded0e0>
+
+2026-12-11 07:20:36.521435-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded180>
+
+2026-12-11 07:20:36.521598-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded400>
+
+2026-12-11 07:20:36.521761-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded680>
+
+2026-12-11 07:20:36.521924-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded900>
+
+2026-12-11 07:20:36.522087-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedb80>
+
+2026-12-11 07:20:36.522250-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dede00>
+
+2026-12-11 07:20:36.522507-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee080>
+
+2026-12-11 07:20:36.522875-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee300>
+
+2026-12-11 07:20:36.523374-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee580>
+
+2026-12-11 07:20:36.523753-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee6c0>
+
+2026-12-11 07:20:36.524138-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee800>
+
+2026-12-11 07:20:36.524543-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deeb20>
+
+2026-12-11 07:20:36.524943-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deee40>
+
+2026-12-11 07:20:36.525126-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110def020>
+
+2026-12-11 07:20:36.537261-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a832a0>
+
+2026-12-11 07:20:36.537447-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83340>
+
+2026-12-11 07:20:36.538024-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83480>
+
+2026-12-11 07:20:36.538194-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83520>
+
+2026-12-11 07:20:36.538840-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83660>
+
+2026-12-11 07:20:36.539019-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83700>
+
+2026-12-11 07:20:36.539602-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83840>
+
+2026-12-11 07:20:36.539772-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a838e0>
+
+2026-12-11 07:20:36.540349-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83a20>
+
+2026-12-11 07:20:36.540520-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a83ac0>
+
+2026-12-11 07:20:36.574888-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded220>
+
+2026-12-11 07:20:36.575258-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded2c0>
+
+2026-12-11 07:20:36.575426-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded360>
+
+2026-12-11 07:20:36.576231-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded4a0>
+
+2026-12-11 07:20:36.576757-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded540>
+
+2026-12-11 07:20:36.577167-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded5e0>
+
+2026-12-11 07:20:36.578972-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded720>
+
+2026-12-11 07:20:36.579432-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded7c0>
+
+2026-12-11 07:20:36.579848-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded860>
+
+2026-12-11 07:20:36.581023-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110ded9a0>
+
+2026-12-11 07:20:36.581216-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deda40>
+
+2026-12-11 07:20:36.581396-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedae0>
+
+2026-12-11 07:20:36.582026-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedc20>
+
+2026-12-11 07:20:36.582200-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedcc0>
+
+2026-12-11 07:20:36.582365-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedd60>
+
+2026-12-11 07:20:36.583002-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedea0>
+
+2026-12-11 07:20:36.584083-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedf40>
+
+2026-12-11 07:20:36.584265-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dedfe0>
+
+2026-12-11 07:20:36.585001-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee120>
+
+2026-12-11 07:20:36.585180-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee1c0>
+
+2026-12-11 07:20:36.585350-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee260>
+
+2026-12-11 07:20:36.586255-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee3a0>
+
+2026-12-11 07:20:36.591115-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee440>
+
+2026-12-11 07:20:36.591679-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee4e0>
+
+2026-12-11 07:20:36.599103-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee8a0>
+
+2026-12-11 07:20:36.599498-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee940>
+
+2026-12-11 07:20:36.599982-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dee9e0>
+
+2026-12-11 07:20:36.600395-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deea80>
+
+2026-12-11 07:20:36.601795-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deebc0>
+
+2026-12-11 07:20:36.602128-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deec60>
+
+2026-12-11 07:20:36.602746-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deed00>
+
+2026-12-11 07:20:36.604546-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deeda0>
+
+2026-12-11 07:20:36.605417-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deeee0>
+
+2026-12-11 07:20:36.605600-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110deef80>
+
+2026-12-11 07:20:36.632857-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106d3dc20>
+
+2026-12-11 07:20:36.633423-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x106d3e120>
+
+2026-12-11 07:20:36.635831-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x109bde440>
+
+2026-12-11 07:20:36.636048-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x109bdde00>
+
+2026-12-11 07:20:36.637676-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec140>
+
+2026-12-11 07:20:36.637892-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec1e0>
+
+2026-12-11 07:20:36.638678-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec500>
+
+2026-12-11 07:20:36.638875-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec5a0>
+
+2026-12-11 07:20:36.640568-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec8c0>
+
+2026-12-11 07:20:36.640958-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110dec960>
+
+2026-12-11 07:20:36.641730-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decc80>
+
+2026-12-11 07:20:36.641907-0500 [58464:2979172] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110decd20>
+
+2026-12-11 07:20:37.987127-0500 [58464:2979172] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-11 07:20:52.097573-0500 [58464:2979172] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:20:53.686337-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:20:53.686640-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:20:53.690259-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:20:53.690803-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:01.962049-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:01.962699-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:01.965301-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:01.965533-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:09.701443-0500 [58464:2979172] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:21:09.783632-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:09.783930-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:09.785219-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:09.785446-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.317241-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.317495-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.319968-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.320261-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.933722-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:17.934864-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:26.787580-0500 [58464:2979172] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:21:26.853296-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:26.853744-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:26.855066-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:26.855293-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:33.769284-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:33.769535-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:33.774315-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:33.774558-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:34.289406-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:34.289823-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:41.580214-0500 [58464:2979172] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:21:41.839502-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:41.839762-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:41.840670-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:21:41.840878-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:00.857140-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:00.857426-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:00.867522-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:00.868104-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:01.558199-0500 [58464:2979172] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:01.559921-0500 [58464:2979172] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:22:26.071027-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.071329-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.071405-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.576962-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.577174-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.577241-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:26.577301-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:55.513953-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:55.519496-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:55.519587-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:22:55.519615-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.400410-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.400520-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.400552-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.655952-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.656286-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:12.656335-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:13.329998-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:13.330087-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:13.330117-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:13.330142-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+IOSurfaceClientSetSurfaceNotify failed e00002c7
+
+2026-12-11 07:23:25.943519-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:25.956598-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:25.956784-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:25.956852-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:33.917421-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:33.918076-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:23:33.918117-0500 [58464:2979172] [API] cannot add handler to 0 from 0 - dropping

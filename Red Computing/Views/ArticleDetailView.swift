@@ -14,12 +14,18 @@ struct ArticleDetailView: View {
             VStack(alignment: .leading, spacing: 24) {
                 PageIntroView(eyebrow: viewModel.article.category, title: viewModel.article.title, subtitle: viewModel.article.summary, icon: viewModel.article.icon)
                 // Paragraph positions are stable for this immutable article.
-                ForEach(viewModel.paragraphs.enumerated(), id: \.offset) { _, paragraph in
-                    Text(paragraph)
+                ForEach(viewModel.linkedParagraphs) { paragraph in
+                    LinkedGuideText(content: paragraph.content)
                         .font(.body)
                         .lineSpacing(6)
                         .fixedSize(horizontal: false, vertical: true)
                         .textSelection(.enabled)
+                }
+                if viewModel.article.id == "cpu-comparisons" {
+                    GuideLink(destination: .cpuCatalog) {
+                        Label("Browse the CPU catalog", systemImage: "list.bullet")
+                    }
+                    .buttonStyle(WorkshopButtonStyle())
                 }
                 if let url = viewModel.sourceURL {
                     Link(destination: url) {

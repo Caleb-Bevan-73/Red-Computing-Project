@@ -1,0 +1,74 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-11T10:03:49Z
+Total Results: 5
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/5
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testPrivacyPolicyRouteRetainsLearnSearchAndFilters()
+TEST_DISPLAY_NAME: testPrivacyPolicyRouteRetainsLearnSearchAndFilters()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 234
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 2/5
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_DISPLAY_NAME: testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 273
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 1
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:89 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): failed - Could not reveal "privacyPolicyEffectiveDate" StaticText
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 3/5
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()
+TEST_DISPLAY_NAME: testLearnSearchAndEmptyResults()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 227
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 4/5
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()
+TEST_DISPLAY_NAME: testLearnFiltersSearchNavigationAndInteractiveDismissal()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift
+TEST_LINE_NUMBER: 536
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 5/5
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()
+TEST_DISPLAY_NAME: testTopicSubsectionsAndInlineTermReturn()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 111
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

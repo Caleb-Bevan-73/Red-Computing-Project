@@ -1,0 +1,6 @@
+Native external actions, current Source9 f95f54a79c9cf0df083308970a86b940e56c0078948bc6e7e9bf33f08a753675
+Phone and iPad: actual policy website Link tapped from native reader; standard external Safari opened and loaded approved Red Computing Privacy Policy, effective December 11, 2026, publisher David Delano and Caleb Bevan.
+Safari accessibility hierarchy abbreviates text-field values. To independently verify the actual full destination, on the disposable iPad I tapped Safari's address field, used its native keyboard Copy control for the selected public address, and read only that simulator pasteboard using xcrun simctl pbpaste. Actual result exactly:
+https://caleb-bevan-73.github.io/Red-Computing-Project/privacy.html
+No destination was typed or substituted; this was the address resulting from the in-app Link. No clipboard content from a personal device was read; copied content is the public policy URL.
+Phone contact Link: actual tap attempted mailto:daviddelano@outlook.com; runtime log reports Failed to open URL, LSApplicationWorkspaceErrorDomain Code115. No supported mail handler/compose was available in this simulator. No account configured, client installed or message sent. Exact mailto is separately model-verified. Screenshots/hierarchies/logs preserved in PhoneMailActionCapture artifacts.

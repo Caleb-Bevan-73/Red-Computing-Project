@@ -1,0 +1,39 @@
+{
+  "precondition": "SATISFIED on fresh isolated simulator95EC2D68-0EB1-49A4-9BF2-1060C55A606D: strict visible/hittable software keyboard and naming-action checksPASS. NativeDeviceHubmanualrequestsuperseded; no useractionneeded.",
+  "preflight": "Run NavigationUITests/testKeyboardVisibleNamingActions() alone first; require actual visible/hittable software keyboard. Then run other remaining cases if preflight succeeds. Keep assertions strict; investigate numeric999\u219299 separately if it persists.",
+  "tests": [
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "NavigationUITests/testKeyboardVisibleNamingActions()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "OnboardingUITests/testLargeTextTourAndKeyboardNaming()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()"
+    },
+    {
+      "targetName": "Red ComputingAccessibilityTests",
+      "testIdentifier": "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()"
+    }
+  ],
+  "status": "RESOLVED: strictpreflight1/1PASS; other7/7PASS including exact999 numericentry. Allassertionsretained; no manualDeviceHubactionneeded."
+}

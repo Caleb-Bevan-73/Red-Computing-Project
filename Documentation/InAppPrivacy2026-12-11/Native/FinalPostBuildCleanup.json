@@ -1,0 +1,13 @@
+{
+  "verifiedUTC": "2026-12-11T12:07:11.731681+00:00",
+  "action": "Shut down only task-owned disposable phone after root closing model/app checks",
+  "shutdownCommandExitCode": 0,
+  "states": {
+    "phone": "Shutdown",
+    "tablet": "Booted"
+  },
+  "preexistingTabletStatePreserved": true,
+  "xcodeBuildsOrDeviceSessionsStarted": false,
+  "hostNetworkingChanged": false,
+  "note": "Scoped simctl process access required for CoreSimulator connection; no reset, erase or service restart. Earlier NativeCleanup.json intentionally left phone booted for root final checks; this receipt supersedes that pending shutdown state."
+}

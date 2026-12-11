@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "scope": "Current production Swift searches, selected data-flow source reads and privacy manifest. Source inspection, not a runtime network capture, shipped-binary/SDK inventory, legal certification or final App Privacy declaration.",
+  "findings": {
+    "imports": "104 import matches, all observed module names Apple/system modules; no third-party SDK import detected",
+    "networkOrAnalyticsPatternMatches": 0,
+    "patterns": "URLSession, URLRequest, NWConnection, WKWebView, SFSafariViewController, ASWebAuthenticationSession, ATTrackingManager, ASIdentifierManager, Firebase, Sentry, Crashlytics, Mixpanel, Amplitude, telemetry, analytics, tracking, CloudKit/ubiquity/CKContainer, AppCenter",
+    "workspace": "Application Support/RedComputing/Workspace, local file snapshots/recovery and onboarding UserDefaults",
+    "sharing": "Native ShareLink / pasteboard; .redbuild file selected by user through system file importer; version/export timestamp and retained imported metadata",
+    "temporaryExportCleanup": "Attempts removal of folders older than seven days when another export is prepared; no exact-expiry guarantee",
+    "privacyManifest": "No tracking, empty tracking domains and collected data; UserDefaults CA92.1 and FileTimestamp C617.1. This is distinct from the public policy and App Store label.",
+    "publicPolicyAccess": "No current public policy URL or in-app Privacy Policy destination found in searched production code. Existing policy HTML remains an unpublished template.",
+    "dependencyDiscovery": "No Package.resolved or entitlement files found by bounded project filename search; not proof of all compiled dependencies."
+  },
+  "reviewedFileHashes": {
+    "Red Computing/Persistence/BuildStoreFactory.swift": "4b13ca6e27971156ff0fcba50e1024368492f305b9b874f84eace6df7d1ed013",
+    "Red Computing/Persistence/BuildStore.swift": "36adf39c331067d4c6245ac62313af7862bc16807e9e7ab73f309cba33c1d082",
+    "Red Computing/Persistence/BuildTransferFiles.swift": "b4a99ce1d16153b9dff7d6213cfb7add8ed1e64efebd02f31a9017d4e1d2e51c",
+    "Red Computing/Persistence/OnboardingSettings.swift": "2860c09e4d47d8488162746f166c5bbaf55f7fb31897286897053f535c0f83d9",
+    "Red Computing/Models/PortableBuild.swift": "d313226bcc2005b0da1f630fb784e1189371957a4fd09020c0cf7a49f50a71b6",
+    "Red Computing/PrivacyInfo.xcprivacy": "83e5c9dda797c95714c5316921f09861e020c5a90c0110ffaf8a894106fc6640",
+    "Red Computing/Views/BuildTransferViews.swift": "1cf1f59eebc7e08bb6339e486d2bee5f919990ee48eb48e42696fb76fac94e4e",
+    "Red Computing/Views/MyBuildsView.swift": "ecf3f565da43027e55e3fac8a9da182ae2676077b34a5104b0084f90d4675cf7",
+    "Red Computing/Views/ContentView.swift": "6969d0c9685fc367ae674ed34b76e0adfed33bea53263b56586fcea2587a2c00",
+    "Red Computing/Views/KnowledgeView.swift": "74559c51a573638c37c7172e59218d2c23c61ba85892660dde8de16711422b2f",
+    "Red Computing/Views/LinkedGuideText.swift": "fe8d5de60ac551c5504059c1de79fc4b347d9d0a39b7f31304928ff37d4cdb48"
+  },
+  "ownerFactsPending": [
+    "Exact publisher name and monitored public email",
+    "Hosting provider/site URL and visitor-log practices",
+    "Support provider, access and retention/deletion schedule",
+    "Apple analytics, diagnostics and TestFlight feedback actually received/used",
+    "Any planned tracking, data sales or new SDKs before submission"
+  ],
+  "appChangesMade": false,
+  "otherAgentWork": "Ongoing independent integrity/testing work preserved; no builds or source mutations by this drafting task."
+}

@@ -11,17 +11,17 @@ enum FilterAdapters {
         typealias Definition = FilterDefinition<PartOption>
         let socket = Definition(id: .socket, title: "Socket", attribute: .choices(unit: nil) { option in
             switch option.part.specifications {
-            case .cpu(let value): .specified(value.socket)
-            case .motherboard(let value): .specified(value.socket)
+            case .cpu(let value): value.socket.flatMap { .specified($0) }
+            case .motherboard(let value): value.socket.flatMap { .specified($0) }
             default: nil
             }
         })
-        let generation = Definition(id: .memoryGeneration, title: "Memory generation", attribute: .choices(unit: nil) { option in
+        let generation = Definition(id: .memoryGeneration, title: "Memory generation", attribute: .multipleChoices(unit: nil) { option in
             switch option.part.specifications {
-            case .cpu(let value): .specified(value.memoryGeneration)
-            case .motherboard(let value): .specified(value.memoryGeneration)
-            case .ram(let value): .specified(value.generation)
-            default: nil
+            case .cpu(let value): (value.memoryGenerations ?? []).compactMap { .specified($0) }
+            case .motherboard(let value): value.memoryGeneration.flatMap { FilterChoiceValue.specified($0) }.map { [$0] } ?? []
+            case .ram(let value): FilterChoiceValue.specified(value.generation).map { [$0] } ?? []
+            default: []
             }
         })
         let attributes: [Definition]

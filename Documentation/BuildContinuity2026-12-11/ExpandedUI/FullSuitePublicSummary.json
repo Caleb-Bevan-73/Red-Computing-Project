@@ -1,0 +1,64 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+        "deviceName" : "Red Computing Accessibility Integrity Phone Disposable",
+        "modelName" : "iPhone 17e",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 2,
+      "passedTests" : 55,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Red ComputingAccessibilityTests · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 2,
+  "finishTime" : 1796979151.293,
+  "passedTests" : 55,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796972853.456,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertEqual failed: (\"Results: 0 of 73 articles\") is not equal to (\"Results: 73 of 73 articles\")",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 38,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testLearnSearchAndEmptyResults",
+      "testName" : "testLearnSearchAndEmptyResults()"
+    },
+    {
+      "failureText" : "Contrast failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 39,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable",
+      "testName" : "testLoadFailureRemainsDiscoverable()"
+    }
+  ],
+  "title" : "Test - Red ComputingAccessibilityTests",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "6% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 387.00s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 57
+}

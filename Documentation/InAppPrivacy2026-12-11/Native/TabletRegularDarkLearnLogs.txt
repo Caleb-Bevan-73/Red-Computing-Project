@@ -1,0 +1,25 @@
+2026-12-11 06:59:43.243287-0500 [53097:2924686] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+
+2026-12-11 06:59:51.315933-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:59:51.318027-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:59:51.467739-0500 [53097:2924295] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-11 06:59:51.727432-0500 [53097:2924295] [TrackingElementWindowController] The tracking window controller is unable to get the keyboard scene from <UIWindowScene: 0x1070b5e00; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: BDEFA212-5C68-4BC2-87E4-C80E3F4FF549; activationState: UISceneActivationStateForegroundInactive> for conversions
+
+2026-12-11 06:59:51.757090-0500 [53097:2924295] [AXAppAccessibility] Got a keyboard will change frame notification, but keyboard was not even present.
+
+2026-12-11 06:59:51.757209-0500 [53097:2924295] [AXAppAccessibility] Got a keyboard will hide notification, but keyboard was not even present.
+
+objc[53097]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108648310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1086c4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-11 06:59:53.682885-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:59:53.704725-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:59:54.104213-0500 [53097:2924295] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-11 07:00:09.399947-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:00:09.400038-0500 [53097:2924295] [API] cannot add handler to 0 from 0 - dropping

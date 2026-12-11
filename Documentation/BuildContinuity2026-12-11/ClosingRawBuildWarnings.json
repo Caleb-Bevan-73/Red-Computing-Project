@@ -1,0 +1,17 @@
+[
+  {
+    "receipt": "ClosingUnitBuild.json",
+    "rawWarnings": [
+      "            2026-12-11 04:23:47.802 appintentsmetadataprocessor[7862:2510016] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+      "            2026-12-11 04:23:47.515 appintentsmetadataprocessor[7859:2509996] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+    ],
+    "countIncludingRepeatedLines": 2
+  },
+  {
+    "receipt": "ClosingAppBuild.json",
+    "rawWarnings": [
+      "            2026-12-11 04:25:38.249 appintentsmetadataprocessor[8490:2516369] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+    ],
+    "countIncludingRepeatedLines": 1
+  }
+]

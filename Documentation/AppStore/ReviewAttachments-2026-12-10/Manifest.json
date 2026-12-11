@@ -1,0 +1,99 @@
+{
+  "prepared": "2026-12-10",
+  "recommendedUploadCount": 1,
+  "selectedUploadedBuildConfirmed": false,
+  "notesUTF8Bytes": {
+    "Notes-Expanded.txt": 3242,
+    "Notes-Core.txt": 2092
+  },
+  "pdfValidation": [
+    {
+      "allTextExtracted": true,
+      "bytes": 25814,
+      "file": "RedComputing-ReviewGuide-Core.pdf",
+      "pageCount": 2
+    },
+    {
+      "allTextExtracted": true,
+      "bytes": 26573,
+      "file": "RedComputing-ReviewGuide-Expanded.pdf",
+      "pageCount": 2
+    }
+  ],
+  "visualReview": "Three distinct page layouts inspected; both variants share the identical first-page content. No visible clipping or overlap.",
+  "initialValidationCorrection": "PDFKit inserts whitespace after a line-ending hyphen. Text-completeness comparison now ignores whitespace; no missing PDF content was found. Final validation passes.",
+  "uploaded": false,
+  "appSourceChangedByThisTask": false,
+  "files": [
+    {
+      "path": "Notes-Core.txt",
+      "bytes": 2092,
+      "sha256": "225511c403761f6093e791a190f9d73770250851e5f09a8bb49b02eb485dac54"
+    },
+    {
+      "path": "Notes-Expanded.txt",
+      "bytes": 3242,
+      "sha256": "e98f23a37923a1e65530430cf86a3f0c201bebd717b46d4e78cf0ad7cb9373c9"
+    },
+    {
+      "path": "OWNER-READ-ME-FIRST.txt",
+      "bytes": 5915,
+      "sha256": "2e6f67784aa4a657ea82ba60212fe002a9dc1b7ffd2370c396dd7b3dde3637f9"
+    },
+    {
+      "path": "PDFValidation.json",
+      "bytes": 268,
+      "sha256": "51b9bac1ae0240586c8bcee409a553ef0f6db1d5d8f88cbad77e77443dfceec3"
+    },
+    {
+      "path": "Preview/RedComputing-ReviewGuide-Core-page-1.png",
+      "bytes": 175695,
+      "sha256": "b1ce70f217814a40644da1ab23043d222667a956d5cde57c5a40a1266b90ec83"
+    },
+    {
+      "path": "Preview/RedComputing-ReviewGuide-Core-page-2.png",
+      "bytes": 145793,
+      "sha256": "e1c895ddeb75b3de611a6a51119a94b83f87a429ea1c6f0a420ab9092fff6739"
+    },
+    {
+      "path": "Preview/RedComputing-ReviewGuide-Expanded-page-1.png",
+      "bytes": 175695,
+      "sha256": "b1ce70f217814a40644da1ab23043d222667a956d5cde57c5a40a1266b90ec83"
+    },
+    {
+      "path": "Preview/RedComputing-ReviewGuide-Expanded-page-2.png",
+      "bytes": 184453,
+      "sha256": "4d7e7313018ef88741a67269bc3df67db2e669da44984ecbd732ee08d95439b0"
+    },
+    {
+      "path": "References.txt",
+      "bytes": 2640,
+      "sha256": "4b84f819d6254e48da82dfdbb739fb59e7f2e4fa5057421d1291c4a95da03500"
+    },
+    {
+      "path": "RightsEvidence-Needed.txt",
+      "bytes": 2745,
+      "sha256": "beba86be4308af5c5ed4985a2c0b61af9fcc624e6a96c7379585ebe7ccdff6b4"
+    },
+    {
+      "path": "Source/Content.json",
+      "bytes": 8062,
+      "sha256": "04ac637b676e82fcebcfd760cef84d6b1239058236a0a47554df7535fda19957"
+    },
+    {
+      "path": "Source/Render.swift",
+      "bytes": 4673,
+      "sha256": "f16f9e0a6eed5f93257d0c445eee54b5cad48a64b339d637c977b28d65ca4138"
+    },
+    {
+      "path": "Upload/RedComputing-ReviewGuide-Core.pdf",
+      "bytes": 25814,
+      "sha256": "8fa99013eebdbb5a03937dc396dcb4596515b5dc25f6dbbe6b2024ec46c0fd80"
+    },
+    {
+      "path": "Upload/RedComputing-ReviewGuide-Expanded.pdf",
+      "bytes": 26573,
+      "sha256": "e0faf50749d72f3eda6ad35b739e35b176a71d9c01abc23e849d11aff0867ec6"
+    }
+  ]
+}

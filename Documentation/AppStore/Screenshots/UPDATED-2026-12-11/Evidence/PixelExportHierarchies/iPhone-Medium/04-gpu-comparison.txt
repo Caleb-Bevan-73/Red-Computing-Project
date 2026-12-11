@@ -1,0 +1,100 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 60318, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+    Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+     Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+      Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+           Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+            Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+             NavigationBar, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Compare', hitPoint: {201.0, 89.0}
+              StaticText, {{164.7, 73.7}, {72.7, 20.7}}, label: 'Compare', hitPoint: {201.0, 84.0}
+             Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+               Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                 ScrollView, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                  Other, {{0.0, -512.7}, {402.0, 2762.7}}, hitPoint: {201.0, 437.0}
+                   Button, {{44.0, -20.3}, {161.0, 44.0}}, label: 'Resolution: 1440p', hitPoint: {124.5, 11.8}
+                    Button, {{44.0, -20.3}, {161.0, 44.0}}, hitPoint: {124.5, 11.8}
+                     StaticText, {{46.0, -8.5}, {159.0, 20.3}}, label: 'Resolution: 1440p', hitPoint: {125.5, 5.9}
+                     Image, {{46.0, -6.0}, {11.3, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {51.7, 5.0}
+                   Button, {{44.0, 43.7}, {245.3, 44.0}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER', hitPoint: {166.7, 65.7}
+                    Button, {{44.0, 43.7}, {245.3, 44.0}}, hitPoint: {166.7, 65.7}
+                     StaticText, {{46.0, 44.5}, {243.3, 42.3}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER', hitPoint: {167.7, 65.7}
+                     Image, {{46.0, 47.0}, {11.3, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {51.7, 55.0}
+                   Button, {{44.0, 107.7}, {314.0, 44.0}}, label: 'Chart scope', value: Collapsed, hitPoint: {201.0, 129.7}
+                    StaticText, {{58.0, 119.5}, {93.0, 20.3}}, label: 'Chart scope', hitPoint: {104.5, 129.7}
+                    Image, {{327.3, 126.0}, {14.7, 8.3}}, identifier: 'chevron.down', label: 'Go Down', hitPoint: {334.7, 130.2}
+                   StaticText, {{44.0, 171.7}, {223.3, 20.3}}, label: 'Average raster performance', hitPoint: {155.7, 181.8}
+                   StaticText, {{44.0, 212.0}, {279.7, 30.3}}, label: 'Average relative performance · RTX 4060 = 100 · not FPS', hitPoint: {183.8, 227.2}
+                   StaticText, {{44.0, 262.3}, {291.0, 18.0}}, label: '86 with measured inputs · 129 estimated', hitPoint: {189.5, 271.3}
+                   Button, {{44.0, 300.3}, {314.0, 28.3}}, label: 'Highlighted GPU details', hitPoint: {201.0, 314.5}
+                    StaticText, {{44.0, 300.3}, {314.0, 28.3}}, label: 'Highlighted GPU details', hitPoint: {201.0, 314.5}
+                    Image, {{350.3, 308.7}, {7.0, 12.0}}, identifier: 'collapsed', hitPoint: {353.8, 314.7}
+                   ScrollView, {{44.0, 348.7}, {314.0, 456.0}}, hitPoint: {201.0, 576.7}
+                    Other, {{44.0, 348.7}, {1920.0, 456.0}}, hitPoint: {223.0, 576.7}
+                     Other, {{44.0, 384.7}, {1920.0, 420.0}}, identifier: 'completeGPUChart', hitPoint: {223.0, 594.7}
+                      Other, {{-92.8, 406.7}, {222.4, 361.7}}, label: '-2 to 0', value: 351 to 154, NVIDIA..., hitPoint: {64.8, 587.5}
+                      Other, {{129.6, 406.7}, {222.4, 361.7}}, label: '0 to 2', value: varies between 351..., hitPoint: {240.8, 587.5}
+                      Other, {{351.9, 406.7}, {222.4, 361.7}}, label: '2 to 4', value: varies between 270..., hitPoint: {377.0, 587.5}
+                    Other, {{44.0, 771.7}, {314.0, 30.0}}, label: 'Horizontal scroll bar, 7 pages', value: 0%, hitPoint: {201.0, 786.7}
+                     Other, {{47.0, 798.7}, {50.3, 3.0}}, hitPoint: {72.2, 800.2}
+                    Other, {{44.0, 771.7}, {314.0, 30.0}}, label: 'Horizontal scroll bar, 7 pages', value: 0%, hitPoint: {201.0, 786.7}
+                     Other, {{47.0, 798.7}, {50.3, 3.0}}, hitPoint: {72.2, 800.2}
+                   StaticText, {{44.0, 812.7}, {299.0, 46.3}}, label: 'Tap a point or ranked result to select it. Nearby dots are spread sideways within their architecture; height still shows performance.', hitPoint: {193.5, 835.8}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+                   Other, {{0.0, 0.0}, {402.0, 156.0}}, hitPoint: {201.0, 78.0}
+                   Other, {{0.0, 741.0}, {402.0, 133.0}}, hitPoint: {201.0, 807.5}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 5 pages', value: 30%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 261.0}, {3.0, 197.3}}, hitPoint: {397.5, 359.7}
+                  Other, {{369.0, 116.0}, {30.0, 675.0}}, label: 'Vertical scroll bar, 5 pages', value: 30%, hitPoint: {384.0, 453.5}
+                   Other, {{396.0, 261.0}, {3.0, 197.3}}, hitPoint: {397.5, 359.7}
+             Toolbar, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 437.0}
+              Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+       Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+        Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+         Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+          TabBar, {{0.0, 791.0}, {402.0, 83.0}}, label: 'Tab Bar', hitPoint: {201.0, 832.5}
+           Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{64.0, 791.0}, {94.0, 54.0}}, hitPoint: {111.0, 818.0}
+            Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+             Button, {{68.0, 795.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {115.0, 822.0}
+              Image, {{101.0, 801.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {115.2, 814.7}
+             Button, {{154.0, 795.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected, hitPoint: {201.0, 822.0}
+              Image, {{185.3, 802.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {201.2, 815.0}
+             Button, {{240.0, 795.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {287.0, 822.0}
+              Image, {{270.3, 800.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {287.0, 814.7}
+            Other, {{64.0, 791.0}, {274.0, 62.0}}, hitPoint: {201.0, 822.0}
+            Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+             Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+              Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+              Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+               Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+                Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+                 Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+                Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+               Other, {{154.0, 795.0}, {94.0, 54.0}}, hitPoint: {201.0, 822.0}
+         Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+          Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+           Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+              Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+            Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+             Other, {{0.0, 791.0}, {402.0, 83.0}}, hitPoint: {201.0, 832.5}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

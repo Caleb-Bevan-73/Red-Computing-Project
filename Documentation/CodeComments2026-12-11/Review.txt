@@ -1,0 +1,38 @@
+Red Computing — further source explanations
+2026-12-11
+
+User request and scope
+Add more comments, starting with difficult code and then looking throughout the project for missing explanations. Preserve app integrity and be aware of the Final Additions agent's feature/validation work; include its added code when practical. No extra product requirements or owner facts were needed for comments.
+
+Read the current project agreement and history/index, integration/publication context, and newer Learn/CPU and integrity entries. The older illustrative-CPU and December 8 failure reports are historical; current source and newer verification notes take precedence. Inventoried 100 current Swift app/test files and saved 106 maintained Swift/Python source snapshots before this pass. Existing staged/untracked changes and branch state were preserved.
+
+Completed comment additions
+63 Swift explanation blocks plus 12 Python blocks: 147 added comment lines across 21 files, zero removed source lines. Existing detailed explanations were kept; simple code did not receive redundant line-by-line narration. The largest gaps were in the newer CPU, glossary, learning, and importer implementations already present in the workspace.
+
+- CPUComparisonData: matching peer configuration versus real performance equivalence; missing specification evidence; base/boost coordinate choice; measurement-anchor identity; SQLite statement lifetime, Boolean decoding, DONE/error distinction, and schema version; uniqueness and CPU/study pair constraints; independent interpolation reconstruction, two-decimal tolerance, strict bracketing, nearest unambiguous anchors, measured/estimated provenance, and successful-load caching.
+- CPUComparisonViewModel: per-study minimum ownership despite a shared Index label; repeat/overlapping load guards, retry behavior, installation order before observed refresh, independent hardware scope and rankings, explicit inverted year ranges, missing measurements, retained highlights, and paging resets.
+- CPURecordDetailViewModel: immutable route loading lifetime and captured study/estimate visibility rather than a second comparison owner.
+- GuideGlossary: longest-first literal alternatives, escaped punctuation, Unicode boundary checks, internal URL rejection, UTF-16/String/AttributedString range conversion, unchanged characters, and excluding links to the current article.
+- WorkspaceNavigation, InlineGuideViewModel, LinkedGuideText: slash-safe route identity, preserved empty path fields, publish-after-resolution, native external URLs, Compare's tracked path, local navigation, and discarded unknown internal links.
+- ArticleDetailViewModel, KnowledgeViewModel, LearningLibrary: immutable paragraph IDs/link preparation, bounded related reading, first-appearance subsection ordering, legacy topic grouping, visible fallback categories, and stable authored article/alias IDs.
+- CPUComparisonChartView, ComparisonViewModel, LearningTopicView, WorkshopCardModifier: independent retained controls, captured detail destinations, separate catalog presentation, one disclosure-state owner, and reduced decorative padding at accessibility text sizes.
+- CPUComparisonTests, LearningLibraryTests, LearningCPUUITests: actual bundled-data versus isolated corruption cases, a cross-study anchor counterexample, emoji range conversion, native window exposure, bounded gestures with evidence, and verifying real font scaling rather than a fixed minimum row height.
+- BuildCompatibility, BuildShareSnapshot, BuildStoring: exact BIOS support beyond a matching socket, basic RAM checks versus independent QVL evidence, empty saved workspaces versus nonempty transfer references, and whole-workspace commit identities.
+- Tools/CPUData/build_cpu_data.py: carried rowspan lifetimes, citation removal without mutating source HTML, stacked header flattening, ancestor heading context, complete core-group parsing, source-richness deduplication without blending, unambiguous benchmark identity, separate measured/derived inputs, mirrored peer grouping, nearest bounds, interpolation arithmetic, and insertion order for anchor foreign keys.
+
+Research and review
+Apple DocumentationSearch refreshed String.UTF16View/NSString indexing and NSRegularExpression examples to support the range-conversion explanation. OpenURLAction.Result documentation confirms the existing handled/discarded/systemAction behavior. This was scoped documentation research, not exhaustive framework reading or a content/factual audit of every hardware article. No new API, estimator, abstraction, or architecture was introduced; mandatory MVVM remains unchanged.
+
+Concurrent agent boundary
+No new Swift/Python file appeared between this pass's baseline and closing scan. Current CPU/learning code was included, without claiming authorship or completion of an unspecified future feature. Edits used narrow unique anchors rather than whole-file rewrites. The final snapshot comparison found no concurrent executable differences in the tracked source set.
+Before validation, Xcode reported another build in progress. This pass allowed it to finish and then requested only an app build. Selection was observed changing externally from Red Computing / Any iOS Device (arm64) to Red Computing / Red Computing Accessibility Integrity Phone Disposable; this pass made no selection calls and left the observed setup intact. The exact cause of the selection change was not independently established. No test action, cancellation, app launch, simulator reset, or later unit/UI scheme switch was initiated here.
+
+Verification
+Verification.json records each changed file's before/after SHA-256 values, counts, actual build, closing Navigator, and limitations.
+- 21/21 changed source files: only added comment lines; no executable statements, imports, signatures, assertions, assets, project settings, or SQLite resources changed by this pass.
+- CPU importer Python AST is identical; the generator was not executed and no source data was downloaded or regenerated.
+- App BuildProject: PASS in 83.131 seconds, structured errors[]. The actual log includes the app target only; no test-target compilation or behavioral test execution is claimed by this pass.
+- Closing Issue Navigator: 0. Raw log retains the existing appintentsmetadataprocessor metadata-extraction warning about the absent AppIntents.framework dependency. No unused framework or suppression added.
+- git diff --check passed.
+
+Keep these comments aligned with later changes from Final Additions. Future source added after this checkpoint is not automatically reviewed by this turn. No commit, merge, push, publication, deployment, or release-readiness claim was made.

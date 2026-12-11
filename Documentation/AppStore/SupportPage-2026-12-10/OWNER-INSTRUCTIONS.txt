@@ -1,0 +1,41 @@
+RED COMPUTING — GITHUB SUPPORT PAGE PACKAGE
+Prepared 2026-12-10. This file is internal instructions, not public support copy.
+
+WHAT WAS PREPARED
+SUPPORT-COPY-PASTE.txt — detailed GitHub-flavored Markdown text. Paste its contents into a dedicated SUPPORT.md in the intended repository, or an appropriate README section. If adding it to an existing README, preserve existing content and check the generated heading anchors. The user requested a GitHub support page, so repository text is provided directly; no external document service is needed.
+GitHubPages/index.html + styles.css + .nojekyll — matching responsive static support website. No scripts, forms, remote fonts, images, tracking snippets or external embedded resources are included. HTML has native headings/navigation, skip link, focus styling, system fonts, light/dark presentation and a wrapping issue-report template. These implementation features are not accessibility certification; no native browser or assistive-technology audit was performed.
+Source/Content.json + build_support.py — one editable source for the two outputs. Standalone tools outside app targets. No MVVM/app code change is necessary for a public support document.
+Validation.json — draft structure, local references, generated-content completeness, unresolved fields, hashes and deployment limits.
+
+NEEDED BEFORE PUBLICATION
+Replace [PUBLISHER_NAME] with actual publisher/support operator, [SUPPORT_EMAIL] with a monitored public mailbox, and [PRIVACY_POLICY_URL] with the actual finalized public policy URL. Do not use a signing identity as proof of the publisher's legal name. No mailbox/provider/response deadline has been invented. Contact email should work for users without GitHub accounts. Confirm email receipt and ability to reply before submission.
+Apple describes actual contact information including legal address, email and phone as may be required by local law. Do not assume one email settles every applicable regional/legal requirement. Supply actual additional publisher contact details if applicable; this package cannot determine those undisclosed obligations or invent an address/phone. App Review contact fields and any EU trader declarations are separate from the public support page.
+The policy draft at Privacy-2026-12-10 still needs actual publisher/support/hosting/report-handling practices. Finalize those facts before publishing a policy or adding its link here. No invented retention period or data-use promise is present in this support page.
+Confirm actual release wording/feature availability; text deliberately avoids article counts, future catalog promises, prices, affiliation claims, response-time promises and unverified known-issue announcements. CPU interpretation is conditional on version availability. Confirm the public contact identity and any additional contact information appropriate to your release territories.
+After updating Source/Content.json, run: python3 Documentation/AppStore/SupportPage-2026-12-10/Source/build_support.py
+Run again with --release to reject unresolved named fields. This guard is only a local content check; it does not verify mailbox delivery, policy accuracy, external availability, legal sufficiency or Apple approval.
+Remove the automatically generated draft notice by supplying all real values and regenerating; do not publish the current placeholders. The support page is a draft until these facts and destination are complete.
+
+OPTION A — USE A PUBLIC GITHUB REPOSITORY PAGE
+1. Use an existing PUBLIC repository only if its visibility and contents are already intended to be public. Do not expose private app source to host support.
+2. In GitHub, add a dedicated SUPPORT.md and paste SUPPORT-COPY-PASTE.txt after finalizing the actual details. Alternatively incorporate it into README without deleting existing project information. A root README link to SUPPORT.md improves discoverability.
+3. Preview the rendered page. Check its headings, email, issue template and finalized privacy link. Do not rely only on GitHub Issues, which may require sign-in to post; provide email.
+4. Save the intended change in the intended branch. This package does not perform a remote commit or change any contributor branch.
+5. Copy the actual rendered file URL reported by GitHub. Open it in a signed-out/private browser and on phone/tablet to confirm that users can read it and contact support. A raw.githubusercontent.com download or repository settings/edit URL is not the recommended destination.
+6. Use that actual verified rendered support URL in App Store Connect > intended version > Product Page Information > Support URL. Apple defines a functional support destination, not explicit endorsement of GitHub repositories; approval is not guaranteed.
+
+OPTION B — GITHUB PAGES (RECOMMENDED PRESENTATION)
+1. Use a separate website-only repository if the app repository is private or should remain unchanged. GitHub Free supports Pages with public repositories. The website-only repo may contain support and finalized policy files, not private app material/internal review records.
+2. Upload ONLY the finalized contents of GitHubPages/ to the chosen publishing root. The current page is index.html; styles.css must be beside it. Add the separately finalized policy page at its chosen location, or use its real external HTTPS URL. Do not publish this entire preparation folder or the old privacy draft.
+3. In repository Settings > Pages choose the intended supported publishing source. For branch publishing choose the intended branch and /(root) if these files are at repository root. Save and wait for deployment. Use the actual Pages-reported live URL; no candidate URL is established here.
+4. Open the deployed HTTPS page signed out on desktop and phone/tablet. Check email links, policy links, topic navigation, wrapping and text zoom; confirm no DRAFT text/unresolved fields. Confirm support mailbox receipt with the owner.
+5. Enter the VERIFIED page URL in Support URL. Marketing URL remains optional; this support page can also explain the app, but a separate overview can be added later. Privacy Policy URL must link to the actual policy, not just this support page.
+
+BOUNDARIES
+The page covers practical support needs; Apple does not require every FAQ written here. Core official requirement is working support/contact information and easy contact. Privacy policy, App Privacy answers, in-app contact/policy access, data/media rights, review contact, screenshots, signing/distribution and review submission remain separate release work. A longer support page cannot substitute for them. No registered trademark, company incorporation, joint ownership, partnership, permission grant or Apple approval is asserted.
+No GitHub page/repository has been created or edited remotely, no site deployed, no Connect field changed and no credential accessed. Exact intended GitHub URL is still missing.
+
+WHERE FILES LIVE
+Project: Documentation/AppStore/SupportPage-2026-12-10
+Desktop: Red Computing GitHub Support Page - 2026-12-10
+Open SUPPORT-COPY-PASTE.txt for repository copy/paste, or GitHubPages/index.html for the standalone webpage. Current draft is safe to review locally, not ready to publish.

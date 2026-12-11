@@ -1,0 +1,88 @@
+Device orientation: Portrait
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 4948, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             NavigationBar, {{0.0, 47.0}, {390.0, 106.0}}, identifier: 'Processor', hitPoint: {195.0, 100.0}
+              Button, {{16.0, 47.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'My Builds', hitPoint: {38.0, 69.0}
+              StaticText, {{16.0, 104.7}, {160.0, 40.7}}, label: 'Processor', hitPoint: {96.0, 125.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+               Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+                 ScrollView, {{0.0, 169.0}, {390.0, 576.0}}, hitPoint: {195.0, 457.0}
+                  Other, {{0.0, 169.0}, {390.0, 1077.7}}, hitPoint: {195.0, 506.5}
+                   StaticText, {{24.0, 193.1}, {337.3, 58.0}}, label: 'One Processor per build. Incompatible choices are unavailable; conditional and unknown checks need your attention.', hitPoint: {192.7, 222.1}
+                   StaticText, {{24.0, 275.1}, {203.7, 20.3}}, label: 'Search Processor options', hitPoint: {125.8, 285.2}
+                   SearchField, {{24.0, 314.3}, {342.0, 22.0}}, identifier: 'componentSearchField', label: 'Search Processor options', value: 9800X3D, hitPoint: {195.0, 325.3}
+                      Other, {{16.8, 300.8}, {16.5, 16.5}}, hitPoint: {25.0, 309.1}
+                      Other, {{16.8, 300.8}, {16.5, 16.5}}, hitPoint: {25.0, 309.1}
+                    Other, {{24.0, 322.3}, {342.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 327.8}
+                     Other, {{27.0, 330.3}, {336.0, 3.0}}, hitPoint: {195.0, 331.8}
+                   Button, {{24.0, 355.3}, {125.3, 44.0}}, identifier: 'componentSearchFieldClear', label: 'Clear Search', hitPoint: {86.7, 377.3}
+                   Button, {{24.0, 423.3}, {130.0, 44.0}}, identifier: 'componentFilters', label: 'Filters (0)', hitPoint: {89.0, 445.3}
+                    StaticText, {{40.0, 435.2}, {100.0, 20.3}}, label: 'Filters (0)', hitPoint: {90.0, 445.4}
+                    Image, {{40.0, 440.7}, {17.0, 10.0}}, identifier: 'line.3.horizontal.decrease', label: 'Filter', hitPoint: {48.5, 445.7}
+                   StaticText, {{24.0, 491.4}, {170.0, 18.0}}, identifier: 'componentSearchCount', label: 'Results: 1 of 886 options', hitPoint: {109.0, 500.4}
+                   StaticText, {{44.0, 553.4}, {294.3, 30.3}}, label: 'AMD · Desktop · 2024 · Granite Ridge (9000 series, Zen 5/RDNA2 based) · AM5', hitPoint: {191.2, 568.6}
+                   StaticText, {{44.0, 595.7}, {144.3, 20.3}}, label: 'Ryzen 7 9800X3D', hitPoint: {116.2, 605.9}
+                   StaticText, {{44.0, 628.1}, {298.0, 118.0}}, label: 'Comparison-catalog desktop processor. Socket compatibility alone is not CPU/BIOS support. Missing memory limits, power guidance and installation facts remain unverified; benchmark scores are not compatibility evidence.', hitPoint: {193.0, 687.1}
+                   Button, {{44.0, 758.0}, {262.3, 44.0}}, label: 'Understand platform compatibility for Ryzen 7 9800X3D', hitPoint: {175.2, 780.0}
+                    StaticText, {{44.0, 758.0}, {262.3, 44.0}}, label: 'Understand platform compatibility', hitPoint: {175.2, 780.0}
+                    Image, {{46.0, 773.3}, {16.3, 13.7}}, identifier: 'book', label: 'Bookmark', hitPoint: {54.2, 780.2}
+                   StaticText, {{24.0, 838.1}, {284.3, 60.0}}, label: 'Unknown, CPU/motherboard: select both parts with documented specifications.', hitPoint: {166.2, 841.0}
+                    Image, {{25.3, 839.3}, {15.3, 15.3}}, identifier: 'questionmark.circle', label: 'Question Mark In A Circle', hitPoint: {33.0, 841.7}
+                    StaticText, {{25.3, 838.1}, {91.7, 18.0}}, label: 'Unknown', hitPoint: {71.2, 841.0}
+                  Other, {{357.0, 169.0}, {30.0, 576.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 457.0}
+                   Other, {{384.0, 172.0}, {3.0, 36.0}}, hitPoint: {385.5, 190.0}
+                  Other, {{357.0, 169.0}, {30.0, 576.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {372.0, 457.0}
+                   Other, {{384.0, 172.0}, {3.0, 36.0}}, hitPoint: {385.5, 190.0}
+             Toolbar, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {195.0, 422.0}
+              Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+         Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+          TabBar, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar', hitPoint: {195.0, 802.5}
+           Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{58.0, 761.0}, {94.0, 54.0}}, hitPoint: {105.0, 788.0}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+             Button, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds', Selected, hitPoint: {109.0, 792.0}
+              Image, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer', hitPoint: {109.2, 784.7}
+             Button, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', hitPoint: {195.0, 792.0}
+              Image, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis', hitPoint: {195.2, 785.0}
+             Button, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {281.0, 792.0}
+              Image, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf', hitPoint: {281.0, 784.7}
+            Other, {{58.0, 761.0}, {274.0, 62.0}}, hitPoint: {195.0, 792.0}
+            Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+             Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+              Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                 Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+                Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+               Other, {{62.0, 765.0}, {94.0, 54.0}}, hitPoint: {109.0, 792.0}
+         Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+          Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+           Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+              Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+            Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+             Other, {{0.0, 761.0}, {390.0, 83.0}}, hitPoint: {195.0, 802.5}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}

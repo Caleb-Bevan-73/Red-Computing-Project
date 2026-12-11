@@ -24,16 +24,16 @@ struct ComponentBuildTests {
         }
     }
 
-    @Test func catalogHasExactlyTwoPerCategoryAndEveryPlatformHasAPath() {
+    @Test func expandedCatalogPreservesOriginalVerifiedPlatformPaths() {
         for kind in PartKind.allCases {
-            #expect(ComponentCatalog.parts.filter { $0.kind == kind }.count == 2)
+            #expect(ComponentCatalog.parts.filter { $0.kind == kind }.count > 2)
         }
         #expect(Set(ComponentCatalog.parts.map(\.id)).count == ComponentCatalog.parts.count)
         for cpu in ["7600", "14600k"] {
             for gpu in ["7800xt", "4070s"] {
-                for ram in ComponentCatalog.parts.filter({ $0.kind == .ram }) {
-                    for drive in ComponentCatalog.parts.filter({ $0.kind == .storage }) {
-                        for psu in ComponentCatalog.parts.filter({ $0.kind == .psu }) {
+                for ram in ComponentCatalog.legacyParts.filter({ $0.kind == .ram }) {
+                    for drive in ComponentCatalog.legacyParts.filter({ $0.kind == .storage }) {
+                        for psu in ComponentCatalog.legacyParts.filter({ $0.kind == .psu }) {
                             var build = fullBuild(cpu: cpu, gpu: gpu)
                             build.ramID = ram.id
                             build.storageID = drive.id

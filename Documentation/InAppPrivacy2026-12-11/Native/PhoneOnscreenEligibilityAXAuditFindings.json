@@ -1,0 +1,15 @@
+{
+  "allAuditCategoriesRequested": true,
+  "newEligibilityFilterApplied": true,
+  "findingCount": 1,
+  "excludedFindingCount": 1,
+  "findings": [
+    {
+      "attachment": "PhoneOnscreenEligibilityAXAttachments/07772A3A-48FD-43AC-B018-06A887F28A2B.txt",
+      "excludedAsWhollyClippedContrast": true,
+      "actualDiagnostic": "Policy viewport: (0.0, 117.0, 390.0, 627.9999999999999)\nWindow: (0.0, 0.0, 390.0, 844.0)\nNavigation: (0.0, 47.0, 390.0, 54.0)\nTab bar: (0.0, 761.0, 390.0, 83.0)\nIssue element exists: true; label: This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com.; frame: (12.0, 804.333333333337, 366.0, 1303.333333333333); hittable: false\nWholly clipped policy contrast: true"
+    }
+  ],
+  "full12HeadingTraversalCompleted": true,
+  "finalSectionCapture": "PhoneOnscreenEligibilityAXAttachments/79D90D78-F714-4DDE-BFE3-E0F4FA246DE2.png"
+}

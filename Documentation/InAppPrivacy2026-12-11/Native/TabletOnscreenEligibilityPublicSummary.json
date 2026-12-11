@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "06A90986-5008-44E3-8191-2544AB867F81",
+        "deviceName" : "Red Computing Accessibility iPad Disposable",
+        "modelName" : "iPad (A16)",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 3,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Red ComputingAccessibilityTests · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796988102.07,
+  "passedTests" : 3,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796987883.648,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Dynamic Type font sizes are partially unsupported",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 1,
+      "testIdentifierString" : "LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks",
+      "testName" : "testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()"
+    }
+  ],
+  "title" : "Test - Red ComputingAccessibilityTests",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 4
+}

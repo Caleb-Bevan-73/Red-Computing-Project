@@ -1,0 +1,56 @@
+Implement the finalized Red Computing privacy policy inside the app for the next release build.
+
+Read the complete prompt and current project instructions before making changes. Follow AGENTS.md, PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt. This project strictly requires MVVM, modern Swift, clear explanations and scoped changes. Other agents may be running catalog/debug checks in the shared workspace: inspect their latest handoff and do not interrupt, cancel, rebuild over, change destinations or install a different binary during their active verification. Complete this implementation after those checks are available; keep their source checkpoint distinct from your later privacy change.
+
+Scope
+Implement easily accessible in-app privacy-policy access. Do not change data collection, retention, analytics, account behavior, signing, bundle identity, deployment target, catalog/benchmark data, existing attribution/license notices, or unrelated app features. Do not publish website changes, archive/upload/submit, commit or push as part of this task. The owner will capture current screenshots and archive a new release build after the privacy implementation and checks are complete.
+
+Authoritative approved content
+Project root:
+/Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing
+
+Read these project-relative files:
+- Documentation/AppStore/Privacy-2026-12-10/PolicyDraft.json
+- Documentation/AppStore/Privacy-2026-12-10/PrivacyPolicyDraft.txt
+- Documentation/AppStore/Privacy-2026-12-10/PublishReady/privacy.html
+- Documentation/AppStore/Privacy-2026-12-10/EditingValidation.json
+- Documentation/AppStore/PublicWebsiteVerification-2026-12-11.json
+
+Despite historical Draft filenames, the JSON status is FINAL and the approved effective date is December 11, 2026. Publisher: David Delano and Caleb Bevan. Public support/privacy email: daviddelano@outlook.com. Confirm these are still the latest approved versions before implementation. Preserve the complete approved wording, section order, contact details and date. Do not paraphrase, shorten or make new legal/privacy promises. If substantive content conflicts with actual final app behavior, explain that conflict and obtain direction before changing policy or behavior.
+
+Public policy URL:
+https://caleb-bevan-73.github.io/Red-Computing-Project/privacy.html
+Public support URL (context; no separate support feature requested):
+https://caleb-bevan-73.github.io/Red-Computing-Project/support.html
+Both returned HTTP200 with normal TLS and matched the final prepared files during the prior December11 check. Recheck the actual policy URL and contents when implementing; do not silently substitute another destination if unavailable. Website hosting and public content are already owner-managed; do not redeploy them.
+
+User-facing behavior
+1. Add a clearly labeled Privacy Policy entry in Learn, preferably as a visible static row or button near the root introduction. It must remain available regardless of article search text, category filters, empty results or whether onboarding was skipped. Do not bury it inside an educational article or make it visible only during onboarding.
+2. Use the existing navigation hierarchy and native Back behavior. Inspect ContentView, KnowledgeView and current navigation before choosing placement. Preserve Getting Started, article/topic/glossary navigation, tab state, query and filter state. Do not add a nested navigation stack or competing modal just for the policy.
+3. Present the FULL policy as readable native content inside the app, including title, effective date, publisher, contact and every approved paragraph. Bundle a read-only copy of the approved structured policy so reading it works offline and does not depend on the website loading. Do not bundle internal history, validation reports, research notes or the whole documentation folder.
+4. Include an obvious Open Privacy Policy on Website link using the exact public policy URL and the standard external URL-opening flow. The visible label should make it clear that it opens a website. Keep native policy reading available offline. Make the displayed privacy contact actionable by email using system behavior if supported, without requiring an account or adding a mail backend.
+5. Respect Dynamic Type, VoiceOver, light/dark mode and iPhone/iPad layouts using the app's current visual language and semantic text styles. Let long paragraphs and URLs wrap. Avoid fixed text heights, tiny fonts and unnecessary decorative content. This is a factual policy page, not a marketing or consent screen.
+
+MVVM and implementation quality
+- Follow existing modern Observation and view-model conventions; inspect current code and consult the relevant installed SwiftUI skill and Apple DocumentationSearch for APIs you use.
+- Use a small typed policy model for metadata and ordered sections/paragraphs, an appropriately focused view model for presentation state, and a native view for composition. Reuse suitable existing helpers. A supporting resource loader may handle decoding, but do not invent layers/protocols or put unrelated responsibilities in a view model.
+- Keep policy wording out of view-layout code. Use a single bundled content source derived from the approved JSON and document how it stays synchronized with the public policy. Do not manually maintain competing abbreviated policy strings.
+- Confirm the actual app target bundles the policy resource. Do not depend on developer filesystem paths at runtime. Do not introduce Combine, third-party packages, a web view, new permissions, tracking SDKs, remote configuration or a backend merely to display this policy.
+- Do not force unwrap. Handle a missing/unreadable resource without crashing or showing a silently empty page: provide a clear unavailable state and the public website link, while treating absent final policy content as a release verification failure to fix.
+- Do not invent translation/legal revisions. Preserve approved English content; any future policy localization needs its own approved text.
+
+Verification
+- Use Xcode tools, including BuildProject, for appropriate diagnostics/build verification. Coordinate with active work rather than interfering with a running test batch.
+- Add focused meaningful coverage for the new policy route and any nontrivial loading/presentation behavior using the project's Testing/XCUIAutomation conventions. Do not inflate coverage with tests that merely repeat constants or weaken existing assertions to pass.
+- Verify Learn -> Privacy Policy -> Back on iPhone and iPad, with the entry still reachable while Learn search/filters are active. Check navigation state is retained.
+- Verify complete content and effective date are readable with networking unavailable, large accessibility text, light/dark mode, and usable accessibility labels. Verify the public link points to the exact final HTTPS URL. If an external browser or email client cannot be exercised in the environment, report that limit accurately.
+- Compare all approved metadata and policy paragraphs with the bundled resource, and verify the built app actually contains that resource. The native reading page must not accidentally include DRAFT warnings, placeholders or internal instructions.
+- Run the relevant existing navigation/learning checks affected by your change and report exact results and source checkpoint. Do not attribute earlier full-suite results to your new source, or claim App Review approval/accessibility certification from automated tests.
+- Record substantive changes, decisions, sources, tests and remaining work in PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt. Preserve other agents' unrelated changes and contributor branches.
+
+Completion report
+Explain which files changed, why the implementation stays within MVVM, the precise in-app path, resource/public-policy consistency checks, actual build/test/device results and remaining limitations. State that publishing/upload/submission was not performed. Remind the owner that new screenshots and the new archive must reflect this finished source, and that App Store Connect must select that processed build. Do not start a release workflow yourself.
+
+Apple requirement to verify:
+https://developer.apple.com/app-store/review/guidelines/#privacy
+Apple requires easily accessible privacy-policy access within the app as well as the App Store Connect policy URL.

@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-10",
+  "catalogCount": 1726,
+  "byVendor": {
+    "amd": 632,
+    "intel": 1094
+  },
+  "byYear": {
+    "2008": 88,
+    "2009": 92,
+    "2010": 124,
+    "2011": 100,
+    "2012": 83,
+    "2013": 98,
+    "2014": 79,
+    "2015": 78,
+    "2016": 24,
+    "2017": 82,
+    "2018": 88,
+    "2019": 122,
+    "2020": 118,
+    "2021": 96,
+    "2022": 94,
+    "2023": 122,
+    "2024": 72,
+    "2025": 94,
+    "2026": 72
+  },
+  "byCategory": {
+    "desktop": 860,
+    "laptop": 827,
+    "workstation": 39
+  },
+  "studies": [
+    {
+      "id": "2026-gaming-0",
+      "mode": "gaming",
+      "title": "Gaming CPU Benchmarks Rankings 2026",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",
+      "notes": "Controlled-GPU gaming suite. 1080p gaming percentage column only. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "gaming"
+    },
+    {
+      "id": "2026-compute-1",
+      "mode": "compute",
+      "title": "2026 Single-Threaded CPU Benchmarks",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",
+      "notes": "Single-thread application suite. Application-suite percentage column only; not a universal compute rating. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "single"
+    },
+    {
+      "id": "2026-compute-2",
+      "mode": "compute",
+      "title": "2026 Multi-Threaded CPU Benchmarks",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",
+      "notes": "Multi-thread application suite. Application-suite percentage column only; not a universal compute rating. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "multi"
+    },
+    {
+      "id": "legacy-gaming-0",
+      "mode": "gaming",
+      "title": "Legacy: Gaming CPU Benchmarks Hierarchy 2020 - 2022 - Windows 11",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html",
+      "notes": "Controlled-GPU gaming suite. 1080p gaming percentage column only. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "gaming"
+    },
+    {
+      "id": "legacy-gaming-1",
+      "mode": "gaming",
+      "title": "Legacy: Gaming CPU Benchmarks Hierarchy 2020 - 2022 - Windows 10",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html",
+      "notes": "Controlled-GPU gaming suite. 1080p gaming percentage column only. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "gaming"
+    },
+    {
+      "id": "legacy-compute-2",
+      "mode": "compute",
+      "title": "Legacy: 2020 - 2022 Single-Threaded CPU Benchmarks Hierarchy - Windows 10",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html",
+      "notes": "Single-thread application suite. Application-suite percentage column only; not a universal compute rating. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "single"
+    },
+    {
+      "id": "legacy-compute-3",
+      "mode": "compute",
+      "title": "Legacy: Multi-Threaded CPU Benchmarks Hierarchy 2020 - 2022 - Windows 10",
+      "unit": "Index",
+      "sourceURL": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html",
+      "notes": "Multi-thread application suite. Application-suite percentage column only; not a universal compute rating. Source-normalized percentages, not FPS. Multi-configuration slash entries and ambiguous names are omitted. Reference and test conditions belong only to this suite. Older and newer suites are not directly comparable.",
+      "snapshotDate": "2026-12-10",
+      "kind": "multi"
+    }
+  ],
+  "measured": 282,
+  "estimates": 6,
+  "unmatchedBenchmarkRows": [
+    {
+      "study": "2026-gaming-0",
+      "name": "Ryzen 7 7900X3D"
+    },
+    {
+      "study": "legacy-gaming-1",
+      "name": "Intel W-3175X"
+    },
+    {
+      "study": "legacy-gaming-1",
+      "name": "Intel Core i5-9400 / i5-9400F"
+    },
+    {
+      "study": "legacy-gaming-1",
+      "name": "Ryzen 7 4750G*"
+    },
+    {
+      "study": "legacy-gaming-1",
+      "name": "Intel Pentium G5600"
+    },
+    {
+      "study": "legacy-gaming-1",
+      "name": "Intel Pentium G5400"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Core i7-12700K DDR5 / DDR4"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Ryzen 7 4750G"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Core i5-9400 / -9400F"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Xeon W-3175X"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Core i3-8350K / -8350KF"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Pentium G5600"
+    },
+    {
+      "study": "legacy-compute-2",
+      "name": "Intel Pentium G5400"
+    },
+    {
+      "study": "legacy-compute-3",
+      "name": "Intel Xeon W-3175X"
+    },
+    {
+      "study": "legacy-compute-3",
+      "name": "AMD Ryzen 7 4750G"
+    },
+    {
+      "study": "legacy-compute-3",
+      "name": "Intel Core i5-9400 / -9400F"
+    },
+    {
+      "study": "legacy-compute-3",
+      "name": "Intel Pentium G5600"
+    },
+    {
+      "study": "legacy-compute-3",
+      "name": "Intel Pentium G5400"
+    }
+  ],
+  "skipped": {
+    "no_supported_release_date": 63
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_AMD_Ryzen_processors",
+      "sha256": "d50c93c040c44bccfc32cf32926cb2575ff51b10cb6d8f4fe88dccb1cd75a637",
+      "revision": "1390791964"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_AMD_Phenom_processors",
+      "sha256": "a5130e2ab74cb88b25281bb854dbc640656cf2fae1c5c34c124f53d60c4be5af",
+      "revision": "1354503671"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_AMD_FX_processors",
+      "sha256": "4a4c59f97ffa6aec44f690132b8a5f8693e7a0d11f1db8e708871fa9a3ec8a8d",
+      "revision": "1376351020"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_AMD_Athlon_II_processors",
+      "sha256": "34e1d5e2ddcd94ced23ac807143e24284692193f7c8ea1c563aba31f2a0d5d07",
+      "revision": "1346877393"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_AMD_accelerated_processing_units",
+      "sha256": "c817c34fbe66dd806bebb15dfe62a06c59cf4711848fd731132b90364fbdaf67",
+      "revision": "1389060469"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Intel_Core_processors",
+      "sha256": "649fee7698c02f3f1eeea09e46aa9364e073a153d1a6a99665ba0b27e566e644",
+      "revision": "1388042847"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Intel_Core_2_processors",
+      "sha256": "c2a297d9067269c9098fbb21468c17ba22d777af4753303509982b6706883a1f",
+      "revision": "1388046550"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Intel_Core_mobile_processors",
+      "sha256": "e01398da4d9e18b14ad4e5a0ec5023925d5e984c7a3dd6c7d5d3a5b45c317541",
+      "revision": "1383586344"
+    },
+    {
+      "url": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",
+      "sha256": "e29fb9d6abab5c085aa708c9e73969ad19e686eeeb4e6e4c4d7927bbeae8431b",
+      "revision": null
+    },
+    {
+      "url": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312-2.html",
+      "sha256": "2f10d7846ea610de07a5a5505936767fa1afb098271c92944f38537691e57d7c",
+      "revision": null
+    }
+  ],
+  "sqliteSHA256": "356beb6b8f81584f917673bb2c6d5c71019c4212501ba80590eb148b0512e55b"
+}

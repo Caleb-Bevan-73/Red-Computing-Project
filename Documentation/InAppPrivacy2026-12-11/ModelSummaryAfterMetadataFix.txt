@@ -1,0 +1,2147 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-11T10:07:42Z
+Total Results: 178
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/comparisonCoverageHasNoUnclassifiedOrDuplicatedModels()
+TEST_DISPLAY_NAME: comparisonCoverageHasNoUnclassifiedOrDuplicatedModels()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 11
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 2/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/everyPartRemainsPortableAndEveryLegacyIdentitySurvives()
+TEST_DISPLAY_NAME: everyPartRemainsPortableAndEveryLegacyIdentitySurvives()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 33
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 3/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot()
+TEST_DISPLAY_NAME: expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 51
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 4/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/partialEvidenceRejectsKnownConflictsWithoutInventingPasses()
+TEST_DISPLAY_NAME: partialEvidenceRejectsKnownConflictsWithoutInventingPasses()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 97
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 5/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection()
+TEST_DISPLAY_NAME: browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 148
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 6/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/dualMemorySupportUsesTheRateForTheSelectedGeneration()
+TEST_DISPLAY_NAME: dualMemorySupportUsesTheRateForTheSelectedGeneration()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 176
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 7/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/pigtailEPSUsesConnectorCountWithoutInventingIndependentCables()
+TEST_DISPLAY_NAME: pigtailEPSUsesConnectorCountWithoutInventingIndependentCables()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 198
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 8/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildCatalogTests/largeCatalogWorkloadSeparatesPreparationFromTyping()
+TEST_DISPLAY_NAME: largeCatalogWorkloadSeparatesPreparationFromTyping()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildCatalogTests.swift
+TEST_LINE_NUMBER: 213
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 9/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/snapshotUsesCorrectSourceAndNeverTracksLaterEdits()
+TEST_DISPLAY_NAME: snapshotUsesCorrectSourceAndNeverTracksLaterEdits()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 33
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 10/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()
+TEST_DISPLAY_NAME: summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 63
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 11/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/encodingIsDeterministicAndContainsOnlyTheIntendedBuild()
+TEST_DISPLAY_NAME: encodingIsDeterministicAndContainsOnlyTheIntendedBuild()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 81
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 12/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()
+TEST_DISPLAY_NAME: unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 95
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 13/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()
+TEST_DISPLAY_NAME: foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 141
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 14/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()
+TEST_DISPLAY_NAME: importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 165
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 15/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()
+TEST_DISPLAY_NAME: failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 192
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 16/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()
+TEST_DISPLAY_NAME: queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 211
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 17/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()
+TEST_DISPLAY_NAME: parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 233
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 18/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/parserLimitsBytesDepthStringsAndNumericPrecision()
+TEST_DISPLAY_NAME: parserLimitsBytesDepthStringsAndNumericPrecision()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 254
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 19/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/acceptedRetentionReservesRoomForKnownCategoryEdits()
+TEST_DISPLAY_NAME: acceptedRetentionReservesRoomForKnownCategoryEdits()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 270
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 20/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/denseExtensionsLeaveRoomForNormalSelections()
+TEST_DISPLAY_NAME: denseExtensionsLeaveRoomForNormalSelections()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 304
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 21/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()
+TEST_DISPLAY_NAME: attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 342
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 22/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()
+TEST_DISPLAY_NAME: versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 355
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 23/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/incomingCallbacksAreBoundedAndRequireExplicitConfirmation()
+TEST_DISPLAY_NAME: incomingCallbacksAreBoundedAndRequireExplicitConfirmation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 381
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 24/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/incomingPreviewUsesTheWorkspaceCatalog()
+TEST_DISPLAY_NAME: incomingPreviewUsesTheWorkspaceCatalog()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 419
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 25/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/backupWarningStillReportsSuccessfulIndependentImport()
+TEST_DISPLAY_NAME: backupWarningStillReportsSuccessfulIndependentImport()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 452
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 26/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()
+TEST_DISPLAY_NAME: recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 465
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 27/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: BuildSharingTests/preparationFailureIsRetryableAndDoesNotMutateSnapshot()
+TEST_DISPLAY_NAME: preparationFailureIsRetryableAndDoesNotMutateSnapshot()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/BuildSharingTests.swift
+TEST_LINE_NUMBER: 484
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 28/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/expandedCatalogPreservesOriginalVerifiedPlatformPaths()
+TEST_DISPLAY_NAME: expandedCatalogPreservesOriginalVerifiedPlatformPaths()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 26
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 29/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/exactCPUAndBIOSSupportAreDistinguished()
+TEST_DISPLAY_NAME: exactCPUAndBIOSSupportAreDistinguished()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 54
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 30/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/memoryGenerationModuleCountCapacityAndProfilesAreChecked()
+TEST_DISPLAY_NAME: memoryGenerationModuleCountCapacityAndProfilesAreChecked()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 70
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 31/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/storageConnectionsAndPowerRequirementsAreChecked()
+TEST_DISPLAY_NAME: storageConnectionsAndPowerRequirementsAreChecked()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 86
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 32/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/incompleteAndUnknownPartsDoNotPassChecks()
+TEST_DISPLAY_NAME: incompleteAndUnknownPartsDoNotPassChecks()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 105
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 33/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/selectionReplacementRemovalAndConflictRecovery()
+TEST_DISPLAY_NAME: selectionReplacementRemovalAndConflictRecovery()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 114
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 34/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/newSelectionsSurviveSaveCopyCancelAndRelaunch()
+TEST_DISPLAY_NAME: newSelectionsSurviveSaveCopyCancelAndRelaunch()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 163
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 35/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ComponentBuildTests/versionOneSavedJSONLoadsWithNewSelectionsUnset()
+TEST_DISPLAY_NAME: versionOneSavedJSONLoadsWithNewSelectionsUnset()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ComponentBuildTests.swift
+TEST_LINE_NUMBER: 210
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 36/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord()
+TEST_DISPLAY_NAME: typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 7
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 37/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope()
+TEST_DISPLAY_NAME: catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 26
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 38/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/realSQLiteCoverageRecentEntriesAndStudyIsolation()
+TEST_DISPLAY_NAME: realSQLiteCoverageRecentEntriesAndStudyIsolation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 38
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 39/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy()
+TEST_DISPLAY_NAME: estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 55
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 40/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/searchMinimumAndHiddenSelectionNeverChangeChart()
+TEST_DISPLAY_NAME: searchMinimumAndHiddenSelectionNeverChangeChart()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 73
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 41/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit()
+TEST_DISPLAY_NAME: workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 94
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 42/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: CPUComparisonTests/corruptionDuplicateIDsAndCrossStudyEstimateFailClosed()
+TEST_DISPLAY_NAME: corruptionDuplicateIDsAndCrossStudyEstimateFailClosed()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/CPUComparisonTests.swift
+TEST_LINE_NUMBER: 113
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 43/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/purePredicatesORANDInclusiveAndUnknown()
+TEST_DISPLAY_NAME: purePredicatesORANDInclusiveAndUnknown()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 29
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 44/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/minimumParsingLocaleAndInvalidInput()
+TEST_DISPLAY_NAME: minimumParsingLocaleAndInvalidInput()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 54
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 45/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/unitsAndRealDescriptorsAreExplicit()
+TEST_DISPLAY_NAME: unitsAndRealDescriptorsAreExplicit()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 71
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 46/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()
+TEST_DISPLAY_NAME: newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 85
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 47/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/unavailableChoiceRetainedWithUnitsUntilExplicitReset()
+TEST_DISPLAY_NAME: unavailableChoiceRetainedWithUnitsUntilExplicitReset()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 108
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 48/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()
+TEST_DISPLAY_NAME: componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 132
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 49/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/buildRefreshUsesCachedChecksAndSelectionStillValidates()
+TEST_DISPLAY_NAME: buildRefreshUsesCachedChecksAndSelectionStillValidates()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 161
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 50/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/unknownValuesVisibleUntilSpecRequirementIsActive()
+TEST_DISPLAY_NAME: unknownValuesVisibleUntilSpecRequirementIsActive()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 192
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 51/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/psuMinimumIsInclusiveAndNotPlanningPower()
+TEST_DISPLAY_NAME: psuMinimumIsInclusiveAndNotPlanningPower()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 206
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 52/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/benchmarkThresholdResolutionTiesChartAndHighlight()
+TEST_DISPLAY_NAME: benchmarkThresholdResolutionTiesChartAndHighlight()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 220
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 53/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/benchmarkRefreshKeepsUnavailableMinimumAndHighlight()
+TEST_DISPLAY_NAME: benchmarkRefreshKeepsUnavailableMinimumAndHighlight()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 246
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 54/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/learnCategorySearchResetAndSourceRefresh()
+TEST_DISPLAY_NAME: learnCategorySearchResetAndSourceRefresh()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 258
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 55/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()
+TEST_DISPLAY_NAME: indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 281
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 56/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()
+TEST_DISPLAY_NAME: largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 301
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 57/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: FilterTests/largerCombinedFilterWorkload()
+TEST_DISPLAY_NAME: largerCombinedFilterWorkload()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/FilterTests.swift
+TEST_LINE_NUMBER: 337
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 58/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/rankingsFollowResolutionAndNeverUseMissingAsZero()
+TEST_DISPLAY_NAME: rankingsFollowResolutionAndNeverUseMissingAsZero()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 37
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 59/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/allCategoryCombinationsHaveExplicitSemantics()
+TEST_DISPLAY_NAME: allCategoryCombinationsHaveExplicitSemantics()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 49
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 60/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/workloadChangeKeepsUnitsAndTestSuitesSeparate()
+TEST_DISPLAY_NAME: workloadChangeKeepsUnitsAndTestSuitesSeparate()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 72
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 61/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/searchResetAndHiddenSelectionStayConsistent()
+TEST_DISPLAY_NAME: searchResetAndHiddenSelectionStayConsistent()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 86
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 62/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/minimumValuesRemainSpecificToTheirStudyAndUnit()
+TEST_DISPLAY_NAME: minimumValuesRemainSpecificToTheirStudyAndUnit()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 104
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 63/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/bundledCatalogLoadsAndPreservesVariants()
+TEST_DISPLAY_NAME: bundledCatalogLoadsAndPreservesVariants()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 118
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 64/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/enhancedResultsAreMeasuredIndependently()
+TEST_DISPLAY_NAME: enhancedResultsAreMeasuredIndependently()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 141
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 65/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/untestedMultiFrameGenerationCombinationsStayMissing()
+TEST_DISPLAY_NAME: untestedMultiFrameGenerationCombinationsStayMissing()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 153
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 66/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/workstationSystemsAreNotCollapsedIntoOneGPUScore()
+TEST_DISPLAY_NAME: workstationSystemsAreNotCollapsedIntoOneGPUScore()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 165
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 67/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/syntheticModelFamiliesDoNotAcquireSpecificVariantScores()
+TEST_DISPLAY_NAME: syntheticModelFamiliesDoNotAcquireSpecificVariantScores()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 179
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 68/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/desktopDefaultsAndReferenceSelectionAreStable()
+TEST_DISPLAY_NAME: desktopDefaultsAndReferenceSelectionAreStable()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 194
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 69/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/verifiedRadeonScoresPreserveSourceRanking()
+TEST_DISPLAY_NAME: verifiedRadeonScoresPreserveSourceRanking()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 208
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 70/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/manufacturerCheckboxesSupportMultipleAndEmptySelections()
+TEST_DISPLAY_NAME: manufacturerCheckboxesSupportMultipleAndEmptySelections()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 224
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 71/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/estimatesAreExplicitOptionalAndNeverReplaceMeasurements()
+TEST_DISPLAY_NAME: estimatesAreExplicitOptionalAndNeverReplaceMeasurements()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 237
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 72/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/currentDefaultIncludesBlackwellAndStartsWithoutCallout()
+TEST_DISPLAY_NAME: currentDefaultIncludesBlackwellAndStartsWithoutCallout()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 263
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 73/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/everyOverlappingPointCanBeSelected()
+TEST_DISPLAY_NAME: everyOverlappingPointCanBeSelected()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 272
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 74/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/tappingNearbyPointsAlwaysSelectsTheClosestPoint()
+TEST_DISPLAY_NAME: tappingNearbyPointsAlwaysSelectsTheClosestPoint()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 286
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 75/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/overlapping5090VariantsHaveSeparateSelectablePositions()
+TEST_DISPLAY_NAME: overlapping5090VariantsHaveSeparateSelectablePositions()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 303
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 76/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/currentChartRetainsOlderGenerations()
+TEST_DISPLAY_NAME: currentChartRetainsOlderGenerations()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 321
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 77/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies()
+TEST_DISPLAY_NAME: rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 331
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 78/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores()
+TEST_DISPLAY_NAME: laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 357
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 79/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/invalidSQLiteIsRejected()
+TEST_DISPLAY_NAME: invalidSQLiteIsRejected()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 381
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 80/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: GPUComparisonTests/invalidReferencesAndNonfiniteMeasurementsAreRejected()
+TEST_DISPLAY_NAME: invalidReferencesAndNonfiniteMeasurementsAreRejected()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/GPUComparisonTests.swift
+TEST_LINE_NUMBER: 388
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 81/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: LearningLibraryTests/stableDestinationsAndEveryTermHasAnIndividualPage()
+TEST_DISPLAY_NAME: stableDestinationsAndEveryTermHasAnIndividualPage()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/LearningLibraryTests.swift
+TEST_LINE_NUMBER: 7
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 82/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: LearningLibraryTests/longestTermsWordBoundariesUnicodeAndRepeatedLinks()
+TEST_DISPLAY_NAME: longestTermsWordBoundariesUnicodeAndRepeatedLinks()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/LearningLibraryTests.swift
+TEST_LINE_NUMBER: 25
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 83/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: LearningLibraryTests/topicsAreCompactCompleteAndSearchReachesAllProse()
+TEST_DISPLAY_NAME: topicsAreCompactCompleteAndSearchReachesAllProse()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/LearningLibraryTests.swift
+TEST_LINE_NUMBER: 37
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 84/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: LearningLibraryTests/articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs()
+TEST_DISPLAY_NAME: articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/LearningLibraryTests.swift
+TEST_LINE_NUMBER: 59
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 85/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/navigationSymbolsResolveInSupportedRuntime()
+TEST_DISPLAY_NAME: navigationSymbolsResolveInSupportedRuntime()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 9
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 86/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/compareShortcutRevealsSurfaceWithoutChangingOriginOrControls()
+TEST_DISPLAY_NAME: compareShortcutRevealsSurfaceWithoutChangingOriginOrControls()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 16
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 87/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/activePresentationRejectsRequestWithoutDeferredNavigation()
+TEST_DISPLAY_NAME: activePresentationRejectsRequestWithoutDeferredNavigation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 38
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 88/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/editorRepeatedAndCompetingRequestsNeverStackOrReplay()
+TEST_DISPLAY_NAME: editorRepeatedAndCompetingRequestsNeverStackOrReplay()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 51
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 89/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory()
+TEST_DISPLAY_NAME: guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 65
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 90/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace()
+TEST_DISPLAY_NAME: explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 89
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 91/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: NavigationTests/missingSavedIDAndFailedSaveDoNotNavigateOrReplace()
+TEST_DISPLAY_NAME: missingSavedIDAndFailedSaveDoNotNavigateOrReplace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/NavigationTests.swift
+TEST_LINE_NUMBER: 121
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 92/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()
+TEST_DISPLAY_NAME: eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 30
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 93/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/returningEmptyAndFailedLoadingNeverAutoPresent()
+TEST_DISPLAY_NAME: returningEmptyAndFailedLoadingNeverAutoPresent()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 44
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 94/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()
+TEST_DISPLAY_NAME: replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 58
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 95/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()
+TEST_DISPLAY_NAME: protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 82
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 96/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()
+TEST_DISPLAY_NAME: failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 120
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 97/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/independentCopyPreservesOriginalAndSelectionValidationStaysActive()
+TEST_DISPLAY_NAME: independentCopyPreservesOriginalAndSelectionValidationStaysActive()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 156
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 98/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/unavailableLessonsAndSettingsFailureStayUsable()
+TEST_DISPLAY_NAME: unavailableLessonsAndSettingsFailureStayUsable()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 176
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 99/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()
+TEST_DISPLAY_NAME: provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 192
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 100/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/bundledMediaAndArtworkArePresentAndPlayable()
+TEST_DISPLAY_NAME: bundledMediaAndArtworkArePresentAndPlayable()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 206
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 101/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/missingCorruptMediaAndPlaybackCleanup()
+TEST_DISPLAY_NAME: missingCorruptMediaAndPlaybackCleanup()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 217
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 102/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/saveAndContinueIsNotGuidedCompletion()
+TEST_DISPLAY_NAME: saveAndContinueIsNotGuidedCompletion()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 237
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 103/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/settingsRoundTripAndCorruptionDoNotForceBranding()
+TEST_DISPLAY_NAME: settingsRoundTripAndCorruptionDoNotForceBranding()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 251
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 104/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()
+TEST_DISPLAY_NAME: nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 263
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 105/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: OnboardingTests/otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()
+TEST_DISPLAY_NAME: otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/OnboardingTests.swift
+TEST_LINE_NUMBER: 282
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 106/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: PrivacyPolicyTests/bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation()
+TEST_DISPLAY_NAME: bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/PrivacyPolicyTests.swift
+TEST_LINE_NUMBER: 9
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 107/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: PrivacyPolicyTests/missingResourceAndMalformedContentHaveAnExplicitFallback()
+TEST_DISPLAY_NAME: missingResourceAndMalformedContentHaveAnExplicitFallback()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/PrivacyPolicyTests.swift
+TEST_LINE_NUMBER: 31
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 108/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/retryWithoutScratchRestoresFullStoredWorkspace()
+TEST_DISPLAY_NAME: retryWithoutScratchRestoresFullStoredWorkspace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 14
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 109/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()
+TEST_DISPLAY_NAME: scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 30
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 110/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()
+TEST_DISPLAY_NAME: failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 59
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 111/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/failedRecoveryCommitDoesNotDropEitherAlternative()
+TEST_DISPLAY_NAME: failedRecoveryCommitDoesNotDropEitherAlternative()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 77
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 112/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/draftFailureRemainsVisibleWhenNamingAndValidationChange()
+TEST_DISPLAY_NAME: draftFailureRemainsVisibleWhenNamingAndValidationChange()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 99
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 113/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()
+TEST_DISPLAY_NAME: writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 119
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 114/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()
+TEST_DISPLAY_NAME: saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 141
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 115/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()
+TEST_DISPLAY_NAME: repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 169
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 116/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/backupWarningDoesNotTurnCommittedSaveIntoFailure()
+TEST_DISPLAY_NAME: backupWarningDoesNotTurnCommittedSaveIntoFailure()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 190
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 117/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/unavailableSelectionsSurviveOpeningCopyingAndRemoval()
+TEST_DISPLAY_NAME: unavailableSelectionsSurviveOpeningCopyingAndRemoval()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 206
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 118/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/pendingModalDecisionsAreNotRestored()
+TEST_DISPLAY_NAME: pendingModalDecisionsAreNotRestored()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 224
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 119/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/emptyLibraryIsDistinctFromNoSearchMatches()
+TEST_DISPLAY_NAME: emptyLibraryIsDistinctFromNoSearchMatches()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 237
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 120/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()
+TEST_DISPLAY_NAME: primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 244
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 121/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()
+TEST_DISPLAY_NAME: bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 264
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 122/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/outsideDialogAndSheetDismissalCannotReplayPendingSwitch()
+TEST_DISPLAY_NAME: outsideDialogAndSheetDismissalCannotReplayPendingSwitch()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 281
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 123/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()
+TEST_DISPLAY_NAME: unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 300
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 124/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/alternativesRemainUntilExplicitSuccessfulRemoval()
+TEST_DISPLAY_NAME: alternativesRemainUntilExplicitSuccessfulRemoval()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 314
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 125/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)
+TEST_DISPLAY_NAME: false
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 335
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 126/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)
+TEST_DISPLAY_NAME: true
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 335
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 127/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/recoveryReadRetryPreservesPreviouslyActiveAlternative()
+TEST_DISPLAY_NAME: recoveryReadRetryPreservesPreviouslyActiveAlternative()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 355
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 128/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ReliableStateTests/interruptedRecoveryBookkeepingRetainsBothOnDisk()
+TEST_DISPLAY_NAME: interruptedRecoveryBookkeepingRetainsBothOnDisk()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ReliableStateTests.swift
+TEST_LINE_NUMBER: 383
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 129/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/savedBuildsAreIndependentAndCopiesHaveUniqueIDs()
+TEST_DISPLAY_NAME: savedBuildsAreIndependentAndCopiesHaveUniqueIDs()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 22
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 130/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/namingAndSwitchCancellationPreserveWork()
+TEST_DISPLAY_NAME: namingAndSwitchCancellationPreserveWork()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 66
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 131/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/saveFailuresNeverSwitchOrMutateSavedBuilds()
+TEST_DISPLAY_NAME: saveFailuresNeverSwitchOrMutateSavedBuilds()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 107
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 132/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/unnamedSaveFailureAndLoadFailurePreserveWork()
+TEST_DISPLAY_NAME: unnamedSaveFailureAndLoadFailurePreserveWork()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 142
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 133/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/failedOpenPreservesDraft()
+TEST_DISPLAY_NAME: failedOpenPreservesDraft()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 174
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 134/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/operationFeedbackReportsOnlyCompletedActions()
+TEST_DISPLAY_NAME: operationFeedbackReportsOnlyCompletedActions()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 200
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 135/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SavedBuildsTests/localStoreRoundTripMigrationAndCorruption()
+TEST_DISPLAY_NAME: localStoreRoundTripMigrationAndCorruption()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SavedBuildsTests.swift
+TEST_LINE_NUMBER: 232
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 136/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/literalNormalizationAndPunctuationAcrossLocales()
+TEST_DISPLAY_NAME: literalNormalizationAndPunctuationAcrossLocales()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 10
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 137/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/relevanceIsSmallStableAndRestoresSourceOrder()
+TEST_DISPLAY_NAME: relevanceIsSmallStableAndRestoresSourceOrder()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 22
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 138/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/syntheticFutureDescriptorUsesTheSameMatcher()
+TEST_DISPLAY_NAME: syntheticFutureDescriptorUsesTheSameMatcher()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 36
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 139/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()
+TEST_DISPLAY_NAME: componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 42
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 140/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/textChangesDoNotRecheckCompatibilityOrWriteWorkspace()
+TEST_DISPLAY_NAME: textChangesDoNotRecheckCompatibilityOrWriteWorkspace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 50
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 141/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/hiddenSelectionIsRetainedUntilExplicitRemoval()
+TEST_DISPLAY_NAME: hiddenSelectionIsRetainedUntilExplicitRemoval()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 91
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 142/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()
+TEST_DISPLAY_NAME: deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 110
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 143/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/unknownOptionsRemainSelectableAndUnverifiedUnderFilter()
+TEST_DISPLAY_NAME: unknownOptionsRemainSelectableAndUnverifiedUnderFilter()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 129
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 144/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/emptySourcesAreDistinctFromNoMatches()
+TEST_DISPLAY_NAME: emptySourcesAreDistinctFromNoMatches()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 141
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 145/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/savedSearchUsesSnapshotsUUIDsAndProtectedOpening()
+TEST_DISPLAY_NAME: savedSearchUsesSnapshotsUUIDsAndProtectedOpening()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 158
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 146/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()
+TEST_DISPLAY_NAME: savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 192
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 147/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/retainedForeignReferencesRemainDiscoverableAsUnverified()
+TEST_DISPLAY_NAME: retainedForeignReferencesRemainDiscoverableAsUnverified()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 222
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 148/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/learnCategoryTermsReplacementAndLocaleInvalidation()
+TEST_DISPLAY_NAME: learnCategoryTermsReplacementAndLocaleInvalidation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 236
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 149/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/gpuPreservesFPSOrderQueryAndHiddenHighlight()
+TEST_DISPLAY_NAME: gpuPreservesFPSOrderQueryAndHiddenHighlight()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 257
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 150/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()
+TEST_DISPLAY_NAME: gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 280
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 151/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: SearchTests/representativeSearchWorkloads()
+TEST_DISPLAY_NAME: representativeSearchWorkloads()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/SearchTests.swift
+TEST_LINE_NUMBER: 297
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 152/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ViewModelTests/comparisonKeepsGPUStateWhenSwitchingCategories()
+TEST_DISPLAY_NAME: comparisonKeepsGPUStateWhenSwitchingCategories()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ViewModelTests.swift
+TEST_LINE_NUMBER: 8
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 153/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ViewModelTests/knowledgeSearchAndArticleNavigationRemainConsistent()
+TEST_DISPLAY_NAME: knowledgeSearchAndArticleNavigationRemainConsistent()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ViewModelTests.swift
+TEST_LINE_NUMBER: 24
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 154/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: ViewModelTests/componentResourcesPreserveManufacturerAndGuideDestinations()
+TEST_DISPLAY_NAME: componentResourcesPreserveManufacturerAndGuideDestinations()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/ViewModelTests.swift
+TEST_LINE_NUMBER: 42
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 155/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes()
+TEST_DISPLAY_NAME: migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 22
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 156/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)
+TEST_DISPLAY_NAME: "migration.json"
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 40
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 157/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)
+TEST_DISPLAY_NAME: "workspace.json"
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 40
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 158/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/interruptedMigrationIsRepeatable(failure:)
+TEST_DISPLAY_NAME: "manifest.json"
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 40
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 159/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/pendingJournalWinsOverChangedLegacyData()
+TEST_DISPLAY_NAME: pendingJournalWinsOverChangedLegacyData()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 58
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 160/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/establishedMissingPrimaryNeverReimportsLegacy()
+TEST_DISPLAY_NAME: establishedMissingPrimaryNeverReimportsLegacy()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 69
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 161/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage()
+TEST_DISPLAY_NAME: corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 79
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 162/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/primaryReadFailureIsNotANewInstallation()
+TEST_DISPLAY_NAME: primaryReadFailureIsNotANewInstallation()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 89
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 163/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/futurePrimaryBlocksLoadingSavingAndBackupRestoration()
+TEST_DISPLAY_NAME: futurePrimaryBlocksLoadingSavingAndBackupRestoration()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 98
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 164/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/futureManifestAndRecoveryAreNeverOverwritten()
+TEST_DISPLAY_NAME: futureManifestAndRecoveryAreNeverOverwritten()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 113
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 165/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences()
+TEST_DISPLAY_NAME: structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 127
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 166/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal()
+TEST_DISPLAY_NAME: backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 144
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 167/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/primaryWriteFailureLeavesPrimaryAndBackupUnchanged()
+TEST_DISPLAY_NAME: primaryWriteFailureLeavesPrimaryAndBackupUnchanged()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 165
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 168/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/committedWorkspaceSurvivesBackupFailureAndRepair()
+TEST_DISPLAY_NAME: committedWorkspaceSurvivesBackupFailureAndRepair()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 183
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 169/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/missingBackupWarningSurvivesReloadAndFutureBackupIsProtected()
+TEST_DISPLAY_NAME: missingBackupWarningSurvivesReloadAndFutureBackupIsProtected()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 201
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 170/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/staleIndependentOwnerCannotOverwriteCommittedWorkspace()
+TEST_DISPLAY_NAME: staleIndependentOwnerCannotOverwriteCommittedWorkspace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 218
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 171/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched()
+TEST_DISPLAY_NAME: malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 231
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 172/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved()
+TEST_DISPLAY_NAME: recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 243
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 173/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata()
+TEST_DISPLAY_NAME: corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 259
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 174/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/preservationFailurePreventsBackupRestoreFromReplacingPrimary()
+TEST_DISPLAY_NAME: preservationFailurePreventsBackupRestoreFromReplacingPrimary()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 273
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 175/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/invalidRecoveryStructureCannotReplaceGoodRecovery()
+TEST_DISPLAY_NAME: invalidRecoveryStructureCannotReplaceGoodRecovery()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 286
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 176/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/backupWarningForAnOlderValidBackupSurvivesReload()
+TEST_DISPLAY_NAME: backupWarningForAnOlderValidBackupSurvivesReload()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 299
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 177/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/completedJournalCannotResurrectStaleInitialWorkspace()
+TEST_DISPLAY_NAME: completedJournalCannotResurrectStaleInitialWorkspace()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 312
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 178/178
+TEST_TARGET: Red ComputingTests
+TEST_IDENTIFIER: WorkspaceStorageTests/interruptedJournalFinalizationResumesWithoutReimportingDefaults()
+TEST_DISPLAY_NAME: interruptedJournalFinalizationResumesWithoutReimportingDefaults()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingTests/WorkspaceStorageTests.swift
+TEST_LINE_NUMBER: 322
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

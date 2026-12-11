@@ -1,0 +1,645 @@
+2026-12-11 07:26:53.771235-0500 [60318:3002248] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-11 07:26:53.782668-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:26:53.782841-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:26:53.786957-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:26:53.787017-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+objc[60318]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1093ac310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1087b4398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-11 07:26:58.328039-0500 [60318:3002248] void * _Nullable NSMapGet(NSMapTable * _Nonnull, const void * _Nullable): map table argument is NULL
+
+2026-12-11 07:26:58.451894-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb3e0>
+
+2026-12-11 07:26:58.462205-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb340>
+
+2026-12-11 07:26:58.464447-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106ba6c0>
+
+2026-12-11 07:26:58.590051-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64a00>
+
+2026-12-11 07:26:58.592658-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb700>
+
+2026-12-11 07:26:58.612353-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb520>
+
+2026-12-11 07:26:58.612545-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb5c0>
+
+2026-12-11 07:26:58.632396-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb8e0>
+
+2026-12-11 07:26:58.632595-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb980>
+
+2026-12-11 07:26:58.632771-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bba20>
+
+2026-12-11 07:26:58.632936-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbb60>
+
+2026-12-11 07:26:58.633100-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbc00>
+
+2026-12-11 07:26:58.633263-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbca0>
+
+2026-12-11 07:26:58.633426-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbe80>
+
+2026-12-11 07:26:58.633591-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e1c0>
+
+2026-12-11 07:26:58.633754-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597ea80>
+
+2026-12-11 07:26:58.633917-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041e4e0>
+
+2026-12-11 07:26:58.634083-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041df40>
+
+2026-12-11 07:26:58.634247-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041e080>
+
+2026-12-11 07:26:58.634519-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1024db160>
+
+2026-12-11 07:26:58.634687-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58140>
+
+2026-12-11 07:26:58.634854-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a581e0>
+
+2026-12-11 07:26:58.635019-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58320>
+
+2026-12-11 07:26:58.635184-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a583c0>
+
+2026-12-11 07:26:58.635349-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58460>
+
+2026-12-11 07:26:58.635518-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a586e0>
+
+2026-12-11 07:26:58.635689-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58780>
+
+2026-12-11 07:26:58.635855-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58820>
+
+2026-12-11 07:26:58.636028-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a588c0>
+
+2026-12-11 07:26:58.636195-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58b40>
+
+2026-12-11 07:26:58.636359-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58be0>
+
+2026-12-11 07:26:58.636528-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58c80>
+
+2026-12-11 07:26:58.636698-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58d20>
+
+2026-12-11 07:26:58.636862-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58fa0>
+
+2026-12-11 07:26:58.637027-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59040>
+
+2026-12-11 07:26:58.637192-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a590e0>
+
+2026-12-11 07:26:58.637355-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59360>
+
+2026-12-11 07:26:58.637517-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59400>
+
+2026-12-11 07:26:58.637687-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a594a0>
+
+2026-12-11 07:26:58.637849-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59720>
+
+2026-12-11 07:26:58.638019-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a597c0>
+
+2026-12-11 07:26:58.638186-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59860>
+
+2026-12-11 07:26:58.638350-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59ae0>
+
+2026-12-11 07:26:58.638514-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59b80>
+
+2026-12-11 07:26:58.638679-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59c20>
+
+2026-12-11 07:26:58.638845-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59d60>
+
+2026-12-11 07:26:58.639018-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59e00>
+
+2026-12-11 07:26:58.639189-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a080>
+
+2026-12-11 07:26:58.639358-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a300>
+
+2026-12-11 07:26:58.639523-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a580>
+
+2026-12-11 07:26:58.639691-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a800>
+
+2026-12-11 07:26:58.639861-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5aa80>
+
+2026-12-11 07:26:58.640037-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ad00>
+
+2026-12-11 07:26:58.640207-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5af80>
+
+2026-12-11 07:26:58.640377-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b200>
+
+2026-12-11 07:26:58.640543-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b340>
+
+2026-12-11 07:26:58.640706-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b3e0>
+
+2026-12-11 07:26:58.640870-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b480>
+
+2026-12-11 07:26:58.641031-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b520>
+
+2026-12-11 07:26:58.641192-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b700>
+
+2026-12-11 07:26:58.641355-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b7a0>
+
+2026-12-11 07:26:58.641518-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b840>
+
+2026-12-11 07:26:58.641693-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b8e0>
+
+2026-12-11 07:26:58.641860-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bac0>
+
+2026-12-11 07:26:58.642024-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bb60>
+
+2026-12-11 07:26:58.642195-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bc00>
+
+2026-12-11 07:26:58.642359-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bca0>
+
+2026-12-11 07:26:58.642520-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5be80>
+
+2026-12-11 07:26:58.642683-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a640a0>
+
+2026-12-11 07:26:58.642848-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a643c0>
+
+2026-12-11 07:26:58.643009-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a646e0>
+
+2026-12-11 07:26:58.643178-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a648c0>
+
+2026-12-11 07:26:58.657316-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbd40>
+
+2026-12-11 07:26:58.657531-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbde0>
+
+2026-12-11 07:26:58.658159-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbf20>
+
+2026-12-11 07:26:58.658334-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597dcc0>
+
+2026-12-11 07:26:58.658917-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e6c0>
+
+2026-12-11 07:26:58.659090-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e8a0>
+
+2026-12-11 07:26:58.659713-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597ec60>
+
+2026-12-11 07:26:58.659946-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041c960>
+
+2026-12-11 07:26:58.660567-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041dea0>
+
+2026-12-11 07:26:58.660784-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041de00>
+
+2026-12-11 07:26:58.755248-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106b8280>
+
+2026-12-11 07:26:58.755449-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58000>
+
+2026-12-11 07:26:58.755614-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a580a0>
+
+2026-12-11 07:26:58.781666-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59ea0>
+
+2026-12-11 07:26:58.781974-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59f40>
+
+2026-12-11 07:26:58.782485-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59fe0>
+
+2026-12-11 07:26:58.783128-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a120>
+
+2026-12-11 07:26:58.783305-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a1c0>
+
+2026-12-11 07:26:58.783471-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a260>
+
+2026-12-11 07:26:58.784058-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a3a0>
+
+2026-12-11 07:26:58.784533-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a440>
+
+2026-12-11 07:26:58.784836-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a4e0>
+
+2026-12-11 07:26:58.785458-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a620>
+
+2026-12-11 07:26:58.785794-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a6c0>
+
+2026-12-11 07:26:58.785970-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a760>
+
+2026-12-11 07:26:58.787022-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a8a0>
+
+2026-12-11 07:26:58.787228-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a940>
+
+2026-12-11 07:26:58.787446-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a9e0>
+
+2026-12-11 07:26:58.788186-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ab20>
+
+2026-12-11 07:26:58.788397-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5abc0>
+
+2026-12-11 07:26:58.788566-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ac60>
+
+2026-12-11 07:26:58.789735-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ada0>
+
+2026-12-11 07:26:58.789952-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ae40>
+
+2026-12-11 07:26:58.790939-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5aee0>
+
+2026-12-11 07:26:58.793103-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b020>
+
+2026-12-11 07:26:58.793306-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b0c0>
+
+2026-12-11 07:26:58.793472-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b160>
+
+2026-12-11 07:26:58.798496-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b5c0>
+
+2026-12-11 07:26:58.798681-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b660>
+
+2026-12-11 07:26:58.802181-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b980>
+
+2026-12-11 07:26:58.802370-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ba20>
+
+2026-12-11 07:26:58.805263-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bd40>
+
+2026-12-11 07:26:58.805443-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bde0>
+
+2026-12-11 07:26:58.806020-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bf20>
+
+2026-12-11 07:26:58.806194-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64000>
+
+2026-12-11 07:26:58.806767-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64140>
+
+2026-12-11 07:26:58.806936-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a641e0>
+
+2026-12-11 07:26:58.807101-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64280>
+
+2026-12-11 07:26:58.807265-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64320>
+
+2026-12-11 07:26:58.807847-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64460>
+
+2026-12-11 07:26:58.808022-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64500>
+
+2026-12-11 07:26:58.808192-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a645a0>
+
+2026-12-11 07:26:58.808357-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64640>
+
+2026-12-11 07:26:58.809293-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64780>
+
+2026-12-11 07:26:58.809470-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64820>
+
+2026-12-11 07:26:58.832107-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58500>
+
+2026-12-11 07:26:58.832289-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a585a0>
+
+2026-12-11 07:26:58.832968-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58960>
+
+2026-12-11 07:26:58.833137-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58a00>
+
+2026-12-11 07:26:58.833772-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58dc0>
+
+2026-12-11 07:26:58.833939-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58e60>
+
+2026-12-11 07:26:58.834590-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59180>
+
+2026-12-11 07:26:58.834758-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59220>
+
+2026-12-11 07:26:58.835397-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59540>
+
+2026-12-11 07:26:58.835565-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a595e0>
+
+2026-12-11 07:26:58.836211-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59900>
+
+2026-12-11 07:26:58.836378-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a599a0>
+
+2026-12-11 07:26:59.056706-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb3e0>
+
+2026-12-11 07:26:59.080776-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb340>
+
+2026-12-11 07:26:59.088201-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106ba6c0>
+
+2026-12-11 07:26:59.390940-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64a00>
+
+2026-12-11 07:26:59.393189-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb700>
+
+2026-12-11 07:26:59.444941-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb520>
+
+2026-12-11 07:26:59.445142-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb5c0>
+
+2026-12-11 07:26:59.463288-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb8e0>
+
+2026-12-11 07:26:59.463490-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bb980>
+
+2026-12-11 07:26:59.463655-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bba20>
+
+2026-12-11 07:26:59.463824-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbb60>
+
+2026-12-11 07:26:59.463985-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbc00>
+
+2026-12-11 07:26:59.464145-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbca0>
+
+2026-12-11 07:26:59.464308-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbe80>
+
+2026-12-11 07:26:59.464473-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e1c0>
+
+2026-12-11 07:26:59.464636-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597ea80>
+
+2026-12-11 07:26:59.464797-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041e4e0>
+
+2026-12-11 07:26:59.464966-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041df40>
+
+2026-12-11 07:26:59.465133-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041e080>
+
+2026-12-11 07:26:59.465432-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1024db160>
+
+2026-12-11 07:26:59.465610-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58140>
+
+2026-12-11 07:26:59.465784-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a581e0>
+
+2026-12-11 07:26:59.465955-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58320>
+
+2026-12-11 07:26:59.466131-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a583c0>
+
+2026-12-11 07:26:59.466305-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58460>
+
+2026-12-11 07:26:59.466476-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a586e0>
+
+2026-12-11 07:26:59.466648-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58780>
+
+2026-12-11 07:26:59.466816-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58820>
+
+2026-12-11 07:26:59.466985-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a588c0>
+
+2026-12-11 07:26:59.467158-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58b40>
+
+2026-12-11 07:26:59.467327-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58be0>
+
+2026-12-11 07:26:59.470062-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58c80>
+
+2026-12-11 07:26:59.470243-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58d20>
+
+2026-12-11 07:26:59.470415-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58fa0>
+
+2026-12-11 07:26:59.470580-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59040>
+
+2026-12-11 07:26:59.470746-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a590e0>
+
+2026-12-11 07:26:59.470912-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59360>
+
+2026-12-11 07:26:59.471080-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59400>
+
+2026-12-11 07:26:59.471250-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a594a0>
+
+2026-12-11 07:26:59.471415-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59720>
+
+2026-12-11 07:26:59.471586-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a597c0>
+
+2026-12-11 07:26:59.471754-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59860>
+
+2026-12-11 07:26:59.471921-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59ae0>
+
+2026-12-11 07:26:59.472085-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59b80>
+
+2026-12-11 07:26:59.472255-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59c20>
+
+2026-12-11 07:26:59.472487-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59d60>
+
+2026-12-11 07:26:59.472707-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59e00>
+
+2026-12-11 07:26:59.472892-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a080>
+
+2026-12-11 07:26:59.473094-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a300>
+
+2026-12-11 07:26:59.473298-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a580>
+
+2026-12-11 07:26:59.473478-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a800>
+
+2026-12-11 07:26:59.473678-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5aa80>
+
+2026-12-11 07:26:59.473850-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ad00>
+
+2026-12-11 07:26:59.474033-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5af80>
+
+2026-12-11 07:26:59.474246-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b200>
+
+2026-12-11 07:26:59.474457-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b340>
+
+2026-12-11 07:26:59.482310-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b3e0>
+
+2026-12-11 07:26:59.482546-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b480>
+
+2026-12-11 07:26:59.482738-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b520>
+
+2026-12-11 07:26:59.482919-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b700>
+
+2026-12-11 07:26:59.483100-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b7a0>
+
+2026-12-11 07:26:59.483283-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b840>
+
+2026-12-11 07:26:59.483468-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b8e0>
+
+2026-12-11 07:26:59.483664-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bac0>
+
+2026-12-11 07:26:59.483850-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bb60>
+
+2026-12-11 07:26:59.484015-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bc00>
+
+2026-12-11 07:26:59.484177-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bca0>
+
+2026-12-11 07:26:59.484335-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5be80>
+
+2026-12-11 07:26:59.484497-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a640a0>
+
+2026-12-11 07:26:59.484654-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a643c0>
+
+2026-12-11 07:26:59.484817-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a646e0>
+
+2026-12-11 07:26:59.484977-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a648c0>
+
+2026-12-11 07:26:59.604480-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbd40>
+
+2026-12-11 07:26:59.604674-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbde0>
+
+2026-12-11 07:26:59.609497-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106bbf20>
+
+2026-12-11 07:26:59.609697-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597dcc0>
+
+2026-12-11 07:26:59.618510-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e6c0>
+
+2026-12-11 07:26:59.618704-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597e8a0>
+
+2026-12-11 07:26:59.619827-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x10597ec60>
+
+2026-12-11 07:26:59.620017-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041c960>
+
+2026-12-11 07:26:59.633054-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041dea0>
+
+2026-12-11 07:26:59.633256-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x11041de00>
+
+2026-12-11 07:26:59.656411-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x1106b8280>
+
+2026-12-11 07:26:59.656611-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58000>
+
+2026-12-11 07:26:59.656785-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a580a0>
+
+2026-12-11 07:26:59.834376-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59ea0>
+
+2026-12-11 07:26:59.834573-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59f40>
+
+2026-12-11 07:26:59.834743-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59fe0>
+
+2026-12-11 07:26:59.835998-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a120>
+
+2026-12-11 07:26:59.836186-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a1c0>
+
+2026-12-11 07:26:59.836410-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a260>
+
+2026-12-11 07:26:59.837663-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a3a0>
+
+2026-12-11 07:26:59.837845-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a440>
+
+2026-12-11 07:26:59.838016-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a4e0>
+
+2026-12-11 07:26:59.839112-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a620>
+
+2026-12-11 07:26:59.839291-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a6c0>
+
+2026-12-11 07:26:59.839456-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a760>
+
+2026-12-11 07:26:59.840483-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a8a0>
+
+2026-12-11 07:26:59.840661-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a940>
+
+2026-12-11 07:26:59.840830-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5a9e0>
+
+2026-12-11 07:26:59.841959-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ab20>
+
+2026-12-11 07:26:59.842139-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5abc0>
+
+2026-12-11 07:26:59.842308-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ac60>
+
+2026-12-11 07:26:59.843331-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ada0>
+
+2026-12-11 07:26:59.843503-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ae40>
+
+2026-12-11 07:26:59.843668-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5aee0>
+
+2026-12-11 07:26:59.844841-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b020>
+
+2026-12-11 07:26:59.845031-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b0c0>
+
+2026-12-11 07:26:59.845204-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b160>
+
+2026-12-11 07:26:59.850656-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b5c0>
+
+2026-12-11 07:26:59.850851-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b660>
+
+2026-12-11 07:26:59.857323-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5b980>
+
+2026-12-11 07:26:59.857534-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5ba20>
+
+2026-12-11 07:26:59.863362-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bd40>
+
+2026-12-11 07:26:59.863545-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bde0>
+
+2026-12-11 07:26:59.864454-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a5bf20>
+
+2026-12-11 07:26:59.864634-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64000>
+
+2026-12-11 07:26:59.865818-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64140>
+
+2026-12-11 07:26:59.865997-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a641e0>
+
+2026-12-11 07:26:59.866163-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64280>
+
+2026-12-11 07:26:59.866336-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64320>
+
+2026-12-11 07:26:59.867522-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64460>
+
+2026-12-11 07:26:59.867702-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64500>
+
+2026-12-11 07:26:59.867937-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a645a0>
+
+2026-12-11 07:26:59.868537-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64640>
+
+2026-12-11 07:26:59.870445-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64780>
+
+2026-12-11 07:26:59.870671-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a64820>
+
+2026-12-11 07:26:59.907155-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58500>
+
+2026-12-11 07:26:59.907340-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a585a0>
+
+2026-12-11 07:26:59.908082-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58960>
+
+2026-12-11 07:26:59.908250-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58a00>
+
+2026-12-11 07:26:59.909006-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58dc0>
+
+2026-12-11 07:26:59.909183-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a58e60>
+
+2026-12-11 07:26:59.909940-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59180>
+
+2026-12-11 07:26:59.910109-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59220>
+
+2026-12-11 07:26:59.910828-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59540>
+
+2026-12-11 07:26:59.910995-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a595e0>
+
+2026-12-11 07:26:59.911685-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a59900>
+
+2026-12-11 07:26:59.911850-0500 [60318:3002248] [AXUIA] This child can't be serialized correctly: <SwiftUI.AccessibilityNode: 0x110a599a0>
+
+2026-12-11 07:27:00.777187-0500 [60318:3002248] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-11 07:27:09.659573-0500 [60318:3002248] [UILog] Called -[UIContextMenuInteraction updateVisibleMenuWithBlock:] while no context menu is visible. This won't do anything.
+
+2026-12-11 07:27:09.821528-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:09.821803-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:09.823776-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:09.824398-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:18.228553-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:18.229182-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:18.233249-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:18.233829-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:27:26.765259-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:27:26.765481-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:27:26.765516-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:27:27.848256-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:27:27.848360-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:02.996251-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:02.997926-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:02.999252-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:02.999466-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:08.431777-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:08.432025-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:08.434262-0500 [60318:3002248] [DebugAssertion] Decomposition of 'bounds' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:08.434484-0500 [60318:3002248] [DebugAssertion] Decomposition of 'position' was requested on layer (delegate UIViewInProcessLayerAnimationCoordinator) while a composite animation is already running on it. Enable decomposition for all
+animations running simultaneously on this layer.
+
+2026-12-11 07:28:30.938899-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:30.941016-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:30.941047-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:33.077361-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:33.077510-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:33.077630-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 07:28:33.077672-0500 [60318:3002248] [API] cannot add handler to 0 from 0 - dropping

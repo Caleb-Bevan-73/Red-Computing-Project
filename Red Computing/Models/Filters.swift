@@ -131,6 +131,7 @@ struct FilterFacet: Identifiable {
 struct FilterDefinition<Item> {
     enum Attribute {
         case choices(unit: FilterUnit?, value: (Item) -> FilterChoiceValue?)
+        case multipleChoices(unit: FilterUnit?, values: (Item) -> [FilterChoiceValue])
         case minimum(unit: FilterUnit, value: (Item) -> Double?)
         case flag(value: (Item) -> Bool)
     }
@@ -148,6 +149,10 @@ struct FilterDefinition<Item> {
             let values = Set(items.compactMap(extract)).sorted { $0.precedes($1, unit: unit, locale: locale) }
             return FilterFacet(id: id, title: title, control: .choices,
                 choices: values.map { FilterChoice(value: $0, title: $0.label(unit: unit, locale: locale)) }, unit: unit, explanation: explanation, maximum: nil)
+        case .multipleChoices(let unit, let extract):
+            let values = Set(items.flatMap(extract)).sorted { $0.precedes($1, unit: unit, locale: locale) }
+            return FilterFacet(id: id, title: title, control: .choices,
+                choices: values.map { FilterChoice(value: $0, title: $0.label(unit: unit, locale: locale)) }, unit: unit, explanation: explanation, maximum: nil)
         case .minimum(let unit, let extract):
             return FilterFacet(id: id, title: title, control: .minimum(unit), choices: [], unit: unit, explanation: explanation,
                 maximum: items.compactMap(extract).filter { $0.isFinite && $0 >= 0 }.max())
@@ -160,6 +165,9 @@ struct FilterDefinition<Item> {
         switch (attribute, criterion) {
         case (.choices(_, let extract), .choices(let selected)):
             return selected.isEmpty || extract(item).map(selected.contains) == true
+        case (.multipleChoices(_, let extract), .choices(let selected)):
+            // One CPU can support DDR4 and DDR5 on different motherboards.
+            return selected.isEmpty || extract(item).contains(where: selected.contains)
         // A selected minimum is a real requirement. Missing or non-finite source
         // values cannot satisfy it, even if their display label looks like a number.
         case (.minimum(_, let extract), .minimum(let minimum)):

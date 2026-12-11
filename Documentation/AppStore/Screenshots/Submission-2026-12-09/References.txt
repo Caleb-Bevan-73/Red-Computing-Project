@@ -1,0 +1,21 @@
+Screenshot layout recommendation — checked 2026-12-09
+
+Apple: Show your app in use with screenshots (Guideline 2.3.3)
+https://developer.apple.com/help/app-review/guideline-reference/2-3-3-screenshots/
+Apple permits messaging and visual overlays around real app-in-use screenshots, provided they do not obscure primary functionality or crowd out the app. These layouts keep a genuine app screenshot as the main image and place explanations outside it.
+
+Apple: App Store asset best practices
+https://developer.apple.com/app-store/asset-best-practices/
+Apple recommends clear focal points, legible concise text, current interface imagery, and a consistent style. The captions describe the actual visible features without awards, pricing, or unverifiable claims.
+
+Apple: Screenshot specifications
+https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/
+Accepted sizes used here: 1206x2622 and 1320x2868 iPhone; 2064x2752 iPad. RGB PNG, no alpha, and no more than ten images per size. The required-size summary and older iPhone table conflict; both medium and large iPhone canvas sets are provided. iPhone Duo requirements listed for April 2027 are not claimed satisfied by these sets.
+
+Developer community: fastlane frameit documentation
+https://docs.fastlane.tools/actions/frameit/
+https://docs.fastlane.tools/getting-started/ios/screenshots/
+This open-source app-release tool documents automatic framing of screenshots with custom backgrounds and text above or below them. It is a concrete developer-community example of the proposed workflow, not evidence that every developer uses it or that it guarantees approval or better sales. We used a standalone native AppKit renderer rather than installing fastlane.
+
+Engineering judgment
+The recommendation to use code instead of generative image editing is ours: deterministic cropping, proportional drawing, and native text rendering preserve the real interface and allow exact pixel dimensions and repeatable updates. Apple does not mandate this particular renderer, endorse these graphics, or guarantee their approval. User explicitly selected the recommended non-AI composition method on 2026-12-09.

@@ -1,0 +1,71 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 38068, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{-402.0, -874.0}, {1206.0, 2622.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+    Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+     Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+      Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+       Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+        NavigationBar, {{0.0, 78.0}, {402.0, 106.0}}, identifier: 'Share Build', hitPoint: {201.0, 131.0}
+         Other, {{316.3, 82.0}, {65.7, 36.0}}, hitPoint: {349.2, 100.0}
+          Other, {{316.3, 82.0}, {65.7, 36.0}}, hitPoint: {349.2, 100.0}
+           Button, {{316.3, 82.0}, {65.7, 36.0}}, label: 'Done', hitPoint: {349.2, 100.0}
+         StaticText, {{16.0, 135.7}, {179.7, 40.7}}, label: 'Share Build', hitPoint: {105.8, 156.0}
+        Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+         Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+          Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+           Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+            ScrollView, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+             Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+              Other, {{0.0, 62.0}, {402.0, 110.0}}, hitPoint: {201.0, 117.0}
+             Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+             Other, {{0.0, 184.0}, {402.0, 1295.3}}, hitPoint: {201.0, 529.0}
+              StaticText, {{44.0, 228.0}, {81.0, 20.3}}, label: 'Share title', hitPoint: {84.5, 238.2}
+              TextField, {{44.0, 275.3}, {314.0, 22.0}}, identifier: 'shareTitle', label: 'Share title', value: AM5 Gaming Build, hitPoint: {201.0, 286.3}
+               Other, {{44.0, 283.3}, {314.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {201.0, 288.8}
+                Other, {{47.0, 291.3}, {308.0, 3.0}}, hitPoint: {201.0, 292.8}
+              StaticText, {{44.0, 324.3}, {305.7, 38.0}}, label: 'This title changes the export only. Your local build is unchanged.', hitPoint: {196.8, 343.3}
+              Switch, {{44.0, 378.3}, {314.0, 42.3}}, label: 'Include manufacturer links in summary', value: 0, hitPoint: {201.0, 399.5}
+               StaticText, {{44.0, 378.3}, {205.0, 42.3}}, label: 'Include manufacturer links in summary', hitPoint: {146.5, 399.5}
+               Switch, {{297.0, 385.3}, {63.0, 28.0}}, value: 0, hitPoint: {328.5, 399.3}
+              Button, {{44.0, 436.7}, {176.0, 44.0}}, label: 'Share Summary', hitPoint: {132.0, 458.7}
+               StaticText, {{60.0, 448.7}, {146.0, 21.3}}, label: 'Share Summary', hitPoint: {133.0, 459.3}
+               Image, {{60.0, 448.7}, {15.0, 20.0}}, identifier: 'square.and.arrow.up', label: 'Share', hitPoint: {67.5, 458.7}
+              Button, {{44.0, 496.7}, {144.7, 44.0}}, label: 'Copy Summary', hitPoint: {116.3, 518.7}
+              Button, {{44.0, 556.7}, {207.0, 44.0}}, identifier: 'shareEditableBuild', label: 'Share Editable Build', hitPoint: {147.5, 578.7}
+               Image, {{60.0, 568.7}, {15.0, 20.0}}, identifier: 'square.and.arrow.up', label: 'Share', hitPoint: {67.5, 578.7}
+               StaticText, {{60.0, 568.7}, {177.0, 21.3}}, label: 'Share Editable Build', hitPoint: {148.5, 579.3}
+              StaticText, {{24.0, 640.7}, {185.0, 26.3}}, label: 'Summary preview', hitPoint: {116.5, 653.8}
+              StaticText, {{8.0, 671.0}, {386.0, 800.3}}, identifier: 'shareSummaryPreview', label: 'AM5 Gaming Build
+Shared from Red Computing
+
+Processor: Ryzen 5 7600
+Graphics card: Radeon RX 7800 XT
+Motherboard: ASUS TUF GAMING B650-PLUS WIFI
+Memory kit: Not selected
+Storage drive: Not selected
+Power supply: Not selected
+
+Outstanding compatibility checks
+Unknown: RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.
+Unknown: Storage: select a motherboard and drive to check interface and slot size.
+Unknown: Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation.
+Unknown: Motherboard power: select a board and PSU to check ATX and EPS connections.
+Unknown: Case dimensions, ATX motherboard/PSU mounting, GPU and cable clearance, CPU cooling, and front-panel connections are not checked. This is not a fully verified PC.
+
+This is not a fully verified PC. Confirm exact manuals, physical fit and cooling before ordering.
+Generated at Dec 9, 2026 at 03:41. This is the export time, not a specification-verification date.', hitPoint: {201.0, 772.5}
+             Other, {{369.0, 132.0}, {30.0, 680.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 472.0}
+              Other, {{396.0, 135.0}, {3.0, 361.3}}, hitPoint: {397.5, 315.7}
+             Other, {{369.0, 132.0}, {30.0, 680.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%, hitPoint: {384.0, 472.0}
+              Other, {{396.0, 135.0}, {3.0, 361.3}}, hitPoint: {397.5, 315.7}
+        Toolbar, {{0.0, 62.0}, {402.0, 812.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {201.0, 468.0}
+         Other, {{0.0, 62.0}, {402.0, 812.0}}, hitPoint: {201.0, 468.0}
+ Window, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+  Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}
+   Other, {{0.0, 0.0}, {402.0, 874.0}}, hitPoint: {201.0, 437.0}

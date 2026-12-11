@@ -1,0 +1,91 @@
+Attributes: Application, 0x116879040, pid: 25845, label: 'Red Computing'
+Element subtree:
+ →Application, 0x116879040, pid: 25845, label: 'Red Computing'
+    Window (Main), 0x116879a40, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x116cafc00, {{0.0, 0.0}, {390.0, 844.0}}
+      Other, 0x116a10140, {{0.0, 0.0}, {390.0, 844.0}}
+        Other, 0x116a12e40, {{0.0, 0.0}, {390.0, 844.0}}
+          Other, 0x116a12bc0, {{0.0, 0.0}, {390.0, 844.0}}
+            Other, 0x116a12d00, {{0.0, 0.0}, {390.0, 844.0}}
+              Other, 0x116fdb980, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x116fdad00, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x116fdae40, {{0.0, 0.0}, {390.0, 844.0}}
+                    Other, 0x116fdaf80, {{0.0, 0.0}, {390.0, 844.0}}
+                      Other, 0x116fdb0c0, {{0.0, 0.0}, {390.0, 844.0}}
+                        Other, 0x116fdb200, {{0.0, 0.0}, {390.0, 844.0}}
+                          Other, 0x116fdb340, {{0.0, 0.0}, {390.0, 844.0}}
+                            NavigationBar, 0x116fdb480, {{0.0, 47.0}, {390.0, 54.0}}, identifier: 'Buying parts new'
+                              Button, 0x116fdb5c0, {{16.0, 47.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Learn'
+                              StaticText, 0x116fdb700, {{112.0, 56.3}, {166.0, 25.3}}, label: 'Buying parts new'
+                            Other, 0x116fdb840, {{0.0, 0.0}, {390.0, 844.0}}
+                              Other, 0x116fdbac0, {{0.0, 0.0}, {390.0, 844.0}}
+                                Other, 0x116fdbc00, {{0.0, 0.0}, {390.0, 844.0}}
+                                  Other, 0x116fdbd40, {{0.0, 0.0}, {390.0, 844.0}}
+                                    CollectionView, 0x116fdbe80, {{0.0, 0.0}, {390.0, 844.0}}
+                                      Other, 0x116e3f840, {{-16.0, -1708.0}, {422.0, 4179.3}}
+                                      Cell, 0x116e3fac0, {{16.0, -20.0}, {358.0, 145.3}}
+                                        Other, 0x116e3fc00, {{16.0, -20.0}, {358.0, 145.3}}
+                                        Other, 0x116e3fd40, {{16.0, -20.0}, {358.0, 145.3}}
+                                          Other, 0x116e3fe80, {{16.0, -20.0}, {358.0, 145.3}}
+                                            Other, 0x115efdcc0, {{16.0, -20.0}, {358.0, 145.3}}
+                                              StaticText, 0x117164000, {{16.0, -20.0}, {358.0, 145.3}}, label: 'Shop smarter'
+                                      Other, 0x117164140, {{0.0, 0.0}, {390.0, 844.0}}
+                                        Other, 0x117164280, {{0.0, 0.0}, {390.0, 141.0}}
+                                        Other, 0x1171643c0, {{0.0, 711.0}, {390.0, 133.0}}
+                                      Other, 0x117164500, {{0.0, 0.0}, {390.0, 844.0}}
+                                        Other, 0x117164640, {{0.0, 0.0}, {390.0, 141.0}}
+                                        Other, 0x117164780, {{0.0, 711.0}, {390.0, 133.0}}
+                                      Cell, 0x1171648c0, {{16.0, 125.3}, {358.0, 638.0}}
+                                        Other, 0x117164a00, {{16.0, 125.3}, {358.0, 638.0}}
+                                          Other, 0x117164b40, {{16.0, 125.3}, {358.0, 638.0}}
+                                        Other, 0x117164c80, {{16.0, 125.3}, {358.0, 638.0}}
+                                          Other, 0x117164dc0, {{16.0, 125.3}, {358.0, 638.0}}
+                                            Other, 0x117164f00, {{16.0, 125.3}, {358.0, 638.0}}
+                                              Button, 0x117165040, {{16.0, 125.3}, {358.0, 638.0}}, label: 'Buying new: where your money goes, Warranty, returns, and total platform cost.'
+                                                StaticText, 0x117165180, {{36.0, 140.3}, {265.3, 311.3}}, label: 'Buying new: where your money goes'
+                                                Image, 0x1171652c0, {{323.7, 425.7}, {21.7, 37.3}}, identifier: 'chevron.forward'
+                                                StaticText, 0x117165400, {{36.0, 457.7}, {253.7, 290.7}}, label: 'Warranty, returns, and total platform cost.'
+                                      Other, 0x117165540, {{357.0, 101.0}, {30.0, 660.0}}, label: 'Vertical scroll bar, 2 pages', value: 84%
+                                        Other, 0x117165680, {{384.0, 184.3}, {3.0, 559.0}}
+                                      Other, 0x1171657c0, {{357.0, 101.0}, {30.0, 660.0}}, label: 'Vertical scroll bar, 2 pages', value: 84%
+                                        Other, 0x117165900, {{384.0, 184.3}, {3.0, 559.0}}
+                            Toolbar, 0x117165a40, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'Toolbar', label: 'Toolbar'
+                              Other, 0x117165b80, {{0.0, 0.0}, {390.0, 844.0}}
+                Other, 0x117165cc0, {{0.0, 0.0}, {390.0, 844.0}}
+                  Other, 0x117165e00, {{0.0, 761.0}, {390.0, 83.0}}
+                    Other, 0x117165f40, {{0.0, 0.0}, {390.0, 844.0}}
+                      TabBar, 0x117166080, {{0.0, 761.0}, {390.0, 83.0}}, label: 'Tab Bar'
+                        Other, 0x1171661c0, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x117166300, {{58.0, 761.0}, {94.0, 54.0}}
+                          Other, 0x117166440, {{58.0, 761.0}, {274.0, 62.0}}
+                            Button, 0x117166580, {{62.0, 765.0}, {94.0, 54.0}}, identifier: 'pc', label: 'My Builds'
+                              Image, 0x1171666c0, {{95.0, 771.3}, {28.3, 26.7}}, identifier: 'pc', label: 'PC desktop computer'
+                            Button, 0x117166800, {{148.0, 765.0}, {94.0, 54.0}}, identifier: 'chart.bar.xaxis', label: 'Compare'
+                              Image, 0x117166940, {{179.3, 772.3}, {31.7, 25.3}}, identifier: 'chart.bar.xaxis', label: 'Bar chart with an X axis'
+                            Button, 0x117166a80, {{234.0, 765.0}, {94.0, 54.0}}, identifier: 'books.vertical', label: 'Learn', Selected
+                              Image, 0x117166bc0, {{264.3, 770.0}, {33.3, 29.3}}, identifier: 'books.vertical.fill', label: 'Bookshelf'
+                          Other, 0x117166d00, {{58.0, 761.0}, {274.0, 62.0}}
+                          Other, 0x117166e40, {{234.0, 765.0}, {94.0, 54.0}}
+                            Other, 0x117166f80, {{234.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x1171670c0, {{234.0, 765.0}, {94.0, 54.0}}
+                              Other, 0x117167200, {{234.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x117167340, {{234.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x117167480, {{234.0, 765.0}, {94.0, 54.0}}
+                                    Other, 0x1171675c0, {{234.0, 765.0}, {94.0, 54.0}}
+                                  Other, 0x117167700, {{234.0, 765.0}, {94.0, 54.0}}
+                                Other, 0x117167840, {{234.0, 765.0}, {94.0, 54.0}}
+                    Other, 0x117167980, {{0.0, 761.0}, {390.0, 83.0}}
+                      Other, 0x117167ac0, {{0.0, 761.0}, {390.0, 83.0}}
+                        Other, 0x117167c00, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x117167d40, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x117167e80, {{0.0, 761.0}, {390.0, 83.0}}
+                              Other, 0x11716c000, {{0.0, 761.0}, {390.0, 83.0}}
+                          Other, 0x11716c140, {{0.0, 761.0}, {390.0, 83.0}}
+                            Other, 0x11716c280, {{0.0, 761.0}, {390.0, 83.0}}
+Path to element:
+ →Application, 0x116879040, pid: 25845, label: 'Red Computing'
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  Output: {
+    Application, 0x11716c3c0, pid: 25845, label: 'Red Computing'
+  }

@@ -1,0 +1,18 @@
+RESEARCH AND BASIS — 2026-12-10
+https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/
+Primary current guidance: purpose/business model/features, real tested devices/OS, external services/hardware and regional differences. Protected third-party content requires actual rights evidence; examples include licenses, signed contracts and permission correspondence. This directly supports collecting genuine evidence rather than composing a permission claim.
+https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information
+Version information/App Review information reference. Some dynamically served detail text was not retrievable in the current page. Do not claim an independently verified current attachment-size limit from this retrieval.
+https://developer.apple.com/app-store/review/guidelines/
+Accuracy/completeness, privacy policy and intellectual-property requirements. An optional review guide does not resolve these requirements.
+https://docs.fastlane.tools/actions/upload_to_app_store/
+Maintained developer tooling documentation explicitly lists PDF as a supported App Review attachment. Used only as format corroboration, not as authority for Apple approval or a current maximum file size. Current Connect UI remains the final check for upload acceptance.
+https://developer.apple.com/documentation/coregraphics/cgcontext/endpdfpage()
+Apple DocumentationSearch confirms paired PDF page lifecycle; native CoreGraphics/AppKit renderer and PDFKit reopening/preview used for this standalone artifact.
+
+PROJECT EVIDENCE
+PROJECT_HISTORY.txt; DOCUMENTATION_INDEX.txt; Documentation/PublicationOwnerSteps.txt; Documentation/AppStore/FinalSubmissionRunbook.txt; Documentation/AppStore/ContentRightsChecklist.txt; AppReviewNotes-Core/Expanded.en-US.2026-12-10.txt; Documentation/LearnCPU2026-12-10/Implementation.txt; Red Computing/Models/CPUDataNotice.txt; BuildTransferCodec.swift (XcodeRead).
+Existing recorded flows and source review support the guide. Current selected App Store Connect binary was not accessed. No new claims of final-suite passage, physical-device verification, license clearance, deployment or approval.
+
+EDITORIAL JUDGMENT
+One short walkthrough is proportionate to this offline planning/reference app. It explains likely reviewer questions: no PC connection, export/import, curated versus reference catalogs, normalized scores and estimates. Both build variants are prepared to prevent newer local functionality being advertised for an older submitted binary. No claim that attachments improve approval probability by a quantified amount.

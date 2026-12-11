@@ -46,6 +46,7 @@ struct ContentView: View {
                         }
                 }
                 .environment(\.tracksGuideNavigation, true)
+                .environment(\.guideNavigation, navigation)
             }
             Tab("Learn", systemImage: "books.vertical", value: WorkspaceTab.learn) {
                 NavigationStack {

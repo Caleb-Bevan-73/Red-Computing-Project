@@ -8,6 +8,12 @@ import Observation
 final class MyBuildsViewModel {
     private let store: any BuildStoring
     private let catalog: [Part]
+    let catalogNotice: String?
+    @ObservationIgnored private let catalogIndex: BuildCompatibility.CatalogIndex
+    @ObservationIgnored private let partsByKind: [PartKind: [Part]]
+    @ObservationIgnored private let quickParts: [PartKind: [Part]]
+    @ObservationIgnored private var optionConfiguration: BuildConfiguration?
+    @ObservationIgnored private var optionCache: [PartKind: [PartOption]] = [:]
     private var workspace = BuildWorkspace()
     // The disk commit ID detects outside writes; revisions track newer edits still in memory.
     private var commitID: UUID?
@@ -77,12 +83,19 @@ final class MyBuildsViewModel {
     private enum NamingAction { case save, copy, saveAndContinue }
 
     convenience init() {
-        self.init(store: BuildStore.live(), catalog: ComponentCatalog.parts)
+        self.init(store: BuildStore.live(), catalog: ComponentCatalog.parts, catalogNotice: ComponentCatalog.loadNotice)
     }
 
-    init(store: any BuildStoring, catalog: [Part]) {
+    init(store: any BuildStoring, catalog: [Part], catalogNotice: String? = nil) {
         self.store = store
         self.catalog = catalog
+        self.catalogNotice = catalogNotice
+        catalogIndex = BuildCompatibility.CatalogIndex(catalog)
+        let groups = Dictionary(grouping: catalog, by: \.kind)
+        partsByKind = groups
+        quickParts = groups.mapValues { parts in
+            parts.count <= 12 ? parts : Array(parts.filter(\.isQuickChoice).prefix(8))
+        }
         enqueue { await self.load(initial: true) }
     }
 
@@ -147,7 +160,7 @@ final class MyBuildsViewModel {
     var selectedComponentCount: Int { componentKinds.filter { !configuration[$0].isEmpty }.count }
 
     func selectedPart(for kind: PartKind) -> Part? {
-        catalog.first { $0.kind == kind && $0.id == configuration[kind] }
+        catalogIndex.part(kind, id: configuration[kind])
     }
 
     func unavailableSelection(for kind: PartKind) -> String? {
@@ -176,16 +189,38 @@ final class MyBuildsViewModel {
         BuildCompatibility.evaluate(configuration, catalog: catalog)
     }
 
-    func options(for kind: PartKind) -> [PartOption] {
-        catalog.filter { $0.kind == kind }.map { part in
-            PartOption(part: part, checks: BuildCompatibility.checks(for: part, in: configuration, catalog: catalog))
+    func option(for id: String, kind: PartKind) -> PartOption? {
+        guard let part = catalogIndex.part(kind, id: id) else { return nil }
+        return PartOption(part: part, checks: BuildCompatibility.checks(for: part, in: configuration, catalog: catalogIndex))
+    }
+
+    func optionCount(for kind: PartKind) -> Int { partsByKind[kind]?.count ?? 0 }
+
+    func quickOptions(for kind: PartKind) -> [PartOption] {
+        var parts = quickParts[kind] ?? []
+        if let selected = selectedPart(for: kind), !parts.contains(where: { $0.id == selected.id }) {
+            parts.append(selected)
         }
+        return parts.compactMap { option(for: $0.id, kind: kind) }
+    }
+
+    func options(for kind: PartKind) -> [PartOption] {
+        // Cache complete candidate checks by their real input; quick controls and
+        // selection validation never need to evaluate the whole expanded catalog.
+        if optionConfiguration != configuration {
+            optionCache = [:]
+            optionConfiguration = configuration
+        }
+        if let options = optionCache[kind] { return options }
+        let options = (partsByKind[kind] ?? []).compactMap { option(for: $0.id, kind: kind) }
+        optionCache[kind] = options
+        return options
     }
 
     func select(_ id: String, for kind: PartKind) {
         guard canEdit else { return }
         if !id.isEmpty {
-            guard let option = options(for: kind).first(where: { $0.id == id }) else {
+            guard let option = option(for: id, kind: kind) else {
                 validationMessage = "This component is unavailable. Your current selection has been kept."
                 return
             }

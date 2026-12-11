@@ -1,0 +1,63 @@
+{
+  "device": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D / iPhone17e / iOS27.2",
+  "namespace": "92897676-627C-438F-B64D-599C4369E7DE",
+  "pid": 60759,
+  "build": "BuildProject PASS 1.481s / BuildProject-Log-20261211-004507.txt",
+  "findings": [
+    "My Builds top and scrolled light/dark show abrupt horizontal cut at ScrollView boundaries y213 and y745. Card content clipped at these boundaries. No independent thick black line observed.",
+    "Compare tab navigation succeeded; actual dark top capture retains GPU comparison controls. No core feature modified."
+  ],
+  "limits": [
+    "No Learn/component-browser/landscape/AX5/tablet inspection in this bounded baseline.",
+    "Workspace InstallAndRun initially failed simulator connection; fresh direct session plus public simctl install/namespace launch succeeded.",
+    "Direct session returns applicationState NotRun because launch was external; hierarchy identifies Red Computing pid60759 and captures show running app."
+  ],
+  "cleanup": [
+    "Both device sessions closed.",
+    "Active Red Computing / Any iOS Device (arm64) restored.",
+    "Isolated simulator appearance restored from test dark to original light.",
+    "No source edits or tests; original working data not launched."
+  ],
+  "artifacts": [
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Light-Top-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_45_56_954-screenshot.png",
+      "sha256": "8627ccb8401cb6585861c657f38e4a0d41f699549fce5a4af874bf69bed6e948"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Light-Top-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_45_56_954-hierarchy.txt",
+      "sha256": "5b346d309458a33c804c97d4e7b6f1af51c78ec27d2709bbd1d89a9ea4b9c1a6"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Light-Scrolled-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_09_575-screenshot.png",
+      "sha256": "43a1501f30ee7b03f4555bed6831821ec6c182f4d23e5672e0d017e3745dae99"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Light-Scrolled-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_09_575-hierarchy.txt",
+      "sha256": "5b7213f9a0d28029b8b216bdc15502b81c704fdcc1562397a1d9d5c024b3fede"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Dark-Scrolled-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_26_490-screenshot.png",
+      "sha256": "f19606f8743e27db2a4bbaf458b694b0a89372bb5d237545ac8000d12f5c39a4"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/MyBuilds-Dark-Scrolled-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_26_490-hierarchy.txt",
+      "sha256": "5b7213f9a0d28029b8b216bdc15502b81c704fdcc1562397a1d9d5c024b3fede"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/Compare-Dark-Top-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_35_218-screenshot.png",
+      "sha256": "a6f7c27862b887eb2fc5699523cca333aefb6f71108d71d08213c4364d8adc3b"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualBaseline/Compare-Dark-Top-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Inspect Existing Isolated Build Visuals-00_46_35_218-hierarchy.txt",
+      "sha256": "4f4a6037916db09b224e1b92b987343bd563f01983fd36d180e3929df6f40659"
+    }
+  ]
+}

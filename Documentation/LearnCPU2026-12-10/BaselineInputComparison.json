@@ -1,0 +1,27 @@
+{
+  "baselineInputCount": 113,
+  "changed": [
+    "Red Computing/ViewModels/KnowledgeViewModel.swift",
+    "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+    "Red Computing/ViewModels/ComparisonViewModel.swift",
+    "Red Computing/Models/GuideArticle.swift",
+    "Red Computing/Models/WorkspaceNavigation.swift",
+    "Red Computing/Styling/WorkshopCardModifier.swift",
+    "Red Computing/Views/GuideDestinationView.swift",
+    "Red Computing/Views/GPULearningView.swift",
+    "Red Computing/Views/ComparisonView.swift",
+    "Red Computing/Views/ArticleDetailView.swift",
+    "Red Computing/Views/ContentView.swift",
+    "Red Computing/Views/KnowledgeView.swift",
+    "Red ComputingTests/ViewModelTests.swift",
+    "Red ComputingTests/NavigationTests.swift",
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+    "Red ComputingAccessibilityTests/NavigationUITests.swift",
+    "Red ComputingAccessibilityTests/SearchUITests.swift"
+  ],
+  "removed": [
+    "Red Computing/Models/DemoResult.swift"
+  ],
+  "projectSettingInputUnchanged": true,
+  "scope": "Compared final task source/resource/config inputs to task-start hashes; pre-existing version/project setting state retained."
+}

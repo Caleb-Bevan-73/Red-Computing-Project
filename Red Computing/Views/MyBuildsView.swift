@@ -45,6 +45,10 @@ struct MyBuildsView: View {
                                 BuildGuidanceCard(onboarding: onboarding, lesson: lesson).id("guidance")
                             }
                         }
+                        if let notice = viewModel.catalogNotice {
+                            Label(notice, systemImage: "exclamationmark.triangle")
+                                .font(.subheadline).workshopCard()
+                        }
                         SavedBuildsView(viewModel: viewModel, transfer: transfer, sectionFocus: $sectionFocus)
                         if let details = viewModel.retainedTransferDetails {
                             RetainedTransferDetailsView(details: details).workshopCard()
@@ -75,7 +79,7 @@ struct MyBuildsView: View {
                         VStack(alignment: .leading, spacing: 14) {
                             BuildSectionHeading(section: .resources, focus: $sectionFocus)
                             if viewModel.selectedParts.isEmpty {
-                                Label("Select components to unlock matching manufacturer resources.", systemImage: "link")
+                                Label("Select components to see their specifications and learning resources.", systemImage: "link")
                                     .foregroundStyle(WorkshopTheme.secondaryText)
                                     .workshopCard()
                             }
@@ -105,8 +109,12 @@ struct MyBuildsView: View {
                 }
             }
         }
-        .scrollEdgeEffectHidden()
-        .padding(.vertical, 16)
+        // Keep spacing inside the scrollable content rather than shrinking its
+        // viewport into a hard strip above the tab bar and below section controls.
+        .contentMargins(.vertical, 16, for: .scrollContent)
+        .scrollEdgeEffectStyle(.soft, for: .top)
+        // Keep actions legible as they approach the floating bottom tab bar.
+        .scrollEdgeEffectHidden(true, for: .bottom)
         .navigationTitle("My Builds")
         .fileImporter(isPresented: $transfer.showingFileImporter, allowedContentTypes: [.redBuild]) { result in
             switch result {

@@ -61,18 +61,21 @@ enum BuildCompatibility {
         let kinds: Set<PartKind> = [.cpu, .motherboard]
         guard let cpu, let board,
               case .cpu(let processor) = cpu.specifications,
-              case .motherboard(let motherboard) = board.specifications else {
+              case .motherboard(let motherboard) = board.specifications,
+              let cpuSocket = processor.socket, let boardSocket = motherboard.socket else {
             return check("cpu-board", kinds, .unknown, "CPU/motherboard: select both parts with documented specifications.")
         }
-        guard processor.socket == motherboard.socket else {
-            return check("cpu-board", kinds, .incompatible, "\(cpu.name) uses \(processor.socket); \(board.name) uses \(motherboard.socket). Remove or replace the conflicting part.")
+        guard cpuSocket == boardSocket else {
+            return check("cpu-board", kinds, .incompatible, "\(cpu.name) uses \(cpuSocket); \(board.name) uses \(boardSocket). Remove or replace the conflicting part.")
         }
+        // Socket compatibility and vendor-listed CPU support are separate evidence.
+        // A missing exact CPU entry is unknown, even if the socket names already match.
         guard let bios = motherboard.supportedCPUs[cpu.id] else {
             return check("cpu-board", kinds, .unknown, "Matching sockets are insufficient: exact CPU support on this \(motherboard.chipset) board has not been documented.")
         }
         switch bios {
         case .allVersions:
-            return check("cpu-board", kinds, .compatible, "CPU/motherboard: \(processor.socket) and \(motherboard.chipset); ASUS lists this exact CPU with all BIOS versions.")
+            return check("cpu-board", kinds, .compatible, "CPU/motherboard: \(cpuSocket) and \(motherboard.chipset); ASUS lists this exact CPU with all BIOS versions.")
         case .minimum(let version):
             return check("cpu-board", kinds, .conditional, "CPU/motherboard: exact CPU supported on \(motherboard.chipset) with BIOS \(version) or later. Installed BIOS is unknown. Confirm it and follow ASUS update instructions before assembly.")
         }
@@ -80,25 +83,41 @@ enum BuildCompatibility {
 
     private static func memory(cpu: Part?, board: Part?, ram: Part?) -> [CompatibilityCheck] {
         let kinds: Set<PartKind> = [.cpu, .motherboard, .ram]
-        guard let cpu, let board, let ram,
-              case .cpu(let processor) = cpu.specifications,
-              case .motherboard(let motherboard) = board.specifications,
-              case .ram(let kit) = ram.specifications else {
+        guard let ram, case .ram(let kit) = ram.specifications else {
             return [check("memory", kinds, .unknown, "RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.")]
         }
-        guard kit.generation == processor.memoryGeneration, kit.generation == motherboard.memoryGeneration else {
-            return [check("memory", kinds, .incompatible, "RAM generation does not match the CPU and motherboard. DDR4 and DDR5 are not interchangeable.")]
+        let processor: CPUSpecifications?
+        if let cpu, case .cpu(let value) = cpu.specifications { processor = value } else { processor = nil }
+        let motherboard: MotherboardSpecifications?
+        if let board, case .motherboard(let value) = board.specifications { motherboard = value } else { motherboard = nil }
+        // A missing part or limit must not hide a conflict already established by another part.
+        if processor?.memoryGenerations.map({ !$0.contains(kit.generation) }) == true
+            || motherboard?.memoryGeneration.map({ $0 != kit.generation }) == true {
+            return [check("memory", kinds, .incompatible, "RAM generation conflicts with the selected CPU or motherboard. DDR4 and DDR5 are not interchangeable.")]
         }
-        guard kit.modules > 0, kit.modules <= motherboard.memorySlots,
-              kit.capacityGB > 0, kit.capacityGB <= min(processor.maximumMemoryGB, motherboard.maximumMemoryGB) else {
+        let capacities = [processor?.maximumMemoryGB, motherboard?.maximumMemoryGB].compactMap { $0 }
+        if kit.modules <= 0 || kit.capacityGB <= 0
+            || motherboard?.memorySlots.map({ kit.modules > $0 }) == true
+            || capacities.contains(where: { kit.capacityGB > $0 }) {
             return [check("memory", kinds, .incompatible, "The RAM kit exceeds the available DIMM slots or CPU/motherboard capacity limit.")]
         }
-        let withinSpeed = kit.modules == 2 && kit.speed <= min(processor.twoModuleSpeed, motherboard.memorySpeed)
+        guard let processor, let motherboard else {
+            return [check("memory", kinds, .unknown, "RAM: select a CPU, motherboard, and memory kit to check generation, slots, and capacity.")]
+        }
+        let generations = [processor.memoryGeneration, motherboard.memoryGeneration].compactMap { $0 }
+        let qualification = check("memory-qualification", kinds, .unknown,
+            "Exact kit QVL qualification is unverified. \(kit.profile) is the kit’s advertised profile; this board advertises \(motherboard.memoryProfile). Basic compatibility does not guarantee profile timings or stability. Start with automatic defaults and verify the exact kit with the manufacturer.")
+        guard generations.count == 2, capacities.count == 2, let capacity = capacities.min(),
+              let slots = motherboard.memorySlots else {
+            return [check("memory", kinds, .unknown,
+                          "RAM: some CPU or motherboard generation, slot or capacity specifications are undocumented. Verify the exact parts before purchasing."), qualification]
+        }
+        let speeds = [processor.twoModuleSpeeds?[kit.generation], motherboard.memorySpeed].compactMap { $0 }
+        let withinSpeed = kit.modules == 2 && speeds.count == 2 && speeds.allSatisfy { kit.speed <= $0 }
         return [
             check("memory", kinds, withinSpeed ? .compatible : .conditional,
-                  "Basic RAM check: \(kit.modules) modules, \(kit.capacityGB) GB \(kit.generation); limit \(min(processor.maximumMemoryGB, motherboard.maximumMemoryGB)) GB, \(motherboard.memorySlots) slots. \(withinSpeed ? "4800 MT/s is within documented two-module speeds. Install in A2/B2." : "Speed for this module configuration needs manual verification.")"),
-            check("memory-qualification", kinds, .unknown,
-                  "Exact kit QVL qualification is unverified. \(kit.profile) is the kit’s advertised profile; this board advertises \(motherboard.memoryProfile). Basic compatibility does not guarantee profile timings or stability. Start with automatic defaults and verify the exact kit with the manufacturer.")
+                  "Basic RAM check: \(kit.modules) modules, \(kit.capacityGB) GB \(kit.generation); limit \(capacity) GB, \(slots) slots. \(withinSpeed ? "\(kit.speed) MT/s is within documented two-module speeds. Check the manual for DIMM placement." : "Speed for this module configuration needs manual verification.")"),
+            qualification
         ]
     }
 
@@ -119,55 +138,86 @@ enum BuildCompatibility {
 
     private static func graphics(cpu: Part?, board: Part?, gpu: Part?) -> CompatibilityCheck {
         let kinds: Set<PartKind> = [.cpu, .motherboard, .gpu]
+        // Slot type is independent of missing CPU/BIOS evidence.
+        if let board, let gpu, case .motherboard(let motherboard) = board.specifications,
+           case .gpu(let graphics) = gpu.specifications,
+           let boardInterface = motherboard.gpuInterface, let gpuInterface = graphics.interface,
+           boardInterface != gpuInterface {
+            return check("graphics-slot", kinds, .incompatible,
+                         "This GPU uses \(gpuInterface); the documented motherboard connection is \(boardInterface). Choose a matching slot.")
+        }
         guard let cpu, let board, let gpu,
               case .motherboard(let motherboard) = board.specifications,
               case .gpu(let graphics) = gpu.specifications,
-              motherboard.supportedCPUs[cpu.id] != nil else {
+              motherboard.supportedCPUs[cpu.id] != nil,
+              let gpuInterface = graphics.interface else {
             return check("graphics-slot", kinds, .unknown, "GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.")
         }
-        guard motherboard.gpuSlotLanes >= graphics.pcieLanes else {
+        guard gpuInterface == "PCIe" else {
+            return check("graphics-slot", kinds, .incompatible, "This GPU uses \(gpuInterface); the documented primary motherboard slot is PCIe. Choose a matching connection.")
+        }
+        guard let gpuLanes = graphics.pcieLanes, let gpuGeneration = graphics.pcieGeneration,
+              let boardLanes = motherboard.gpuSlotLanes, let boardGeneration = motherboard.gpuSlotGeneration else {
+            return check("graphics-slot", kinds, .unknown, "GPU interface: requires a documented CPU/motherboard pairing and GPU specifications.")
+        }
+        guard boardLanes >= gpuLanes else {
             return check("graphics-slot", kinds, .conditional, "The documented slot has fewer lanes than the GPU. Verify reduced-bandwidth operation.")
         }
         return check("graphics-slot", kinds, .compatible,
-                     "GPU interface: PCIe \(graphics.pcieGeneration).0 x\(graphics.pcieLanes) works in the primary PCIe \(motherboard.gpuSlotGeneration).0 x\(motherboard.gpuSlotLanes) slot, negotiating the lower generation. Physical card fit remains unchecked.")
+                     "GPU interface: PCIe \(gpuGeneration).0 x\(gpuLanes) works in the primary PCIe \(boardGeneration).0 x\(boardLanes) slot, negotiating the lower generation. Physical card fit, firmware and driver support remain unchecked.")
     }
 
     private static func power(cpu: Part?, gpu: Part?, board: Part?, psu: Part?) -> [CompatibilityCheck] {
         var result: [CompatibilityCheck] = []
         let powerKinds: Set<PartKind> = [.cpu, .gpu, .psu]
-        if let cpu, let gpu, let psu,
-           case .cpu(let processor) = cpu.specifications,
-           case .gpu(let graphics) = gpu.specifications,
-           case .psu(let supply) = psu.specifications {
-            // Planning policy, not a manufacturer measurement: 100 W for board, one kit,
-            // one drive, fans and USB, plus 25% reserve. Never undercut GPU PSU guidance.
-            // This is integer ceiling arithmetic: add 99 before dividing by 100 so a
-            // fractional watt in the positive 125% planning budget rounds up rather than down.
-            let estimated = ((processor.powerBudgetWatts + graphics.boardPowerWatts + 100) * 125 + 99) / 100
-            let target = max(estimated, graphics.recommendedPSUWatts)
-            let meetsGuidance = supply.watts >= graphics.recommendedPSUWatts
-                && (graphics.minimum12VAmps == 0 || supply.twelveVoltAmps > graphics.minimum12VAmps)
-            // Meeting documented watt/current guidance is still conditional, not full
-            // verification. The separate planning target and exact hardware assumptions remain visible.
-            result.append(check("power-budget", powerKinds, meetsGuidance ? .conditional : .incompatible,
-                                "\(supply.watts) W PSU; planning target \(target) W. GPU guidance: at least \(graphics.recommendedPSUWatts) W\(graphics.minimum12VAmps > 0 ? " and >54 A on +12 V" : ""). Estimate: (\(processor.powerBudgetWatts) W CPU + \(graphics.boardPowerWatts) W GPU + 100 W other parts) × 1.25, rounded up, or GPU guidance if higher. \(processor.powerBudgetNote) \(supply.watts < target ? "Below the planning target; choose more capacity." : "Meets the planning target.") Reference GPU specifications only; partner cards, extra devices and tuning require a fresh check."))
-            let native = graphics.supports16PinCable && supply.native16PinWatts >= 300
-            // Native 16-pin and the documented 8-pin cable path are alternatives.
-            // The following check accepts either path rather than requiring both at once.
-            let eightPin = supply.eightPinGPUConnectors >= graphics.eightPinConnectors
+        if let gpu, let psu, case .gpu(let graphics) = gpu.specifications,
+           case .psu(let supply) = psu.specifications,
+           let guidance = graphics.recommendedPSUWatts, let minimumAmps = graphics.minimum12VAmps {
+            var target: Int?
+            if let cpu, case .cpu(let processor) = cpu.specifications,
+               let cpuWatts = processor.powerBudgetWatts, let gpuWatts = graphics.boardPowerWatts {
+                // Planning allowance, not measured consumption: 100 W for other parts,
+                // plus 25% reserve, rounded up. Never undercut manufacturer PSU guidance.
+                target = max(((cpuWatts + gpuWatts + 100) * 125 + 99) / 100, guidance)
+            }
+            let meetsGuidance = supply.watts >= guidance
+                && (minimumAmps == 0 || supply.twelveVoltAmps > minimumAmps)
+            let planning: String
+            if let target, let cpu, case .cpu(let processor) = cpu.specifications,
+               let cpuWatts = processor.powerBudgetWatts, let gpuWatts = graphics.boardPowerWatts {
+                planning = "Planning target \(target) W. Estimate: (\(cpuWatts) W CPU + \(gpuWatts) W GPU + 100 W other parts) × 1.25, rounded up, or GPU guidance if higher. \(processor.powerBudgetNote) \(supply.watts < target ? "Below the planning target; choose more capacity." : "Meets the planning target.")"
+            } else {
+                planning = "CPU/GPU planning-power inputs are incomplete; a complete build recommendation is unknown."
+            }
+            result.append(check("power-budget", powerKinds,
+                                !meetsGuidance ? .incompatible : (target == nil ? .unknown : .conditional),
+                                "\(supply.watts) W PSU; GPU guidance: at least \(guidance) W\(minimumAmps > 0 ? " and >\(minimumAmps.formatted()) A on +12 V" : ""). \(planning) Reference specifications only; exact partner cards, additional devices and tuning require a fresh check."))
+        } else {
+            result.append(check("power-budget", powerKinds, .unknown,
+                                "Power budget: CPU/GPU manufacturer guidance or PSU specifications are missing. No complete power recommendation is confirmed."))
+        }
+        // Cable evidence is independent of the CPU's planning allowance.
+        if let gpu, let psu, case .gpu(let graphics) = gpu.specifications,
+           case .psu(let supply) = psu.specifications,
+           let supports16Pin = graphics.supports16PinCable, let connectors = graphics.eightPinConnectors {
+            let native = supports16Pin && graphics.required16PinWatts.map { supply.native16PinWatts >= $0 } == true
+            let eightPin = (connectors > 0 || !supports16Pin) && supply.eightPinGPUConnectors >= connectors
             result.append(check("gpu-power", [.gpu, .psu], native || eightPin ? .conditional : .incompatible,
                                 native
-                                ? "GPU power: use the supplied native 600 W 12V-2x6 cable for the reference RTX 4070 SUPER’s 16-pin input; fully seat it. Confirm the exact partner card connector."
-                                : "GPU power: needs \(graphics.eightPinConnectors) PCIe 8-pin connectors; supply path provides \(supply.eightPinGPUConnectors). For these RMe units use the included PSU-side 12V-2x6 to dual GPU-side 6+2 cable. Never substitute EPS cables. Confirm the exact card."))
+                                ? "GPU power: use the supplied native \(supply.native16PinWatts) W 16-pin cable for \(gpu.name); fully seat it. Confirm the exact card and cable rating."
+                                : "GPU power: documented alternative needs \(connectors) PCIe 8-pin connectors; supply path provides \(supply.eightPinGPUConnectors). Use only matching PSU cables, never EPS cables. Confirm the exact card and independent cable requirements."))
         } else {
-            result.append(check("power-budget", powerKinds, .unknown, "Power budget and GPU cables: select a CPU, GPU and PSU with documented specifications. An incomplete build has no confirmed power recommendation."))
+            result.append(check("gpu-power", [.gpu, .psu], .unknown,
+                                "GPU power connections are undocumented. Verify the exact card, connector count and cable rating."))
         }
         if let board, let psu,
            case .motherboard(let motherboard) = board.specifications,
-           case .psu(let supply) = psu.specifications {
-            let enough = supply.atx24PinConnectors >= 1 && supply.epsConnectors >= motherboard.epsConnectors
-            result.append(check("board-power", [.motherboard, .psu], enough ? .compatible : .incompatible,
-                                "Motherboard power: \(motherboard.powerConnectionNote) PSU provides \(supply.atx24PinConnectors) ATX and \(supply.epsConnectors) EPS cables; GPU power uses a separate PSU port."))
+           case .psu(let supply) = psu.specifications, let eps = motherboard.epsConnectors {
+            let enough = supply.atx24PinConnectors >= 1 && supply.epsConnectors >= eps
+            let independent = supply.independentEPSCables.map { $0 >= eps } == true
+            let status: CompatibilityStatus = !enough ? .incompatible : (independent ? .compatible : .conditional)
+            result.append(check("board-power", [.motherboard, .psu], status,
+                                "Motherboard power: \(motherboard.powerConnectionNote) PSU provides \(supply.atx24PinConnectors) ATX and \(supply.epsConnectors) EPS connectors. \(independent ? "Independent EPS cable count meets this documented path." : "Two connector ends may share a pigtail cable. Independent EPS cable coverage is not confirmed; check the exact motherboard, CPU power limits and PSU instructions.") GPU power uses a separate PSU port."))
         } else {
             result.append(check("board-power", [.motherboard, .psu], .unknown, "Motherboard power: select a board and PSU to check ATX and EPS connections."))
         }

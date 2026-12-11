@@ -1,0 +1,2321 @@
+Test Red ComputingTests
+  ◇ Test returningEmptyAndFailedLoadingNeverAutoPresent() started.
+  ◇ Suite ViewModelTests started.
+  ◇ Test saveAndContinueIsNotGuidedCompletion() started.
+  ◇ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() started.
+  ◇ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() started.
+  ◇ Test unavailableLessonsAndSettingsFailureStayUsable() started.
+  ◇ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() started.
+  ◇ Test bundledMediaAndArtworkArePresentAndPlayable() started.
+  ◇ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() started.
+  ◇ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() started.
+  ◇ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() started.
+  ◇ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() started.
+  ◇ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() started.
+  ◇ Test settingsRoundTripAndCorruptionDoNotForceBranding() started.
+  ◇ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() started.
+  ◇ Test stableDestinationsAndEveryTermHasAnIndividualPage() started.
+  ◇ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() started.
+  ◇ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() started.
+  ◇ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() started.
+  ◇ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() started.
+  ◇ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() started.
+  ◇ Test interruptedMigrationIsRepeatable(failure:) started.
+  ◇ Test topicsAreCompactCompleteAndSearchReachesAllProse() started.
+  ◇ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() started.
+  ◇ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() started.
+  ◇ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() started.
+  ◇ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() started.
+  ◇ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() started.
+  ◇ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() started.
+  ◇ Test futureManifestAndRecoveryAreNeverOverwritten() started.
+  ◇ Test establishedMissingPrimaryNeverReimportsLegacy() started.
+  ◇ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() started.
+  ◇ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() started.
+  ◇ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() started.
+  ◇ Test acceptedRetentionReservesRoomForKnownCategoryEdits() started.
+  ◇ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() started.
+  ◇ Test backupWarningForAnOlderValidBackupSurvivesReload() started.
+  ◇ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() started.
+  ◇ Test parserLimitsBytesDepthStringsAndNumericPrecision() started.
+  ◇ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() started.
+  ◇ Test committedWorkspaceSurvivesBackupFailureAndRepair() started.
+  ◇ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() started.
+  ◇ Test completedJournalCannotResurrectStaleInitialWorkspace() started.
+  ◇ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() started.
+  ◇ Test primaryReadFailureIsNotANewInstallation() started.
+  ◇ Test denseExtensionsLeaveRoomForNormalSelections() started.
+  ◇ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() started.
+  ◇ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() started.
+  ◇ Test backupWarningStillReportsSuccessfulIndependentImport() started.
+  ◇ Test invalidRecoveryStructureCannotReplaceGoodRecovery() started.
+  ◇ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() started.
+  ◇ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() started.
+  ◇ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() started.
+  ◇ Test pendingJournalWinsOverChangedLegacyData() started.
+  ◇ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() started.
+  ◇ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() started.
+  ◇ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() started.
+  ◇ Test incomingPreviewUsesTheWorkspaceCatalog() started.
+  ◇ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() started.
+  ◇ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() started.
+  ◇ Test searchMinimumAndHiddenSelectionNeverChangeChart() started.
+  ◇ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() started.
+  ◇ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() started.
+  ◇ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() started.
+  ◇ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() started.
+  ◇ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() started.
+  ◇ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() started.
+  ◇ Test incompleteAndUnknownPartsDoNotPassChecks() started.
+  ◇ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() started.
+  ◇ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() started.
+  ◇ Test selectionReplacementRemovalAndConflictRecovery() started.
+  ◇ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() started.
+  ◇ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() started.
+  ◇ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() started.
+  ◇ Test exactCPUAndBIOSSupportAreDistinguished() started.
+  ◇ Test enhancedResultsAreMeasuredIndependently() started.
+  ◇ Test storageConnectionsAndPowerRequirementsAreChecked() started.
+  ◇ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() started.
+  ◇ Test minimumValuesRemainSpecificToTheirStudyAndUnit() started.
+  ◇ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() started.
+  ◇ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() started.
+  ◇ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() started.
+  ◇ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() started.
+  ◇ Test searchResetAndHiddenSelectionStayConsistent() started.
+  ◇ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() started.
+  ◇ Test verifiedRadeonScoresPreserveSourceRanking() started.
+  ◇ Test navigationSymbolsResolveInSupportedRuntime() started.
+  ◇ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() started.
+  ◇ Test rankingsFollowResolutionAndNeverUseMissingAsZero() started.
+  ◇ Test activePresentationRejectsRequestWithoutDeferredNavigation() started.
+  ◇ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() started.
+  ◇ Test overlapping5090VariantsHaveSeparateSelectablePositions() started.
+  ◇ Test currentChartRetainsOlderGenerations() started.
+  ◇ Test bundledCatalogLoadsAndPreservesVariants() started.
+  ◇ Test allCategoryCombinationsHaveExplicitSemantics() started.
+  ◇ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() started.
+  ◇ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() started.
+  ◇ Test invalidSQLiteIsRejected() started.
+  ◇ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() started.
+  ◇ Test emptySourcesAreDistinctFromNoMatches() started.
+  ◇ Test untestedMultiFrameGenerationCombinationsStayMissing() started.
+  ◇ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() started.
+  ◇ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() started.
+  ◇ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() started.
+  ◇ Test relevanceIsSmallStableAndRestoresSourceOrder() started.
+  ◇ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() started.
+  ◇ Test literalNormalizationAndPunctuationAcrossLocales() started.
+  ◇ Test retainedForeignReferencesRemainDiscoverableAsUnverified() started.
+  ◇ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() started.
+  ◇ Test desktopDefaultsAndReferenceSelectionAreStable() started.
+  ◇ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() started.
+  ◇ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() started.
+  ◇ Test hiddenSelectionIsRetainedUntilExplicitRemoval() started.
+  ◇ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() started.
+  ◇ Test representativeSearchWorkloads() started.
+  ◇ Test purePredicatesORANDInclusiveAndUnknown() started.
+  ◇ Test syntheticFutureDescriptorUsesTheSameMatcher() started.
+  ◇ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() started.
+  ◇ Test unknownValuesVisibleUntilSpecRequirementIsActive() started.
+  ◇ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() started.
+  ◇ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() started.
+  ◇ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() started.
+  ◇ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() started.
+  ◇ Test learnCategoryTermsReplacementAndLocaleInvalidation() started.
+  ◇ Test unitsAndRealDescriptorsAreExplicit() started.
+  ◇ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() started.
+  ◇ Test missingResourceAndMalformedContentHaveAnExplicitFallback() started.
+  ◇ Test learnCategorySearchResetAndSourceRefresh() started.
+  ◇ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() started.
+  ◇ Test minimumParsingLocaleAndInvalidInput() started.
+  ◇ Test everyOverlappingPointCanBeSelected() started.
+  ◇ Test psuMinimumIsInclusiveAndNotPlanningPower() started.
+  ◇ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() started.
+  ◇ Test benchmarkThresholdResolutionTiesChartAndHighlight() started.
+  ◇ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() started.
+  ◇ Test largerCombinedFilterWorkload() started.
+  ◇ Test pendingModalDecisionsAreNotRestored() started.
+  ◇ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() started.
+  ◇ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() started.
+  ◇ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() started.
+  ◇ Test case passing 1 argument failure → "manifest.json" to interruptedMigrationIsRepeatable(failure:) started.
+  ◇ Test case passing 1 argument failure → "workspace.json" to interruptedMigrationIsRepeatable(failure:) started.
+  ◇ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() started.
+  ◇ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() started.
+  ◇ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+  ◇ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() started.
+  ◇ Test case passing 1 argument failure → "migration.json" to interruptedMigrationIsRepeatable(failure:) started.
+  ◇ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() started.
+  ◇ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() started.
+  ◇ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() started.
+  ◇ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() started.
+  ◇ Test emptyLibraryIsDistinctFromNoSearchMatches() started.
+  ◇ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() started.
+  ◇ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() started.
+  ◇ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() started.
+  ◇ Test failedRecoveryCommitDoesNotDropEitherAlternative() started.
+  ◇ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() started.
+  ◇ Test alternativesRemainUntilExplicitSuccessfulRemoval() started.
+  ◇ Test retryWithoutScratchRestoresFullStoredWorkspace() started.
+  ◇ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() started.
+  ◇ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() started.
+  ◇ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() started.
+  ◇ Test largeCatalogWorkloadSeparatesPreparationFromTyping() started.
+  ◇ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() started.
+  ◇ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() started.
+  ◇ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() started.
+  ◇ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() started.
+  ◇ Test localStoreRoundTripMigrationAndCorruption() started.
+  ◇ Test unnamedSaveFailureAndLoadFailurePreserveWork() started.
+  ◇ Test saveFailuresNeverSwitchOrMutateSavedBuilds() started.
+  ◇ Test knowledgeSearchAndArticleNavigationRemainConsistent() started.
+  ◇ Test namingAndSwitchCancellationPreserveWork() started.
+  ◇ Test componentResourcesPreserveManufacturerAndGuideDestinations() started.
+  ◇ Test operationFeedbackReportsOnlyCompletedActions() started.
+  ◇ Test comparisonKeepsGPUStateWhenSwitchingCategories() started.
+  ◇ Test case passing 1 argument primaryUnavailable → true to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+  ◇ Test case passing 1 argument primaryUnavailable → false to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+  ◇ Test failedOpenPreservesDraft() started.
+  ◇ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() started.
+  
+  2026-12-11 05:07:28.327709-0500 [19768:2628183] <<< FFR_Common >>> signalled err=-12848 at <>:4132
+  ✔ Test bundledMediaAndArtworkArePresentAndPlayable() passed after 0.586 seconds.
+  ✔ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() passed after 0.670 seconds.
+  ✔ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() passed after 0.680 seconds.
+  ✔ Test unavailableLessonsAndSettingsFailureStayUsable() passed after 0.738 seconds.
+  ✔ Test missingCorruptMediaAndPlaybackCleanup() passed after 0.801 seconds.
+  ✔ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() passed after 0.802 seconds.
+  ✔ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() passed after 0.827 seconds.
+  ✔ Test primaryReadFailureIsNotANewInstallation() passed after 0.968 seconds.
+  ✔ Test emptySourcesAreDistinctFromNoMatches() passed after 5.296 seconds.
+  ✔ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() passed after 6.491 seconds.
+  ✔ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() passed after 6.492 seconds.
+  SEARCH_WORKLOAD current_items=64 preparation_ms=6.745291670085862 queries=300 total_query_ms=94.75720832415391
+  SEARCH_WORKLOAD articles=5000 body_characters=240 preparation_ms=213.4539166727336 queries=25 total_query_ms=647.5413750013104
+  SEARCH_WORKLOAD saved_builds=1000 preparation_ms=29.069791664369404 queries=1 query_ms=2.092416674713604
+  ✔ Test unknownValuesVisibleUntilSpecRequirementIsActive() passed after 8.059 seconds.
+  ✔ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() passed after 8.086 seconds.
+  ✔ Test psuMinimumIsInclusiveAndNotPlanningPower() passed after 8.158 seconds.
+  ✔ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() passed after 8.164 seconds.
+  ✔ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() passed after 8.170 seconds.
+  ✔ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() passed after 8.169 seconds.
+  FILTER_WORKLOAD items=5000 queries=40 preparation_ms=81.74795833474491 combined_query_ms=515.4564583208412 checksum=50010
+  Expanded GPU: preparation=0.06638825 seconds, 100 queries=0.653902666 seconds, compatibility evaluations=816
+  ✔ Test largeCatalogWorkloadSeparatesPreparationFromTyping() passed after 12.381 seconds.
+  ✔ Test stableDestinationsAndEveryTermHasAnIndividualPage() passed after 12.785 seconds.
+  ✔ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() passed after 12.785 seconds.
+  ✔ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() passed after 12.785 seconds.
+  ✔ Test settingsRoundTripAndCorruptionDoNotForceBranding() passed after 12.785 seconds.
+  ✔ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() passed after 12.787 seconds.
+  ✔ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() passed after 12.791 seconds.
+  ✔ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() passed after 12.791 seconds.
+  ✔ Test parserLimitsBytesDepthStringsAndNumericPrecision() passed after 12.790 seconds.
+  ✔ Test acceptedRetentionReservesRoomForKnownCategoryEdits() passed after 12.790 seconds.
+  ✔ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() passed after 12.790 seconds.
+  ✔ Test invalidRecoveryStructureCannotReplaceGoodRecovery() passed after 12.790 seconds.
+  ✔ Test topicsAreCompactCompleteAndSearchReachesAllProse() passed after 12.793 seconds.
+  ✔ Suite LearningLibraryTests passed after 12.796 seconds.
+  ✔ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() passed after 12.792 seconds.
+  ✔ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() passed after 12.791 seconds.
+  ✔ Test completedJournalCannotResurrectStaleInitialWorkspace() passed after 12.792 seconds.
+  ✔ Test denseExtensionsLeaveRoomForNormalSelections() passed after 12.794 seconds.
+  ✔ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() passed after 12.794 seconds.
+  ✔ Test pendingJournalWinsOverChangedLegacyData() passed after 12.794 seconds.
+  ✔ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() passed after 12.793 seconds.
+  ✔ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() passed after 12.793 seconds.
+  ✔ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() passed after 12.793 seconds.
+  ✔ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() passed after 12.793 seconds.
+  ✔ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() passed after 12.793 seconds.
+  ✔ Test incompleteAndUnknownPartsDoNotPassChecks() passed after 12.796 seconds.
+  ✔ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() passed after 12.799 seconds.
+  ✔ Test searchMinimumAndHiddenSelectionNeverChangeChart() passed after 12.797 seconds.
+  ✔ Test storageConnectionsAndPowerRequirementsAreChecked() passed after 12.796 seconds.
+  ✔ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() passed after 12.797 seconds.
+  ✔ Test exactCPUAndBIOSSupportAreDistinguished() passed after 12.797 seconds.
+  ✔ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() passed after 12.796 seconds.
+  ✔ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() passed after 12.796 seconds.
+  ✔ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() passed after 12.797 seconds.
+  ✔ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() passed after 12.796 seconds.
+  ✔ Test activePresentationRejectsRequestWithoutDeferredNavigation() passed after 12.798 seconds.
+  ✔ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() passed after 12.796 seconds.
+  ✔ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() passed after 12.798 seconds.
+  ✔ Test rankingsFollowResolutionAndNeverUseMissingAsZero() passed after 12.797 seconds.
+  ✔ Test verifiedRadeonScoresPreserveSourceRanking() passed after 12.797 seconds.
+  ✔ Test navigationSymbolsResolveInSupportedRuntime() passed after 12.798 seconds.
+  ✔ Test overlapping5090VariantsHaveSeparateSelectablePositions() passed after 12.797 seconds.
+  ✔ Test invalidSQLiteIsRejected() passed after 12.796 seconds.
+  ✔ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() passed after 12.796 seconds.
+  ✔ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() passed after 12.796 seconds.
+  ✔ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() passed after 12.797 seconds.
+  ✔ Test bundledCatalogLoadsAndPreservesVariants() passed after 12.797 seconds.
+  ✔ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() passed after 12.797 seconds.
+  ✔ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() passed after 12.797 seconds.
+  ✔ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() passed after 12.797 seconds.
+  ✔ Test relevanceIsSmallStableAndRestoresSourceOrder() passed after 12.796 seconds.
+  ✔ Test minimumValuesRemainSpecificToTheirStudyAndUnit() passed after 12.799 seconds.
+  ✔ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() passed after 12.800 seconds.
+  ✔ Test allCategoryCombinationsHaveExplicitSemantics() passed after 12.797 seconds.
+  ✔ Test untestedMultiFrameGenerationCombinationsStayMissing() passed after 12.800 seconds.
+  ✔ Test literalNormalizationAndPunctuationAcrossLocales() passed after 12.800 seconds.
+  ✔ Test syntheticFutureDescriptorUsesTheSameMatcher() passed after 12.800 seconds.
+  ✔ Test representativeSearchWorkloads() passed after 12.800 seconds.
+  ✔ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() passed after 12.800 seconds.
+  ✔ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() passed after 12.799 seconds.
+  ✔ Test purePredicatesORANDInclusiveAndUnknown() passed after 12.800 seconds.
+  ✔ Test currentChartRetainsOlderGenerations() passed after 12.801 seconds.
+  ✔ Test retainedForeignReferencesRemainDiscoverableAsUnverified() passed after 12.800 seconds.
+  ✔ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() passed after 12.800 seconds.
+  ✔ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() passed after 12.800 seconds.
+  ✔ Test learnCategoryTermsReplacementAndLocaleInvalidation() passed after 12.800 seconds.
+  ✔ Test desktopDefaultsAndReferenceSelectionAreStable() passed after 12.800 seconds.
+  ✔ Test missingResourceAndMalformedContentHaveAnExplicitFallback() passed after 12.800 seconds.
+  ✔ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() passed after 12.800 seconds.
+  ✔ Test learnCategorySearchResetAndSourceRefresh() passed after 12.800 seconds.
+  ✔ Test benchmarkThresholdResolutionTiesChartAndHighlight() passed after 12.800 seconds.
+  ✔ Test largerCombinedFilterWorkload() passed after 12.800 seconds.
+  ✔ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() passed after 12.803 seconds.
+  ✔ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() passed after 12.800 seconds.
+  ✔ Test enhancedResultsAreMeasuredIndependently() passed after 12.804 seconds.
+  ✔ Test unitsAndRealDescriptorsAreExplicit() passed after 12.801 seconds.
+  ✔ Test everyOverlappingPointCanBeSelected() passed after 12.800 seconds.
+  ✔ Test minimumParsingLocaleAndInvalidInput() passed after 12.801 seconds.
+  ✔ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() passed after 12.798 seconds.
+  ✔ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() passed after 12.798 seconds.
+  ✔ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() passed after 12.798 seconds.
+  ✔ Test componentResourcesPreserveManufacturerAndGuideDestinations() passed after 12.800 seconds.
+  ​✔ Test comparisonKeepsGPUStateWhenSwitchingCategories() passed after 12.800 seconds.
+  ✔ Suite CPUComparisonTests passed after 12.813 seconds.
+  ✔ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() passed after 12.812 seconds.
+  ✔ Test returningEmptyAndFailedLoadingNeverAutoPresent() passed after 12.812 seconds.
+  ✔ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() passed after 12.812 seconds.
+  ✔ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() passed after 12.812 seconds.
+  ✔ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() passed after 12.812 seconds.
+  ✔ Suite GPUComparisonTests passed after 12.813 seconds.
+  ✔ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() passed after 12.812 seconds.
+  ✔ Test emptyLibraryIsDistinctFromNoSearchMatches() passed after 12.800 seconds.
+  ✔ Suite PrivacyPolicyTests passed after 12.813 seconds.
+  ✔ Test knowledgeSearchAndArticleNavigationRemainConsistent() passed after 12.800 seconds.
+  ✔ Suite ViewModelTests passed after 12.814 seconds.
+  ✔ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() passed after 12.816 seconds.
+  ✔ Test futureManifestAndRecoveryAreNeverOverwritten() passed after 12.816 seconds.
+  ✔ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() passed after 12.816 seconds.
+  ✔ Test backupWarningForAnOlderValidBackupSurvivesReload() passed after 12.817 seconds.
+  ​✔ Test backupWarningStillReportsSuccessfulIndependentImport() passed after 12.818 seconds.
+  ​✔ Test establishedMissingPrimaryNeverReimportsLegacy() passed after 12.834 seconds.
+  ✔ Test interruptedMigrationIsRepeatable(failure:) with 3 test cases passed after 12.834 seconds.
+  ✔ Test committedWorkspaceSurvivesBackupFailureAndRepair() passed after 12.834 seconds.
+  ✔ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() passed after 12.829 seconds.
+  ✔ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() passed after 12.830 seconds.
+  ✔ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() passed after 12.839 seconds.
+  ✔ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() passed after 12.836 seconds.
+  ✔ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() passed after 12.956 seconds.
+  ✔ Test retryWithoutScratchRestoresFullStoredWorkspace() passed after 12.955 seconds.
+  ✔ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() passed after 13.002 seconds.
+  ✔ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() passed after 13.023 seconds.
+  ✔ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() passed after 13.022 seconds.
+  ✔ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() passed after 13.022 seconds.
+  ✔ Test hiddenSelectionIsRetainedUntilExplicitRemoval() passed after 13.020 seconds.
+  ✔ Suite NavigationTests passed after 13.028 seconds.
+  ✔ Test pendingModalDecisionsAreNotRestored() passed after 13.020 seconds.
+  FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=51.43204166961368 queries=20 combined_query_ms=68.49829167185817 build_refresh_ms=15.50537500588689 compatibility_calls=2004
+  ✔ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() passed after 13.036 seconds.
+  ✔ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() passed after 13.036 seconds.
+  ✔ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() passed after 13.036 seconds.
+  ✔ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() passed after 13.037 seconds.
+  ✔ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() passed after 13.037 seconds.
+  ​✔ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() passed after 13.041 seconds.
+  ✔ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() passed after 13.042 seconds.
+  ​✔ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) with 2 test cases passed after 13.047 seconds.
+  ✔ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() passed after 13.047 seconds.
+  ✔ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() passed after 13.056 seconds.
+  ✔ Test incomingPreviewUsesTheWorkspaceCatalog() passed after 13.055 seconds.
+  ✔ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() passed after 13.064 seconds.
+  ✔ Suite WorkspaceStorageTests passed after 13.066 seconds.
+  ✔ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() passed after 13.090 seconds.
+  ✔ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() passed after 13.087 seconds.
+  ✔ Suite SearchTests passed after 13.095 seconds.
+  ✔ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() passed after 13.095 seconds.
+  ✔ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() passed after 13.095 seconds.
+  ✔ Test alternativesRemainUntilExplicitSuccessfulRemoval() passed after 13.099 seconds.
+  ✔ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() passed after 13.110 seconds.
+  ✔ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() passed after 13.114 seconds.
+  ✔ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() passed after 13.115 seconds.
+  ✔ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() passed after 13.112 seconds.
+  ✔ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() passed after 13.113 seconds.
+  ✔ Test failedRecoveryCommitDoesNotDropEitherAlternative() passed after 13.107 seconds.
+  ✔ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() passed after 13.124 seconds.
+  ✔ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() passed after 13.119 seconds.
+  ✔ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() passed after 13.126 seconds.
+  ✔ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() passed after 13.133 seconds.
+  ✔ Suite OnboardingTests passed after 13.135 seconds.
+  ✔ Test unnamedSaveFailureAndLoadFailurePreserveWork() passed after 13.130 seconds.
+  ✔ Test failedOpenPreservesDraft() passed after 13.139 seconds.
+  ✔ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() passed after 13.142 seconds.
+  ✔ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() passed after 13.169 seconds.
+  ✔ Test operationFeedbackReportsOnlyCompletedActions() passed after 13.169 seconds.
+  ✔ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() passed after 13.175 seconds.
+  ✔ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() passed after 13.201 seconds.
+  ✔ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() passed after 13.202 seconds.
+  ✔ Suite BuildCatalogTests passed after 13.216 seconds.
+  ✔ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() passed after 13.216 seconds.
+  ✔ Suite ReliableStateTests passed after 13.227 seconds.
+  ✔ Test localStoreRoundTripMigrationAndCorruption() passed after 13.217 seconds.
+  ✔ Suite SavedBuildsTests passed after 13.229 seconds.
+  ✔ Test selectionReplacementRemovalAndConflictRecovery() passed after 13.224 seconds.
+  ✔ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() passed after 13.229 seconds.
+  ✔ Suite ComponentBuildTests passed after 13.234 seconds.
+  ✔ Suite BuildSharingTests passed after 13.239 seconds.
+  ✔ Test run with 175 tests in 15 suites passed after 13.243 seconds.
+
+  Launch actions
+    Launch Red ComputingTests
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 95EC2D68-0EB1-49A4-9BF2-1060C55A606D
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPhone 17e (iPhone18,5)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility Integrity Phone Disposable
+        notice:Successfully installed
+      
+      Launching Red ComputingTests
+        notice:Launching com.red-apps.red-computing
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red Computing.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red ComputingTests
+        notice:Process with pid 19768 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+  Generating coverage report
+    notice:Unable to load coverage tools for toolchain 'com.apple.dt.toolchain.Metal.32023.922.4': Error Domain=XCTHLLVMCoverageToolsErrorDomain Code=2 "libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain" UserInfo={NSLocalizedDescription=libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain}
+  
+    Downloading profiles from Clone 1 of Red Computing Accessibility Integrity Phone Disposable
+      notice:Downloading profiles for com.red-apps.red-computing from 1 directory
+    
+    Merging 1 profile using llvm-profdata (2100.4.1.1.0)
+    
+    Pre-processing target built products
+    
+    Processing source file data
+      notice:Archived line-level coverage for 97 file(s):
+      notice:Skipped 2 file(s) with no executable lines:
+    
+    Generating target entries
+      notice:Generating entry for target Red Computing.app
+      notice:Generating entry for target Red ComputingTests.xctest
+    
+  Test target Red ComputingTests
+    Red Computing (19768)
+      [ConsoleFoundation] Initialization successful2026-12-11 05:07:23.094084-0500 [19768:2627863] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+      2026-12-11 05:07:26.774751-0500 [19768:2627442] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+      2026-12-11 05:07:26.779090-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+      2026-12-11 05:07:26.781414-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+      2026-12-11 05:07:26.782232-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+      2026-12-11 05:07:26.782304-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+      ◇ Test run started.
+      ↳ Testing Library Version: 2403
+      ↳ Target Platform: arm64-apple-ios17.0-simulator
+      ◇ Suite BuildCatalogTests started.
+      ◇ Suite LearningLibraryTests started.
+      ◇ Suite OnboardingTests started.
+      ◇ Suite WorkspaceStorageTests started.
+      ◇ Suite BuildSharingTests started.
+      ◇ Suite CPUComparisonTests started.
+      ◇ Suite ComponentBuildTests started.
+      ◇ Suite NavigationTests started.
+      ◇ Suite GPUComparisonTests started.
+      ◇ Suite FilterTests started.
+      ◇ Suite SearchTests started.
+      ◇ Suite PrivacyPolicyTests started.
+      ◇ Suite ReliableStateTests started.
+      ◇ Test missingCorruptMediaAndPlaybackCleanup() started.
+      ◇ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() started.
+      ◇ Suite SavedBuildsTests started.
+      ◇ Test returningEmptyAndFailedLoadingNeverAutoPresent() started.
+      ◇ Suite ViewModelTests started.
+      ◇ Test saveAndContinueIsNotGuidedCompletion() started.
+      ◇ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() started.
+      ◇ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() started.
+      ◇ Test unavailableLessonsAndSettingsFailureStayUsable() started.
+      ◇ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() started.
+      ◇ Test bundledMediaAndArtworkArePresentAndPlayable() started.
+      ◇ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() started.
+      ◇ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() started.
+      ◇ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() started.
+      ◇ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() started.
+      ◇ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() started.
+      ◇ Test settingsRoundTripAndCorruptionDoNotForceBranding() started.
+      ◇ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() started.
+      ◇ Test stableDestinationsAndEveryTermHasAnIndividualPage() started.
+      ◇ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() started.
+      ◇ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() started.
+      ◇ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() started.
+      ◇ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() started.
+      ◇ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() started.
+      ◇ Test interruptedMigrationIsRepeatable(failure:) started.
+      ◇ Test topicsAreCompactCompleteAndSearchReachesAllProse() started.
+      ◇ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() started.
+      ◇ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() started.
+      ◇ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() started.
+      ◇ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() started.
+      ◇ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() started.
+      ◇ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() started.
+      ◇ Test futureManifestAndRecoveryAreNeverOverwritten() started.
+      ◇ Test establishedMissingPrimaryNeverReimportsLegacy() started.
+      ◇ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() started.
+      ◇ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() started.
+      ◇ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() started.
+      ◇ Test acceptedRetentionReservesRoomForKnownCategoryEdits() started.
+      ◇ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() started.
+      ◇ Test backupWarningForAnOlderValidBackupSurvivesReload() started.
+      ◇ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() started.
+      ◇ Test parserLimitsBytesDepthStringsAndNumericPrecision() started.
+      ◇ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() started.
+      ◇ Test committedWorkspaceSurvivesBackupFailureAndRepair() started.
+      ◇ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() started.
+      ◇ Test completedJournalCannotResurrectStaleInitialWorkspace() started.
+      ◇ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() started.
+      ◇ Test primaryReadFailureIsNotANewInstallation() started.
+      ◇ Test denseExtensionsLeaveRoomForNormalSelections() started.
+      ◇ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() started.
+      ◇ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() started.
+      ◇ Test backupWarningStillReportsSuccessfulIndependentImport() started.
+      ◇ Test invalidRecoveryStructureCannotReplaceGoodRecovery() started.
+      ◇ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() started.
+      ◇ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() started.
+      ◇ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() started.
+      ◇ Test pendingJournalWinsOverChangedLegacyData() started.
+      ◇ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() started.
+      ◇ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() started.
+      ◇ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() started.
+      ◇ Test incomingPreviewUsesTheWorkspaceCatalog() started.
+      ◇ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() started.
+      ◇ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() started.
+      ◇ Test searchMinimumAndHiddenSelectionNeverChangeChart() started.
+      ◇ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() started.
+      ◇ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() started.
+      ◇ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() started.
+      ◇ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() started.
+      ◇ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() started.
+      ◇ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() started.
+      ◇ Test incompleteAndUnknownPartsDoNotPassChecks() started.
+      ◇ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() started.
+      ◇ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() started.
+      ◇ Test selectionReplacementRemovalAndConflictRecovery() started.
+      ◇ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() started.
+      ◇ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() started.
+      ◇ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() started.
+      ◇ Test exactCPUAndBIOSSupportAreDistinguished() started.
+      ◇ Test enhancedResultsAreMeasuredIndependently() started.
+      ◇ Test storageConnectionsAndPowerRequirementsAreChecked() started.
+      ◇ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() started.
+      ◇ Test minimumValuesRemainSpecificToTheirStudyAndUnit() started.
+      ◇ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() started.
+      ◇ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() started.
+      ◇ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() started.
+      ◇ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() started.
+      ◇ Test searchResetAndHiddenSelectionStayConsistent() started.
+      ◇ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() started.
+      ◇ Test verifiedRadeonScoresPreserveSourceRanking() started.
+      ◇ Test navigationSymbolsResolveInSupportedRuntime() started.
+      ◇ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() started.
+      ◇ Test rankingsFollowResolutionAndNeverUseMissingAsZero() started.
+      ◇ Test activePresentationRejectsRequestWithoutDeferredNavigation() started.
+      ◇ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() started.
+      ◇ Test overlapping5090VariantsHaveSeparateSelectablePositions() started.
+      ◇ Test currentChartRetainsOlderGenerations() started.
+      ◇ Test bundledCatalogLoadsAndPreservesVariants() started.
+      ◇ Test allCategoryCombinationsHaveExplicitSemantics() started.
+      ◇ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() started.
+      ◇ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() started.
+      ◇ Test invalidSQLiteIsRejected() started.
+      ◇ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() started.
+      ◇ Test emptySourcesAreDistinctFromNoMatches() started.
+      ◇ Test untestedMultiFrameGenerationCombinationsStayMissing() started.
+      ◇ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() started.
+      ◇ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() started.
+      ◇ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() started.
+      ◇ Test relevanceIsSmallStableAndRestoresSourceOrder() started.
+      ◇ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() started.
+      ◇ Test literalNormalizationAndPunctuationAcrossLocales() started.
+      ◇ Test retainedForeignReferencesRemainDiscoverableAsUnverified() started.
+      ◇ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() started.
+      ◇ Test desktopDefaultsAndReferenceSelectionAreStable() started.
+      ◇ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() started.
+      ◇ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() started.
+      ◇ Test hiddenSelectionIsRetainedUntilExplicitRemoval() started.
+      ◇ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() started.
+      ◇ Test representativeSearchWorkloads() started.
+      ◇ Test purePredicatesORANDInclusiveAndUnknown() started.
+      ◇ Test syntheticFutureDescriptorUsesTheSameMatcher() started.
+      ◇ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() started.
+      ◇ Test unknownValuesVisibleUntilSpecRequirementIsActive() started.
+      ◇ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() started.
+      ◇ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() started.
+      ◇ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() started.
+      ◇ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() started.
+      ◇ Test learnCategoryTermsReplacementAndLocaleInvalidation() started.
+      ◇ Test unitsAndRealDescriptorsAreExplicit() started.
+      ◇ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() started.
+      ◇ Test missingResourceAndMalformedContentHaveAnExplicitFallback() started.
+      ◇ Test learnCategorySearchResetAndSourceRefresh() started.
+      ◇ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() started.
+      ◇ Test minimumParsingLocaleAndInvalidInput() started.
+      ◇ Test everyOverlappingPointCanBeSelected() started.
+      ◇ Test psuMinimumIsInclusiveAndNotPlanningPower() started.
+      ◇ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() started.
+      ◇ Test benchmarkThresholdResolutionTiesChartAndHighlight() started.
+      ◇ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() started.
+      ◇ Test largerCombinedFilterWorkload() started.
+      ◇ Test pendingModalDecisionsAreNotRestored() started.
+      ◇ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() started.
+      ◇ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() started.
+      ◇ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() started.
+      ◇ Test case passing 1 argument failure → "manifest.json" to interruptedMigrationIsRepeatable(failure:) started.
+      ◇ Test case passing 1 argument failure → "workspace.json" to interruptedMigrationIsRepeatable(failure:) started.
+      ◇ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() started.
+      ◇ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() started.
+      ◇ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+      ◇ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() started.
+      ◇ Test case passing 1 argument failure → "migration.json" to interruptedMigrationIsRepeatable(failure:) started.
+      ◇ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() started.
+      ◇ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() started.
+      ◇ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() started.
+      ◇ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() started.
+      ◇ Test emptyLibraryIsDistinctFromNoSearchMatches() started.
+      ◇ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() started.
+      ◇ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() started.
+      ◇ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() started.
+      ◇ Test failedRecoveryCommitDoesNotDropEitherAlternative() started.
+      ◇ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() started.
+      ◇ Test alternativesRemainUntilExplicitSuccessfulRemoval() started.
+      ◇ Test retryWithoutScratchRestoresFullStoredWorkspace() started.
+      ◇ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() started.
+      ◇ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() started.
+      ◇ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() started.
+      ◇ Test largeCatalogWorkloadSeparatesPreparationFromTyping() started.
+      ◇ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() started.
+      ◇ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() started.
+      ◇ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() started.
+      ◇ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() started.
+      ◇ Test localStoreRoundTripMigrationAndCorruption() started.
+      ◇ Test unnamedSaveFailureAndLoadFailurePreserveWork() started.
+      ◇ Test saveFailuresNeverSwitchOrMutateSavedBuilds() started.
+      ◇ Test knowledgeSearchAndArticleNavigationRemainConsistent() started.
+      ◇ Test namingAndSwitchCancellationPreserveWork() started.
+      ◇ Test componentResourcesPreserveManufacturerAndGuideDestinations() started.
+      ◇ Test operationFeedbackReportsOnlyCompletedActions() started.
+      ◇ Test comparisonKeepsGPUStateWhenSwitchingCategories() started.
+      ◇ Test case passing 1 argument primaryUnavailable → true to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+      ◇ Test case passing 1 argument primaryUnavailable → false to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+      ◇ Test failedOpenPreservesDraft() started.
+      ◇ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() started.
+      
+      2026-12-11 05:07:28.327709-0500 [19768:2628183] <<< FFR_Common >>> signalled err=-12848 at <>:4132
+      ✔ Test bundledMediaAndArtworkArePresentAndPlayable() passed after 0.586 seconds.
+      ✔ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() passed after 0.670 seconds.
+      ✔ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() passed after 0.680 seconds.
+      ✔ Test unavailableLessonsAndSettingsFailureStayUsable() passed after 0.738 seconds.
+      ✔ Test missingCorruptMediaAndPlaybackCleanup() passed after 0.801 seconds.
+      ✔ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() passed after 0.802 seconds.
+      ✔ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() passed after 0.827 seconds.
+      ✔ Test primaryReadFailureIsNotANewInstallation() passed after 0.968 seconds.
+      ✔ Test emptySourcesAreDistinctFromNoMatches() passed after 5.296 seconds.
+      ✔ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() passed after 6.491 seconds.
+      ✔ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() passed after 6.492 seconds.
+      SEARCH_WORKLOAD current_items=64 preparation_ms=6.745291670085862 queries=300 total_query_ms=94.75720832415391
+      SEARCH_WORKLOAD articles=5000 body_characters=240 preparation_ms=213.4539166727336 queries=25 total_query_ms=647.5413750013104
+      SEARCH_WORKLOAD saved_builds=1000 preparation_ms=29.069791664369404 queries=1 query_ms=2.092416674713604
+      ✔ Test unknownValuesVisibleUntilSpecRequirementIsActive() passed after 8.059 seconds.
+      ✔ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() passed after 8.086 seconds.
+      ✔ Test psuMinimumIsInclusiveAndNotPlanningPower() passed after 8.158 seconds.
+      ✔ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() passed after 8.164 seconds.
+      ✔ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() passed after 8.170 seconds.
+      ✔ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() passed after 8.169 seconds.
+      FILTER_WORKLOAD items=5000 queries=40 preparation_ms=81.74795833474491 combined_query_ms=515.4564583208412 checksum=50010
+      Expanded GPU: preparation=0.06638825 seconds, 100 queries=0.653902666 seconds, compatibility evaluations=816
+      ✔ Test largeCatalogWorkloadSeparatesPreparationFromTyping() passed after 12.381 seconds.
+      ✔ Test stableDestinationsAndEveryTermHasAnIndividualPage() passed after 12.785 seconds.
+      ✔ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() passed after 12.785 seconds.
+      ✔ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() passed after 12.785 seconds.
+      ✔ Test settingsRoundTripAndCorruptionDoNotForceBranding() passed after 12.785 seconds.
+      ✔ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() passed after 12.787 seconds.
+      ✔ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() passed after 12.791 seconds.
+      ✔ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() passed after 12.791 seconds.
+      ✔ Test parserLimitsBytesDepthStringsAndNumericPrecision() passed after 12.790 seconds.
+      ✔ Test acceptedRetentionReservesRoomForKnownCategoryEdits() passed after 12.790 seconds.
+      ✔ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() passed after 12.790 seconds.
+      ✔ Test invalidRecoveryStructureCannotReplaceGoodRecovery() passed after 12.790 seconds.
+      ✔ Test topicsAreCompactCompleteAndSearchReachesAllProse() passed after 12.793 seconds.
+      ✔ Suite LearningLibraryTests passed after 12.796 seconds.
+      ✔ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() passed after 12.792 seconds.
+      ✔ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() passed after 12.791 seconds.
+      ✔ Test completedJournalCannotResurrectStaleInitialWorkspace() passed after 12.792 seconds.
+      ✔ Test denseExtensionsLeaveRoomForNormalSelections() passed after 12.794 seconds.
+      ✔ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() passed after 12.794 seconds.
+      ✔ Test pendingJournalWinsOverChangedLegacyData() passed after 12.794 seconds.
+      ✔ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() passed after 12.793 seconds.
+      ✔ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() passed after 12.793 seconds.
+      ✔ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() passed after 12.793 seconds.
+      ✔ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() passed after 12.793 seconds.
+      ✔ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() passed after 12.793 seconds.
+      ✔ Test incompleteAndUnknownPartsDoNotPassChecks() passed after 12.796 seconds.
+      ✔ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() passed after 12.799 seconds.
+      ✔ Test searchMinimumAndHiddenSelectionNeverChangeChart() passed after 12.797 seconds.
+      ✔ Test storageConnectionsAndPowerRequirementsAreChecked() passed after 12.796 seconds.
+      ✔ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() passed after 12.797 seconds.
+      ✔ Test exactCPUAndBIOSSupportAreDistinguished() passed after 12.797 seconds.
+      ✔ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() passed after 12.796 seconds.
+      ✔ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() passed after 12.796 seconds.
+      ✔ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() passed after 12.797 seconds.
+      ✔ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() passed after 12.796 seconds.
+      ✔ Test searchResetAndHiddenSelectionStayConsistent() passed after 12.796 seconds.
+      ✔ Test activePresentationRejectsRequestWithoutDeferredNavigation() passed after 12.798 seconds.
+      ✔ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() passed after 12.796 seconds.
+      ✔ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() passed after 12.798 seconds.
+      ✔ Test rankingsFollowResolutionAndNeverUseMissingAsZero() passed after 12.797 seconds.
+      ✔ Test verifiedRadeonScoresPreserveSourceRanking() passed after 12.797 seconds.
+      ✔ Test navigationSymbolsResolveInSupportedRuntime() passed after 12.798 seconds.
+      ✔ Test overlapping5090VariantsHaveSeparateSelectablePositions() passed after 12.797 seconds.
+      ✔ Test invalidSQLiteIsRejected() passed after 12.796 seconds.
+      ✔ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() passed after 12.796 seconds.
+      ✔ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() passed after 12.796 seconds.
+      ✔ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() passed after 12.797 seconds.
+      ✔ Test bundledCatalogLoadsAndPreservesVariants() passed after 12.797 seconds.
+      ✔ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() passed after 12.797 seconds.
+      ✔ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() passed after 12.797 seconds.
+      ✔ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() passed after 12.797 seconds.
+      ✔ Test relevanceIsSmallStableAndRestoresSourceOrder() passed after 12.796 seconds.
+      ✔ Test minimumValuesRemainSpecificToTheirStudyAndUnit() passed after 12.799 seconds.
+      ✔ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() passed after 12.800 seconds.
+      ✔ Test allCategoryCombinationsHaveExplicitSemantics() passed after 12.797 seconds.
+      ✔ Test untestedMultiFrameGenerationCombinationsStayMissing() passed after 12.800 seconds.
+      ✔ Test literalNormalizationAndPunctuationAcrossLocales() passed after 12.800 seconds.
+      ✔ Test syntheticFutureDescriptorUsesTheSameMatcher() passed after 12.800 seconds.
+      ✔ Test representativeSearchWorkloads() passed after 12.800 seconds.
+      ✔ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() passed after 12.800 seconds.
+      ✔ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() passed after 12.799 seconds.
+      ✔ Test purePredicatesORANDInclusiveAndUnknown() passed after 12.800 seconds.
+      ✔ Test currentChartRetainsOlderGenerations() passed after 12.801 seconds.
+      ✔ Test retainedForeignReferencesRemainDiscoverableAsUnverified() passed after 12.800 seconds.
+      ✔ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() passed after 12.800 seconds.
+      ✔ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() passed after 12.800 seconds.
+      ✔ Test learnCategoryTermsReplacementAndLocaleInvalidation() passed after 12.800 seconds.
+      ✔ Test desktopDefaultsAndReferenceSelectionAreStable() passed after 12.800 seconds.
+      ✔ Test missingResourceAndMalformedContentHaveAnExplicitFallback() passed after 12.800 seconds.
+      ✔ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() passed after 12.800 seconds.
+      ✔ Test learnCategorySearchResetAndSourceRefresh() passed after 12.800 seconds.
+      ✔ Test benchmarkThresholdResolutionTiesChartAndHighlight() passed after 12.800 seconds.
+      ✔ Test largerCombinedFilterWorkload() passed after 12.800 seconds.
+      ✔ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() passed after 12.803 seconds.
+      ✔ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() passed after 12.800 seconds.
+      ✔ Test enhancedResultsAreMeasuredIndependently() passed after 12.804 seconds.
+      ✔ Test unitsAndRealDescriptorsAreExplicit() passed after 12.801 seconds.
+      ✔ Test everyOverlappingPointCanBeSelected() passed after 12.800 seconds.
+      ✔ Test minimumParsingLocaleAndInvalidInput() passed after 12.801 seconds.
+      ✔ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() passed after 12.798 seconds.
+      ✔ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() passed after 12.798 seconds.
+      ✔ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() passed after 12.798 seconds.
+      ✔ Test componentResourcesPreserveManufacturerAndGuideDestinations() passed after 12.800 seconds.
+      ​✔ Test comparisonKeepsGPUStateWhenSwitchingCategories() passed after 12.800 seconds.
+      ✔ Suite CPUComparisonTests passed after 12.813 seconds.
+      ✔ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() passed after 12.812 seconds.
+      ✔ Test returningEmptyAndFailedLoadingNeverAutoPresent() passed after 12.812 seconds.
+      ✔ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() passed after 12.812 seconds.
+      ✔ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() passed after 12.812 seconds.
+      ✔ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() passed after 12.812 seconds.
+      ✔ Suite GPUComparisonTests passed after 12.813 seconds.
+      ✔ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() passed after 12.812 seconds.
+      ✔ Test emptyLibraryIsDistinctFromNoSearchMatches() passed after 12.800 seconds.
+      ✔ Suite PrivacyPolicyTests passed after 12.813 seconds.
+      ✔ Test knowledgeSearchAndArticleNavigationRemainConsistent() passed after 12.800 seconds.
+      ✔ Suite ViewModelTests passed after 12.814 seconds.
+      ✔ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() passed after 12.816 seconds.
+      ✔ Test futureManifestAndRecoveryAreNeverOverwritten() passed after 12.816 seconds.
+      ✔ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() passed after 12.816 seconds.
+      ✔ Test backupWarningForAnOlderValidBackupSurvivesReload() passed after 12.817 seconds.
+      ​✔ Test backupWarningStillReportsSuccessfulIndependentImport() passed after 12.818 seconds.
+      ​✔ Test establishedMissingPrimaryNeverReimportsLegacy() passed after 12.834 seconds.
+      ✔ Test interruptedMigrationIsRepeatable(failure:) with 3 test cases passed after 12.834 seconds.
+      ✔ Test committedWorkspaceSurvivesBackupFailureAndRepair() passed after 12.834 seconds.
+      ✔ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() passed after 12.829 seconds.
+      ✔ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() passed after 12.830 seconds.
+      ✔ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() passed after 12.839 seconds.
+      ✔ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() passed after 12.836 seconds.
+      ✔ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() passed after 12.956 seconds.
+      ✔ Test retryWithoutScratchRestoresFullStoredWorkspace() passed after 12.955 seconds.
+      ✔ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() passed after 13.002 seconds.
+      ✔ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() passed after 13.023 seconds.
+      ✔ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() passed after 13.022 seconds.
+      ✔ Test saveAndContinueIsNotGuidedCompletion() passed after 13.025 seconds.
+      ✔ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() passed after 13.016 seconds.
+      ✔ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() passed after 13.025 seconds.
+      ✔ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() passed after 13.022 seconds.
+      ✔ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() passed after 13.022 seconds.
+      ✔ Test hiddenSelectionIsRetainedUntilExplicitRemoval() passed after 13.020 seconds.
+      ✔ Suite NavigationTests passed after 13.028 seconds.
+      ✔ Test pendingModalDecisionsAreNotRestored() passed after 13.020 seconds.
+      FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=51.43204166961368 queries=20 combined_query_ms=68.49829167185817 build_refresh_ms=15.50537500588689 compatibility_calls=2004
+      ✔ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() passed after 13.036 seconds.
+      ✔ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() passed after 13.036 seconds.
+      ✔ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() passed after 13.036 seconds.
+      ✔ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() passed after 13.037 seconds.
+      ✔ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() passed after 13.037 seconds.
+      ​✔ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() passed after 13.041 seconds.
+      ✔ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() passed after 13.042 seconds.
+      ​✔ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) with 2 test cases passed after 13.047 seconds.
+      ✔ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() passed after 13.047 seconds.
+      ✔ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() passed after 13.056 seconds.
+      ✔ Test incomingPreviewUsesTheWorkspaceCatalog() passed after 13.055 seconds.
+      ✔ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() passed after 13.064 seconds.
+      ✔ Suite WorkspaceStorageTests passed after 13.066 seconds.
+      ✔ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() passed after 13.090 seconds.
+      ✔ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() passed after 13.087 seconds.
+      ✔ Suite SearchTests passed after 13.095 seconds.
+      ✔ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() passed after 13.095 seconds.
+      ✔ Suite FilterTests passed after 13.104 seconds.
+      ✔ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() passed after 13.095 seconds.
+      ✔ Test alternativesRemainUntilExplicitSuccessfulRemoval() passed after 13.099 seconds.
+      ✔ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() passed after 13.110 seconds.
+      ✔ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() passed after 13.114 seconds.
+      ✔ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() passed after 13.115 seconds.
+      ✔ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() passed after 13.112 seconds.
+      ✔ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() passed after 13.113 seconds.
+      ✔ Test failedRecoveryCommitDoesNotDropEitherAlternative() passed after 13.107 seconds.
+      ✔ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() passed after 13.124 seconds.
+      ✔ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() passed after 13.119 seconds.
+      ✔ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() passed after 13.126 seconds.
+      ✔ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() passed after 13.133 seconds.
+      ✔ Suite OnboardingTests passed after 13.135 seconds.
+      ✔ Test unnamedSaveFailureAndLoadFailurePreserveWork() passed after 13.130 seconds.
+      ✔ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() passed after 13.132 seconds.
+      ✔ Test failedOpenPreservesDraft() passed after 13.139 seconds.
+      ✔ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() passed after 13.142 seconds.
+      ✔ Test namingAndSwitchCancellationPreserveWork() passed after 13.165 seconds.
+      ✔ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() passed after 13.169 seconds.
+      ✔ Test saveFailuresNeverSwitchOrMutateSavedBuilds() passed after 13.169 seconds.
+      ✔ Test operationFeedbackReportsOnlyCompletedActions() passed after 13.169 seconds.
+      ✔ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() passed after 13.175 seconds.
+      ✔ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() passed after 13.201 seconds.
+      ✔ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() passed after 13.202 seconds.
+      ✔ Suite BuildCatalogTests passed after 13.216 seconds.
+      ✔ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() passed after 13.216 seconds.
+      ✔ Suite ReliableStateTests passed after 13.227 seconds.
+      ✔ Test localStoreRoundTripMigrationAndCorruption() passed after 13.217 seconds.
+      ✔ Suite SavedBuildsTests passed after 13.229 seconds.
+      ✔ Test selectionReplacementRemovalAndConflictRecovery() passed after 13.224 seconds.
+      ✔ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() passed after 13.229 seconds.
+      ✔ Suite ComponentBuildTests passed after 13.234 seconds.
+      ✔ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() passed after 13.236 seconds.
+      ✔ Suite BuildSharingTests passed after 13.239 seconds.
+      ✔ Test run with 175 tests in 15 suites passed after 13.243 seconds.
+    
+      Writing diagnostic log for test runner launch.
+        /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingTests-2026.12.11_05-07-05--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingTests-037A77D3-596B-4458-A4AE-117E09A356AD-Configuration-Test Scheme Action-Iteration-1/Red ComputingTests-F7A0B922-99AD-41D9-A88D-2F042FF1B924/Session-Red ComputingTests-2026-12-11_050711-u6MkRg.log:notice:/Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingTests-2026.12.11_05-07-05--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingTests-037A77D3-596B-4458-A4AE-117E09A356AD-Configuration-Test Scheme Action-Iteration-1/Red ComputingTests-F7A0B922-99AD-41D9-A88D-2F042FF1B924/Session-Red ComputingTests-2026-12-11_050711-u6MkRg.log
+      
+      Run test suite WorkspaceStorageTests
+        Summary: ✔ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() passed after 13.132 seconds.
+
+        [ConsoleFoundation] Initialization successful2026-12-11 05:07:23.094084-0500 [19768:2627863] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+        2026-12-11 05:07:26.774751-0500 [19768:2627442] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+        2026-12-11 05:07:26.779090-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+        2026-12-11 05:07:26.781414-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+        2026-12-11 05:07:26.782232-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+        2026-12-11 05:07:26.782304-0500 [19768:2627442] [API] cannot add handler to 0 from 0 - dropping
+        ◇ Test run started.
+        ↳ Testing Library Version: 2403
+        ↳ Target Platform: arm64-apple-ios17.0-simulator
+        ◇ Suite BuildCatalogTests started.
+        ◇ Suite LearningLibraryTests started.
+        ◇ Test stableDestinationsAndEveryTermHasAnIndividualPage() started.
+        ◇ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() started.
+        ◇ Test interruptedMigrationIsRepeatable(failure:) started.
+        ◇ Test topicsAreCompactCompleteAndSearchReachesAllProse() started.
+        ◇ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() started.
+        ◇ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() started.
+        ◇ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() started.
+        ◇ Test futureManifestAndRecoveryAreNeverOverwritten() started.
+        ◇ Test establishedMissingPrimaryNeverReimportsLegacy() started.
+        ◇ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() started.
+        ◇ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() started.
+        ◇ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() started.
+        ◇ Test parserLimitsBytesDepthStringsAndNumericPrecision() started.
+        ◇ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() started.
+        ◇ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() started.
+        ◇ Test completedJournalCannotResurrectStaleInitialWorkspace() started.
+        ◇ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() started.
+        ◇ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() started.
+        ◇ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() started.
+        ◇ Test backupWarningStillReportsSuccessfulIndependentImport() started.
+        ◇ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() started.
+        ◇ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() started.
+        ◇ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() started.
+        ◇ Test pendingJournalWinsOverChangedLegacyData() started.
+        ◇ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() started.
+        ◇ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() started.
+        ◇ Test incomingPreviewUsesTheWorkspaceCatalog() started.
+        ◇ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() started.
+        ◇ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() started.
+        ✔ Test parserLimitsBytesDepthStringsAndNumericPrecision() passed after 12.790 seconds.
+        ✔ Test acceptedRetentionReservesRoomForKnownCategoryEdits() passed after 12.790 seconds.
+        ✔ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() passed after 12.790 seconds.
+        ✔ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() passed after 12.797 seconds.
+        ✔ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() passed after 12.796 seconds.
+        ✔ Test activePresentationRejectsRequestWithoutDeferredNavigation() passed after 12.798 seconds.
+        ✔ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() passed after 12.798 seconds.
+        ✔ Test navigationSymbolsResolveInSupportedRuntime() passed after 12.798 seconds.
+        ✔ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() passed after 12.956 seconds.
+        ✔ Test retryWithoutScratchRestoresFullStoredWorkspace() passed after 12.955 seconds.
+        ✔ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() passed after 13.023 seconds.
+        ✔ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() passed after 13.022 seconds.
+        ✔ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() passed after 13.022 seconds.
+        ✔ Test hiddenSelectionIsRetainedUntilExplicitRemoval() passed after 13.020 seconds.
+        ✔ Suite NavigationTests passed after 13.028 seconds.
+        ✔ Test pendingModalDecisionsAreNotRestored() passed after 13.020 seconds.
+        ✔ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() passed after 13.036 seconds.
+        ✔ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() passed after 13.036 seconds.
+        ✔ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() passed after 13.037 seconds.
+        ✔ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() passed after 13.041 seconds.
+        ✔ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() passed after 13.056 seconds.
+        ✔ Test incomingPreviewUsesTheWorkspaceCatalog() passed after 13.055 seconds.
+        ✔ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() passed after 13.133 seconds.
+        ✔ Test unnamedSaveFailureAndLoadFailurePreserveWork() passed after 13.130 seconds.
+        ✔ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() passed after 13.132 seconds.
+      
+        Run test case missingBackupWarningSurvivesReloadAndFutureBackupIsProtected()
+          Summary: ✔ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() passed after 12.956 seconds.
+
+          ◇ Test stableDestinationsAndEveryTermHasAnIndividualPage() started.
+          ✔ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() passed after 12.956 seconds.
+        
+        Run test case structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences()
+          Summary: ✔ Test unnamedSaveFailureAndLoadFailurePreserveWork() passed after 13.130 seconds.
+
+          ◇ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() started.
+          ✔ Test unnamedSaveFailureAndLoadFailurePreserveWork() passed after 13.130 seconds.
+        
+        Run test case migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes()
+          Summary: ✔ Test parserLimitsBytesDepthStringsAndNumericPrecision() passed after 12.790 seconds.
+
+          ◇ Test interruptedMigrationIsRepeatable(failure:) started.
+          ✔ Test parserLimitsBytesDepthStringsAndNumericPrecision() passed after 12.790 seconds.
+        
+        Run test case primaryWriteFailureLeavesPrimaryAndBackupUnchanged()
+          Summary: ✔ Test retryWithoutScratchRestoresFullStoredWorkspace() passed after 12.955 seconds.
+
+          ◇ Test topicsAreCompactCompleteAndSearchReachesAllProse() started.
+          ✔ Test retryWithoutScratchRestoresFullStoredWorkspace() passed after 12.955 seconds.
+        
+        Run test case interruptedMigrationIsRepeatable(failure:)
+          Summary: ✔ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() passed after 13.023 seconds.
+
+          ◇ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() started.
+          ✔ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() passed after 13.023 seconds.
+        
+        Run test case corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata()
+          Summary: ✔ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() passed after 13.041 seconds.
+
+          ◇ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() started.
+          ✔ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() passed after 13.041 seconds.
+        
+        Run test case interruptedMigrationIsRepeatable(failure:)
+          Summary: ✔ Test pendingModalDecisionsAreNotRestored() passed after 13.020 seconds.
+
+          ◇ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() started.
+          ✔ Test pendingModalDecisionsAreNotRestored() passed after 13.020 seconds.
+        
+        Run test case interruptedMigrationIsRepeatable(failure:)
+          Summary: ✔ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() passed after 13.036 seconds.
+
+          ◇ Test futureManifestAndRecoveryAreNeverOverwritten() started.
+          ✔ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() passed after 13.036 seconds.
+        
+        Run test case staleIndependentOwnerCannotOverwriteCommittedWorkspace()
+          Summary: ✔ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() passed after 13.056 seconds.
+
+          ◇ Test establishedMissingPrimaryNeverReimportsLegacy() started.
+          ✔ Test futurePrimaryBlocksLoadingSavingAndBackupRestoration() passed after 13.056 seconds.
+        
+        Run test case futurePrimaryBlocksLoadingSavingAndBackupRestoration()
+          Summary: ✔ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() passed after 13.133 seconds.
+
+          ◇ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() started.
+          ✔ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() passed after 13.133 seconds.
+        
+        Run test case corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage()
+          Summary: ✔ Test acceptedRetentionReservesRoomForKnownCategoryEdits() passed after 12.790 seconds.
+
+          ◇ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() started.
+          ◇ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() started.
+          ✔ Test acceptedRetentionReservesRoomForKnownCategoryEdits() passed after 12.790 seconds.
+        
+        Run test case establishedMissingPrimaryNeverReimportsLegacy()
+          Summary: ✔ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() passed after 13.036 seconds.
+
+          ◇ Test parserLimitsBytesDepthStringsAndNumericPrecision() started.
+          ✔ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() passed after 13.036 seconds.
+        
+        Run test case recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved()
+          Summary: ✔ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() passed after 13.022 seconds.
+
+          ◇ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() started.
+          ✔ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() passed after 13.022 seconds.
+        
+        Run test case futureManifestAndRecoveryAreNeverOverwritten()
+          Summary: ✔ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() passed after 13.022 seconds.
+
+          ◇ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() started.
+          ✔ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() passed after 13.022 seconds.
+        
+        Run test case committedWorkspaceSurvivesBackupFailureAndRepair()
+          Summary: ✔ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() passed after 13.037 seconds.
+
+          ◇ Test completedJournalCannotResurrectStaleInitialWorkspace() started.
+          ◇ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() started.
+          ✔ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() passed after 13.037 seconds.
+        
+        Run test case interruptedJournalFinalizationResumesWithoutReimportingDefaults()
+          Summary: ✔ Test activePresentationRejectsRequestWithoutDeferredNavigation() passed after 12.798 seconds.
+
+          ◇ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() started.
+          ✔ Test activePresentationRejectsRequestWithoutDeferredNavigation() passed after 12.798 seconds.
+        
+        Run test case malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched()
+          Summary: ✔ Test hiddenSelectionIsRetainedUntilExplicitRemoval() passed after 13.020 seconds.
+
+          ◇ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() started.
+          ✔ Test hiddenSelectionIsRetainedUntilExplicitRemoval() passed after 13.020 seconds.
+        
+        Run test case preservationFailurePreventsBackupRestoreFromReplacingPrimary()
+          Summary: ✔ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() passed after 12.797 seconds.
+
+          ◇ Test backupWarningStillReportsSuccessfulIndependentImport() started.
+          ✔ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() passed after 12.797 seconds.
+        
+        Run test case backupWarningForAnOlderValidBackupSurvivesReload()
+          Summary: ✔ Suite NavigationTests passed after 13.028 seconds.
+
+          ◇ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() started.
+          ◇ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() started.
+          ✔ Suite NavigationTests passed after 13.028 seconds.
+        
+        Run test case primaryReadFailureIsNotANewInstallation()
+          Summary: ✔ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() passed after 12.790 seconds.
+
+          ◇ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() started.
+          ◇ Test pendingJournalWinsOverChangedLegacyData() started.
+          ✔ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() passed after 12.790 seconds.
+        
+        Run test case backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal()
+          Summary: ✔ Test incomingPreviewUsesTheWorkspaceCatalog() passed after 13.055 seconds.
+
+          ◇ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() started.
+          ◇ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() started.
+          ✔ Test incomingPreviewUsesTheWorkspaceCatalog() passed after 13.055 seconds.
+        
+        Run test case invalidRecoveryStructureCannotReplaceGoodRecovery()
+          Summary: ✔ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() passed after 12.796 seconds.
+
+          ◇ Test incomingPreviewUsesTheWorkspaceCatalog() started.
+          ✔ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() passed after 12.796 seconds.
+        
+        Run test case completedJournalCannotResurrectStaleInitialWorkspace()
+          Summary: ✔ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() passed after 12.798 seconds.
+
+          ◇ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() started.
+          ✔ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() passed after 12.798 seconds.
+        
+        Run test case pendingJournalWinsOverChangedLegacyData()
+          Summary: ✔ Test navigationSymbolsResolveInSupportedRuntime() passed after 12.798 seconds.
+
+          ◇ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() started.
+          ✔ Test navigationSymbolsResolveInSupportedRuntime() passed after 12.798 seconds.
+        
+      Run test suite OnboardingTests
+        Summary: ✔ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() passed after 13.236 seconds.
+
+        ◇ Suite OnboardingTests started.
+        ◇ Test returningEmptyAndFailedLoadingNeverAutoPresent() started.
+        ◇ Suite ViewModelTests started.
+        ◇ Test saveAndContinueIsNotGuidedCompletion() started.
+        ◇ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() started.
+        ◇ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() started.
+        ◇ Test unavailableLessonsAndSettingsFailureStayUsable() started.
+        ◇ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() started.
+        ◇ Test bundledMediaAndArtworkArePresentAndPlayable() started.
+        ◇ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() started.
+        ◇ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() started.
+        ◇ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() started.
+        ◇ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() started.
+        ◇ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() started.
+        ◇ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() started.
+        ◇ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() started.
+        ◇ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() started.
+        ◇ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() started.
+        ✔ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() passed after 12.785 seconds.
+        ✔ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() passed after 12.787 seconds.
+        ✔ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() passed after 12.791 seconds.
+        ✔ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() passed after 12.791 seconds.
+        ✔ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() passed after 12.793 seconds.
+        ✔ Test incompleteAndUnknownPartsDoNotPassChecks() passed after 12.796 seconds.
+        ✔ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() passed after 12.799 seconds.
+        ✔ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() passed after 12.830 seconds.
+        ✔ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() passed after 12.839 seconds.
+        ✔ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() passed after 12.836 seconds.
+        ✔ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() passed after 13.002 seconds.
+        ✔ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() passed after 13.064 seconds.
+        ✔ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() passed after 13.202 seconds.
+        ✔ Suite BuildCatalogTests passed after 13.216 seconds.
+        ✔ Suite ComponentBuildTests passed after 13.234 seconds.
+        ✔ Test unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport() passed after 13.236 seconds.
+      
+        Run test case eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData()
+          Summary: ✔ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() passed after 12.787 seconds.
+
+          ◇ Test returningEmptyAndFailedLoadingNeverAutoPresent() started.
+          ✔ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() passed after 12.787 seconds.
+        
+        Run test case missingCorruptMediaAndPlaybackCleanup()
+          Summary: ✔ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() passed after 12.791 seconds.
+
+          ◇ Suite ViewModelTests started.
+          ◇ Test saveAndContinueIsNotGuidedCompletion() started.
+          ✔ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() passed after 12.791 seconds.
+        
+        Run test case returningEmptyAndFailedLoadingNeverAutoPresent()
+          Summary: ✔ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() passed after 12.830 seconds.
+
+          ◇ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() started.
+          ✔ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() passed after 12.830 seconds.
+        
+        Run test case protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater()
+          Summary: ✔ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() passed after 13.202 seconds.
+
+          ◇ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() started.
+          ✔ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() passed after 13.202 seconds.
+        
+        Run test case saveAndContinueIsNotGuidedCompletion()
+          Summary: ✔ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() passed after 13.064 seconds.
+
+          ◇ Test unavailableLessonsAndSettingsFailureStayUsable() started.
+          ✔ Test structuralValidationRejectsDuplicateIDsNamesAndDanglingActiveReferences() passed after 13.064 seconds.
+        
+        Run test case nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional()
+          Summary: ✔ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() passed after 12.839 seconds.
+
+          ◇ Test failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate() started.
+          ✔ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() passed after 12.839 seconds.
+        
+        Run test case provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys()
+          Summary: ✔ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() passed after 12.799 seconds.
+
+          ◇ Test bundledMediaAndArtworkArePresentAndPlayable() started.
+          ✔ Test versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters() passed after 12.799 seconds.
+        
+        Run test case independentCopyPreservesOriginalAndSelectionValidationStaysActive()
+          Summary: ✔ Suite BuildCatalogTests passed after 13.216 seconds.
+
+          ◇ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() started.
+          ◇ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() started.
+          ✔ Suite BuildCatalogTests passed after 13.216 seconds.
+        
+        Run test case replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange()
+          Summary: ✔ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() passed after 12.836 seconds.
+
+          ◇ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() started.
+          ✔ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() passed after 12.836 seconds.
+        
+        Run test case failedCanceledAndRepeatedSavesCannotFalselyFinishOrDuplicate()
+          Summary: ✔ Suite ComponentBuildTests passed after 13.234 seconds.
+
+          ◇ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() started.
+          ✔ Suite ComponentBuildTests passed after 13.234 seconds.
+        
+        Run test case unavailableLessonsAndSettingsFailureStayUsable()
+          Summary: ✔ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() passed after 12.791 seconds.
+
+          ◇ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() started.
+          ◇ Test staleIndependentOwnerCannotOverwriteCommittedWorkspace() started.
+          ✔ Test summaryEnumeratesPartialUnavailableAndSourceMatchedChecks() passed after 12.791 seconds.
+        
+        Run test case settingsRoundTripAndCorruptionDoNotForceBranding()
+          Summary: ✔ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() passed after 12.793 seconds.
+✔ Test incompleteAndUnknownPartsDoNotPassChecks() passed after 12.796 seconds.
+
+          ◇ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() started.
+          ✔ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() passed after 12.793 seconds.
+          ✔ Test incompleteAndUnknownPartsDoNotPassChecks() passed after 12.796 seconds.
+        
+        Run test case bundledMediaAndArtworkArePresentAndPlayable()
+          Summary: ✔ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() passed after 12.785 seconds.
+
+          ◇ Test corruptManifestCanRestoreBackupWithoutDiscardingRawMetadata() started.
+          ✔ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() passed after 12.785 seconds.
+        
+        Run test case otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest()
+          Summary: ✔ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() passed after 13.002 seconds.
+
+          ◇ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() started.
+          ✔ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() passed after 13.002 seconds.
+        
+      Run test suite BuildCatalogTests
+        ◇ Suite WorkspaceStorageTests started.
+        ◇ Test failedOpenPreservesDraft() started.
+        ◇ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() started.
+        
+        2026-12-11 05:07:28.327709-0500 [19768:2628183] <<< FFR_Common >>> signalled err=-12848 at <>:4132
+        ✔ Test bundledMediaAndArtworkArePresentAndPlayable() passed after 0.586 seconds.
+        ✔ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() passed after 0.670 seconds.
+        ✔ Test unavailableLessonsAndSettingsFailureStayUsable() passed after 0.738 seconds.
+        ✔ Test primaryReadFailureIsNotANewInstallation() passed after 0.968 seconds.
+        ✔ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() passed after 8.164 seconds.
+        ✔ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() passed after 8.169 seconds.
+        ✔ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() passed after 12.793 seconds.
+        ✔ Test backupWarningStillReportsSuccessfulIndependentImport() passed after 12.818 seconds.
+        ​✔ Test establishedMissingPrimaryNeverReimportsLegacy() passed after 12.834 seconds.
+        ✔ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() passed after 13.047 seconds.
+        ✔ Test selectionReplacementRemovalAndConflictRecovery() passed after 13.224 seconds.
+      
+        Run test case everyPartRemainsPortableAndEveryLegacyIdentitySurvives()
+          Summary: ✔ Test backupWarningStillReportsSuccessfulIndependentImport() passed after 12.818 seconds.
+
+          ◇ Test failedOpenPreservesDraft() started.
+          ✔ Test backupWarningStillReportsSuccessfulIndependentImport() passed after 12.818 seconds.
+        
+        Run test case browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection()
+          Summary: ✔ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() passed after 13.047 seconds.
+
+          ◇ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() started.
+          ✔ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() passed after 13.047 seconds.
+        
+        Run test case largeCatalogWorkloadSeparatesPreparationFromTyping()
+          Summary: ✔ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() passed after 12.793 seconds.
+
+          2026-12-11 05:07:28.327709-0500 [19768:2628183] <<< FFR_Common >>> signalled err=-12848 at <>:4132
+          ✔ Test bundledMediaAndArtworkArePresentAndPlayable() passed after 0.586 seconds.
+          ✔ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() passed after 12.793 seconds.
+        
+        Run test case expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot()
+          ✔ Test catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope() passed after 0.670 seconds.
+        
+        Run test case partialEvidenceRejectsKnownConflictsWithoutInventingPasses()
+          ✔ Test unavailableLessonsAndSettingsFailureStayUsable() passed after 0.738 seconds.
+        
+        Run test case pigtailEPSUsesConnectorCountWithoutInventingIndependentCables()
+          Summary: ✔ Test selectionReplacementRemovalAndConflictRecovery() passed after 13.224 seconds.
+
+          ✔ Test primaryReadFailureIsNotANewInstallation() passed after 0.968 seconds.
+          ✔ Test selectionReplacementRemovalAndConflictRecovery() passed after 13.224 seconds.
+        
+        Run test case dualMemorySupportUsesTheRateForTheSelectedGeneration()
+          Summary: ​
+          ✔ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() passed after 8.164 seconds.
+        
+        Run test case comparisonCoverageHasNoUnclassifiedOrDuplicatedModels()
+          Summary: ✔ Test establishedMissingPrimaryNeverReimportsLegacy() passed after 12.834 seconds.
+
+          ✔ Test preparationFailureIsRetryableAndDoesNotMutateSnapshot() passed after 8.169 seconds.
+          ✔ Test establishedMissingPrimaryNeverReimportsLegacy() passed after 12.834 seconds.
+        
+      Run test suite LearningLibraryTests
+        Summary: ✔ Test searchResetAndHiddenSelectionStayConsistent() passed after 12.796 seconds.
+
+        ◇ Suite BuildSharingTests started.
+        ◇ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() started.
+        ◇ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() started.
+        ◇ Test settingsRoundTripAndCorruptionDoNotForceBranding() started.
+        ◇ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() started.
+        ◇ Test backupWarningForAnOlderValidBackupSurvivesReload() started.
+        ✔ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() passed after 12.793 seconds.
+        ✔ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() passed after 12.793 seconds.
+        ✔ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() passed after 12.793 seconds.
+        ✔ Test searchMinimumAndHiddenSelectionNeverChangeChart() passed after 12.797 seconds.
+        ✔ Test searchResetAndHiddenSelectionStayConsistent() passed after 12.796 seconds.
+      
+        Run test case longestTermsWordBoundariesUnicodeAndRepeatedLinks()
+          Summary: ✔ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() passed after 12.793 seconds.
+
+          ◇ Test provenanceDistinguishesFreshExistingEmptyAndLegacyEmptyKeys() started.
+          ◇ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() started.
+          ✔ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() passed after 12.793 seconds.
+        
+        Run test case articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs()
+          Summary: ✔ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() passed after 12.793 seconds.
+
+          ◇ Test settingsRoundTripAndCorruptionDoNotForceBranding() started.
+          ✔ Test memoryGenerationModuleCountCapacityAndProfilesAreChecked() passed after 12.793 seconds.
+        
+        Run test case stableDestinationsAndEveryTermHasAnIndividualPage()
+          Summary: ✔ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() passed after 12.793 seconds.
+
+          ◇ Test articleRelatedReadingIsBoundedAndInternalRouterRejectsUnknownURLs() started.
+          ✔ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() passed after 12.793 seconds.
+        
+        Run test case topicsAreCompactCompleteAndSearchReachesAllProse()
+          Summary: ✔ Test searchMinimumAndHiddenSelectionNeverChangeChart() passed after 12.797 seconds.
+
+          ◇ Test backupWarningForAnOlderValidBackupSurvivesReload() started.
+          ✔ Test searchMinimumAndHiddenSelectionNeverChangeChart() passed after 12.797 seconds.
+        
+      Run test suite CPUComparisonTests
+        Summary: ✔ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() passed after 13.022 seconds.
+
+        ◇ Suite CPUComparisonTests started.
+        ◇ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() started.
+        ◇ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() started.
+        ◇ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() started.
+        ◇ Test exactCPUAndBIOSSupportAreDistinguished() started.
+        ◇ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() started.
+        ◇ Test verifiedRadeonScoresPreserveSourceRanking() started.
+        ◇ Test navigationSymbolsResolveInSupportedRuntime() started.
+        ◇ Test rankingsFollowResolutionAndNeverUseMissingAsZero() started.
+        ✔ Test settingsRoundTripAndCorruptionDoNotForceBranding() passed after 12.785 seconds.
+        ✔ Test denseExtensionsLeaveRoomForNormalSelections() passed after 12.794 seconds.
+        ✔ Test overlapping5090VariantsHaveSeparateSelectablePositions() passed after 12.797 seconds.
+        ✔ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() passed after 12.796 seconds.
+        ✔ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() passed after 12.797 seconds.
+        ✔ Test relevanceIsSmallStableAndRestoresSourceOrder() passed after 12.796 seconds.
+        ✔ Test literalNormalizationAndPunctuationAcrossLocales() passed after 12.800 seconds.
+        ✔ Test backupRotatesOnlyValidatedPriorPrimaryAndRestorationPreservesRawOriginal() passed after 13.022 seconds.
+      
+        Run test case typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord()
+          Summary: ✔ Test denseExtensionsLeaveRoomForNormalSelections() passed after 12.794 seconds.
+
+          ◇ Test compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() started.
+          ✔ Test denseExtensionsLeaveRoomForNormalSelections() passed after 12.794 seconds.
+        
+        Run test case workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit()
+          Summary: ✔ Test overlapping5090VariantsHaveSeparateSelectablePositions() passed after 12.797 seconds.
+
+          ◇ Test explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() started.
+          ✔ Test overlapping5090VariantsHaveSeparateSelectablePositions() passed after 12.797 seconds.
+        
+        Run test case catalogLoadsAllCategoriesOnceAndRetainsBrowsingScope()
+          Summary: ✔ Test settingsRoundTripAndCorruptionDoNotForceBranding() passed after 12.785 seconds.
+
+          ◇ Test missingSavedIDAndFailedSaveDoNotNavigateOrReplace() started.
+          ✔ Test settingsRoundTripAndCorruptionDoNotForceBranding() passed after 12.785 seconds.
+        
+        Run test case estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy()
+          Summary: ✔ Test literalNormalizationAndPunctuationAcrossLocales() passed after 12.800 seconds.
+
+          ◇ Test exactCPUAndBIOSSupportAreDistinguished() started.
+          ✔ Test literalNormalizationAndPunctuationAcrossLocales() passed after 12.800 seconds.
+        
+        Run test case realSQLiteCoverageRecentEntriesAndStudyIsolation()
+          Summary: ✔ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() passed after 12.796 seconds.
+
+          ◇ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() started.
+          ✔ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() passed after 12.796 seconds.
+        
+        Run test case searchMinimumAndHiddenSelectionNeverChangeChart()
+          Summary: ✔ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() passed after 12.797 seconds.
+
+          ◇ Test verifiedRadeonScoresPreserveSourceRanking() started.
+          ◇ Test navigationSymbolsResolveInSupportedRuntime() started.
+          ✔ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() passed after 12.797 seconds.
+        
+        Run test case corruptionDuplicateIDsAndCrossStudyEstimateFailClosed()
+          Summary: ✔ Test relevanceIsSmallStableAndRestoresSourceOrder() passed after 12.796 seconds.
+
+          ◇ Test rankingsFollowResolutionAndNeverUseMissingAsZero() started.
+          ✔ Test relevanceIsSmallStableAndRestoresSourceOrder() passed after 12.796 seconds.
+        
+      Run test suite ViewModelTests
+        Summary: ✔ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() passed after 13.025 seconds.
+
+        ◇ Suite ComponentBuildTests started.
+        ✔ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() passed after 6.492 seconds.
+        ✔ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() passed after 8.170 seconds.
+        ✔ Test stableDestinationsAndEveryTermHasAnIndividualPage() passed after 12.785 seconds.
+        ✔ Test interruptedMigrationIsRepeatable(failure:) with 3 test cases passed after 12.834 seconds.
+        ✔ Test committedWorkspaceSurvivesBackupFailureAndRepair() passed after 12.834 seconds.
+        ✔ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() passed after 12.829 seconds.
+        ✔ Test failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection() passed after 13.025 seconds.
+      
+        Run test case knowledgeSearchAndArticleNavigationRemainConsistent()
+          Summary: ✔ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() passed after 12.829 seconds.
+
+          ✔ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() passed after 6.492 seconds.
+          ✔ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() passed after 12.829 seconds.
+        
+        Run test case comparisonKeepsGPUStateWhenSwitchingCategories()
+          Summary: ✔ Test committedWorkspaceSurvivesBackupFailureAndRepair() passed after 12.834 seconds.
+
+          ✔ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() passed after 8.170 seconds.
+          ✔ Test committedWorkspaceSurvivesBackupFailureAndRepair() passed after 12.834 seconds.
+        
+        Run test case componentResourcesPreserveManufacturerAndGuideDestinations()
+          Summary: ✔ Test interruptedMigrationIsRepeatable(failure:) with 3 test cases passed after 12.834 seconds.
+
+          ✔ Test stableDestinationsAndEveryTermHasAnIndividualPage() passed after 12.785 seconds.
+          ✔ Test interruptedMigrationIsRepeatable(failure:) with 3 test cases passed after 12.834 seconds.
+        
+      Run test suite BuildSharingTests
+        ◇ Suite NavigationTests started.
+        ◇ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() started.
+        ◇ Test acceptedRetentionReservesRoomForKnownCategoryEdits() started.
+        ◇ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() started.
+        ◇ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() started.
+        ◇ Test committedWorkspaceSurvivesBackupFailureAndRepair() started.
+        ◇ Test primaryReadFailureIsNotANewInstallation() started.
+        ◇ Test denseExtensionsLeaveRoomForNormalSelections() started.
+        ◇ Test invalidRecoveryStructureCannotReplaceGoodRecovery() started.
+        ◇ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() started.
+        ◇ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() started.
+        ◇ Test searchMinimumAndHiddenSelectionNeverChangeChart() started.
+        ◇ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() started.
+        ◇ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() started.
+        ◇ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() started.
+        ◇ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() started.
+        ◇ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() started.
+        ◇ Test incompleteAndUnknownPartsDoNotPassChecks() started.
+        ◇ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() started.
+        ◇ Test selectionReplacementRemovalAndConflictRecovery() started.
+        ◇ Test storageConnectionsAndPowerRequirementsAreChecked() started.
+        ✔ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() passed after 12.794 seconds.
+        ✔ Test pendingJournalWinsOverChangedLegacyData() passed after 12.794 seconds.
+        ✔ Test storageConnectionsAndPowerRequirementsAreChecked() passed after 12.796 seconds.
+        ✔ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() passed after 12.797 seconds.
+        ✔ Test exactCPUAndBIOSSupportAreDistinguished() passed after 12.797 seconds.
+        ✔ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() passed after 12.796 seconds.
+        ✔ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() passed after 12.796 seconds.
+        ✔ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() passed after 12.796 seconds.
+        ✔ Test rankingsFollowResolutionAndNeverUseMissingAsZero() passed after 12.797 seconds.
+        ✔ Test verifiedRadeonScoresPreserveSourceRanking() passed after 12.797 seconds.
+        ✔ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() passed after 12.797 seconds.
+        FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=51.43204166961368 queries=20 combined_query_ms=68.49829167185817 build_refresh_ms=15.50537500588689 compatibility_calls=2004
+        ✔ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() passed after 13.036 seconds.
+        ✔ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() passed after 13.090 seconds.
+        ✔ Suite OnboardingTests passed after 13.135 seconds.
+        ✔ Test failedOpenPreservesDraft() passed after 13.139 seconds.
+        ✔ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() passed after 13.201 seconds.
+        ✔ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() passed after 13.216 seconds.
+        ✔ Suite ReliableStateTests passed after 13.227 seconds.
+        ✔ Suite SavedBuildsTests passed after 13.229 seconds.
+      
+        Run test case queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission()
+          Summary: ✔ Suite SavedBuildsTests passed after 13.229 seconds.
+
+          ◇ Test parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics() started.
+          ✔ Suite SavedBuildsTests passed after 13.229 seconds.
+        
+        Run test case parserRejectsAmbiguityMultiplicityAndUnsupportedSemantics()
+          Summary: ✔ Test exactCPUAndBIOSSupportAreDistinguished() passed after 12.797 seconds.
+
+          ◇ Test acceptedRetentionReservesRoomForKnownCategoryEdits() started.
+          ✔ Test exactCPUAndBIOSSupportAreDistinguished() passed after 12.797 seconds.
+        
+        Run test case unfamiliarInformationSurvivesRealStoreEditingCopyAndReexport()
+          ◇ Test attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal() started.
+        
+        Run test case summaryEnumeratesPartialUnavailableAndSourceMatchedChecks()
+          Summary: ✔ Test storageConnectionsAndPowerRequirementsAreChecked() passed after 12.796 seconds.
+✔ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() passed after 12.797 seconds.
+
+          ◇ Test preservationFailurePreventsBackupRestoreFromReplacingPrimary() started.
+          ✔ Test storageConnectionsAndPowerRequirementsAreChecked() passed after 12.796 seconds.
+          ✔ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() passed after 12.797 seconds.
+        
+        Run test case failedImportKeepsMemoryOnlyDraftAndReportsItsActualProtection()
+          Summary: ✔ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() passed after 13.090 seconds.
+
+          ◇ Test committedWorkspaceSurvivesBackupFailureAndRepair() started.
+          ✔ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() passed after 13.090 seconds.
+        
+        Run test case acceptedRetentionReservesRoomForKnownCategoryEdits()
+          Summary: ✔ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() passed after 12.796 seconds.
+
+          ◇ Test primaryReadFailureIsNotANewInstallation() started.
+          ✔ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() passed after 12.796 seconds.
+        
+        Run test case attachmentIsAnIndependentSanitizedCopyAndSurvivesPreviewDismissal()
+          Summary: ✔ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() passed after 12.794 seconds.
+
+          ◇ Test denseExtensionsLeaveRoomForNormalSelections() started.
+          ✔ Test recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite() passed after 12.794 seconds.
+        
+        Run test case parserLimitsBytesDepthStringsAndNumericPrecision()
+          Summary: ✔ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() passed after 12.796 seconds.
+
+          ◇ Test invalidRecoveryStructureCannotReplaceGoodRecovery() started.
+          ✔ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() passed after 12.796 seconds.
+        
+        Run test case versionOneFilesLoadAndNewWritesProtectRetentionFromOldWriters()
+          Summary: ✔ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() passed after 12.797 seconds.
+
+          ◇ Test foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved() started.
+          ✔ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() passed after 12.797 seconds.
+        
+        Run test case snapshotUsesCorrectSourceAndNeverTracksLaterEdits()
+          Summary: ✔ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() passed after 13.216 seconds.
+
+          ◇ Test typedCPUReferenceKeepsComparisonHistoryAndResolvesExactRecord() started.
+          ✔ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() passed after 13.216 seconds.
+        
+        Run test case backupWarningStillReportsSuccessfulIndependentImport()
+          Summary: FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=51.43204166961368 queries=20 combined_query_ms=68.49829167185817 build_refresh_ms=15.50537500588689 compatibility_calls=2004
+✔ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() passed after 13.036 seconds.
+
+          ◇ Test searchMinimumAndHiddenSelectionNeverChangeChart() started.
+          FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=51.43204166961368 queries=20 combined_query_ms=68.49829167185817 build_refresh_ms=15.50537500588689 compatibility_calls=2004
+          ✔ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() passed after 13.036 seconds.
+        
+        Run test case recoveryVersionOneRetainsTransferDataAfterVersionTwoWrite()
+          Summary: ✔ Test verifiedRadeonScoresPreserveSourceRanking() passed after 12.797 seconds.
+
+          ◇ Test workloadMinimumsLocaleAndInvalidYearRangeRemainExplicit() started.
+          ◇ Test realSQLiteCoverageRecentEntriesAndStudyIsolation() started.
+          ✔ Test verifiedRadeonScoresPreserveSourceRanking() passed after 12.797 seconds.
+        
+        Run test case encodingIsDeterministicAndContainsOnlyTheIntendedBuild()
+          Summary: ✔ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() passed after 12.796 seconds.
+
+          ◇ Test corruptionDuplicateIDsAndCrossStudyEstimateFailClosed() started.
+          ✔ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() passed after 12.796 seconds.
+        
+        Run test case importFailureRetryAndRepeatedConfirmationKeepDirtyEditor()
+          Summary: ✔ Suite ReliableStateTests passed after 13.227 seconds.
+
+          ◇ Test estimatesHaveMeasuredBoundingAnchorsInTheirOwnStudy() started.
+          ✔ Suite ReliableStateTests passed after 13.227 seconds.
+        
+        Run test case denseExtensionsLeaveRoomForNormalSelections()
+          Summary: ✔ Test rankingsFollowResolutionAndNeverUseMissingAsZero() passed after 12.797 seconds.
+
+          ◇ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() started.
+          ✔ Test rankingsFollowResolutionAndNeverUseMissingAsZero() passed after 12.797 seconds.
+        
+        Run test case preparationFailureIsRetryableAndDoesNotMutateSnapshot()
+          Summary: ✔ Test pendingJournalWinsOverChangedLegacyData() passed after 12.794 seconds.
+
+          ◇ Test incompleteAndUnknownPartsDoNotPassChecks() started.
+          ✔ Test pendingJournalWinsOverChangedLegacyData() passed after 12.794 seconds.
+        
+        Run test case incomingPreviewUsesTheWorkspaceCatalog()
+          Summary: ✔ Suite OnboardingTests passed after 13.135 seconds.
+
+          ◇ Test expandedCatalogPreservesOriginalVerifiedPlatformPaths() started.
+          ✔ Suite OnboardingTests passed after 13.135 seconds.
+        
+        Run test case foreignReferenceCannotMasqueradeAsLocalProductAndCanBeRemoved()
+          Summary: ✔ Test failedOpenPreservesDraft() passed after 13.139 seconds.
+
+          ◇ Test selectionReplacementRemovalAndConflictRecovery() started.
+          ✔ Test failedOpenPreservesDraft() passed after 13.139 seconds.
+        
+        Run test case incomingCallbacksAreBoundedAndRequireExplicitConfirmation()
+          Summary: ✔ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() passed after 13.201 seconds.
+
+          ◇ Test storageConnectionsAndPowerRequirementsAreChecked() started.
+          ✔ Test savedBuildsAreIndependentAndCopiesHaveUniqueIDs() passed after 13.201 seconds.
+        
+      Run test suite ComponentBuildTests
+        ◇ Suite GPUComparisonTests started.
+        ◇ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() started.
+        ◇ Test enhancedResultsAreMeasuredIndependently() started.
+        ◇ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() started.
+        ◇ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() started.
+        ◇ Test searchResetAndHiddenSelectionStayConsistent() started.
+        ◇ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() started.
+        ◇ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() started.
+        ◇ Test activePresentationRejectsRequestWithoutDeferredNavigation() started.
+        ◇ Test allCategoryCombinationsHaveExplicitSemantics() started.
+        ◇ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() started.
+        ✔ Test invalidSQLiteIsRejected() passed after 12.796 seconds.
+        ✔ Test bundledCatalogLoadsAndPreservesVariants() passed after 12.797 seconds.
+        ✔ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() passed after 12.797 seconds.
+        ✔ Test minimumValuesRemainSpecificToTheirStudyAndUnit() passed after 12.799 seconds.
+        ✔ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() passed after 12.800 seconds.
+        ✔ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() passed after 13.229 seconds.
+      
+        Run test case memoryGenerationModuleCountCapacityAndProfilesAreChecked()
+          Summary: ✔ Test invalidSQLiteIsRejected() passed after 12.796 seconds.
+
+          ◇ Test guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() started.
+          ✔ Test invalidSQLiteIsRejected() passed after 12.796 seconds.
+        
+        Run test case newSelectionsSurviveSaveCopyCancelAndRelaunch()
+          ◇ Test enhancedResultsAreMeasuredIndependently() started.
+        
+        Run test case selectionReplacementRemovalAndConflictRecovery()
+          ◇ Test syntheticModelFamiliesDoNotAcquireSpecificVariantScores() started.
+          ◇ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() started.
+        
+        Run test case exactCPUAndBIOSSupportAreDistinguished()
+          Summary: ✔ Test minimumValuesRemainSpecificToTheirStudyAndUnit() passed after 12.799 seconds.
+
+          ◇ Test searchResetAndHiddenSelectionStayConsistent() started.
+          ✔ Test minimumValuesRemainSpecificToTheirStudyAndUnit() passed after 12.799 seconds.
+        
+        Run test case incompleteAndUnknownPartsDoNotPassChecks()
+          Summary: ✔ Test bundledCatalogLoadsAndPreservesVariants() passed after 12.797 seconds.
+
+          ◇ Test tappingNearbyPointsAlwaysSelectsTheClosestPoint() started.
+          ✔ Test bundledCatalogLoadsAndPreservesVariants() passed after 12.797 seconds.
+        
+        Run test case storageConnectionsAndPowerRequirementsAreChecked()
+          Summary: ✔ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() passed after 12.797 seconds.
+
+          ◇ Test editorRepeatedAndCompetingRequestsNeverStackOrReplay() started.
+          ✔ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() passed after 12.797 seconds.
+        
+        Run test case versionOneSavedJSONLoadsWithNewSelectionsUnset()
+          Summary: ✔ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() passed after 13.229 seconds.
+
+          ◇ Test activePresentationRejectsRequestWithoutDeferredNavigation() started.
+          ✔ Test newSelectionsSurviveSaveCopyCancelAndRelaunch() passed after 13.229 seconds.
+        
+        Run test case expandedCatalogPreservesOriginalVerifiedPlatformPaths()
+          Summary: ✔ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() passed after 12.800 seconds.
+
+          ◇ Test allCategoryCombinationsHaveExplicitSemantics() started.
+          ◇ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() started.
+          ✔ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() passed after 12.800 seconds.
+        
+      Run test suite ReliableStateTests
+        ◇ Suite FilterTests started.
+        ◇ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() started.
+        ◇ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() started.
+        ◇ Test largeCatalogWorkloadSeparatesPreparationFromTyping() started.
+        ◇ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() started.
+        ◇ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() started.
+        ◇ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() started.
+        ◇ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() started.
+        ◇ Test localStoreRoundTripMigrationAndCorruption() started.
+        ◇ Test unnamedSaveFailureAndLoadFailurePreserveWork() started.
+        ◇ Test saveFailuresNeverSwitchOrMutateSavedBuilds() started.
+        ◇ Test knowledgeSearchAndArticleNavigationRemainConsistent() started.
+        ◇ Test namingAndSwitchCancellationPreserveWork() started.
+        ◇ Test componentResourcesPreserveManufacturerAndGuideDestinations() started.
+        ◇ Test operationFeedbackReportsOnlyCompletedActions() started.
+        ◇ Test comparisonKeepsGPUStateWhenSwitchingCategories() started.
+        ◇ Test case passing 1 argument primaryUnavailable → true to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+        ◇ Test case passing 1 argument primaryUnavailable → false to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+        ✔ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() passed after 0.680 seconds.
+        ✔ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() passed after 0.827 seconds.
+        ✔ Test emptySourcesAreDistinctFromNoMatches() passed after 5.296 seconds.
+        SEARCH_WORKLOAD current_items=64 preparation_ms=6.745291670085862 queries=300 total_query_ms=94.75720832415391
+        SEARCH_WORKLOAD articles=5000 body_characters=240 preparation_ms=213.4539166727336 queries=25 total_query_ms=647.5413750013104
+        SEARCH_WORKLOAD saved_builds=1000 preparation_ms=29.069791664369404 queries=1 query_ms=2.092416674713604
+        ✔ Test unknownValuesVisibleUntilSpecRequirementIsActive() passed after 8.059 seconds.
+        ✔ Test backupWarningForAnOlderValidBackupSurvivesReload() passed after 12.817 seconds.
+        ​✔ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) with 2 test cases passed after 13.047 seconds.
+        ✔ Suite WorkspaceStorageTests passed after 13.066 seconds.
+        ✔ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() passed after 13.095 seconds.
+        ✔ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() passed after 13.110 seconds.
+        ✔ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() passed after 13.114 seconds.
+        ✔ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() passed after 13.115 seconds.
+        ✔ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() passed after 13.112 seconds.
+        ✔ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() passed after 13.113 seconds.
+        ✔ Test failedRecoveryCommitDoesNotDropEitherAlternative() passed after 13.107 seconds.
+        ✔ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() passed after 13.124 seconds.
+        ✔ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() passed after 13.119 seconds.
+        ✔ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() passed after 13.126 seconds.
+        ✔ Test operationFeedbackReportsOnlyCompletedActions() passed after 13.169 seconds.
+        ✔ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() passed after 13.175 seconds.
+        ✔ Test localStoreRoundTripMigrationAndCorruption() passed after 13.217 seconds.
+        ✔ Test run with 175 tests in 15 suites passed after 13.243 seconds.
+      
+        Run test case pendingModalDecisionsAreNotRestored()
+          Summary: ✔ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() passed after 13.095 seconds.
+
+          ◇ Test unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft() started.
+          ✔ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() passed after 13.095 seconds.
+        
+        Run test case repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots()
+          Summary: ✔ Suite WorkspaceStorageTests passed after 13.066 seconds.
+
+          ◇ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() started.
+          ✔ Suite WorkspaceStorageTests passed after 13.066 seconds.
+        
+        Run test case writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept()
+          Summary: ✔ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() passed after 13.110 seconds.
+
+          ◇ Test largeCatalogWorkloadSeparatesPreparationFromTyping() started.
+          ✔ Test incomingCallbacksAreBoundedAndRequireExplicitConfirmation() passed after 13.110 seconds.
+        
+        Run test case interruptedRecoveryBookkeepingRetainsBothOnDisk()
+          ◇ Test browserPagesAndQuickChoicesStayBoundedWithoutLosingSelection() started.
+        
+        Run test case outsideDialogAndSheetDismissalCannotReplayPendingSwitch()
+          Summary: ​
+          ◇ Test expandedBuildSavesReopensSearchesAndSharesTheExactSnapshot() started.
+        
+        Run test case backupWarningDoesNotTurnCommittedSaveIntoFailure()
+          Summary: ✔ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() passed after 13.114 seconds.
+
+          ◇ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() started.
+          ✔ Test protectedNewOnlyStartsAfterCommitAndCancellationCannotStartLater() passed after 13.114 seconds.
+        
+        Run test case unavailableSelectionsSurviveOpeningCopyingAndRemoval()
+          Summary: ✔ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() passed after 13.115 seconds.
+
+          ◇ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() started.
+          ✔ Test independentCopyPreservesOriginalAndSelectionValidationStaysActive() passed after 13.115 seconds.
+        
+        Run test case emptyLibraryIsDistinctFromNoSearchMatches()
+          Summary: ✔ Test backupWarningForAnOlderValidBackupSurvivesReload() passed after 12.817 seconds.
+
+          ◇ Test localStoreRoundTripMigrationAndCorruption() started.
+          ✔ Test backupWarningForAnOlderValidBackupSurvivesReload() passed after 12.817 seconds.
+        
+        Run test case bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers()
+          Summary: ✔ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() passed after 13.112 seconds.
+
+          ◇ Test unnamedSaveFailureAndLoadFailurePreserveWork() started.
+          ✔ Test snapshotUsesCorrectSourceAndNeverTracksLaterEdits() passed after 13.112 seconds.
+        
+        Run test case primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft()
+          Summary: ✔ Test operationFeedbackReportsOnlyCompletedActions() passed after 13.169 seconds.
+
+          ◇ Test saveFailuresNeverSwitchOrMutateSavedBuilds() started.
+          ✔ Test operationFeedbackReportsOnlyCompletedActions() passed after 13.169 seconds.
+        
+        Run test case scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction()
+          ◇ Test knowledgeSearchAndArticleNavigationRemainConsistent() started.
+        
+        Run test case recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)
+          Summary: ✔ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() passed after 13.113 seconds.
+
+          ◇ Test namingAndSwitchCancellationPreserveWork() started.
+          ✔ Test importFailureRetryAndRepeatedConfirmationKeepDirtyEditor() passed after 13.113 seconds.
+        
+        Run test case unsuccessfulSnapshotDoesNotMisreportAnAlreadyKeptDraft()
+          Summary: ✔ Test failedRecoveryCommitDoesNotDropEitherAlternative() passed after 13.107 seconds.
+
+          ◇ Test componentResourcesPreserveManufacturerAndGuideDestinations() started.
+          ✔ Test failedRecoveryCommitDoesNotDropEitherAlternative() passed after 13.107 seconds.
+        
+        Run test case draftFailureRemainsVisibleWhenNamingAndValidationChange()
+          Summary: ✔ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() passed after 13.124 seconds.
+
+          ◇ Test operationFeedbackReportsOnlyCompletedActions() started.
+          ✔ Test queuedImportUsesLatestWorkspaceAndRejectsRepeatedSubmission() passed after 13.124 seconds.
+        
+        Run test case alternativesRemainUntilExplicitSuccessfulRemoval()
+          Summary: ✔ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() passed after 13.175 seconds.
+
+          ◇ Test comparisonKeepsGPUStateWhenSwitchingCategories() started.
+          ✔ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() passed after 13.175 seconds.
+        
+        Run test case failedRecoveryCommitDoesNotDropEitherAlternative()
+          Summary: ✔ Test localStoreRoundTripMigrationAndCorruption() passed after 13.217 seconds.
+
+          ◇ Test case passing 1 argument primaryUnavailable → true to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+          ✔ Test localStoreRoundTripMigrationAndCorruption() passed after 13.217 seconds.
+        
+        Run test case retryWithoutScratchRestoresFullStoredWorkspace()
+          Summary: ✔ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) with 2 test cases passed after 13.047 seconds.
+
+          ◇ Test case passing 1 argument primaryUnavailable → false to recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+          ✔ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) with 2 test cases passed after 13.047 seconds.
+        
+        Run test case recoveryReadRetryPreservesPreviouslyActiveAlternative()
+          ✔ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() passed after 0.680 seconds.
+        
+        Run test case saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch()
+          Summary: ✔ Test run with 175 tests in 15 suites passed after 13.243 seconds.
+
+          ✔ Test corruptLegacyDataIsPreservedWithoutInitializingEmptyStorage() passed after 0.827 seconds.
+          ✔ Test run with 175 tests in 15 suites passed after 13.243 seconds.
+        
+        Run test case recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:)
+          Summary: ✔ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() passed after 13.119 seconds.
+
+          ✔ Test emptySourcesAreDistinctFromNoMatches() passed after 5.296 seconds.
+          ✔ Test pigtailEPSUsesConnectorCountWithoutInventingIndependentCables() passed after 13.119 seconds.
+        
+        Run test case failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary()
+          Summary: ✔ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() passed after 13.126 seconds.
+
+          SEARCH_WORKLOAD current_items=64 preparation_ms=6.745291670085862 queries=300 total_query_ms=94.75720832415391
+          SEARCH_WORKLOAD articles=5000 body_characters=240 preparation_ms=213.4539166727336 queries=25 total_query_ms=647.5413750013104
+          SEARCH_WORKLOAD saved_builds=1000 preparation_ms=29.069791664369404 queries=1 query_ms=2.092416674713604
+          ✔ Test unknownValuesVisibleUntilSpecRequirementIsActive() passed after 8.059 seconds.
+          ✔ Test versionOneSavedJSONLoadsWithNewSelectionsUnset() passed after 13.126 seconds.
+        
+      Run test suite GPUComparisonTests
+        Summary: ✔ Test saveAndContinueIsNotGuidedCompletion() passed after 13.025 seconds.
+
+        ◇ Suite SearchTests started.
+        ◇ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() started.
+        ◇ Test overlapping5090VariantsHaveSeparateSelectablePositions() started.
+        ◇ Test currentChartRetainsOlderGenerations() started.
+        ◇ Test bundledCatalogLoadsAndPreservesVariants() started.
+        ◇ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() started.
+        ◇ Test invalidSQLiteIsRejected() started.
+        ◇ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() started.
+        ◇ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() started.
+        ◇ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() started.
+        ◇ Test relevanceIsSmallStableAndRestoresSourceOrder() started.
+        ◇ Test literalNormalizationAndPunctuationAcrossLocales() started.
+        ◇ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() started.
+        ◇ Test desktopDefaultsAndReferenceSelectionAreStable() started.
+        ◇ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() started.
+        ◇ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() started.
+        ◇ Test representativeSearchWorkloads() started.
+        ◇ Test purePredicatesORANDInclusiveAndUnknown() started.
+        ◇ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() started.
+        ◇ Test unknownValuesVisibleUntilSpecRequirementIsActive() started.
+        ◇ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() started.
+        ◇ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() started.
+        ◇ Test unitsAndRealDescriptorsAreExplicit() started.
+        ◇ Test minimumParsingLocaleAndInvalidInput() started.
+        ◇ Test case passing 1 argument failure → "workspace.json" to interruptedMigrationIsRepeatable(failure:) started.
+        ◇ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() started.
+        ◇ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() started.
+        ✔ Test allCategoryCombinationsHaveExplicitSemantics() passed after 12.797 seconds.
+        ✔ Test untestedMultiFrameGenerationCombinationsStayMissing() passed after 12.800 seconds.
+        ✔ Test syntheticFutureDescriptorUsesTheSameMatcher() passed after 12.800 seconds.
+        ✔ Test representativeSearchWorkloads() passed after 12.800 seconds.
+        ✔ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() passed after 12.800 seconds.
+        ✔ Test purePredicatesORANDInclusiveAndUnknown() passed after 12.800 seconds.
+        ✔ Test currentChartRetainsOlderGenerations() passed after 12.801 seconds.
+        ✔ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() passed after 12.800 seconds.
+        ✔ Test learnCategoryTermsReplacementAndLocaleInvalidation() passed after 12.800 seconds.
+        ✔ Test desktopDefaultsAndReferenceSelectionAreStable() passed after 12.800 seconds.
+        ✔ Test missingResourceAndMalformedContentHaveAnExplicitFallback() passed after 12.800 seconds.
+        ✔ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() passed after 12.800 seconds.
+        ✔ Test benchmarkThresholdResolutionTiesChartAndHighlight() passed after 12.800 seconds.
+        ✔ Test largerCombinedFilterWorkload() passed after 12.800 seconds.
+        ✔ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() passed after 12.803 seconds.
+        ✔ Test unitsAndRealDescriptorsAreExplicit() passed after 12.801 seconds.
+        ✔ Test everyOverlappingPointCanBeSelected() passed after 12.800 seconds.
+        ✔ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() passed after 12.798 seconds.
+        ✔ Test returningEmptyAndFailedLoadingNeverAutoPresent() passed after 12.812 seconds.
+        ✔ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() passed after 12.812 seconds.
+        ✔ Test knowledgeSearchAndArticleNavigationRemainConsistent() passed after 12.800 seconds.
+        ✔ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() passed after 12.816 seconds.
+        ✔ Test futureManifestAndRecoveryAreNeverOverwritten() passed after 12.816 seconds.
+        ✔ Test saveAndContinueIsNotGuidedCompletion() passed after 13.025 seconds.
+      
+        Run test case minimumValuesRemainSpecificToTheirStudyAndUnit()
+          Summary: ✔ Test allCategoryCombinationsHaveExplicitSemantics() passed after 12.797 seconds.
+
+          ◇ Test manufacturerCheckboxesSupportMultipleAndEmptySelections() started.
+          ✔ Test allCategoryCombinationsHaveExplicitSemantics() passed after 12.797 seconds.
+        
+        Run test case laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores()
+          Summary: ✔ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() passed after 12.816 seconds.
+
+          ◇ Test overlapping5090VariantsHaveSeparateSelectablePositions() started.
+          ✔ Test recoveryChoicesRoundTripAndDamagedRecoveryIsPreserved() passed after 12.816 seconds.
+        
+        Run test case enhancedResultsAreMeasuredIndependently()
+          Summary: ✔ Test futureManifestAndRecoveryAreNeverOverwritten() passed after 12.816 seconds.
+
+          ◇ Test currentChartRetainsOlderGenerations() started.
+          ✔ Test futureManifestAndRecoveryAreNeverOverwritten() passed after 12.816 seconds.
+        
+        Run test case rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies()
+          Summary: ✔ Test syntheticFutureDescriptorUsesTheSameMatcher() passed after 12.800 seconds.
+
+          ◇ Test bundledCatalogLoadsAndPreservesVariants() started.
+          ✔ Test syntheticFutureDescriptorUsesTheSameMatcher() passed after 12.800 seconds.
+        
+        Run test case tappingNearbyPointsAlwaysSelectsTheClosestPoint()
+          Summary: ✔ Test representativeSearchWorkloads() passed after 12.800 seconds.
+
+          ◇ Test workstationSystemsAreNotCollapsedIntoOneGPUScore() started.
+          ✔ Test representativeSearchWorkloads() passed after 12.800 seconds.
+        
+        Run test case syntheticModelFamiliesDoNotAcquireSpecificVariantScores()
+          Summary: ✔ Test untestedMultiFrameGenerationCombinationsStayMissing() passed after 12.800 seconds.
+
+          ◇ Test invalidSQLiteIsRejected() started.
+          ✔ Test untestedMultiFrameGenerationCombinationsStayMissing() passed after 12.800 seconds.
+        
+        Run test case rankingsFollowResolutionAndNeverUseMissingAsZero()
+          Summary: ✔ Test currentChartRetainsOlderGenerations() passed after 12.801 seconds.
+
+          ◇ Test workloadChangeKeepsUnitsAndTestSuitesSeparate() started.
+          ✔ Test currentChartRetainsOlderGenerations() passed after 12.801 seconds.
+        
+        Run test case searchResetAndHiddenSelectionStayConsistent()
+          Summary: ✔ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() passed after 12.800 seconds.
+
+          ◇ Test gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() started.
+          ✔ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() passed after 12.800 seconds.
+        
+        Run test case currentDefaultIncludesBlackwellAndStartsWithoutCallout()
+          Summary: ✔ Test purePredicatesORANDInclusiveAndUnknown() passed after 12.800 seconds.
+
+          ◇ Test componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() started.
+          ✔ Test purePredicatesORANDInclusiveAndUnknown() passed after 12.800 seconds.
+        
+        Run test case verifiedRadeonScoresPreserveSourceRanking()
+          Summary: ✔ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() passed after 12.800 seconds.
+
+          ◇ Test relevanceIsSmallStableAndRestoresSourceOrder() started.
+          ✔ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() passed after 12.800 seconds.
+        
+        Run test case invalidReferencesAndNonfiniteMeasurementsAreRejected()
+          Summary: ✔ Test learnCategoryTermsReplacementAndLocaleInvalidation() passed after 12.800 seconds.
+
+          ◇ Test literalNormalizationAndPunctuationAcrossLocales() started.
+          ✔ Test learnCategoryTermsReplacementAndLocaleInvalidation() passed after 12.800 seconds.
+        
+        Run test case invalidSQLiteIsRejected()
+          Summary: ✔ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() passed after 12.800 seconds.
+
+          ◇ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() started.
+          ✔ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() passed after 12.800 seconds.
+        
+        Run test case overlapping5090VariantsHaveSeparateSelectablePositions()
+          Summary: ✔ Test desktopDefaultsAndReferenceSelectionAreStable() passed after 12.800 seconds.
+
+          ◇ Test desktopDefaultsAndReferenceSelectionAreStable() started.
+          ✔ Test desktopDefaultsAndReferenceSelectionAreStable() passed after 12.800 seconds.
+        
+        Run test case workstationSystemsAreNotCollapsedIntoOneGPUScore()
+          Summary: ✔ Test largerCombinedFilterWorkload() passed after 12.800 seconds.
+
+          ◇ Test gpuPreservesFPSOrderQueryAndHiddenHighlight() started.
+          ✔ Test largerCombinedFilterWorkload() passed after 12.800 seconds.
+        
+        Run test case allCategoryCombinationsHaveExplicitSemantics()
+          Summary: ✔ Test missingResourceAndMalformedContentHaveAnExplicitFallback() passed after 12.800 seconds.
+
+          ◇ Test savedSearchUsesSnapshotsUUIDsAndProtectedOpening() started.
+          ✔ Test missingResourceAndMalformedContentHaveAnExplicitFallback() passed after 12.800 seconds.
+        
+        Run test case bundledCatalogLoadsAndPreservesVariants()
+          Summary: ✔ Test benchmarkThresholdResolutionTiesChartAndHighlight() passed after 12.800 seconds.
+
+          ◇ Test representativeSearchWorkloads() started.
+          ◇ Test purePredicatesORANDInclusiveAndUnknown() started.
+          ✔ Test benchmarkThresholdResolutionTiesChartAndHighlight() passed after 12.800 seconds.
+        
+        Run test case manufacturerCheckboxesSupportMultipleAndEmptySelections()
+          Summary: ✔ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() passed after 12.803 seconds.
+
+          ◇ Test savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() started.
+          ◇ Test unknownValuesVisibleUntilSpecRequirementIsActive() started.
+          ✔ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() passed after 12.803 seconds.
+        
+        Run test case workloadChangeKeepsUnitsAndTestSuitesSeparate()
+          Summary: ✔ Test unitsAndRealDescriptorsAreExplicit() passed after 12.801 seconds.
+
+          ◇ Test unavailableChoiceRetainedWithUnitsUntilExplicitReset() started.
+          ✔ Test unitsAndRealDescriptorsAreExplicit() passed after 12.801 seconds.
+        
+        Run test case untestedMultiFrameGenerationCombinationsStayMissing()
+          Summary: ✔ Test everyOverlappingPointCanBeSelected() passed after 12.800 seconds.
+
+          ◇ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() started.
+          ✔ Test everyOverlappingPointCanBeSelected() passed after 12.800 seconds.
+        
+        Run test case currentChartRetainsOlderGenerations()
+          Summary: ✔ Test returningEmptyAndFailedLoadingNeverAutoPresent() passed after 12.812 seconds.
+
+          ◇ Test unitsAndRealDescriptorsAreExplicit() started.
+          ✔ Test returningEmptyAndFailedLoadingNeverAutoPresent() passed after 12.812 seconds.
+        
+        Run test case estimatesAreExplicitOptionalAndNeverReplaceMeasurements()
+          Summary: ✔ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() passed after 12.798 seconds.
+
+          ◇ Test minimumParsingLocaleAndInvalidInput() started.
+          ✔ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() passed after 12.798 seconds.
+        
+        Run test case desktopDefaultsAndReferenceSelectionAreStable()
+          Summary: ✔ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() passed after 12.812 seconds.
+
+          ◇ Test case passing 1 argument failure → "workspace.json" to interruptedMigrationIsRepeatable(failure:) started.
+          ◇ Test saveAndContinueUsesOneCommitAndFailureCannotReplaySwitch() started.
+          ✔ Test otherPresentationsPreemptTourAndDiscardUnsubmittedNewRequest() passed after 12.812 seconds.
+        
+        Run test case everyOverlappingPointCanBeSelected()
+          Summary: ✔ Test knowledgeSearchAndArticleNavigationRemainConsistent() passed after 12.800 seconds.
+
+          ◇ Test failedScratchProtectionReportsMemoryOnlyAndNeverTouchesPrimary() started.
+          ✔ Test knowledgeSearchAndArticleNavigationRemainConsistent() passed after 12.800 seconds.
+        
+      Run test suite NavigationTests
+        Summary: ✔ Suite FilterTests passed after 13.104 seconds.
+
+        ◇ Suite PrivacyPolicyTests started.
+        ◇ Test minimumValuesRemainSpecificToTheirStudyAndUnit() started.
+        ◇ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() started.
+        ◇ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() started.
+        ◇ Test emptySourcesAreDistinctFromNoMatches() started.
+        ◇ Test untestedMultiFrameGenerationCombinationsStayMissing() started.
+        ◇ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() started.
+        ◇ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() started.
+        ◇ Test retainedForeignReferencesRemainDiscoverableAsUnverified() started.
+        ✔ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() passed after 12.796 seconds.
+        ✔ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() passed after 12.797 seconds.
+        ✔ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() passed after 12.799 seconds.
+        ✔ Test retainedForeignReferencesRemainDiscoverableAsUnverified() passed after 12.800 seconds.
+        ✔ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() passed after 12.800 seconds.
+        ✔ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() passed after 13.087 seconds.
+        ✔ Suite SearchTests passed after 13.095 seconds.
+        ✔ Suite FilterTests passed after 13.104 seconds.
+      
+        Run test case compareShortcutRevealsSurfaceWithoutChangingOriginOrControls()
+          Summary: ✔ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() passed after 12.796 seconds.
+
+          ◇ Test minimumValuesRemainSpecificToTheirStudyAndUnit() started.
+          ✔ Test invalidReferencesAndNonfiniteMeasurementsAreRejected() passed after 12.796 seconds.
+        
+        Run test case missingSavedIDAndFailedSaveDoNotNavigateOrReplace()
+          Summary: ✔ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() passed after 13.087 seconds.
+
+          ◇ Test laptopAndWorkstationTogglesExposeHistoricalPointsWithoutChangingScores() started.
+          ✔ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() passed after 13.087 seconds.
+        
+        Run test case guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory()
+          Summary: ✔ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() passed after 12.797 seconds.
+
+          ◇ Test rasterAverageUsesMeasuredArcResultsAndCoversDesktopFamilies() started.
+          ✔ Test currentDefaultIncludesBlackwellAndStartsWithoutCallout() passed after 12.797 seconds.
+        
+        Run test case editorRepeatedAndCompetingRequestsNeverStackOrReplay()
+          Summary: ✔ Test retainedForeignReferencesRemainDiscoverableAsUnverified() passed after 12.800 seconds.
+
+          ◇ Test emptySourcesAreDistinctFromNoMatches() started.
+          ◇ Test untestedMultiFrameGenerationCombinationsStayMissing() started.
+          ✔ Test retainedForeignReferencesRemainDiscoverableAsUnverified() passed after 12.800 seconds.
+        
+        Run test case activePresentationRejectsRequestWithoutDeferredNavigation()
+          Summary: ✔ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() passed after 12.799 seconds.
+
+          ◇ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() started.
+          ✔ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() passed after 12.799 seconds.
+        
+        Run test case navigationSymbolsResolveInSupportedRuntime()
+          Summary: ✔ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() passed after 12.800 seconds.
+
+          ◇ Test textChangesDoNotRecheckCompatibilityOrWriteWorkspace() started.
+          ✔ Test estimatesAreExplicitOptionalAndNeverReplaceMeasurements() passed after 12.800 seconds.
+        
+        Run test case explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace()
+          Summary: ✔ Suite SearchTests passed after 13.095 seconds.
+
+          ◇ Test retainedForeignReferencesRemainDiscoverableAsUnverified() started.
+          ✔ Suite SearchTests passed after 13.095 seconds.
+        
+      Run test suite FilterTests
+        Summary: ✔ Test saveFailuresNeverSwitchOrMutateSavedBuilds() passed after 13.169 seconds.
+
+        ◇ Suite ReliableStateTests started.
+        ◇ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() started.
+        ◇ Test largerCombinedFilterWorkload() started.
+        ◇ Test pendingModalDecisionsAreNotRestored() started.
+        ◇ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() started.
+        ◇ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() started.
+        ◇ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() started.
+        ◇ Test case passing 1 argument failure → "migration.json" to interruptedMigrationIsRepeatable(failure:) started.
+        ◇ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() started.
+        ◇ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() started.
+        ◇ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() started.
+        ◇ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() started.
+        ◇ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() started.
+        ◇ Test failedRecoveryCommitDoesNotDropEitherAlternative() started.
+        ◇ Test alternativesRemainUntilExplicitSuccessfulRemoval() started.
+        ◇ Test retryWithoutScratchRestoresFullStoredWorkspace() started.
+        ◇ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() started.
+        ◇ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() started.
+        ✔ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() passed after 12.792 seconds.
+        ✔ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() passed after 12.791 seconds.
+        ✔ Test completedJournalCannotResurrectStaleInitialWorkspace() passed after 12.792 seconds.
+        ​✔ Suite CPUComparisonTests passed after 12.813 seconds.
+        ✔ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() passed after 12.812 seconds.
+        ✔ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() passed after 12.812 seconds.
+        ✔ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() passed after 12.812 seconds.
+        ✔ Suite PrivacyPolicyTests passed after 12.813 seconds.
+        ✔ Suite ViewModelTests passed after 12.814 seconds.
+        ✔ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() passed after 12.816 seconds.
+        ​✔ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() passed after 13.042 seconds.
+        ✔ Test alternativesRemainUntilExplicitSuccessfulRemoval() passed after 13.099 seconds.
+        ✔ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() passed after 13.169 seconds.
+        ✔ Test saveFailuresNeverSwitchOrMutateSavedBuilds() passed after 13.169 seconds.
+      
+        Run test case purePredicatesORANDInclusiveAndUnknown()
+          Summary: ✔ Suite CPUComparisonTests passed after 12.813 seconds.
+
+          ◇ Test componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() started.
+          ✔ Suite CPUComparisonTests passed after 12.813 seconds.
+        
+        Run test case benchmarkRefreshKeepsUnavailableMinimumAndHighlight()
+          Summary: ​
+          ◇ Test largerCombinedFilterWorkload() started.
+        
+        Run test case unavailableChoiceRetainedWithUnitsUntilExplicitReset()
+          Summary: ✔ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() passed after 12.812 seconds.
+
+          ◇ Test pendingModalDecisionsAreNotRestored() started.
+          ✔ Test replayExitAndResumePreserveDirtyWorkAndDoNotRepeatWelcomeOnVersionChange() passed after 12.812 seconds.
+        
+        Run test case indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy()
+          Summary: ✔ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() passed after 12.812 seconds.
+
+          ◇ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() started.
+          ✔ Test missingBackupWarningSurvivesReloadAndFutureBackupIsProtected() passed after 12.812 seconds.
+        
+        Run test case unknownValuesVisibleUntilSpecRequirementIsActive()
+          Summary: ✔ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() passed after 12.792 seconds.
+
+          ◇ Test recoveryReadRetryPreservesPreviouslyActiveAlternative() started.
+          ✔ Test interruptedJournalFinalizationResumesWithoutReimportingDefaults() passed after 12.792 seconds.
+        
+        Run test case learnCategorySearchResetAndSourceRefresh()
+          Summary: ✔ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() passed after 12.812 seconds.
+
+          ◇ Test interruptedRecoveryBookkeepingRetainsBothOnDisk() started.
+          ✔ Test nextRequiresRealSelectionAndRelatedInspectionWhileSkipRemainsOptional() passed after 12.812 seconds.
+        
+        Run test case unitsAndRealDescriptorsAreExplicit()
+          Summary: ✔ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() passed after 12.816 seconds.
+
+          ◇ Test case passing 1 argument failure → "migration.json" to interruptedMigrationIsRepeatable(failure:) started.
+          ✔ Test malformedBackupCannotBeRestoredAndPrimaryRemainsUntouched() passed after 12.816 seconds.
+        
+        Run test case newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision()
+          Summary: ✔ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() passed after 12.791 seconds.
+
+          ◇ Test primaryDraftFailureProtectsWorkAndRetryResolvesOnlyThatDraft() started.
+          ◇ Test unavailableSelectionsSurviveOpeningCopyingAndRemoval() started.
+          ✔ Test encodingIsDeterministicAndContainsOnlyTheIntendedBuild() passed after 12.791 seconds.
+        
+        Run test case minimumParsingLocaleAndInvalidInput()
+          Summary: ​
+          ◇ Test backupWarningDoesNotTurnCommittedSaveIntoFailure() started.
+        
+        Run test case psuMinimumIsInclusiveAndNotPlanningPower()
+          Summary: ✔ Test completedJournalCannotResurrectStaleInitialWorkspace() passed after 12.792 seconds.
+
+          ◇ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() started.
+          ✔ Test completedJournalCannotResurrectStaleInitialWorkspace() passed after 12.792 seconds.
+        
+        Run test case benchmarkThresholdResolutionTiesChartAndHighlight()
+          Summary: ✔ Suite PrivacyPolicyTests passed after 12.813 seconds.
+
+          ◇ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() started.
+          ✔ Suite PrivacyPolicyTests passed after 12.813 seconds.
+        
+        Run test case buildRefreshUsesCachedChecksAndSelectionStillValidates()
+          Summary: ✔ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() passed after 13.169 seconds.
+
+          ◇ Test failedRecoveryCommitDoesNotDropEitherAlternative() started.
+          ✔ Test partialEvidenceRejectsKnownConflictsWithoutInventingPasses() passed after 13.169 seconds.
+        
+        Run test case componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation()
+          Summary: ✔ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() passed after 13.042 seconds.
+
+          ◇ Test alternativesRemainUntilExplicitSuccessfulRemoval() started.
+          ✔ Test draftFailureRemainsVisibleWhenNamingAndValidationChange() passed after 13.042 seconds.
+        
+        Run test case largerCombinedFilterWorkload()
+          Summary: ✔ Suite ViewModelTests passed after 12.814 seconds.
+
+          ◇ Test retryWithoutScratchRestoresFullStoredWorkspace() started.
+          ✔ Suite ViewModelTests passed after 12.814 seconds.
+        
+        Run test case largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates()
+          Summary: ✔ Test alternativesRemainUntilExplicitSuccessfulRemoval() passed after 13.099 seconds.
+
+          ◇ Test dualMemorySupportUsesTheRateForTheSelectedGeneration() started.
+          ◇ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() started.
+          ✔ Test alternativesRemainUntilExplicitSuccessfulRemoval() passed after 13.099 seconds.
+        
+      Run test suite SearchTests
+        Summary: ✔ Test namingAndSwitchCancellationPreserveWork() passed after 13.165 seconds.
+
+        ◇ Test missingCorruptMediaAndPlaybackCleanup() started.
+        ◇ Test hiddenSelectionIsRetainedUntilExplicitRemoval() started.
+        ◇ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() started.
+        ◇ Test syntheticFutureDescriptorUsesTheSameMatcher() started.
+        ◇ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() started.
+        ◇ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() started.
+        ◇ Test learnCategoryTermsReplacementAndLocaleInvalidation() started.
+        ◇ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() started.
+        ◇ Test missingResourceAndMalformedContentHaveAnExplicitFallback() started.
+        ◇ Test learnCategorySearchResetAndSourceRefresh() started.
+        ◇ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() started.
+        ◇ Test everyOverlappingPointCanBeSelected() started.
+        ◇ Test psuMinimumIsInclusiveAndNotPlanningPower() started.
+        ◇ Test benchmarkThresholdResolutionTiesChartAndHighlight() started.
+        ◇ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() started.
+        ◇ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() started.
+        ◇ Test case passing 1 argument failure → "manifest.json" to interruptedMigrationIsRepeatable(failure:) started.
+        ◇ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() started.
+        ◇ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+        ✔ Test invalidRecoveryStructureCannotReplaceGoodRecovery() passed after 12.790 seconds.
+        ✔ Test topicsAreCompactCompleteAndSearchReachesAllProse() passed after 12.793 seconds.
+        ✔ Suite LearningLibraryTests passed after 12.796 seconds.
+        ✔ Test learnCategorySearchResetAndSourceRefresh() passed after 12.800 seconds.
+        ✔ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() passed after 12.800 seconds.
+        ✔ Test enhancedResultsAreMeasuredIndependently() passed after 12.804 seconds.
+        ✔ Test minimumParsingLocaleAndInvalidInput() passed after 12.801 seconds.
+        ✔ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() passed after 12.798 seconds.
+        ✔ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() passed after 12.798 seconds.
+        ✔ Test componentResourcesPreserveManufacturerAndGuideDestinations() passed after 12.800 seconds.
+        ✔ Test comparisonKeepsGPUStateWhenSwitchingCategories() passed after 12.800 seconds.
+        ✔ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() passed after 12.812 seconds.
+        ✔ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() passed after 13.037 seconds.
+        ​✔ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() passed after 13.095 seconds.
+        ✔ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() passed after 13.142 seconds.
+        ✔ Test namingAndSwitchCancellationPreserveWork() passed after 13.165 seconds.
+      
+        Run test case emptySourcesAreDistinctFromNoMatches()
+          Summary: ✔ Test invalidRecoveryStructureCannotReplaceGoodRecovery() passed after 12.790 seconds.
+
+          ◇ Test hiddenSelectionIsRetainedUntilExplicitRemoval() started.
+          ✔ Test invalidRecoveryStructureCannotReplaceGoodRecovery() passed after 12.790 seconds.
+        
+        Run test case componentAdapterUsesActualMetadataAndKeepsSKUsDistinct()
+          Summary: ✔ Test learnCategorySearchResetAndSourceRefresh() passed after 12.800 seconds.
+
+          ◇ Test unknownOptionsRemainSelectableAndUnverifiedUnderFilter() started.
+          ✔ Test learnCategorySearchResetAndSourceRefresh() passed after 12.800 seconds.
+        
+        Run test case gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts()
+          Summary: ✔ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() passed after 12.800 seconds.
+
+          ◇ Test syntheticFutureDescriptorUsesTheSameMatcher() started.
+          ✔ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() passed after 12.800 seconds.
+        
+        Run test case relevanceIsSmallStableAndRestoresSourceOrder()
+          Summary: ✔ Test enhancedResultsAreMeasuredIndependently() passed after 12.804 seconds.
+
+          ◇ Test benchmarkRefreshKeepsUnavailableMinimumAndHighlight() started.
+          ✔ Test enhancedResultsAreMeasuredIndependently() passed after 12.804 seconds.
+        
+        Run test case textChangesDoNotRecheckCompatibilityOrWriteWorkspace()
+          Summary: ✔ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() passed after 13.142 seconds.
+
+          ◇ Test indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() started.
+          ✔ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() passed after 13.142 seconds.
+        
+        Run test case literalNormalizationAndPunctuationAcrossLocales()
+          Summary: ✔ Test minimumParsingLocaleAndInvalidInput() passed after 12.801 seconds.
+
+          ◇ Test learnCategoryTermsReplacementAndLocaleInvalidation() started.
+          ✔ Test minimumParsingLocaleAndInvalidInput() passed after 12.801 seconds.
+        
+        Run test case retainedForeignReferencesRemainDiscoverableAsUnverified()
+          Summary: ✔ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() passed after 12.798 seconds.
+
+          ◇ Test bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation() started.
+          ✔ Test everyPartRemainsPortableAndEveryLegacyIdentitySurvives() passed after 12.798 seconds.
+        
+        Run test case deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery()
+          Summary: ✔ Test topicsAreCompactCompleteAndSearchReachesAllProse() passed after 12.793 seconds.
+
+          ◇ Test missingResourceAndMalformedContentHaveAnExplicitFallback() started.
+          ✔ Test topicsAreCompactCompleteAndSearchReachesAllProse() passed after 12.793 seconds.
+        
+        Run test case savedSearchUsesSnapshotsUUIDsAndProtectedOpening()
+          Summary: ✔ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() passed after 13.037 seconds.
+
+          ◇ Test learnCategorySearchResetAndSourceRefresh() started.
+          ✔ Test bothWriteFailuresReportMemoryOnlyAndRelevantRetryRecovers() passed after 13.037 seconds.
+        
+        Run test case hiddenSelectionIsRetainedUntilExplicitRemoval()
+          Summary: ✔ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() passed after 13.095 seconds.
+
+          ◇ Test largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() started.
+          ✔ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() passed after 13.095 seconds.
+        
+        Run test case unknownOptionsRemainSelectableAndUnverifiedUnderFilter()
+          Summary: ✔ Suite LearningLibraryTests passed after 12.796 seconds.
+
+          ◇ Test everyOverlappingPointCanBeSelected() started.
+          ✔ Suite LearningLibraryTests passed after 12.796 seconds.
+        
+        Run test case syntheticFutureDescriptorUsesTheSameMatcher()
+          Summary: ✔ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() passed after 12.798 seconds.
+
+          ◇ Test psuMinimumIsInclusiveAndNotPlanningPower() started.
+          ✔ Test comparisonCoverageHasNoUnclassifiedOrDuplicatedModels() passed after 12.798 seconds.
+        
+        Run test case representativeSearchWorkloads()
+          Summary: ✔ Test componentResourcesPreserveManufacturerAndGuideDestinations() passed after 12.800 seconds.
+
+          ◇ Test benchmarkThresholdResolutionTiesChartAndHighlight() started.
+          ◇ Test buildRefreshUsesCachedChecksAndSelectionStillValidates() started.
+          ✔ Test componentResourcesPreserveManufacturerAndGuideDestinations() passed after 12.800 seconds.
+        
+        Run test case gpuPreservesFPSOrderQueryAndHiddenHighlight()
+          Summary: ✔ Test comparisonKeepsGPUStateWhenSwitchingCategories() passed after 12.800 seconds.
+
+          ◇ Test outsideDialogAndSheetDismissalCannotReplayPendingSwitch() started.
+          ✔ Test comparisonKeepsGPUStateWhenSwitchingCategories() passed after 12.800 seconds.
+        
+        Run test case savedIndexInvalidatesForNewSnapshotsCatalogAndLocale()
+          Summary: ​
+          ◇ Test case passing 1 argument failure → "manifest.json" to interruptedMigrationIsRepeatable(failure:) started.
+        
+        Run test case learnCategoryTermsReplacementAndLocaleInvalidation()
+          Summary: ✔ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() passed after 12.812 seconds.
+
+          ◇ Test writesAreOrderedAndOlderCompletionCannotMarkNewEditsKept() started.
+          ◇ Test recoveryOnlyRetryUpdatesProtectionWithoutClaimingPrimarySaved(primaryUnavailable:) started.
+          ✔ Test primaryWriteFailureLeavesPrimaryAndBackupUnchanged() passed after 12.812 seconds.
+        
+      Run test suite PrivacyPolicyTests
+        Summary: ✔ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() passed after 13.016 seconds.
+
+        ◇ Test eligibilitySkipAndOrdinaryRelaunchAreIndependentOfBuildData() started.
+        ◇ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() started.
+        ◇ Test emptyLibraryIsDistinctFromNoSearchMatches() started.
+        ✔ Suite GPUComparisonTests passed after 12.813 seconds.
+        ✔ Test emptyLibraryIsDistinctFromNoSearchMatches() passed after 12.800 seconds.
+        ✔ Test repeatedSubmitWhileCommitSuspendedDoesNotDuplicateSnapshots() passed after 13.016 seconds.
+      
+        Run test case missingResourceAndMalformedContentHaveAnExplicitFallback()
+          Summary: ✔ Suite GPUComparisonTests passed after 12.813 seconds.
+
+          ◇ Test scratchRetryRequiresChoiceAndRetainsBothAcrossReconstruction() started.
+          ✔ Suite GPUComparisonTests passed after 12.813 seconds.
+        
+        Run test case bundledPolicyMatchesApprovedReleaseAndEveryParagraphReachesPresentation()
+          Summary: ✔ Test emptyLibraryIsDistinctFromNoSearchMatches() passed after 12.800 seconds.
+
+          ◇ Test emptyLibraryIsDistinctFromNoSearchMatches() started.
+          ✔ Test emptyLibraryIsDistinctFromNoSearchMatches() passed after 12.800 seconds.
+        
+      Run test suite SavedBuildsTests
+        ◇ Suite SavedBuildsTests started.
+        ✔ Test missingCorruptMediaAndPlaybackCleanup() passed after 0.801 seconds.
+        ✔ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() passed after 0.802 seconds.
+        ✔ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() passed after 6.491 seconds.
+        ✔ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() passed after 8.086 seconds.
+        ✔ Test psuMinimumIsInclusiveAndNotPlanningPower() passed after 8.158 seconds.
+        FILTER_WORKLOAD items=5000 queries=40 preparation_ms=81.74795833474491 combined_query_ms=515.4564583208412 checksum=50010
+        Expanded GPU: preparation=0.06638825 seconds, 100 queries=0.653902666 seconds, compatibility evaluations=816
+        ✔ Test largeCatalogWorkloadSeparatesPreparationFromTyping() passed after 12.381 seconds.
+        ✔ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() passed after 12.785 seconds.
+        ✔ Suite BuildSharingTests passed after 13.239 seconds.
+      
+        Run test case localStoreRoundTripMigrationAndCorruption()
+          ✔ Test missingCorruptMediaAndPlaybackCleanup() passed after 0.801 seconds.
+        
+        Run test case unnamedSaveFailureAndLoadFailurePreserveWork()
+          Summary: ✔ Suite BuildSharingTests passed after 13.239 seconds.
+
+          ✔ Test migrationPreservesSnapshotsDraftActiveIDAndLegacyBytes() passed after 0.802 seconds.
+          ✔ Suite BuildSharingTests passed after 13.239 seconds.
+        
+        Run test case saveFailuresNeverSwitchOrMutateSavedBuilds()
+          ✔ Test deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() passed after 6.491 seconds.
+        
+        Run test case operationFeedbackReportsOnlyCompletedActions()
+          ✔ Test newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() passed after 8.086 seconds.
+        
+        Run test case savedBuildsAreIndependentAndCopiesHaveUniqueIDs()
+          ✔ Test psuMinimumIsInclusiveAndNotPlanningPower() passed after 8.158 seconds.
+        
+        Run test case namingAndSwitchCancellationPreserveWork()
+          FILTER_WORKLOAD items=5000 queries=40 preparation_ms=81.74795833474491 combined_query_ms=515.4564583208412 checksum=50010
+          Expanded GPU: preparation=0.06638825 seconds, 100 queries=0.653902666 seconds, compatibility evaluations=816
+          ✔ Test largeCatalogWorkloadSeparatesPreparationFromTyping() passed after 12.381 seconds.
+        
+        Run test case failedOpenPreservesDraft()
+          ✔ Test longestTermsWordBoundariesUnicodeAndRepeatedLinks() passed after 12.785 seconds.
+        
+** TEST FINISHED **

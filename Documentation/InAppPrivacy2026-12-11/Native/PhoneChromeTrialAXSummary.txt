@@ -1,0 +1,26 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-11T10:24:38Z
+Total Results: 1
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/1
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_DISPLAY_NAME: testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 273
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 1
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): Contrast failed
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

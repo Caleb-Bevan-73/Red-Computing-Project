@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "modelExecutionsPassed": 168,
+  "modelFunctions": 165,
+  "enabledUICasesWithPassingResults": 56,
+  "unresolvedTestFailures": 0,
+  "uiScope": "Initial full55phone run plus focused repairs and added regression; no fresh full56run claim. Final affected CPU flows/audits and phone/iPad font growth pass.",
+  "remainingWarning": "Apple appintentsmetadataprocessor skipped-extraction warning only; no source compiler warning. See FinalRawBuildWarnings.json.",
+  "manualActionNeeded": false,
+  "manualKeyboardRequest": "Superseded by fresh isolated simulator with strict actual onscreen-keyboard preflight and7/7remaining repairs passed.",
+  "originalXcodeStateRestored": true,
+  "freshSimulatorUUID": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+  "freshSimulatorState": "Shutdown; retained for future isolated tests. Existing devices/settings not modified.",
+  "sourceChanges": [
+    "Red Computing/Views/CPUComparisonChartView.swift",
+    "Red ComputingAccessibilityTests/LearningCPUUITests.swift",
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift"
+  ],
+  "report": "Review.txt",
+  "coverage": "ResolvedUICoverage.json",
+  "nextRequiredAction": null
+}

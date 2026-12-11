@@ -1,0 +1,93 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.apple.mobilesafari
+Application UI orientation: Portrait
+Application, pid: 51622, label: 'Safari'
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+    Other, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=96B17270-8EF0-4110-BA1E-F5C0413D475E&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false', hitPoint: {195.0, 422.0}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+      Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+       Other, {{0.0, 0.0}, {390.0, 34.0}}, hitPoint: {195.0, 17.0}
+        Other, {{0.0, 0.0}, {390.0, 34.0}}, hitPoint: {195.0, 17.0}
+        Other, {{0.0, 0.0}, {390.0, 34.0}}, hitPoint: {195.0, 17.0}
+       Other, {{0.0, 0.0}, {390.0, 47.0}}, hitPoint: {195.0, 23.5}
+       ScrollView, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+         Other, {{0.0, 0.0}, {390.0, 87.0}}, hitPoint: {195.0, 43.5}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+        Other, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=CF8A240C-BE70-45BD-B8E5-69D6D03F2A41&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=51659', hitPoint: {195.0, 422.0}
+         WebView, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'WebView', hitPoint: {195.0, 422.0}
+          WebView, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 74.0}}, hitPoint: {195.0, 37.0}
+            Other, {{0.0, 706.0}, {390.0, 138.0}}, hitPoint: {195.0, 775.0}
+           WebView, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+             Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+              Other, {{0.0, 47.0}, {390.0, 844.0}}, hitPoint: {195.0, 445.5}
+               Other, {{0.0, 47.0}, {390.0, 8921.0}}, label: 'Red Computing Privacy Policy', Focused, hitPoint: {195.0, 445.5}
+                Other, {{0.0, 47.0}, {390.0, 8921.0}}, label: 'main', Focused, hitPoint: {195.0, 445.5}
+                 Other, {{20.0, 79.0}, {350.0, 28.0}}, label: 'Main navigation, navigation', Focused, hitPoint: {195.0, 93.0}
+                  Link, {{20.0, 82.0}, {118.0, 22.0}}, label: 'Red Computing', Focused, hitPoint: {79.0, 93.0}
+                   StaticText, {{20.0, 82.0}, {118.0, 22.0}}, label: 'Red Computing', value: Red Computing, Focused, hitPoint: {79.0, 93.0}
+                  Link, {{153.0, 82.0}, {105.0, 22.0}}, label: 'Privacy Policy', Focused, hitPoint: {205.5, 93.0}
+                   StaticText, {{153.0, 82.0}, {105.0, 22.0}}, label: 'Privacy Policy', value: Privacy Policy, Focused, hitPoint: {205.5, 93.0}
+                  Link, {{273.0, 82.0}, {62.0, 22.0}}, label: 'Support', Focused, hitPoint: {304.0, 93.0}
+                   StaticText, {{273.0, 82.0}, {62.0, 22.0}}, label: 'Support', value: Support, Focused, hitPoint: {304.0, 93.0}
+                 Other, {{20.0, 129.0}, {350.0, 86.0}}, label: 'Red Computing Privacy Policy', value: 1, Focused, hitPoint: {195.0, 172.0}
+                  StaticText, {{20.0, 129.0}, {254.0, 87.0}}, label: 'Red Computing Privacy Policy', value: Red Computing Priv..., Focused, hitPoint: {147.0, 172.5}
+                 Other, {{20.0, 238.0}, {350.0, 84.0}}, Focused, hitPoint: {195.0, 280.0}
+                  StaticText, {{20.0, 241.0}, {259.0, 22.0}}, label: 'Effective date: December 11, 2026', value: Effective date: De..., Focused, hitPoint: {149.5, 252.0}
+                  StaticText, {{20.0, 269.0}, {310.0, 22.0}}, label: 'Publisher: David Delano and Caleb Bevan', value: Publisher: David D..., Focused, hitPoint: {175.0, 280.0}
+                  StaticText, {{20.0, 297.0}, {326.0, 22.0}}, label: 'Privacy contact: daviddelano@outlook.com', value: Privacy contact: d..., Focused, hitPoint: {183.0, 308.0}
+                 Other, {{20.0, 353.0}, {350.0, 32.0}}, label: 'About this policy', value: 2, Focused, hitPoint: {195.0, 369.0}
+                  StaticText, {{20.0, 353.0}, {198.0, 32.0}}, label: 'About this policy', value: About this policy, Focused, hitPoint: {119.0, 369.0}
+                 Other, {{20.0, 404.0}, {350.0, 167.0}}, Focused, hitPoint: {195.0, 487.5}
+                  StaticText, {{20.0, 407.0}, {345.0, 161.0}}, label: 'This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com.', value: This policy explai..., Focused, hitPoint: {192.5, 487.5}
+                 Other, {{20.0, 602.0}, {350.0, 62.0}}, label: 'Information stored on your device', value: 2, Focused, hitPoint: {195.0, 633.0}
+                  StaticText, {{20.0, 602.0}, {310.0, 62.0}}, label: 'Information stored on your device', value: Information stored..., Focused, hitPoint: {175.0, 633.0}
+                 Other, {{20.0, 684.0}, {350.0, 167.0}}, Focused, hitPoint: {195.0, 764.0}
+                  StaticText, {{20.0, 687.0}, {345.0, 160.0}}, label: 'Red Computing works without an account. It stores build names, selected PC components, saved configurations, your current draft, local recovery information, and onboarding preferences on your device so that you can continue your work.', value: Red Computing work..., Focused, hitPoint: {192.5, 765.5}
+           Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+            Other, {{0.0, 0.0}, {390.0, 74.0}}, hitPoint: {195.0, 37.0}
+            Other, {{0.0, 706.0}, {390.0, 138.0}}, hitPoint: {195.0, 775.0}
+           Other, {{357.0, 47.3}, {30.0, 749.3}}, label: 'Vertical scroll bar, 13 pages', value: 0%, hitPoint: {372.0, 422.0}
+            Other, {{384.0, 50.3}, {3.0, 69.3}}, hitPoint: {385.5, 85.0}
+           Other, {{47.3, 811.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 826.0}
+            Other, {{50.3, 838.0}, {289.3, 3.0}}, hitPoint: {195.0, 839.5}
+           Other, {{357.0, 47.3}, {30.0, 749.3}}, label: 'Vertical scroll bar, 13 pages', value: 0%, hitPoint: {372.0, 422.0}
+            Other, {{384.0, 50.3}, {3.0, 69.3}}, hitPoint: {385.5, 85.0}
+           Other, {{47.3, 811.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 826.0}
+            Other, {{50.3, 838.0}, {289.3, 3.0}}, hitPoint: {195.0, 839.5}
+        Other, {{47.3, 811.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 826.0}
+         Other, {{337.3, 838.0}, {7.0, 3.0}}, hitPoint: {340.8, 839.5}
+        Other, {{47.3, 811.0}, {295.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {195.0, 826.0}
+         Other, {{337.3, 838.0}, {7.0, 3.0}}, hitPoint: {340.8, 839.5}
+     Other, {{0.0, 0.0}, {390.0, 844.0}}, identifier: 'CapsuleViewController', hitPoint: {195.0, 422.0}
+      Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+       Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+        Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+         Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+          Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+           Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+            Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+          Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+           Other, {{0.0, 746.0}, {390.0, 98.0}}, hitPoint: {195.0, 795.0}
+       Other, {{34.0, 762.0}, {48.0, 48.0}}, hitPoint: {58.0, 786.0}
+        Other, {{34.0, 762.0}, {48.0, 48.0}}, hitPoint: {58.0, 786.0}
+         Button, {{34.0, 762.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back', Disabled, hitPoint: {58.0, 786.0}
+       Other, {{90.0, 762.0}, {210.0, 48.0}}, hitPoint: {195.0, 786.0}
+        Other, {{90.0, 762.0}, {210.0, 48.0}}, hitPoint: {195.0, 786.0}
+         Other, {{90.0, 762.0}, {210.0, 48.0}}, hitPoint: {195.0, 786.0}
+          Other, {{90.0, 762.0}, {210.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected, hitPoint: {195.0, 786.0}
+           Button, {{90.0, 762.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu', hitPoint: {114.0, 786.0}
+           TextField, {{140.0, 776.0}, {116.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎caleb-bevan-73.gi..., hitPoint: {198.2, 786.2}
+           Button, {{269.3, 775.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'refresh', hitPoint: {278.2, 786.2}
+       Other, {{308.0, 762.0}, {48.0, 48.0}}, hitPoint: {332.0, 786.0}
+        Other, {{308.0, 762.0}, {48.0, 48.0}}, hitPoint: {332.0, 786.0}
+         Button, {{308.0, 762.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs', hitPoint: {332.0, 786.0}
+ Window, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+  Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}
+   Other, {{0.0, 0.0}, {390.0, 844.0}}, hitPoint: {195.0, 422.0}

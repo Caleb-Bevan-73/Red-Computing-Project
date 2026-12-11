@@ -11,4 +11,7 @@ struct Part: Identifiable, Hashable {
     let resource: String
 
     var specifications: ComponentSpecifications = .unknown
+    // Links catalog identity to Compare without changing existing saved-build IDs.
+    var comparisonID: String? = nil
+    var isQuickChoice = false
 }

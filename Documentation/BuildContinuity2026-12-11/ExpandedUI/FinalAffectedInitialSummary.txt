@@ -1,0 +1,98 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-11T09:07:49Z
+Total Results: 7
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict()
+TEST_DISPLAY_NAME: testMemoryGenerationFiltersAndPreCPUConflict()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift
+TEST_LINE_NUMBER: 320
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 1
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:341 SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict(): XCTAssertTrue failed
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 2/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: SearchUITests/testPigtailPSUConnectorCountRemainsSelectable()
+TEST_DISPLAY_NAME: testPigtailPSUConnectorCountRemainsSelectable()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift
+TEST_LINE_NUMBER: 304
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 3/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: SearchUITests/testExpandedDesktopBuildSelectionSaveAndRelaunch()
+TEST_DISPLAY_NAME: testExpandedDesktopBuildSelectionSaveAndRelaunch()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift
+TEST_LINE_NUMBER: 268
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 4/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()
+TEST_DISPLAY_NAME: testMyBuildsAccessibilityAudit()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 42
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 5/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()
+TEST_DISPLAY_NAME: testLoadFailureRemainsDiscoverable()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 352
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 6/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()
+TEST_DISPLAY_NAME: testLearnSearchAndEmptyResults()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift
+TEST_LINE_NUMBER: 227
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 7/7
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()
+TEST_DISPLAY_NAME: testSectionJumpsLargestTextAndLandscapeExposeHeadings()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/NavigationUITests.swift
+TEST_LINE_NUMBER: 239
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

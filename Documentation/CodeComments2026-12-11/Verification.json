@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-11",
+  "request": "Add further explanations in difficult code and then remaining project gaps, including concurrently added source where practical.",
+  "swiftInventory": 100,
+  "baselineSourceFiles": 106,
+  "swiftInsertionBlocks": 63,
+  "pythonInsertionBlocks": 12,
+  "filesChanged": 21,
+  "addedCommentLines": 147,
+  "removedSourceLines": 0,
+  "allSourceChangesCommentsOnly": true,
+  "pythonASTsUnchanged": 1,
+  "newSourceFilesObservedDuringPass": [],
+  "files": [
+    {
+      "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "4d7421665fe7c239f8dc5661c209d3afcf931feb4b2a376bb40a330af4772e85",
+      "afterSHA256": "204ab4458d2ceaaf7ff952e71de9678d2095d3578f913a7b308c23a2ada0d57d"
+    },
+    {
+      "path": "Red Computing/Models/BuildShareSnapshot.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "3e3454e33d330271c55256dbb0250d912c0840776185cb3e739bd39ddbeffa70",
+      "afterSHA256": "31ab537f0b2e9a60f58e7fac2f0cf2161ac52866a87c1a3edd2def98765b344d"
+    },
+    {
+      "path": "Red Computing/Models/CPUComparisonData.swift",
+      "commentOnly": true,
+      "addedLines": 33,
+      "removedLines": 0,
+      "beforeSHA256": "401bc50a8ffc87c37fe8615e7e4fca97e1b839990f00567dae0ffadcd2b1e6b3",
+      "afterSHA256": "6fcb7446fb69139479e100dc91c0663551de325e79805090538523fec249907d"
+    },
+    {
+      "path": "Red Computing/Models/GuideGlossary.swift",
+      "commentOnly": true,
+      "addedLines": 12,
+      "removedLines": 0,
+      "beforeSHA256": "5751d3b3395ac4023e2bed6254474d6c5cf4dbbfb2c4819f3de20569be527774",
+      "afterSHA256": "fc315ad157725118d6865a048ac243d062206dd0b8b8d375ba0670743f3124e4"
+    },
+    {
+      "path": "Red Computing/Models/LearningLibrary.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "5ce3435a4d1db2966e93ce21cd0b461cd57dda9addd7e670fbe1bed602e32949",
+      "afterSHA256": "0ee20a220cad8c8389d1b85375aeb0e9df6e25566d31e83bfdfcd36c22b4381b"
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceNavigation.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "926723d776d277bd8b79c685500085e17ff438d2dbc9e36f77d2a2feceb2f5bd",
+      "afterSHA256": "e0661fffbf34878c0191cc735fb4eb1d004ae5c4527f065664a72ca90c13c571"
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStore.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "36adf39c331067d4c6245ac62313af7862bc16807e9e7ab73f309cba33c1d082",
+      "afterSHA256": "f76f3952bb02a96604c739ecaf5d35ad0d5cff4d279144d309820efb4c03c3c7"
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "15c1fb7e26b72187b7b2a61753f32235dd1b5c4c469b5d60a59d844c12e2476a",
+      "afterSHA256": "1ab2095686abd47c47c338592ecd9f70b70b258e46909f9ef52dba0cbc49cc71"
+    },
+    {
+      "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "2ba4215f3f6c1221882cfb92db1603794fd2e86cd7b7f6c415dccfc8d69c7e54",
+      "afterSHA256": "ab6d4eeaa8aab94a15ba49a6b7ddcffed40a7b664170e3ce3768b917a7936c6f"
+    },
+    {
+      "path": "Red Computing/ViewModels/CPUComparisonViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 16,
+      "removedLines": 0,
+      "beforeSHA256": "d8fa2d844e2587c1729ccd5d17213900d5f23cc7ca3e63abc146d20147d0338a",
+      "afterSHA256": "81383719fac5a6e06ede59db7422d2385c8922768983a277f5282c88ca7d8f5a"
+    },
+    {
+      "path": "Red Computing/ViewModels/CPURecordDetailViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "df322786cb4ec2ae9cef96d7c979eaad8f0b9cddfca61684a7a857821a45938f",
+      "afterSHA256": "10ffd94a087c88c6b88cc4742777fad40f34bd30f8c9e8fc77ada434b0681d19"
+    },
+    {
+      "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "2565b477e4a53f636c0933db37070cd5a28edc42f3e99a2a1bcd420ac6e34401",
+      "afterSHA256": "49abc87ca3ba8803eb8c2c2ed336443be8b53f2abbc7f652933f19493209cfe6"
+    },
+    {
+      "path": "Red Computing/ViewModels/InlineGuideViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "a18f28298ff139f411f193d1d9a903a1deca9913195d532f910f14a400fdec9f",
+      "afterSHA256": "137c6884f7c4c1d242bbc16830dbb637d56050f172b9b3b9800d79183eae96c1"
+    },
+    {
+      "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "commentOnly": true,
+      "addedLines": 4,
+      "removedLines": 0,
+      "beforeSHA256": "37650b9fa932f953c5a06a859a7d37e388d68b0d1ba443d7c47c31bfb23d3746",
+      "afterSHA256": "8ec106ad8fa62837ccf744a02cd18641537b7bd2db603517843cc4d941dd0663"
+    },
+    {
+      "path": "Red Computing/Views/CPUComparisonChartView.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "99f546175a0870b4016200b11cea5042d5ee382f5cbd4201de99024b9e31da87",
+      "afterSHA256": "d8c4f9b22b16f2efb978328142d00d3ca75b68f97fb6a532bbacf3b7f2a01f49"
+    },
+    {
+      "path": "Red Computing/Views/LearningTopicView.swift",
+      "commentOnly": true,
+      "addedLines": 2,
+      "removedLines": 0,
+      "beforeSHA256": "9b0d65c905793a8637d122396b7db2b204b88f3fc3b4dc27b770a67d66efe2ec",
+      "afterSHA256": "51db3705ed562e600ea387000c0a72f66281f26b235a124883cb598afee9eedd"
+    },
+    {
+      "path": "Red Computing/Views/LinkedGuideText.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "fe8d5de60ac551c5504059c1de79fc4b347d9d0a39b7f31304928ff37d4cdb48",
+      "afterSHA256": "ca48100282c63bc0e13d31dfeec8a53001e5f72d060bdcd7b3cdeaee038cf4f4"
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/LearningCPUUITests.swift",
+      "commentOnly": true,
+      "addedLines": 6,
+      "removedLines": 0,
+      "beforeSHA256": "211adc6cb90701e6d466edd3bd03efedd5d1a6e12c345d3c0293fc6a9c577ede",
+      "afterSHA256": "ac04b4baf31701417acb5e06a03d521cef27a2183d451e9566e83c0581c9e7b7"
+    },
+    {
+      "path": "Red ComputingTests/CPUComparisonTests.swift",
+      "commentOnly": true,
+      "addedLines": 3,
+      "removedLines": 0,
+      "beforeSHA256": "18e24f888de0574afa7a13cc5c1b4e6cf491bd67ed50f3542a937e9838d6a73a",
+      "afterSHA256": "4a8be561fb83c336b39ed8816679643a8b1ad89cebd22e454da907e3d038c87b"
+    },
+    {
+      "path": "Red ComputingTests/LearningLibraryTests.swift",
+      "commentOnly": true,
+      "addedLines": 3,
+      "removedLines": 0,
+      "beforeSHA256": "5e2e5d130ec743fb55778e6515f282cb7b6576397401a0cfedf01680f9c43003",
+      "afterSHA256": "5506b7d6480dc96374b934690683df19ebd3abeb10bd11ad46b1c6e54cae57c4"
+    },
+    {
+      "path": "Tools/CPUData/build_cpu_data.py",
+      "commentOnly": true,
+      "addedLines": 24,
+      "removedLines": 0,
+      "beforeSHA256": "5804cef9a2d9e90f553124dba426d79f31491fcabff604a8eb059aa62a56bcb5",
+      "afterSHA256": "28b1d1de9aa7989e1ca16b9dd7c12e2003aa912b032a9dcf4b6c9d2c43027290",
+      "pythonASTUnchanged": true
+    }
+  ],
+  "build": {
+    "buildResult": "The project built successfully.",
+    "elapsedTime": 83.131,
+    "errors": [],
+    "fullLogPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/9F83BF37-92FA-4B6E-B486-856EC195EFF1/BuildProject/BuildProject-Log-20261211-004403.txt"
+  },
+  "navigator": {
+    "issues": [],
+    "totalFound": 0,
+    "truncated": false
+  },
+  "validationLimits": [
+    "Only the app target was built by this pass. No unit/UI test execution or build-for-testing was started, to preserve concurrent validation activity.",
+    "A build already in progress was allowed to finish before this pass requested its app build.",
+    "Xcode selection was observed changing from Any iOS Device (arm64) to the integrity-test simulator while no selection tool was called by this pass. It was left as observed; no scheme/destination override, app launch, simulator reset, or cancellation was performed.",
+    "Existing raw App Intents metadata extraction warning remains; structured build errors[] and closing Navigator0 do not imply silent raw logs.",
+    "No offline importer was executed and no bundled resources regenerated.",
+    "Inventory/review and snapshots apply to the observed tree; later edits by the active feature agent are outside this checkpoint."
+  ],
+  "references": [
+    "https://developer.apple.com/documentation/Swift/String/UTF16View#UTF16View-Elements-Match-NSString-Characters",
+    "https://developer.apple.com/documentation/Foundation/NSRegularExpression#Examples-Using-NSRegularExpression",
+    "https://developer.apple.com/documentation/SwiftUI/OpenURLAction/Result#Getting-the-results"
+  ]
+}

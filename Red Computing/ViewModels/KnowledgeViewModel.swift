@@ -12,6 +12,8 @@ final class KnowledgeViewModel {
     private(set) var articles: [GuideArticle] = []
     private(set) var libraryIsEmpty = true
     private(set) var totalCount = 0
+    private(set) var topics: [GuideTopic] = []
+    var isSearching: Bool { !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || filters.activeCount > 0 }
     @ObservationIgnored private var library: [GuideArticle]
     @ObservationIgnored private var locale: Locale
     @ObservationIgnored private var records: [SearchRecord<GuideArticle>] = []
@@ -53,5 +55,20 @@ final class KnowledgeViewModel {
         // explain whether search found nothing or category requirements excluded matches.
         textMatchCount = matches.count
         articles = matches.filter { FilterEngine.matches($0, definitions: FilterAdapters.articles, criteria: filters.criteria) }
+        // This is topic presentation order, not a change to article category metadata.
+        // The grouping below folds legacy categories into the expanded table of contents.
+        let ordered = ["Buying parts new", "Buying parts used", "PC building essentials", "CPUs", "GPUs", "RAM", "Motherboards", "Cases", "Storage and power", "Peripherals and displays", "PC terms"]
+        let grouped = Dictionary(grouping: articles) { article in
+            switch article.category {
+            case "BUILD ESSENTIALS": "PC building essentials"
+            case "PERFORMANCE", "TECHNOLOGY": "GPUs"
+            default: article.category
+            }
+        }
+        let categories = Set(grouped.keys)
+        // Show populated preferred topics first, then any newly authored categories in
+        // a stable fallback order so adding content cannot silently hide it.
+        let names = ordered.filter { categories.contains($0) } + categories.subtracting(ordered).sorted()
+        topics = names.map { category in GuideTopic(id: category, articles: grouped[category] ?? []) }
     }
 }

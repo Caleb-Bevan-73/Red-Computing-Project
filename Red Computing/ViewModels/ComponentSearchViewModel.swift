@@ -18,6 +18,11 @@ final class ComponentSearchViewModel {
     private(set) var results: [PartOption] = []
     private(set) var textMatchCount = 0
     private(set) var totalCount = 0
+    private(set) var resultLimit = 30
+    var visibleResults: [PartOption] { Array(results.prefix(resultLimit)) }
+    var hasMoreResults: Bool { resultLimit < results.count }
+
+    func showMoreResults() { resultLimit = min(results.count, resultLimit + 30) }
     @ObservationIgnored private var locale: Locale
     @ObservationIgnored private var records: [SearchRecord<Part>] = []
     @ObservationIgnored private var options: [String: PartOption] = [:]
@@ -68,10 +73,11 @@ final class ComponentSearchViewModel {
         }
         indexedCatalog = catalog
         totalCount = records.count
-        applySearch()
+        applySearch(resetPage: sourceChanged || localeChanged)
     }
 
-    private func applySearch() {
+    private func applySearch(resetPage: Bool = true) {
+        if resetPage { resultLimit = 30 }
         let matches = LocalSearch.results(records, query: SearchQuery(query, locale: locale))
         textMatchCount = matches.count
         results = matches.compactMap { options[$0.id] }.filter {

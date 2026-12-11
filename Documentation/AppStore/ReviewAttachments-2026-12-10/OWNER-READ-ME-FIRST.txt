@@ -1,0 +1,35 @@
+RED COMPUTING — REVIEW ATTACHMENT DECISION AND UPLOAD INSTRUCTIONS
+Prepared 2026-12-10. Internal owner instructions; do not attach this file.
+
+RECOMMENDATION
+Attach ONE two-page reviewer guide matching the actual selected App Store Connect build. The guide is a reviewer aid, not mandatory certification or a promise of approval. It explains the local build workflow, export/import testing, performance-index meaning and reference-catalog limits. Accurate notes and an operable build remain essential.
+
+WHICH FILE
+Upload/RedComputing-ReviewGuide-Expanded.pdf — use only if the selected uploaded build includes CPU comparison and the expanded topic/linked-term Learn features.
+Upload/RedComputing-ReviewGuide-Core.pdf — use for the earlier GPU/core-Learn feature set.
+Do not attach both. Match the guide against the exact selected processed build in TestFlight before submission. Source version/build labels alone may not distinguish an earlier uploaded binary from newer local changes. Neither PDF claims an independently verified uploaded build, physical-device testing, content permission or approval.
+
+WHERE TO UPLOAD
+App Store Connect > Apps > Red Computing > Distribution > intended iOS app version > App Review Information > Attachment (label may be plural).
+Choose the matching PDF, allow upload/processing to finish, and save the version information as required by Connect. Paste Notes-Expanded.txt or Notes-Core.txt into Notes. The files include a matching attachment reference and remain below 4000 UTF-8 bytes. Confirm contact name, monitored email and international-format phone in the dedicated fields. No sign-in is required by the source-reviewed app, so no dummy credentials are necessary. Verify this on the selected binary.
+
+WHAT ELSE TO GIVE APPLE
+Apple's current complete-review guidance asks for purpose/audience/business model, significant features, tested devices/OS, core external services, hardware needs and regional differences. Notes already cover purpose/features, no account/hardware, bundled offline data and external web references. Before submitting, add the ACTUAL price/business model, any purchases/ads/affiliate arrangement if applicable, tested physical devices/OS and regional feature differences (or a confirmed consistent experience). These owner facts have not been supplied or independently verified. Do not claim tests on physical hardware based on simulator evidence. Keep the full Notes field within its live limit.
+
+RIGHTS DOCUMENTS — MORE IMPORTANT THAN A LONGER GUIDE
+The project includes externally sourced benchmark/catalog material. The existing content-rights investigation is unresolved; this is not a finding of infringement or permission. Genuine applicable licenses or permission correspondence may be useful or required evidence under Apple's protected-content guidance. A generated summary, citation list, database hash or contributor assertion is not a grant of rights.
+For each actual source, establish the material included, applicable license/permission/other substantiated basis, required attribution and release scope. Retain actual license text and/or dated permission correspondence identifying the rights holder, publisher/licensee, permitted data/media and redistribution/modification scope. Include relevant genuine evidence with the review submission when needed; do not claim universal permission from a dataset label alone. A separate letter is not automatically needed for every factual product name or open-license item: assess the actual applicable basis and obligations.
+See RightsEvidence-Needed.txt for the source-specific inventory. No permission document was supplied, so none has been fabricated. If permissions require a content change, make that scoped release decision before finalizing the binary and marketing.
+
+NO OTHER ROUTINE ATTACHMENT RECOMMENDED
+No hardware-pairing video: the app does not require external hardware. No generic marketing slide deck, public screenshots repeated as review evidence, developer membership receipt, source code, signing credentials, full internal test logs or draft privacy policy. These would not improve access to the current features. A short real demonstration can be added if Apple requests it or a genuine access issue arises; none was manufactured here.
+No separate sample file is necessary: the PDF explains exporting a .redbuild file to Files and importing it again with the submitted app. This avoids an unverified fixture and gives the reviewer a source-matching document.
+
+REMAINING SUBMISSION GATES
+A PDF does not replace the required public privacy-policy URL, accessible in-app policy, working support URL, accurate App Privacy answers or a resolved content-rights declaration. Privacy-2026-12-10 currently contains a draft awaiting owner facts; no public URL or in-app policy implementation is verified. Also finish actual distribution validation, release-device checks and account declarations. Do not paste placeholder URLs or claim a release validation from a development build.
+
+LOCAL FILES
+Everything for this task lives in Documentation/AppStore/ReviewAttachments-2026-12-10 under the Red Computing project. An identical easy-access copy is on Desktop/Red Computing Review Attachments - 2026-12-10. Upload only the chosen PDF in Upload/. Notes files are for copy/paste. Preview/ images, Source/, validation, this checklist and references are internal working material.
+
+VERIFICATION AND LIMITS
+PDF layout is bounded, PDFKit reopens each document and confirms its page count and every expected text block; rendered page previews are checked separately. Notes byte counts and Desktop file hashes are recorded in Manifest.json. No app source changes, app build/test run, new archive, account upload or submission was performed by this task. The guides are based on recorded verification/source review; the exact selected uploaded build remains owner-confirmed work.

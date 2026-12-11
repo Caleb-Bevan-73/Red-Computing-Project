@@ -1,0 +1,51 @@
+{
+  "status": "IMPLEMENTATION_AND_SCOPED_VERIFICATION_COMPLETE",
+  "checkpointSHA256": "f95f54a79c9cf0df083308970a86b940e56c0078948bc6e7e9bf33f08a753675",
+  "recordedInputs": 133,
+  "sourceMismatches": [],
+  "modelExecutions": {
+    "passed": 178,
+    "failed": 0,
+    "skipped": 0,
+    "notRun": 0
+  },
+  "independentModelFunctions": 175,
+  "modelRuntimeWarnings": [],
+  "unitBuildSeconds": 22.137,
+  "deviceAppBuildSeconds": 10.61,
+  "scopedLiveDiagnostics": {
+    "files": 6,
+    "successfulRetrievals": 6,
+    "diagnostics": 0
+  },
+  "navigatorIssues": 0,
+  "newRawBuildWarnings": 0,
+  "preexistingRawWarning": "AppIntents metadata extraction skipped; two occurrences in unit build, one in app build",
+  "currentSourceNativeAXCases": {
+    "phone": "1/1 PASS",
+    "iPad": "1/1 PASS"
+  },
+  "appUnchangedEarlierCheckpointRouteLearningCases": {
+    "checkpoint": "17faa38d5342cf670044d9436fd901b403b2e809c059649d50ea4852f75fe97d",
+    "phone": "4/4 PASS",
+    "iPad": "3/3 PASS"
+  },
+  "auditQualifications": [
+    "Phone generic wholly-clipped nonhittable policy static-text contrast eligibility: one finding",
+    "Existing detected native top-tab iPad automatic dynamicType deferral; direct policy semantic growth measured"
+  ],
+  "bundledResourceBothFinalProducts": "PASS exact approved JSON12sections36paragraphs",
+  "preservedPriorResourceComparisons": 14,
+  "publicWebsite": "Actual Safari destination exact; live normal-TLS HTTP200/content exact",
+  "externalEmail": "Exact mailto attempted; no simulator handler; compose/delivery not exercised",
+  "remainingOwnerChecks": [
+    "Physical-device airplane-mode/offline launch",
+    "Configured real-device Mail",
+    "Human VoiceOver/native-bar large-content behavior",
+    "New screenshots and new Release archive/upload/processed-build selection through owner workflow"
+  ],
+  "releaseActionsPerformed": false,
+  "gitMutationsPerformed": false,
+  "cleanupReceipt": "Native/FinalPostBuildCleanup.json",
+  "details": "Completion.txt"
+}

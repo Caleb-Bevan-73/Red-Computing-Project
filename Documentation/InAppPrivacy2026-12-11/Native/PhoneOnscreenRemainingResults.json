@@ -1,0 +1,48 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 4,
+    "skipped": 0,
+    "total": 4
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/test-console-log-2026-12-11T06-10-42-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/662B599F-E49E-423D-AB17-4A63BE41C24D.txt",
+  "results": [
+    {
+      "displayName": "testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnSearchAndEmptyResults()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testTopicSubsectionsAndInlineTermReturn()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "4 tests: 4 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 4,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_06-10-42--0500.xcresult"
+}

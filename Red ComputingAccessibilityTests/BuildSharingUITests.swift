@@ -265,7 +265,7 @@ final class BuildSharingUITests: XCTestCase {
         titleField.tap()
         titleField.typeText(" export")
         XCTAssertTrue(savedSummary.label.contains("export"))
-        XCTAssertEqual(app.switches["Include manufacturer links in summary"].firstMatch.value as? String, "0")
+        XCTAssertEqual(app.switches["Include product source links in summary"].firstMatch.value as? String, "0")
         app.navigationBars.buttons["Done"].firstMatch.tap()
         XCTAssertTrue(saved.exists)
         let selected = app.buttons["Ryzen 5 7600"].firstMatch

@@ -1,0 +1,43 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 2,
+    "skipped": 0,
+    "total": 3
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/test-console-log-2026-12-10T19-56-26-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/B623035C-9959-4BB0-87C3-84E9135F08F1.txt",
+  "results": [
+    {
+      "displayName": "testTopicSubsectionsAndInlineTermReturn()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:29 LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn(): failed - Could not reveal \"GPU\" Link"
+      ],
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLargestTextShoppingAndPanelArticles()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testLargestTextShoppingAndPanelArticles()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "3 tests: 2 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 3,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.10_19-56-26--0500.xcresult"
+}

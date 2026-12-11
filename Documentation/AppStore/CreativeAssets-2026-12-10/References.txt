@@ -1,0 +1,30 @@
+APPLE RESEARCH — checked 2026-12-10
+
+Creative assets specifications
+https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications
+Header canvas: 3840x1646 PNG; art-safe rectangle x1097,y493,w1646,h661.
+Search canvas used: 3840x2560 PNG (3:2 maximum allowed resolution); art-safe rectangle x836,y765,w2168,h1030. Apple also permits lower-resolution 3:2 images down to1920x1280; no downscaled coordinates are assumed here.
+Universal canvas: 5244x2950 PNG; art-safe rectangle x1921,y660,w1402,h962.
+No alpha channels or transparency. Coordinates are taken from Apple's current specification table, not estimated from a screenshot. Template links were opened but their redirect pages supplied no readable template content; no native PSD template is claimed inspected.
+
+App Store asset best practices and resources
+https://developer.apple.com/app-store/asset-best-practices/
+Apple advises a clear single idea for the header, a readily understood purpose for search results, consistent branding, concise readable text, and safe placement of key elements. Applied here through established artwork and short copy. Background circuits are nonessential atmosphere. No third-party marketplace logos, prices, URLs, awards, or unverifiable claims appear in the images.
+
+Manage your App Store assets
+https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets
+These optional creative assets are separate from in-use screenshots, support iOS/iPadOS27+ placements, and can be uploaded via Product Page Information > Header and Search Results. Apple describes previewing device/orientation/language combinations. A universal asset supports reuse across both placements; otherwise dedicated files are used. Submission and live-release/update actions remain owner operations; none were performed here.
+
+App Review Guidelines, section2.3.14
+https://developer.apple.com/app-store/review/guidelines/
+Creative assets may express overarching app brand and functionality but must accurately represent it and follow applicable metadata guidelines. A generic tower illustration is brand artwork rather than a fabricated application screenshot.
+
+Local brand provenance
+Design/AppIcon/README.txt
+Documentation/AppIconImplementation.txt
+Documentation/AppIconConsistency.txt
+Design/AppIcon/Source/Tower-Master-1024.png
+The established app-brand tower was previously created through built-in image generation and approved in the icon work. It is reused here without synthesizing new hardware or replacing its details. Final composition uses the previously approved exact code-layout approach. No new image generation or production asset edits were needed.
+
+Recommendation limits
+Dedicated compositions are an editorial recommendation to control each placement independently, not a claim that Apple requires separate files or that this design has measured conversion superiority. All key subject/text rectangles fit the published safe areas locally. Real App Store Connect preview, acceptance, review approval, and product-page optimization results have not been observed.

@@ -1,0 +1,22 @@
+Fixed-source iPad verification — December 11, 2026
+
+Source: 17faa38d5342cf670044d9436fd901b403b2e809c059649d50ea4852f75fe97d; all 133 frozen inputs matched after the batch.
+Destination: Red Computing Accessibility iPad Disposable, iPad (A16), iOS 27.2. This simulator was already booted before this task used it; its boot state is preserved.
+
+Actual result: 3 passed / 1 failed / 0 skipped / 0 not run. Public xcresult summary independently agrees and reports no runtime warnings.
+Passed: privacy route retaining Learn search/filters; existing Learn filter/search/navigation/interactive dismissal; existing topic subsections/inline term return.
+Failed: testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks, LearningCPUUITests.swift:298, during performAccessibilityAudit(for: .all). Error: Dynamic Type font sizes are partially unsupported. Detailed issue: User will not be able to change the font size of this UILabel.
+
+The audit handler recorded viewport (0,161,820,983), window (0,0,820,1180), navigation (0,32,820,113). Its optional issue.element did not resolve: no Issue element exists/frame/label or Wholly clipped decision lines were recorded. The console shows identity-bound AX element retries before failure. Therefore the precise UILabel and its frame are unproven. No issue was ignored by the contrast eligibility filter in this iPad run. The twelve-heading traversal comes after the audit and was NOT reached on iPad.
+
+Last successful native test action: reveal the website Link after capturing AX5 contact/metadata; audit then ran at the top of the reader. No website or email was opened. Full failure PNG was visually inspected: large wrapped policy title, effective date, publisher, contact and website controls; native iPad title and top tabs remain visible. No legal paragraph clipping beyond the normal scroll viewport or exact unsupported-font cause is inferred from this image.
+
+Artifacts: TabletOnscreenEligibilityResults.json, Console.txt, Summary.txt, PublicSummary.json, ResultLocation.json, SourceCheck.json, and TabletOnscreenEligibilityAttachments/manifest.json.
+Failure screenshot: TabletOnscreenEligibilityAttachments/9ADE2278-AD9C-438E-9C90-10AD14D60B38.png.
+Hierarchy/geometry: TabletOnscreenEligibilityAttachments/4625E353-D3DF-42AB-BB54-AEE64EBEE268.txt.
+Issue detail: TabletOnscreenEligibilityAttachments/D78334EE-DF5E-4819-986B-3B9A0F6C62E1.txt.
+Screen recording: TabletOnscreenEligibilityAttachments/C2D80BFB-2D96-467B-ADB2-E4D2A42283F6.mp4.
+
+Handoff: fixed batch finished; no source edits, new test batch or manual device session started. Exclusive Xcode/device ownership is returned to root for investigation. Current scheme remains Red ComputingAccessibilityTests; current destination remains the disposable iPad. Both task phone and preexisting iPad remain booted; no native sessions are open. Root can resume source/Xcode actions now. Final restoration/native visual matrix/browser/email checks remain pending.
+
+Networking limitation for later verification: no supported simulator-only disconnect control has been demonstrated through the available device tools. Apple Simulator documentation says networking uses the Mac network: https://help.apple.com/simulator/mac/current/en.lproj/devb0244142d.html . Host networking has not been changed; no actual disconnected-native-reading claim is made. Existing bundled-resource/model checks are separate evidence.

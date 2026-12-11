@@ -1,0 +1,27 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 1,
+    "skipped": 0,
+    "total": 1
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/test-console-log-2026-12-11T04-16-43-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/2B09016C-FB2C-42B2-B7A7-CA4D03BE6900.txt",
+  "results": [
+    {
+      "displayName": "testMemoryGenerationFiltersAndPreCPUConflict()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "1 tests: 1 passed, 0 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 1,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_04-16-43--0500.xcresult"
+}

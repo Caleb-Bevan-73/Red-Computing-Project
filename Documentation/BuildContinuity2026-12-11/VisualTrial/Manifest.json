@@ -1,0 +1,89 @@
+{
+  "device": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D / iPhone17e / iOS27.2",
+  "namespace": "92897676-627C-438F-B64D-599C4369E7DE",
+  "findings": [
+    "Bottom flat viewport cutoff improved: rounded cards continue naturally with native soft fade around floating tab bar in Light and Dark Mode.",
+    "Fixed Jump to Section bar still creates a clear top viewport boundary; no independent thick black separator reproduced.",
+    "Native Jump to Section -> Components succeeded with fully visible heading. Compare tab tap succeeded."
+  ],
+  "limits": [
+    "No tablet or broad-device/full-suite claim; exact focused audits pending in separate results.",
+    "Initial immediate appearance-change capture stayed light; actual later Components/Dark-Scrolled capture establishes Dark Mode, not that early capture."
+  ],
+  "sourceTrial": "MyBuildsView parent contentMargins(vertical16,scrollContent) + scrollEdgeEffectStyle(soft,vertical), replacing hidden edge/external vertical16 padding",
+  "artifacts": [
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Light-Top-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_49_22_323-screenshot.png",
+      "sha256": "0515b8951944c8d93a5ad5116ebcc9737a6637e818c8908b5ab5e02a7afd1cee"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Light-Top-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_49_22_323-hierarchy.txt",
+      "sha256": "767fb62dc76220c2eed07abff2f54b9be84ca1e1a2166759603e766933de3ceb"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Light-Scrolled-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_49_36_916-screenshot.png",
+      "sha256": "af5c8948be8a8d4bda3cb09f5f4b8718b5d172954d300a1638b102889d22544f"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Light-Scrolled-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_49_36_916-hierarchy.txt",
+      "sha256": "c2988d911c02678c9df691c35827a10c41d7d005743c79feb002d09ac4b4562b"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/Components-Dark-Jump-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_09_924-screenshot.png",
+      "sha256": "5febc4190f72e8e2cd166e1906ff050f854f6b3f65a2528085804a9ec56c2198"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/Components-Dark-Jump-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_09_924-hierarchy.txt",
+      "sha256": "4763e1b7f4fb9b2bd1c24744ebc12c718a2530d7cdaaa5230d91dae6ddcdc736"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Dark-Scrolled-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_39_872-screenshot.png",
+      "sha256": "3678e7fcc98474648e0710b0cab5a4cab702ab1b62e8cda4361fe289cb1e5c92"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/MyBuilds-Dark-Scrolled-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_39_872-hierarchy.txt",
+      "sha256": "344308e2e109546cfed9ea389bc0fb97abc339e581cf501726ce9db66b3b87ae"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/Compare-Dark-Top-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_45_569-screenshot.png",
+      "sha256": "7c3e05ea62e93441abff9ee01b1439eb7f5589e0bece78b698efd1e2a12b714c"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/VisualTrial/Compare-Dark-Top-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/CB1FA7F0-04B3-4115-8263-A457F2B88A5E/DeviceInteractionSynthesize/Review Build Scroll Visual Trial-00_50_45_569-hierarchy.txt",
+      "sha256": "31323dfbde33a91aa1451b22839ac3d2b5cd6e24bbfa4a9395c938b52b2d1f2e"
+    }
+  ],
+  "focusedVerification": {
+    "result": "3/3 PASS; 0 failed/skipped/not-run/expected failures; independent xcresult summary agrees; runtimeWarnings=[]",
+    "cases": [
+      "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()",
+      "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()"
+    ],
+    "assertions": "Existing assertions and audit exclusions unchanged. No test source edits.",
+    "elapsedSeconds": 475.186,
+    "evidence": [
+      "FocusedUIResults.json",
+      "FocusedUIPublicSummary.json",
+      "FocusedUIConsole.txt",
+      "FocusedUISummary.txt"
+    ]
+  },
+  "cleanup": [
+    "Workspace native session closed.",
+    "Red Computing / Any iOS Device (arm64) restored.",
+    "Original Light Mode restored before tests.",
+    "Only95EC2D68 isolated simulator shut down; no erasure.",
+    "No source/test edits by verifier."
+  ]
+}

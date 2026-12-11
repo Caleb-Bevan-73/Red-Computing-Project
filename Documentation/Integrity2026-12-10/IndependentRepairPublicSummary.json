@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "modelName" : "iPhone 17e",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 3,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Red ComputingAccessibilityTests · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796961282.422,
+  "passedTests" : 3,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796960813.442,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Dynamic Type font sizes are partially unsupported",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit",
+      "testName" : "testCPUComparisonAccessibilityAudit()"
+    }
+  ],
+  "title" : "Test - Red ComputingAccessibilityTests",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 4
+}

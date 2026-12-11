@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Target Application 'com.red-apps.red-computing'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"2026 published raster table" IN identifiers'
+      ↪︎Find: First Match

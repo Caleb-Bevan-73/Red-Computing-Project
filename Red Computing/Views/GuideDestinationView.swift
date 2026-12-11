@@ -17,6 +17,10 @@ struct GuideDestinationView: View {
             GPULearningView()
         } else if destination == .gpuCatalog {
             GPULearnCatalogView()
+        } else if destination == .cpuCatalog {
+            CPUCatalogView()
+        } else if let reference = destination.cpuReference {
+            CPURecordDestinationView(reference: reference)
         } else if let article = ArticleDetailViewModel.resolve(destination) {
             ArticleDetailView(article: article)
         } else {

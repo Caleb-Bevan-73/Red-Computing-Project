@@ -8,6 +8,7 @@ struct KnowledgeView: View {
     @State private var viewModel = KnowledgeViewModel()
     @FocusState private var searchFocused: Bool
     @Environment(\.locale) private var locale
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
         @Bindable var viewModel = viewModel
@@ -17,6 +18,17 @@ struct KnowledgeView: View {
             VStack(alignment: .leading, spacing: 20) {
                 PageIntroView(eyebrow: "THE KNOWLEDGE LIBRARY", title: "Know what goes\ninto your build.",
                           subtitle: "A little context makes every component choice clearer.", icon: "books.vertical")
+                // Privacy access belongs to the Learn root, independently of article search,
+                // category filters, empty results, or the onboarding presentation.
+                NavigationLink {
+                    PrivacyPolicyView()
+                } label: {
+                    Label("Privacy Policy", systemImage: "doc.text")
+                        .font(.body)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .buttonStyle(WorkshopButtonStyle())
+                .accessibilityIdentifier("privacyPolicyEntry")
                 VStack(alignment: .leading, spacing: 8) {
                     Text("Search articles").font(.headline)
                     TextField("Search articles", text: $viewModel.query,
@@ -63,11 +75,24 @@ struct KnowledgeView: View {
                 } else if viewModel.articles.isEmpty {
                     Text("Text matches are excluded by active category filters. Reset Filters to see these articles.")
                 }
-                ForEach(viewModel.articles) { article in
-                    ArticleLinkView(article: article)
+                if viewModel.isSearching {
+                    ForEach(viewModel.articles) { article in
+                        ArticleLinkView(article: article)
+                    }
+                } else {
+                    ForEach(viewModel.topics) { topic in
+                        NavigationLink {
+                            LearningTopicView(topic: topic)
+                        } label: {
+                            LearningTopicLabel(title: topic.id, count: topic.articles.count)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("learnTopic-" + topic.id)
+                    }
                 }
             }
-            .padding(24)
+            .padding(.vertical, 24)
+            .padding(.horizontal, dynamicTypeSize.isAccessibilitySize ? 12 : 24)
             .frame(maxWidth: 850)
             .frame(maxWidth: .infinity)
         }

@@ -19,6 +19,8 @@ struct BuildShareSnapshot {
     let rows: [BuildShareRow]
     let outstandingChecks: [String]
     let retainedDetails: String?
+    // Sharing requires a real local or retained product reference. Named workspace
+    // snapshots may still be empty; that separate editing policy does not relax the transfer format.
     var hasSelections: Bool {
         PartKind.allCases.contains { !configuration[$0].isEmpty }
             || configuration.transferRetention?.entries.contains(where: \.hasSelection) == true

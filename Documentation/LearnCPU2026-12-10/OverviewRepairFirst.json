@@ -1,0 +1,36 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 1,
+    "skipped": 0,
+    "total": 2
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/test-console-log-2026-12-10T20-29-36-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/91528275-1EC4-42E4-87BA-DD6080BF96A9.txt",
+  "results": [
+    {
+      "displayName": "testLargestTextMotherboardTopicRemainsReadableAndOpens()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:62 LearningCPUUITests/testLargestTextMotherboardTopicRemainsReadableAndOpens(): failed - Could not reveal \"books.vertical\" Button"
+      ],
+      "identifier": "LearningCPUUITests/testLargestTextMotherboardTopicRemainsReadableAndOpens()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "2 tests: 1 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 2,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.10_20-29-36--0500.xcresult"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "method": "curl with normal TLS verification; read-only GET requests",
+  "results": [
+    {
+      "url": "https://caleb-bevan-73.github.io/Red-Computing-Project/privacy.html",
+      "httpStatus": 200,
+      "httpsCertificateVerificationDisabled": false,
+      "matchesFinalPreparedBytes": true,
+      "bytes": 11734,
+      "sha256": "a4be46e3a2dd9fcafb7fee5c4ee3a696b9c8970ff6836eb49d00fd9f387a3b06"
+    },
+    {
+      "url": "https://caleb-bevan-73.github.io/Red-Computing-Project/support.html",
+      "httpStatus": 200,
+      "httpsCertificateVerificationDisabled": false,
+      "matchesFinalPreparedBytes": true,
+      "bytes": 1231,
+      "sha256": "18712a20089d150fc7806ad296b90b330101d9dff9b8de201eb4327393e2de6d"
+    }
+  ],
+  "browserOrMobileRenderVerified": false,
+  "mailboxDeliveryVerified": false,
+  "notes": "Web tool could not open endpoints and local Python urllib lacked issuer trust; normal curl TLS succeeded. Neither failure established a website defect. GitHub connector independently read docs/privacy.html on main. No deploy/configuration performed."
+}

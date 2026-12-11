@@ -1,0 +1,54 @@
+{
+  "integrity": "ok",
+  "foreignKeyViolations": 0,
+  "catalog": 1726,
+  "studyCount": 7,
+  "measured": 282,
+  "independentlyRecomputedEstimates": 6,
+  "allStrictConfigurationUniqueNearestBoundsAndFormulaChecksPass": true,
+  "details": [
+    {
+      "cpu": "Core i5-11500",
+      "study": "legacy-gaming-1",
+      "coordinate": "boostGHz",
+      "value": 82.21,
+      "unroundedIndependentValue": 82.212
+    },
+    {
+      "cpu": "Core i5-11600",
+      "study": "legacy-gaming-1",
+      "coordinate": "boostGHz",
+      "value": 83.44,
+      "unroundedIndependentValue": 83.444
+    },
+    {
+      "cpu": "Core i9-11900",
+      "study": "legacy-gaming-1",
+      "coordinate": "boostGHz",
+      "value": 89.39,
+      "unroundedIndependentValue": 89.38999999999999
+    },
+    {
+      "cpu": "Core i9-11900F",
+      "study": "legacy-gaming-1",
+      "coordinate": "boostGHz",
+      "value": 89.39,
+      "unroundedIndependentValue": 89.38999999999999
+    },
+    {
+      "cpu": "Core i5-11500",
+      "study": "legacy-compute-3",
+      "coordinate": "baseGHz",
+      "value": 24.64,
+      "unroundedIndependentValue": 24.63923076923077
+    },
+    {
+      "cpu": "Core i5-11600",
+      "study": "legacy-compute-3",
+      "coordinate": "baseGHz",
+      "value": 24.82,
+      "unroundedIndependentValue": 24.818461538461538
+    }
+  ],
+  "sqliteSHA256": "356beb6b8f81584f917673bb2c6d5c71019c4212501ba80590eb148b0512e55b"
+}

@@ -1,0 +1,37 @@
+{
+  "classification": "Only Apple appintentsmetadataprocessor skipped-extraction warnings; no AppIntents.framework dependency. Structured warning query omits these. No unsupported suppression/dependency added.",
+  "otherWarningOrErrorLines": [],
+  "builds": [
+    {
+      "build": "ModelBuild.json",
+      "logPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/BuildProject/BuildProject-Log-20261210-212207.txt",
+      "warningOrErrorLines": [
+        "2026-12-10 21:22:06.313 appintentsmetadataprocessor[23576:1607702] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-12-10 21:22:05.754 appintentsmetadataprocessor[23568:1607659] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    {
+      "build": "UIBuild.json",
+      "logPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/BuildProject/BuildProject-Log-20261210-212242.txt",
+      "warningOrErrorLines": [
+        "2026-12-10 21:22:05.754 appintentsmetadataprocessor[23568:1607659] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-12-10 21:15:30.205 appintentsmetadataprocessor[22238:1593608] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    {
+      "build": "FinalModelBuildLog.json",
+      "logPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/GetBuildLog/7B24C65D-20F6-4780-9015-8E2E0FA1FFEF.txt",
+      "warningOrErrorLines": [
+        "2026-12-10 23:42:04.731 appintentsmetadataprocessor[47526:1890411] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+        "2026-12-10 22:58:16.529 appintentsmetadataprocessor[39883:1794332] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    },
+    {
+      "build": "ClosingAppBuild.json",
+      "logPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/1FEA1136-6018-45F3-ADF5-CE0D8B993363/BuildProject/BuildProject-Log-20261210-234845.txt",
+      "warningOrErrorLines": [
+        "2026-12-10 23:46:35.184 appintentsmetadataprocessor[48543:1904466] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+      ]
+    }
+  ]
+}

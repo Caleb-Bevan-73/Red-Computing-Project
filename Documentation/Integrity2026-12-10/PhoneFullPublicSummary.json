@@ -1,0 +1,136 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "F5557328-8F4B-44A7-A7A2-E3C7685F946D",
+        "deviceName" : "Red Computing Accessibility iPhone Disposable",
+        "modelName" : "iPhone 17e",
+        "osBuildNumber" : "24B8117",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 11,
+      "passedTests" : 44,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Red ComputingAccessibilityTests · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 11,
+  "finishTime" : 1796960553.129,
+  "passedTests" : 44,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796955762.968,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 28,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot",
+      "testName" : "testBackupWarningDoesNotHideCommittedSnapshot()"
+    },
+    {
+      "failureText" : "Dynamic Type font sizes are partially unsupported",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 31,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit",
+      "testName" : "testCPUComparisonAccessibilityAudit()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 32,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate",
+      "testName" : "testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed - Enable the software keyboard on the disposable simulator; text delivery alone is insufficient.",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 15,
+      "testIdentifierString" : "NavigationUITests/testKeyboardVisibleNamingActions()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/NavigationUITests/testKeyboardVisibleNamingActions",
+      "testName" : "testKeyboardVisibleNamingActions()"
+    },
+    {
+      "failureText" : "XCTAssertEqual failed: (\"Optional(\"99\")\") is not equal to (\"Optional(\"999\")\") - Numeric entry must match the requested value before dismissal",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 50,
+      "testIdentifierString" : "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks",
+      "testName" : "testLargestTextFilterSheetWrapsAndKeyboardWorks()"
+    },
+    {
+      "failureText" : "failed - Could not reveal \"Buying new: where your money goes, Warranty, returns, and total platform cost.\" Button",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 10,
+      "testIdentifierString" : "LearningCPUUITests/testLargestTextShoppingAndPanelArticles()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/LearningCPUUITests/testLargestTextShoppingAndPanelArticles",
+      "testName" : "testLargestTextShoppingAndPanelArticles()"
+    },
+    {
+      "failureText" : "XCTAssertGreaterThanOrEqual failed: (\"0.0\") is less than (\"100.0\") - A zero-height keyboard element does not prove onscreen input",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 23,
+      "testIdentifierString" : "OnboardingUITests/testLargeTextTourAndKeyboardNaming()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/OnboardingUITests/testLargeTextTourAndKeyboardNaming",
+      "testName" : "testLargeTextTourAndKeyboardNaming()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 37,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testLearnSearchAndEmptyResults",
+      "testName" : "testLearnSearchAndEmptyResults()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 43,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel",
+      "testName" : "testPartialBuildNamingCopyAndCancel()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 45,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch",
+      "testName" : "testScratchRecoveryChoiceSurvivesProcessRelaunch()"
+    },
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "Red ComputingAccessibilityTests",
+      "testIdentifier" : 46,
+      "testIdentifierString" : "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()",
+      "testIdentifierURL" : "test://com.apple.xcode/Red%20Computing/Red%20ComputingAccessibilityTests/RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch",
+      "testName" : "testStorageSurvivesProcessRelaunch()"
+    }
+  ],
+  "title" : "Test - Red ComputingAccessibilityTests",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "7% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 323.63s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 55
+}

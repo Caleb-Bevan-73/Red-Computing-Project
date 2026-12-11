@@ -1,0 +1,20 @@
+INTERNAL EVIDENCE COLLECTION CHECKLIST — NOT AN AUTHORIZATION DOCUMENT
+2026-12-10. Do not attach this unfinished checklist as proof of rights.
+
+Start with Documentation/AppStore/ContentRightsChecklist.txt and the exact release's GPUDataNotice.txt and CPUDataNotice.txt. Current CPU additions extend the older checklist; verify the actual shipped dataset rather than assuming the Dec8 inventory is complete.
+
+GPU catalog: upstream RightNow/Hugging Face and TechPowerUp/dbgpu provenance; confirm exact applicable license scope and upstream constraints for transformed redistribution, and fulfill notices.
+GPU benchmark inputs: Notebookcheck, SPEC/SPECviewperf, Tom's Hardware and any other actual final study sources; establish the applicable permission/license/other substantiated basis and presentation obligations. Do not assume third-party charts, article prose, logos or database extracts are cleared by citing a URL.
+CPU catalog (updated build): adapted Wikipedia contributor specification tables. CPUDataNotice.txt records CC BY-SA4.0 where applicable, article/revision provenance and transformations. Verify attribution, share-alike and other applicable obligations for actual reused content; retain applicable license and release attribution evidence. This file is not an independent legal determination.
+CPU benchmark inputs (updated build): Tom's Hardware CPU hierarchy/current and historical study inputs. Existing CPU notice expressly does not claim blanket redistribution permission. Establish actual rights basis for these uses.
+Artwork/onboarding/learning content: retain real creation/contributor provenance and any third-party permissions required by the exact assets/material shipped. Do not create a false partnership or endorsement letter.
+
+For each item record internally:
+1. Exact source URL/revision and fields/rows/media included.
+2. Actual rightsholder and publisher/licensee where relevant.
+3. Applicable license text, genuine signed agreement or permission correspondence, or other substantiated basis.
+4. Scope and conditions: app distribution, modifications, commercial use, territories/duration where applicable.
+5. Exact in-app attribution/license location and any relevant source/transformation disclosures.
+6. File/date/reference of supporting evidence and confirmation it covers this release.
+
+A license may be sufficient without a bespoke letter if it actually grants the necessary rights and its obligations are met. If genuine supporting documents are relevant to Apple's review, supply those documents with a short factual explanation of what they cover. Redact unrelated sensitive details only when doing so preserves the evidence Apple needs. Do not submit developer account secrets or signing material.

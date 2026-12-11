@@ -1,0 +1,57 @@
+{
+  "device": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+  "namespace": "10E952D7-017A-443B-B840-70B2DB98F1D6",
+  "contentSize": "UICTContentSizeCategoryL",
+  "findings": [
+    "The former flat card cutoff at y745 is gone in both appearances; content continues naturally behind the floating tab bar.",
+    "Actual scroll exposed enabled Select Ryzen7 9800X3D button fully above tab bar at(24,671,219,44). Tap selected it; Remove Processor appeared, native Back returned to selected9800X3D editor, reopening browser retained9800X3Dquery and1of886count.",
+    "Unknown compatibility and source limitations remain readable; no product specs inferred from benchmark scores."
+  ],
+  "limits": [
+    "Native bar remains translucent and can overlap scrolling content; no broad accessibility certification or all-device claim.",
+    "Initial immediate dark capture remained light during transition; saved dark captures are later actual dark render.",
+    "Earlier DarkTopSelected capture immediately followed native push; settled recapture DarkTopSelectedSettled is authoritative for final static review."
+  ],
+  "files": [
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/Light-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_21_35_483-screenshot.png",
+      "sha256": "e111a393da7626ede115250195e1f81e3399424236ec0cfd6cd39ff9a70583b4"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/Light-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_21_35_483-hierarchy.txt",
+      "sha256": "103238c052ac2e8eef98160b62dec537abfb42e29621b75f0221d9f116808d3b"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkSelectReachable-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_22_09_044-screenshot.png",
+      "sha256": "3b0e533e0ba28ebe0ee8cf80543429bafea5487197dcea5e5f893416cb183773"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkSelectReachable-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_22_09_044-hierarchy.txt",
+      "sha256": "f26253f73975a1235a279b95cbefc329c3115a79e88cbdc4f3b05e3271ca8703"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkTopSelected-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_22_39_787-screenshot.png",
+      "sha256": "e27dd01ca6c7186361f25bebfd15b1959f268125d19008dd1e66639d5666b40e"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkTopSelected-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_22_39_787-hierarchy.txt",
+      "sha256": "33b851b21271fd219af82ce0b25eff652675604d2e9a1431b6d6e0db5409d63b"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkTopSelectedSettled-screenshot.png",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_23_02_610-screenshot.png",
+      "sha256": "c8abb2cc50d6d827c93464c281cb8d0a2f96c3acaf1aa8c178febd73dfcdff93"
+    },
+    {
+      "path": "Documentation/BuildContinuity2026-12-11/ExpandedUI/NativeBrowserAfter/DarkTopSelectedSettled-hierarchy.txt",
+      "source": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/DeviceInteractionSynthesize/Verify Browser Scroll Presentation-04_23_02_610-hierarchy.txt",
+      "sha256": "33b851b21271fd219af82ce0b25eff652675604d2e9a1431b6d6e0db5409d63b"
+    }
+  ]
+}

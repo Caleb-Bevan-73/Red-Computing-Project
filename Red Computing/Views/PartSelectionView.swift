@@ -19,6 +19,9 @@ struct PartSelectionView: View {
                               resultCount: search.results.count, totalCount: search.totalCount)
                 Text("Results: \(search.results.count) of \(search.totalCount) options")
                     .font(.subheadline).accessibilityIdentifier("componentSearchCount")
+                if let selected = viewModel.selectedPart(for: kind), search.hiddenSelection == nil {
+                    Text("Current selection: \(selected.name)").font(.subheadline)
+                }
                 if let unavailable = viewModel.unavailableSelection(for: kind) {
                     Text("Unavailable selection: \(unavailable). It is retained until you replace or remove it.")
                     Button("Remove unavailable \(kind.title)") { search.select("") }
@@ -38,15 +41,22 @@ struct PartSelectionView: View {
                 } else if search.results.isEmpty {
                     Text("Text matches are excluded by active filters. Reset Filters to review their specifications and compatibility explanations.")
                 }
-                ForEach(search.results) { option in
+                ForEach(search.visibleResults) { option in
                     ComponentSearchOptionView(option: option, search: search)
+                }
+                if search.hasMoreResults {
+                    Button("Show More \(kind.title) Options", action: search.showMoreResults)
+                        .buttonStyle(WorkshopButtonStyle())
+                        .accessibilityIdentifier("componentShowMore")
                 }
             }
             .padding(24)
             .frame(maxWidth: 850)
             .frame(maxWidth: .infinity)
         }
-        .padding(.vertical, 16)
+        .contentMargins(.vertical, 16, for: .scrollContent)
+        .scrollEdgeEffectStyle(.soft, for: .top)
+        .scrollEdgeEffectHidden(true, for: .bottom)
         .navigationTitle(kind.title)
         // Initial synchronization prepares the lazily opened browser. Later changes
         // refresh cached candidates without replacing this category's query or filters.
@@ -70,6 +80,7 @@ private struct ComponentSearchOptionView: View {
                     .buttonStyle(WorkshopButtonStyle()).disabled(!search.workspace.canEdit)
             } else {
                 Button("Select \(option.part.name)") { search.select(option.id) }
+                    .accessibilityValue(option.part.detail)
                     .buttonStyle(WorkshopButtonStyle(prominent: true))
                     .disabled(!option.canSelect || !search.workspace.canEdit)
             }

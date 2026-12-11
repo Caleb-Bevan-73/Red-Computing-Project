@@ -1,0 +1,62 @@
+================================================================================
+TEST RESULTS SUMMARY
+================================================================================
+Generated: 2026-12-11T11:21:42Z
+Total Results: 4
+================================================================================
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 1/4
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testPrivacyPolicyRouteRetainsLearnSearchAndFilters()
+TEST_DISPLAY_NAME: testPrivacyPolicyRouteRetainsLearnSearchAndFilters()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 234
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 2/4
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_DISPLAY_NAME: testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+TEST_STATE: Failed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 273
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 1
+
+TEST_ISSUES:
+    Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): Dynamic Type font sizes are partially unsupported
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 3/4
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()
+TEST_DISPLAY_NAME: testLearnFiltersSearchNavigationAndInteractiveDismissal()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift
+TEST_LINE_NUMBER: 536
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+--------------------------------------------------------------------------------
+TEST_RESULT_INDEX: 4/4
+TEST_TARGET: Red ComputingAccessibilityTests
+TEST_IDENTIFIER: LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()
+TEST_DISPLAY_NAME: testTopicSubsectionsAndInlineTermReturn()
+TEST_STATE: Passed
+TEST_FILE_PATH: Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift
+TEST_LINE_NUMBER: 111
+TEST_TAGS: (none)
+
+TEST_ISSUE_COUNT: 0
+
+
+================================================================================
+END OF TEST RESULTS SUMMARY
+================================================================================

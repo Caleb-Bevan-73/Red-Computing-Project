@@ -1,0 +1,308 @@
+{
+  "scope": "All59distinctcases have passing applicable evidence across recorded checkpoints. Not a fresh uninterrupted59/59finalsource run. BrowserPresentation is the latest memory/browser regression after view-only paint change.",
+  "distinctCases": 59,
+  "allCasesHavePassingEvidence": true,
+  "batches": [
+    "FullSuiteResults.json",
+    "FinalAffectedInitialResults.json",
+    "FinalMemoryOnlyResults.json",
+    "BrowserPresentationResults.json"
+  ],
+  "cases": {
+    "BuildSharingUITests/testCurrentSummaryCopyAndNativeShareSheets()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "BuildSharingUITests/testEmptySharingAndFilePickerCancellation()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "BuildSharingUITests/testIncomingColdWarmConfirmCancelAndProcessRelaunch()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "BuildSharingUITests/testLargestTextShareAndImportPreview()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "BuildSharingUITests/testOpenImportedBuildFromAnotherTabProtectsDraft()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "BuildSharingUITests/testUnsupportedIncomingFileDoesNotChangeWorkspace()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testCPURankingTitleScalesThroughLargestTextSize()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testCPUReferenceAndCanonicalCompareReturn()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testLargestTextMotherboardTopicRemainsReadableAndOpens()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testLargestTextShoppingAndPanelArticles()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testCompareShortcutRetainsControlsAndDirtyBuildContext()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testGPUIndexLearningCatalogAndCanonicalShortcut()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testKeyboardVisibleNamingActions()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testLargestTextGuideTitleAndExternalLabel()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testLearnQueryAndArticlePathSurviveTabs()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testNewOpenCancelNamingAndDismissalPreserveWork()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testCanceledNamingExitResumeAndDirtyStartNewProtection()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testFailedGuidedSaveRetainsNameAndCompletesOnlyAfterRetry()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testFailedStorageDoesNotOfferAutomaticOnboarding()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testLargeTextTourAndKeyboardNaming()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testSkipReplayMediaAndBackgroundDoNotCreateBuilds()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "OnboardingUITests/testWelcomeTourRealBuildNamedSaveRelaunchAndSecondBuild()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testAppHeadingsScaleThroughLargestTextSize()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testArticleAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testBackupWarningDoesNotHideCommittedSnapshot()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testCPUComparisonAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testCompareAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testCompatibilityDisclosureAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testFilterSheetsAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testFutureStorageKeepsOtherTabsUsable()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testLargestTextNamingActionsAndLongName()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testLearnAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testNamingFieldHitRegion()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testNamingSheetAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testOnboardingTourAccessibilityAudit()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testPartialBuildNamingCopyAndCancel()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testProcessorSelectionAndRemoval()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testScratchRecoveryChoiceSurvivesProcessRelaunch()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "RedComputingAccessibilityTests/testStorageSurvivesProcessRelaunch()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testComponentScopeFilteringValidationAndHiddenSelection()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testExpandedDesktopBuildSelectionSaveAndRelaunch()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testGPURankingsKeepChartHighlightAndQueryAcrossResolution()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testLargestTextFilterSheetWrapsAndKeyboardWorks()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testLargestTextInputsClearAndKeyboardAcrossScopes()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testLearnCategoryMultiwordNavigationAndClear()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict()": {
+      "state": "Passed",
+      "evidence": "BrowserPresentationResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testPigtailPSUConnectorCountRemainsSelectable()": {
+      "state": "Passed",
+      "evidence": "FinalAffectedInitialResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testRAMFiltersLiveORANDDismissalAndReset()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    },
+    "SearchUITests/testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor()": {
+      "state": "Passed",
+      "evidence": "FullSuiteResults.json",
+      "target": "Red ComputingAccessibilityTests"
+    }
+  }
+}

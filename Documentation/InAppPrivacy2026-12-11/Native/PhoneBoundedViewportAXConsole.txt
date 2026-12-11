@@ -1,0 +1,1762 @@
+Test Red ComputingAccessibilityTests
+  Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+      t =     0.01s Start Test at 2026-12-11 05:31:36.669
+  objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+      t =     0.13s Set Up
+      t =     0.13s Open com.red-apps.red-computing
+      t =     0.13s     Launch com.red-apps.red-computing
+      t =     2.44s         Setting up automation session
+  2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+      t =     6.13s         Wait for com.red-apps.red-computing to idle
+      t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+      t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+      t =    12.56s         Checking existence of `"Skip Intro" Button`
+      t =    13.32s Find the "Skip Intro" Button
+      t =    13.69s Tap "onboardingExit" Button
+      t =    13.69s     Wait for com.red-apps.red-computing to idle
+      t =    13.69s     Find the "onboardingExit" Button
+      t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+      t =    14.32s     Synthesize event
+      t =    14.66s     Wait for com.red-apps.red-computing to idle
+      t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+      t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+      t =    15.70s         Checking existence of `"onboardingExit" Button`
+      t =    16.01s Find the "onboardingExit" Button
+      t =    16.29s Find the Window (First Match)
+      t =    16.31s Find the "onboardingExit" Button
+      t =    16.63s Tap "onboardingExit" Button
+      t =    16.63s     Wait for com.red-apps.red-computing to idle
+      t =    16.64s     Find the "onboardingExit" Button
+      t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+      t =    17.20s     Synthesize event
+      t =    17.56s     Wait for com.red-apps.red-computing to idle
+      t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+      t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+      t =    19.07s         Checking existence of `"onboardingExit" Button`
+      t =    19.30s Waiting 5.0s for "Learn" Button to exist
+      t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+      t =    20.32s         Checking existence of `"Learn" Button`
+      t =    20.36s Find the "Learn" Button
+      t =    20.40s Find the Window (First Match)
+      t =    20.41s Find the "books.vertical" Button
+      t =    20.44s Tap "books.vertical" Button
+      t =    20.44s     Wait for com.red-apps.red-computing to idle
+      t =    20.44s     Find the "books.vertical" Button
+      t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+      t =    20.66s     Synthesize event
+      t =    20.96s     Wait for com.red-apps.red-computing to idle
+      t =    23.21s Find the Window (First Match)
+      t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    23.43s Find the ScrollView (Element at index 0)
+      t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    23.65s Find the NavigationBar (Element at index 0)
+      t =    23.78s Find the "Learn" NavigationBar
+      t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+      t =    23.98s Find the TabBar (Element at index 0)
+      t =    24.09s Find the "Tab Bar" TabBar
+      t =    24.19s Find the "Tab Bar" TabBar
+      t =    24.30s Checking existence of `Keyboard (First Match)`
+      t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+      t =    24.42s Find the "privacyPolicyEntry" Button
+      t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+      t =    24.55s Find the "privacyPolicyEntry" Button
+      t =    24.60s Find the "privacyPolicyEntry" Button
+      t =    24.65s Find the "privacyPolicyEntry" Button
+      t =    24.72s Find the "privacyPolicyEntry" Button
+      t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    24.78s     Wait for com.red-apps.red-computing to idle
+      t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+      t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+      t =    24.97s     Synthesize event
+      t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+      t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+      t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+      t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+      t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+      t =    26.68s     Wait for com.red-apps.red-computing to idle
+      t =    26.69s Find the Window (First Match)
+      t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    26.82s Find the ScrollView (Element at index 0)
+      t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    27.04s Find the NavigationBar (Element at index 0)
+      t =    27.17s Find the "Learn" NavigationBar
+      t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+      t =    27.37s Find the TabBar (Element at index 0)
+      t =    27.49s Find the "Tab Bar" TabBar
+      t =    27.61s Find the "Tab Bar" TabBar
+      t =    27.73s Checking existence of `Keyboard (First Match)`
+      t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+      t =    27.91s Find the "privacyPolicyEntry" Button
+      t =    28.04s Find the "privacyPolicyEntry" Button
+      t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+      t =    28.20s Find the "privacyPolicyEntry" Button
+      t =    28.27s Find the "privacyPolicyEntry" Button
+      t =    28.33s Find the "privacyPolicyEntry" Button
+      t =    28.41s Find the StaticText (Element at index 0)
+      t =    28.48s Find the "privacyPolicyEntry" Button
+      t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    28.54s     Wait for com.red-apps.red-computing to idle
+      t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+      t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+      t =    28.79s     Synthesize event
+      t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+      t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+      t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+      t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+      t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+      t =    30.64s     Wait for com.red-apps.red-computing to idle
+      t =    30.65s Find the Window (First Match)
+      t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+      t =    30.76s Find the ScrollView (Element at index 0)
+      t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    30.99s Find the NavigationBar (Element at index 0)
+      t =    31.15s Find the "Learn" NavigationBar
+      t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+      t =    31.39s Find the TabBar (Element at index 0)
+      t =    31.52s Find the "Tab Bar" TabBar
+      t =    31.64s Find the "Tab Bar" TabBar
+      t =    31.74s Checking existence of `Keyboard (First Match)`
+      t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+      t =    31.89s Find the "privacyPolicyEntry" Button
+      t =    31.97s Find the "privacyPolicyEntry" Button
+      t =    32.03s Tap "privacyPolicyEntry" Button
+      t =    32.03s     Wait for com.red-apps.red-computing to idle
+      t =    32.03s     Find the "privacyPolicyEntry" Button
+      t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+      t =    32.21s     Synthesize event
+      t =    32.50s     Wait for com.red-apps.red-computing to idle
+      t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+      t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+      t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+      t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+      t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+      t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+      t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+      t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+      t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+      t =    36.57s Find the Window (First Match)
+      t =    36.58s Find the "privacyPolicyScroll" ScrollView
+      t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    36.72s Find the NavigationBar (Element at index 0)
+      t =    36.85s Find the "Privacy Policy" NavigationBar
+      t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+      t =    37.06s Find the TabBar (Element at index 0)
+      t =    37.18s Find the "Tab Bar" TabBar
+      t =    37.29s Find the "Tab Bar" TabBar
+      t =    37.39s Checking existence of `Keyboard (First Match)`
+      t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+      t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+      t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+      t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+      t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+      t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+      t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+      t =    39.08s Find the Window (First Match)
+      t =    39.09s Find the "privacyPolicyScroll" ScrollView
+      t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    39.26s Find the NavigationBar (Element at index 0)
+      t =    39.39s Find the "Privacy Policy" NavigationBar
+      t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+      t =    39.59s Find the TabBar (Element at index 0)
+      t =    39.71s Find the "Tab Bar" TabBar
+      t =    39.82s Find the "Tab Bar" TabBar
+      t =    39.92s Checking existence of `Keyboard (First Match)`
+      t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+      t =    40.12s Find the "privacyPolicyContactLink" Link
+      t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+      t =    40.39s Find the "privacyPolicyContactLink" Link
+      t =    40.52s Find the "privacyPolicyContactLink" Link
+      t =    40.63s Find the "privacyPolicyContactLink" Link
+      t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    40.75s     Wait for com.red-apps.red-computing to idle
+      t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+      t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+      t =    40.96s     Synthesize event
+      t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+      t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+      t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+      t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+      t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+      t =    42.84s     Wait for com.red-apps.red-computing to idle
+      t =    42.84s Find the Window (First Match)
+      t =    42.86s Find the "privacyPolicyScroll" ScrollView
+      t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    43.01s Find the NavigationBar (Element at index 0)
+      t =    43.14s Find the "Privacy Policy" NavigationBar
+      t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+      t =    43.36s Find the TabBar (Element at index 0)
+      t =    43.48s Find the "Tab Bar" TabBar
+      t =    43.59s Find the "Tab Bar" TabBar
+      t =    43.70s Checking existence of `Keyboard (First Match)`
+      t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+      t =    43.90s Find the "privacyPolicyContactLink" Link
+      t =    44.03s Find the "privacyPolicyContactLink" Link
+      t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+      t =    44.25s Find the "privacyPolicyContactLink" Link
+      t =    44.37s Find the "privacyPolicyContactLink" Link
+      t =    44.48s Find the "privacyPolicyContactLink" Link
+      t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    44.60s     Wait for com.red-apps.red-computing to idle
+      t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+      t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+      t =    44.81s     Synthesize event
+      t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+      t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+      t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+      t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+      t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+      t =    46.65s     Wait for com.red-apps.red-computing to idle
+      t =    46.66s Find the Window (First Match)
+      t =    46.68s Find the "privacyPolicyScroll" ScrollView
+      t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    46.84s Find the NavigationBar (Element at index 0)
+      t =    46.97s Find the "Privacy Policy" NavigationBar
+      t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+      t =    47.18s Find the TabBar (Element at index 0)
+      t =    47.30s Find the "Tab Bar" TabBar
+      t =    47.41s Find the "Tab Bar" TabBar
+      t =    47.51s Checking existence of `Keyboard (First Match)`
+      t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+      t =    47.70s Find the "privacyPolicyContactLink" Link
+      t =    47.82s Find the "privacyPolicyContactLink" Link
+      t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+      t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+      t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+      t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+      t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+      t =    49.28s Find the Window (First Match)
+      t =    49.29s Find the "privacyPolicyScroll" ScrollView
+      t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    49.43s Find the NavigationBar (Element at index 0)
+      t =    49.55s Find the "Privacy Policy" NavigationBar
+      t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+      t =    49.75s Find the TabBar (Element at index 0)
+      t =    49.87s Find the "Tab Bar" TabBar
+      t =    49.97s Find the "Tab Bar" TabBar
+      t =    50.08s Checking existence of `Keyboard (First Match)`
+      t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+      t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+      t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+      t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+      t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+      t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+      t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+      t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+      t =    51.01s     Wait for com.red-apps.red-computing to idle
+      t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+      t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+      t =    51.22s     Synthesize event
+      t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+      t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+      t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+      t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+      t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+      t =    53.08s     Wait for com.red-apps.red-computing to idle
+      t =    53.08s Find the Window (First Match)
+      t =    53.10s Find the "privacyPolicyScroll" ScrollView
+      t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+      t =    53.26s Find the NavigationBar (Element at index 0)
+      t =    53.39s Find the "Privacy Policy" NavigationBar
+      t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+      t =    53.59s Find the TabBar (Element at index 0)
+      t =    53.70s Find the "Tab Bar" TabBar
+      t =    53.81s Find the "Tab Bar" TabBar
+      t =    53.91s Checking existence of `Keyboard (First Match)`
+      t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+      t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+      t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+      t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+      t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+      t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+  /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+      t =    57.73s Tear Down
+      t =    57.73s     Terminate com.red-apps.red-computing:25085
+  Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+
+  Launch actions
+    Launch Red ComputingAccessibilityTests
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 95EC2D68-0EB1-49A4-9BF2-1060C55A606D
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPhone 17e (iPhone18,5)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility Integrity Phone Disposable
+        notice:Successfully installed
+      
+      Launching Red ComputingAccessibilityTests
+        notice:Launching com.red-apps.Red-ComputingAccessibilityTests.xctrunner
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red ComputingAccessibilityTests-Runner.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red ComputingAccessibilityTests
+        notice:Process with pid 25039 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+    Launch Red Computing
+      notice:Platform: iOS Simulator
+      notice:Device Identifier: 95EC2D68-0EB1-49A4-9BF2-1060C55A606D
+      notice:Operating System Version: 27.2 (24B8117)
+      notice:Model: iPhone 17e (iPhone18,5)
+      notice:Target Architecture: arm64
+    
+      Installing built products
+        notice:Installing on Red Computing Accessibility Integrity Phone Disposable
+        notice:Successfully installed
+      
+      Launching Red Computing
+        notice:Launching com.red-apps.red-computing
+        notice:Launching from /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Build/Products/Debug-iphonesimulator/Red Computing.app
+        notice:Launching suspended and the launcher is responsible for resuming.
+        notice:Successfully launched Red Computing
+        notice:Process with pid 25085 launched
+        notice:Console logging policy: Synchronously obtain os_logs via libLogRedirect, and read stdio from File Descriptors
+        notice:Resumed target process.
+      
+  Generating coverage report
+    notice:Unable to load coverage tools for toolchain 'com.apple.dt.toolchain.Metal.32023.922.4': Error Domain=XCTHLLVMCoverageToolsErrorDomain Code=2 "libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain" UserInfo={NSLocalizedDescription=libLTO.dylib is not present in the toolchain at path /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.l3Q5Rv/Metal.xctoolchain}
+  
+    Downloading profiles from Red Computing Accessibility Integrity Phone Disposable
+      notice:Downloading profiles for com.red-apps.red-computing from 1 directory
+      notice:Downloading profiles for com.red-apps.Red-ComputingAccessibilityTests.xctrunner from 1 directory
+    
+    Merging 2 profiles using llvm-profdata (2100.4.1.1.0)
+    
+    Pre-processing target built products
+    
+    Processing source file data
+      notice:Archived line-level coverage for 87 file(s):
+      notice:Skipped 2 file(s) with no executable lines:
+    
+    Generating target entries
+      notice:Generating entry for target Red Computing.app
+      notice:Generating entry for target Red ComputingAccessibilityTests.xctest
+    
+  Test target Red ComputingAccessibilityTests
+    Red ComputingAccessibilityTests-Runner (25039)
+      [ConsoleFoundation] Initialization successful2026-12-11 05:31:30.386739-0500 [25039:2682446] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+      2026-12-11 05:31:30.670124-0500 [25039:2682337] [Default] Running tests...
+          t =      nans Interface orientation changed to Portrait
+      Test Suite 'Selected tests' started at 2026-12-11 05:31:36.659.
+      Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 05:31:36.663.
+      Test Suite 'LearningCPUUITests' started at 2026-12-11 05:31:36.664.
+      Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+          t =     0.01s Start Test at 2026-12-11 05:31:36.669
+      objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+          t =     0.13s Set Up
+          t =     0.13s Open com.red-apps.red-computing
+          t =     0.13s     Launch com.red-apps.red-computing
+          t =     2.44s         Setting up automation session
+      2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+          t =     6.13s         Wait for com.red-apps.red-computing to idle
+          t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+          t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+          t =    12.56s         Checking existence of `"Skip Intro" Button`
+          t =    13.32s Find the "Skip Intro" Button
+          t =    13.69s Tap "onboardingExit" Button
+          t =    13.69s     Wait for com.red-apps.red-computing to idle
+          t =    13.69s     Find the "onboardingExit" Button
+          t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+          t =    14.32s     Synthesize event
+          t =    14.66s     Wait for com.red-apps.red-computing to idle
+          t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+          t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+          t =    15.70s         Checking existence of `"onboardingExit" Button`
+          t =    16.01s Find the "onboardingExit" Button
+          t =    16.29s Find the Window (First Match)
+          t =    16.31s Find the "onboardingExit" Button
+          t =    16.63s Tap "onboardingExit" Button
+          t =    16.63s     Wait for com.red-apps.red-computing to idle
+          t =    16.64s     Find the "onboardingExit" Button
+          t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+          t =    17.20s     Synthesize event
+          t =    17.56s     Wait for com.red-apps.red-computing to idle
+          t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+          t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+          t =    19.07s         Checking existence of `"onboardingExit" Button`
+          t =    19.30s Waiting 5.0s for "Learn" Button to exist
+          t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+          t =    20.32s         Checking existence of `"Learn" Button`
+          t =    20.36s Find the "Learn" Button
+          t =    20.40s Find the Window (First Match)
+          t =    20.41s Find the "books.vertical" Button
+          t =    20.44s Tap "books.vertical" Button
+          t =    20.44s     Wait for com.red-apps.red-computing to idle
+          t =    20.44s     Find the "books.vertical" Button
+          t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+          t =    20.66s     Synthesize event
+          t =    20.96s     Wait for com.red-apps.red-computing to idle
+          t =    23.21s Find the Window (First Match)
+          t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    23.43s Find the ScrollView (Element at index 0)
+          t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    23.65s Find the NavigationBar (Element at index 0)
+          t =    23.78s Find the "Learn" NavigationBar
+          t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+          t =    23.98s Find the TabBar (Element at index 0)
+          t =    24.09s Find the "Tab Bar" TabBar
+          t =    24.19s Find the "Tab Bar" TabBar
+          t =    24.30s Checking existence of `Keyboard (First Match)`
+          t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+          t =    24.42s Find the "privacyPolicyEntry" Button
+          t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+          t =    24.55s Find the "privacyPolicyEntry" Button
+          t =    24.60s Find the "privacyPolicyEntry" Button
+          t =    24.65s Find the "privacyPolicyEntry" Button
+          t =    24.72s Find the "privacyPolicyEntry" Button
+          t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    24.78s     Wait for com.red-apps.red-computing to idle
+          t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+          t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+          t =    24.97s     Synthesize event
+          t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+          t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+          t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+          t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+          t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+          t =    26.68s     Wait for com.red-apps.red-computing to idle
+          t =    26.69s Find the Window (First Match)
+          t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    26.82s Find the ScrollView (Element at index 0)
+          t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    27.04s Find the NavigationBar (Element at index 0)
+          t =    27.17s Find the "Learn" NavigationBar
+          t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+          t =    27.37s Find the TabBar (Element at index 0)
+          t =    27.49s Find the "Tab Bar" TabBar
+          t =    27.61s Find the "Tab Bar" TabBar
+          t =    27.73s Checking existence of `Keyboard (First Match)`
+          t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+          t =    27.91s Find the "privacyPolicyEntry" Button
+          t =    28.04s Find the "privacyPolicyEntry" Button
+          t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+          t =    28.20s Find the "privacyPolicyEntry" Button
+          t =    28.27s Find the "privacyPolicyEntry" Button
+          t =    28.33s Find the "privacyPolicyEntry" Button
+          t =    28.41s Find the StaticText (Element at index 0)
+          t =    28.48s Find the "privacyPolicyEntry" Button
+          t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    28.54s     Wait for com.red-apps.red-computing to idle
+          t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+          t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+          t =    28.79s     Synthesize event
+          t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+          t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+          t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+          t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+          t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+          t =    30.64s     Wait for com.red-apps.red-computing to idle
+          t =    30.65s Find the Window (First Match)
+          t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+          t =    30.76s Find the ScrollView (Element at index 0)
+          t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    30.99s Find the NavigationBar (Element at index 0)
+          t =    31.15s Find the "Learn" NavigationBar
+          t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+          t =    31.39s Find the TabBar (Element at index 0)
+          t =    31.52s Find the "Tab Bar" TabBar
+          t =    31.64s Find the "Tab Bar" TabBar
+          t =    31.74s Checking existence of `Keyboard (First Match)`
+          t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+          t =    31.89s Find the "privacyPolicyEntry" Button
+          t =    31.97s Find the "privacyPolicyEntry" Button
+          t =    32.03s Tap "privacyPolicyEntry" Button
+          t =    32.03s     Wait for com.red-apps.red-computing to idle
+          t =    32.03s     Find the "privacyPolicyEntry" Button
+          t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+          t =    32.21s     Synthesize event
+          t =    32.50s     Wait for com.red-apps.red-computing to idle
+          t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+          t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+          t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+          t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+          t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+          t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+          t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+          t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+          t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+          t =    36.57s Find the Window (First Match)
+          t =    36.58s Find the "privacyPolicyScroll" ScrollView
+          t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    36.72s Find the NavigationBar (Element at index 0)
+          t =    36.85s Find the "Privacy Policy" NavigationBar
+          t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+          t =    37.06s Find the TabBar (Element at index 0)
+          t =    37.18s Find the "Tab Bar" TabBar
+          t =    37.29s Find the "Tab Bar" TabBar
+          t =    37.39s Checking existence of `Keyboard (First Match)`
+          t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+          t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+          t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+          t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+          t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+          t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+          t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+          t =    39.08s Find the Window (First Match)
+          t =    39.09s Find the "privacyPolicyScroll" ScrollView
+          t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    39.26s Find the NavigationBar (Element at index 0)
+          t =    39.39s Find the "Privacy Policy" NavigationBar
+          t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+          t =    39.59s Find the TabBar (Element at index 0)
+          t =    39.71s Find the "Tab Bar" TabBar
+          t =    39.82s Find the "Tab Bar" TabBar
+          t =    39.92s Checking existence of `Keyboard (First Match)`
+          t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+          t =    40.12s Find the "privacyPolicyContactLink" Link
+          t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+          t =    40.39s Find the "privacyPolicyContactLink" Link
+          t =    40.52s Find the "privacyPolicyContactLink" Link
+          t =    40.63s Find the "privacyPolicyContactLink" Link
+          t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    40.75s     Wait for com.red-apps.red-computing to idle
+          t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+          t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+          t =    40.96s     Synthesize event
+          t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+          t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+          t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+          t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+          t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+          t =    42.84s     Wait for com.red-apps.red-computing to idle
+          t =    42.84s Find the Window (First Match)
+          t =    42.86s Find the "privacyPolicyScroll" ScrollView
+          t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    43.01s Find the NavigationBar (Element at index 0)
+          t =    43.14s Find the "Privacy Policy" NavigationBar
+          t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+          t =    43.36s Find the TabBar (Element at index 0)
+          t =    43.48s Find the "Tab Bar" TabBar
+          t =    43.59s Find the "Tab Bar" TabBar
+          t =    43.70s Checking existence of `Keyboard (First Match)`
+          t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+          t =    43.90s Find the "privacyPolicyContactLink" Link
+          t =    44.03s Find the "privacyPolicyContactLink" Link
+          t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+          t =    44.25s Find the "privacyPolicyContactLink" Link
+          t =    44.37s Find the "privacyPolicyContactLink" Link
+          t =    44.48s Find the "privacyPolicyContactLink" Link
+          t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    44.60s     Wait for com.red-apps.red-computing to idle
+          t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+          t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+          t =    44.81s     Synthesize event
+          t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+          t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+          t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+          t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+          t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+          t =    46.65s     Wait for com.red-apps.red-computing to idle
+          t =    46.66s Find the Window (First Match)
+          t =    46.68s Find the "privacyPolicyScroll" ScrollView
+          t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    46.84s Find the NavigationBar (Element at index 0)
+          t =    46.97s Find the "Privacy Policy" NavigationBar
+          t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+          t =    47.18s Find the TabBar (Element at index 0)
+          t =    47.30s Find the "Tab Bar" TabBar
+          t =    47.41s Find the "Tab Bar" TabBar
+          t =    47.51s Checking existence of `Keyboard (First Match)`
+          t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+          t =    47.70s Find the "privacyPolicyContactLink" Link
+          t =    47.82s Find the "privacyPolicyContactLink" Link
+          t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+          t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+          t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+          t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+          t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+          t =    49.28s Find the Window (First Match)
+          t =    49.29s Find the "privacyPolicyScroll" ScrollView
+          t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    49.43s Find the NavigationBar (Element at index 0)
+          t =    49.55s Find the "Privacy Policy" NavigationBar
+          t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+          t =    49.75s Find the TabBar (Element at index 0)
+          t =    49.87s Find the "Tab Bar" TabBar
+          t =    49.97s Find the "Tab Bar" TabBar
+          t =    50.08s Checking existence of `Keyboard (First Match)`
+          t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+          t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+          t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+          t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+          t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+          t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+          t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+          t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+          t =    51.01s     Wait for com.red-apps.red-computing to idle
+          t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+          t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+          t =    51.22s     Synthesize event
+          t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+          t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+          t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+          t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+          t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+          t =    53.08s     Wait for com.red-apps.red-computing to idle
+          t =    53.08s Find the Window (First Match)
+          t =    53.10s Find the "privacyPolicyScroll" ScrollView
+          t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+          t =    53.26s Find the NavigationBar (Element at index 0)
+          t =    53.39s Find the "Privacy Policy" NavigationBar
+          t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+          t =    53.59s Find the TabBar (Element at index 0)
+          t =    53.70s Find the "Tab Bar" TabBar
+          t =    53.81s Find the "Tab Bar" TabBar
+          t =    53.91s Checking existence of `Keyboard (First Match)`
+          t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+          t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+          t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+          t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+          t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+          t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+      /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+          t =    57.73s Tear Down
+          t =    57.73s     Terminate com.red-apps.red-computing:25085
+      Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+      Test Suite 'LearningCPUUITests' failed at 2026-12-11 05:32:35.583.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.920) seconds
+      Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-11 05:32:35.587.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.924) seconds
+      Test Suite 'Selected tests' failed at 2026-12-11 05:32:35.588.
+      	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.929) seconds
+    
+      Writing diagnostic log for test runner launch.
+        /Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.11_05-31-24--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-65BC9CCE-AE5F-44B1-8D82-65B2D29D4134-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-F9AE7786-A4F8-4DA9-BCF0-2F1DCB6D7D3B/Session-Red ComputingAccessibilityTests-2026-12-11_053125-rAatkB.log:notice:/Users/caleb.iinedibleendd/Library/Developer/Xcode/DerivedData/Red_Computing-akwipikhmkcovyexvocnybolipbd/Logs/Test/Test-Red ComputingAccessibilityTests-2026.12.11_05-31-24--0500.xcresult/Staging/1_Test/Diagnostics/Red ComputingAccessibilityTests-65BC9CCE-AE5F-44B1-8D82-65B2D29D4134-Configuration-Test Scheme Action-Iteration-1/Red ComputingAccessibilityTests-F9AE7786-A4F8-4DA9-BCF0-2F1DCB6D7D3B/Session-Red ComputingAccessibilityTests-2026-12-11_053125-rAatkB.log
+      
+      Run test suite Selected tests
+        Summary: Test Suite 'Selected tests' failed at 2026-12-11 05:32:35.588.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.929) seconds
+
+        [ConsoleFoundation] Initialization successful2026-12-11 05:31:30.386739-0500 [25039:2682446] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+        2026-12-11 05:31:30.670124-0500 [25039:2682337] [Default] Running tests...
+            t =      nans Interface orientation changed to Portrait
+        Test Suite 'Selected tests' started at 2026-12-11 05:31:36.659.
+        Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 05:31:36.663.
+        Test Suite 'LearningCPUUITests' started at 2026-12-11 05:31:36.664.
+        Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+            t =     0.01s Start Test at 2026-12-11 05:31:36.669
+        objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+            t =     0.13s Set Up
+            t =     0.13s Open com.red-apps.red-computing
+            t =     0.13s     Launch com.red-apps.red-computing
+            t =     2.44s         Setting up automation session
+        2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+            t =     6.13s         Wait for com.red-apps.red-computing to idle
+            t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+            t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+            t =    12.56s         Checking existence of `"Skip Intro" Button`
+            t =    13.32s Find the "Skip Intro" Button
+            t =    13.69s Tap "onboardingExit" Button
+            t =    13.69s     Wait for com.red-apps.red-computing to idle
+            t =    13.69s     Find the "onboardingExit" Button
+            t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+            t =    14.32s     Synthesize event
+            t =    14.66s     Wait for com.red-apps.red-computing to idle
+            t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+            t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+            t =    15.70s         Checking existence of `"onboardingExit" Button`
+            t =    16.01s Find the "onboardingExit" Button
+            t =    16.29s Find the Window (First Match)
+            t =    16.31s Find the "onboardingExit" Button
+            t =    16.63s Tap "onboardingExit" Button
+            t =    16.63s     Wait for com.red-apps.red-computing to idle
+            t =    16.64s     Find the "onboardingExit" Button
+            t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+            t =    17.20s     Synthesize event
+            t =    17.56s     Wait for com.red-apps.red-computing to idle
+            t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+            t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+            t =    19.07s         Checking existence of `"onboardingExit" Button`
+            t =    19.30s Waiting 5.0s for "Learn" Button to exist
+            t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+            t =    20.32s         Checking existence of `"Learn" Button`
+            t =    20.36s Find the "Learn" Button
+            t =    20.40s Find the Window (First Match)
+            t =    20.41s Find the "books.vertical" Button
+            t =    20.44s Tap "books.vertical" Button
+            t =    20.44s     Wait for com.red-apps.red-computing to idle
+            t =    20.44s     Find the "books.vertical" Button
+            t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+            t =    20.66s     Synthesize event
+            t =    20.96s     Wait for com.red-apps.red-computing to idle
+            t =    23.21s Find the Window (First Match)
+            t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    23.43s Find the ScrollView (Element at index 0)
+            t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    23.65s Find the NavigationBar (Element at index 0)
+            t =    23.78s Find the "Learn" NavigationBar
+            t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+            t =    23.98s Find the TabBar (Element at index 0)
+            t =    24.09s Find the "Tab Bar" TabBar
+            t =    24.19s Find the "Tab Bar" TabBar
+            t =    24.30s Checking existence of `Keyboard (First Match)`
+            t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+            t =    24.42s Find the "privacyPolicyEntry" Button
+            t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+            t =    24.55s Find the "privacyPolicyEntry" Button
+            t =    24.60s Find the "privacyPolicyEntry" Button
+            t =    24.65s Find the "privacyPolicyEntry" Button
+            t =    24.72s Find the "privacyPolicyEntry" Button
+            t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    24.78s     Wait for com.red-apps.red-computing to idle
+            t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+            t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+            t =    24.97s     Synthesize event
+            t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+            t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+            t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+            t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+            t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+            t =    26.68s     Wait for com.red-apps.red-computing to idle
+            t =    26.69s Find the Window (First Match)
+            t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    26.82s Find the ScrollView (Element at index 0)
+            t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    27.04s Find the NavigationBar (Element at index 0)
+            t =    27.17s Find the "Learn" NavigationBar
+            t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+            t =    27.37s Find the TabBar (Element at index 0)
+            t =    27.49s Find the "Tab Bar" TabBar
+            t =    27.61s Find the "Tab Bar" TabBar
+            t =    27.73s Checking existence of `Keyboard (First Match)`
+            t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+            t =    27.91s Find the "privacyPolicyEntry" Button
+            t =    28.04s Find the "privacyPolicyEntry" Button
+            t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+            t =    28.20s Find the "privacyPolicyEntry" Button
+            t =    28.27s Find the "privacyPolicyEntry" Button
+            t =    28.33s Find the "privacyPolicyEntry" Button
+            t =    28.41s Find the StaticText (Element at index 0)
+            t =    28.48s Find the "privacyPolicyEntry" Button
+            t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    28.54s     Wait for com.red-apps.red-computing to idle
+            t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+            t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+            t =    28.79s     Synthesize event
+            t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+            t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+            t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+            t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+            t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+            t =    30.64s     Wait for com.red-apps.red-computing to idle
+            t =    30.65s Find the Window (First Match)
+            t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+            t =    30.76s Find the ScrollView (Element at index 0)
+            t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    30.99s Find the NavigationBar (Element at index 0)
+            t =    31.15s Find the "Learn" NavigationBar
+            t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+            t =    31.39s Find the TabBar (Element at index 0)
+            t =    31.52s Find the "Tab Bar" TabBar
+            t =    31.64s Find the "Tab Bar" TabBar
+            t =    31.74s Checking existence of `Keyboard (First Match)`
+            t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+            t =    31.89s Find the "privacyPolicyEntry" Button
+            t =    31.97s Find the "privacyPolicyEntry" Button
+            t =    32.03s Tap "privacyPolicyEntry" Button
+            t =    32.03s     Wait for com.red-apps.red-computing to idle
+            t =    32.03s     Find the "privacyPolicyEntry" Button
+            t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+            t =    32.21s     Synthesize event
+            t =    32.50s     Wait for com.red-apps.red-computing to idle
+            t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+            t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+            t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+            t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+            t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+            t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+            t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+            t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+            t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+            t =    36.57s Find the Window (First Match)
+            t =    36.58s Find the "privacyPolicyScroll" ScrollView
+            t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    36.72s Find the NavigationBar (Element at index 0)
+            t =    36.85s Find the "Privacy Policy" NavigationBar
+            t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+            t =    37.06s Find the TabBar (Element at index 0)
+            t =    37.18s Find the "Tab Bar" TabBar
+            t =    37.29s Find the "Tab Bar" TabBar
+            t =    37.39s Checking existence of `Keyboard (First Match)`
+            t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+            t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+            t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+            t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+            t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+            t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+            t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+            t =    39.08s Find the Window (First Match)
+            t =    39.09s Find the "privacyPolicyScroll" ScrollView
+            t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    39.26s Find the NavigationBar (Element at index 0)
+            t =    39.39s Find the "Privacy Policy" NavigationBar
+            t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+            t =    39.59s Find the TabBar (Element at index 0)
+            t =    39.71s Find the "Tab Bar" TabBar
+            t =    39.82s Find the "Tab Bar" TabBar
+            t =    39.92s Checking existence of `Keyboard (First Match)`
+            t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+            t =    40.12s Find the "privacyPolicyContactLink" Link
+            t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+            t =    40.39s Find the "privacyPolicyContactLink" Link
+            t =    40.52s Find the "privacyPolicyContactLink" Link
+            t =    40.63s Find the "privacyPolicyContactLink" Link
+            t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    40.75s     Wait for com.red-apps.red-computing to idle
+            t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+            t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+            t =    40.96s     Synthesize event
+            t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+            t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+            t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+            t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+            t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+            t =    42.84s     Wait for com.red-apps.red-computing to idle
+            t =    42.84s Find the Window (First Match)
+            t =    42.86s Find the "privacyPolicyScroll" ScrollView
+            t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    43.01s Find the NavigationBar (Element at index 0)
+            t =    43.14s Find the "Privacy Policy" NavigationBar
+            t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+            t =    43.36s Find the TabBar (Element at index 0)
+            t =    43.48s Find the "Tab Bar" TabBar
+            t =    43.59s Find the "Tab Bar" TabBar
+            t =    43.70s Checking existence of `Keyboard (First Match)`
+            t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+            t =    43.90s Find the "privacyPolicyContactLink" Link
+            t =    44.03s Find the "privacyPolicyContactLink" Link
+            t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+            t =    44.25s Find the "privacyPolicyContactLink" Link
+            t =    44.37s Find the "privacyPolicyContactLink" Link
+            t =    44.48s Find the "privacyPolicyContactLink" Link
+            t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    44.60s     Wait for com.red-apps.red-computing to idle
+            t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+            t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+            t =    44.81s     Synthesize event
+            t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+            t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+            t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+            t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+            t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+            t =    46.65s     Wait for com.red-apps.red-computing to idle
+            t =    46.66s Find the Window (First Match)
+            t =    46.68s Find the "privacyPolicyScroll" ScrollView
+            t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    46.84s Find the NavigationBar (Element at index 0)
+            t =    46.97s Find the "Privacy Policy" NavigationBar
+            t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+            t =    47.18s Find the TabBar (Element at index 0)
+            t =    47.30s Find the "Tab Bar" TabBar
+            t =    47.41s Find the "Tab Bar" TabBar
+            t =    47.51s Checking existence of `Keyboard (First Match)`
+            t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+            t =    47.70s Find the "privacyPolicyContactLink" Link
+            t =    47.82s Find the "privacyPolicyContactLink" Link
+            t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+            t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+            t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+            t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+            t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+            t =    49.28s Find the Window (First Match)
+            t =    49.29s Find the "privacyPolicyScroll" ScrollView
+            t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    49.43s Find the NavigationBar (Element at index 0)
+            t =    49.55s Find the "Privacy Policy" NavigationBar
+            t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+            t =    49.75s Find the TabBar (Element at index 0)
+            t =    49.87s Find the "Tab Bar" TabBar
+            t =    49.97s Find the "Tab Bar" TabBar
+            t =    50.08s Checking existence of `Keyboard (First Match)`
+            t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+            t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+            t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+            t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+            t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+            t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+            t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+            t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+            t =    51.01s     Wait for com.red-apps.red-computing to idle
+            t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+            t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+            t =    51.22s     Synthesize event
+            t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+            t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+            t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+            t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+            t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+            t =    53.08s     Wait for com.red-apps.red-computing to idle
+            t =    53.08s Find the Window (First Match)
+            t =    53.10s Find the "privacyPolicyScroll" ScrollView
+            t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+            t =    53.26s Find the NavigationBar (Element at index 0)
+            t =    53.39s Find the "Privacy Policy" NavigationBar
+            t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+            t =    53.59s Find the TabBar (Element at index 0)
+            t =    53.70s Find the "Tab Bar" TabBar
+            t =    53.81s Find the "Tab Bar" TabBar
+            t =    53.91s Checking existence of `Keyboard (First Match)`
+            t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+            t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+            t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+            t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+            t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+            t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+        /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+            t =    57.73s Tear Down
+            t =    57.73s     Terminate com.red-apps.red-computing:25085
+        Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+        Test Suite 'LearningCPUUITests' failed at 2026-12-11 05:32:35.583.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.920) seconds
+        Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-11 05:32:35.587.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.924) seconds
+        Test Suite 'Selected tests' failed at 2026-12-11 05:32:35.588.
+        	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.929) seconds
+      
+        Run test suite Red ComputingAccessibilityTests.xctest
+          Summary: Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-11 05:32:35.587.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.924) seconds
+
+          Test Suite 'Red ComputingAccessibilityTests.xctest' started at 2026-12-11 05:31:36.663.
+          Test Suite 'LearningCPUUITests' started at 2026-12-11 05:31:36.664.
+          Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+              t =     0.01s Start Test at 2026-12-11 05:31:36.669
+          objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+              t =     0.13s Set Up
+              t =     0.13s Open com.red-apps.red-computing
+              t =     0.13s     Launch com.red-apps.red-computing
+              t =     2.44s         Setting up automation session
+          2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+              t =     6.13s         Wait for com.red-apps.red-computing to idle
+              t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+              t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+              t =    12.56s         Checking existence of `"Skip Intro" Button`
+              t =    13.32s Find the "Skip Intro" Button
+              t =    13.69s Tap "onboardingExit" Button
+              t =    13.69s     Wait for com.red-apps.red-computing to idle
+              t =    13.69s     Find the "onboardingExit" Button
+              t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+              t =    14.32s     Synthesize event
+              t =    14.66s     Wait for com.red-apps.red-computing to idle
+              t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+              t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+              t =    15.70s         Checking existence of `"onboardingExit" Button`
+              t =    16.01s Find the "onboardingExit" Button
+              t =    16.29s Find the Window (First Match)
+              t =    16.31s Find the "onboardingExit" Button
+              t =    16.63s Tap "onboardingExit" Button
+              t =    16.63s     Wait for com.red-apps.red-computing to idle
+              t =    16.64s     Find the "onboardingExit" Button
+              t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+              t =    17.20s     Synthesize event
+              t =    17.56s     Wait for com.red-apps.red-computing to idle
+              t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+              t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+              t =    19.07s         Checking existence of `"onboardingExit" Button`
+              t =    19.30s Waiting 5.0s for "Learn" Button to exist
+              t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+              t =    20.32s         Checking existence of `"Learn" Button`
+              t =    20.36s Find the "Learn" Button
+              t =    20.40s Find the Window (First Match)
+              t =    20.41s Find the "books.vertical" Button
+              t =    20.44s Tap "books.vertical" Button
+              t =    20.44s     Wait for com.red-apps.red-computing to idle
+              t =    20.44s     Find the "books.vertical" Button
+              t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+              t =    20.66s     Synthesize event
+              t =    20.96s     Wait for com.red-apps.red-computing to idle
+              t =    23.21s Find the Window (First Match)
+              t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    23.43s Find the ScrollView (Element at index 0)
+              t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    23.65s Find the NavigationBar (Element at index 0)
+              t =    23.78s Find the "Learn" NavigationBar
+              t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+              t =    23.98s Find the TabBar (Element at index 0)
+              t =    24.09s Find the "Tab Bar" TabBar
+              t =    24.19s Find the "Tab Bar" TabBar
+              t =    24.30s Checking existence of `Keyboard (First Match)`
+              t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+              t =    24.42s Find the "privacyPolicyEntry" Button
+              t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+              t =    24.55s Find the "privacyPolicyEntry" Button
+              t =    24.60s Find the "privacyPolicyEntry" Button
+              t =    24.65s Find the "privacyPolicyEntry" Button
+              t =    24.72s Find the "privacyPolicyEntry" Button
+              t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    24.78s     Wait for com.red-apps.red-computing to idle
+              t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+              t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+              t =    24.97s     Synthesize event
+              t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+              t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+              t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+              t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+              t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+              t =    26.68s     Wait for com.red-apps.red-computing to idle
+              t =    26.69s Find the Window (First Match)
+              t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    26.82s Find the ScrollView (Element at index 0)
+              t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    27.04s Find the NavigationBar (Element at index 0)
+              t =    27.17s Find the "Learn" NavigationBar
+              t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+              t =    27.37s Find the TabBar (Element at index 0)
+              t =    27.49s Find the "Tab Bar" TabBar
+              t =    27.61s Find the "Tab Bar" TabBar
+              t =    27.73s Checking existence of `Keyboard (First Match)`
+              t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+              t =    27.91s Find the "privacyPolicyEntry" Button
+              t =    28.04s Find the "privacyPolicyEntry" Button
+              t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+              t =    28.20s Find the "privacyPolicyEntry" Button
+              t =    28.27s Find the "privacyPolicyEntry" Button
+              t =    28.33s Find the "privacyPolicyEntry" Button
+              t =    28.41s Find the StaticText (Element at index 0)
+              t =    28.48s Find the "privacyPolicyEntry" Button
+              t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    28.54s     Wait for com.red-apps.red-computing to idle
+              t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+              t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+              t =    28.79s     Synthesize event
+              t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+              t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+              t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+              t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+              t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+              t =    30.64s     Wait for com.red-apps.red-computing to idle
+              t =    30.65s Find the Window (First Match)
+              t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+              t =    30.76s Find the ScrollView (Element at index 0)
+              t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    30.99s Find the NavigationBar (Element at index 0)
+              t =    31.15s Find the "Learn" NavigationBar
+              t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+              t =    31.39s Find the TabBar (Element at index 0)
+              t =    31.52s Find the "Tab Bar" TabBar
+              t =    31.64s Find the "Tab Bar" TabBar
+              t =    31.74s Checking existence of `Keyboard (First Match)`
+              t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+              t =    31.89s Find the "privacyPolicyEntry" Button
+              t =    31.97s Find the "privacyPolicyEntry" Button
+              t =    32.03s Tap "privacyPolicyEntry" Button
+              t =    32.03s     Wait for com.red-apps.red-computing to idle
+              t =    32.03s     Find the "privacyPolicyEntry" Button
+              t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+              t =    32.21s     Synthesize event
+              t =    32.50s     Wait for com.red-apps.red-computing to idle
+              t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+              t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+              t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+              t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+              t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+              t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+              t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+              t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+              t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+              t =    36.57s Find the Window (First Match)
+              t =    36.58s Find the "privacyPolicyScroll" ScrollView
+              t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    36.72s Find the NavigationBar (Element at index 0)
+              t =    36.85s Find the "Privacy Policy" NavigationBar
+              t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+              t =    37.06s Find the TabBar (Element at index 0)
+              t =    37.18s Find the "Tab Bar" TabBar
+              t =    37.29s Find the "Tab Bar" TabBar
+              t =    37.39s Checking existence of `Keyboard (First Match)`
+              t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+              t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+              t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+              t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+              t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+              t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+              t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+              t =    39.08s Find the Window (First Match)
+              t =    39.09s Find the "privacyPolicyScroll" ScrollView
+              t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    39.26s Find the NavigationBar (Element at index 0)
+              t =    39.39s Find the "Privacy Policy" NavigationBar
+              t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+              t =    39.59s Find the TabBar (Element at index 0)
+              t =    39.71s Find the "Tab Bar" TabBar
+              t =    39.82s Find the "Tab Bar" TabBar
+              t =    39.92s Checking existence of `Keyboard (First Match)`
+              t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+              t =    40.12s Find the "privacyPolicyContactLink" Link
+              t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+              t =    40.39s Find the "privacyPolicyContactLink" Link
+              t =    40.52s Find the "privacyPolicyContactLink" Link
+              t =    40.63s Find the "privacyPolicyContactLink" Link
+              t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    40.75s     Wait for com.red-apps.red-computing to idle
+              t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+              t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+              t =    40.96s     Synthesize event
+              t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+              t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+              t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+              t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+              t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+              t =    42.84s     Wait for com.red-apps.red-computing to idle
+              t =    42.84s Find the Window (First Match)
+              t =    42.86s Find the "privacyPolicyScroll" ScrollView
+              t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    43.01s Find the NavigationBar (Element at index 0)
+              t =    43.14s Find the "Privacy Policy" NavigationBar
+              t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+              t =    43.36s Find the TabBar (Element at index 0)
+              t =    43.48s Find the "Tab Bar" TabBar
+              t =    43.59s Find the "Tab Bar" TabBar
+              t =    43.70s Checking existence of `Keyboard (First Match)`
+              t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+              t =    43.90s Find the "privacyPolicyContactLink" Link
+              t =    44.03s Find the "privacyPolicyContactLink" Link
+              t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+              t =    44.25s Find the "privacyPolicyContactLink" Link
+              t =    44.37s Find the "privacyPolicyContactLink" Link
+              t =    44.48s Find the "privacyPolicyContactLink" Link
+              t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    44.60s     Wait for com.red-apps.red-computing to idle
+              t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+              t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+              t =    44.81s     Synthesize event
+              t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+              t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+              t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+              t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+              t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+              t =    46.65s     Wait for com.red-apps.red-computing to idle
+              t =    46.66s Find the Window (First Match)
+              t =    46.68s Find the "privacyPolicyScroll" ScrollView
+              t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    46.84s Find the NavigationBar (Element at index 0)
+              t =    46.97s Find the "Privacy Policy" NavigationBar
+              t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+              t =    47.18s Find the TabBar (Element at index 0)
+              t =    47.30s Find the "Tab Bar" TabBar
+              t =    47.41s Find the "Tab Bar" TabBar
+              t =    47.51s Checking existence of `Keyboard (First Match)`
+              t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+              t =    47.70s Find the "privacyPolicyContactLink" Link
+              t =    47.82s Find the "privacyPolicyContactLink" Link
+              t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+              t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+              t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+              t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+              t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+              t =    49.28s Find the Window (First Match)
+              t =    49.29s Find the "privacyPolicyScroll" ScrollView
+              t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    49.43s Find the NavigationBar (Element at index 0)
+              t =    49.55s Find the "Privacy Policy" NavigationBar
+              t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+              t =    49.75s Find the TabBar (Element at index 0)
+              t =    49.87s Find the "Tab Bar" TabBar
+              t =    49.97s Find the "Tab Bar" TabBar
+              t =    50.08s Checking existence of `Keyboard (First Match)`
+              t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+              t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+              t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+              t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+              t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+              t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+              t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+              t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+              t =    51.01s     Wait for com.red-apps.red-computing to idle
+              t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+              t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+              t =    51.22s     Synthesize event
+              t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+              t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+              t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+              t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+              t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+              t =    53.08s     Wait for com.red-apps.red-computing to idle
+              t =    53.08s Find the Window (First Match)
+              t =    53.10s Find the "privacyPolicyScroll" ScrollView
+              t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+              t =    53.26s Find the NavigationBar (Element at index 0)
+              t =    53.39s Find the "Privacy Policy" NavigationBar
+              t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+              t =    53.59s Find the TabBar (Element at index 0)
+              t =    53.70s Find the "Tab Bar" TabBar
+              t =    53.81s Find the "Tab Bar" TabBar
+              t =    53.91s Checking existence of `Keyboard (First Match)`
+              t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+              t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+              t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+              t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+              t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+              t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+          /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+              t =    57.73s Tear Down
+              t =    57.73s     Terminate com.red-apps.red-computing:25085
+          Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+          Test Suite 'LearningCPUUITests' failed at 2026-12-11 05:32:35.583.
+          	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.920) seconds
+          Test Suite 'Red ComputingAccessibilityTests.xctest' failed at 2026-12-11 05:32:35.587.
+          	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.924) seconds
+        
+          Run test suite LearningCPUUITests
+            Summary: Test Suite 'LearningCPUUITests' failed at 2026-12-11 05:32:35.583.
+	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.920) seconds
+
+            Test Suite 'LearningCPUUITests' started at 2026-12-11 05:31:36.664.
+            Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+                t =     0.01s Start Test at 2026-12-11 05:31:36.669
+            objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                t =     0.13s Set Up
+                t =     0.13s Open com.red-apps.red-computing
+                t =     0.13s     Launch com.red-apps.red-computing
+                t =     2.44s         Setting up automation session
+            2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                t =     6.13s         Wait for com.red-apps.red-computing to idle
+                t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+                t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+                t =    12.56s         Checking existence of `"Skip Intro" Button`
+                t =    13.32s Find the "Skip Intro" Button
+                t =    13.69s Tap "onboardingExit" Button
+                t =    13.69s     Wait for com.red-apps.red-computing to idle
+                t =    13.69s     Find the "onboardingExit" Button
+                t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+                t =    14.32s     Synthesize event
+                t =    14.66s     Wait for com.red-apps.red-computing to idle
+                t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+                t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+                t =    15.70s         Checking existence of `"onboardingExit" Button`
+                t =    16.01s Find the "onboardingExit" Button
+                t =    16.29s Find the Window (First Match)
+                t =    16.31s Find the "onboardingExit" Button
+                t =    16.63s Tap "onboardingExit" Button
+                t =    16.63s     Wait for com.red-apps.red-computing to idle
+                t =    16.64s     Find the "onboardingExit" Button
+                t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+                t =    17.20s     Synthesize event
+                t =    17.56s     Wait for com.red-apps.red-computing to idle
+                t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+                t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+                t =    19.07s         Checking existence of `"onboardingExit" Button`
+                t =    19.30s Waiting 5.0s for "Learn" Button to exist
+                t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+                t =    20.32s         Checking existence of `"Learn" Button`
+                t =    20.36s Find the "Learn" Button
+                t =    20.40s Find the Window (First Match)
+                t =    20.41s Find the "books.vertical" Button
+                t =    20.44s Tap "books.vertical" Button
+                t =    20.44s     Wait for com.red-apps.red-computing to idle
+                t =    20.44s     Find the "books.vertical" Button
+                t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+                t =    20.66s     Synthesize event
+                t =    20.96s     Wait for com.red-apps.red-computing to idle
+                t =    23.21s Find the Window (First Match)
+                t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    23.43s Find the ScrollView (Element at index 0)
+                t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    23.65s Find the NavigationBar (Element at index 0)
+                t =    23.78s Find the "Learn" NavigationBar
+                t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+                t =    23.98s Find the TabBar (Element at index 0)
+                t =    24.09s Find the "Tab Bar" TabBar
+                t =    24.19s Find the "Tab Bar" TabBar
+                t =    24.30s Checking existence of `Keyboard (First Match)`
+                t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+                t =    24.42s Find the "privacyPolicyEntry" Button
+                t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+                t =    24.55s Find the "privacyPolicyEntry" Button
+                t =    24.60s Find the "privacyPolicyEntry" Button
+                t =    24.65s Find the "privacyPolicyEntry" Button
+                t =    24.72s Find the "privacyPolicyEntry" Button
+                t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    24.78s     Wait for com.red-apps.red-computing to idle
+                t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+                t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+                t =    24.97s     Synthesize event
+                t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+                t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+                t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+                t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+                t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+                t =    26.68s     Wait for com.red-apps.red-computing to idle
+                t =    26.69s Find the Window (First Match)
+                t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    26.82s Find the ScrollView (Element at index 0)
+                t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    27.04s Find the NavigationBar (Element at index 0)
+                t =    27.17s Find the "Learn" NavigationBar
+                t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+                t =    27.37s Find the TabBar (Element at index 0)
+                t =    27.49s Find the "Tab Bar" TabBar
+                t =    27.61s Find the "Tab Bar" TabBar
+                t =    27.73s Checking existence of `Keyboard (First Match)`
+                t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+                t =    27.91s Find the "privacyPolicyEntry" Button
+                t =    28.04s Find the "privacyPolicyEntry" Button
+                t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+                t =    28.20s Find the "privacyPolicyEntry" Button
+                t =    28.27s Find the "privacyPolicyEntry" Button
+                t =    28.33s Find the "privacyPolicyEntry" Button
+                t =    28.41s Find the StaticText (Element at index 0)
+                t =    28.48s Find the "privacyPolicyEntry" Button
+                t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    28.54s     Wait for com.red-apps.red-computing to idle
+                t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+                t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+                t =    28.79s     Synthesize event
+                t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+                t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+                t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+                t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+                t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+                t =    30.64s     Wait for com.red-apps.red-computing to idle
+                t =    30.65s Find the Window (First Match)
+                t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+                t =    30.76s Find the ScrollView (Element at index 0)
+                t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    30.99s Find the NavigationBar (Element at index 0)
+                t =    31.15s Find the "Learn" NavigationBar
+                t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+                t =    31.39s Find the TabBar (Element at index 0)
+                t =    31.52s Find the "Tab Bar" TabBar
+                t =    31.64s Find the "Tab Bar" TabBar
+                t =    31.74s Checking existence of `Keyboard (First Match)`
+                t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+                t =    31.89s Find the "privacyPolicyEntry" Button
+                t =    31.97s Find the "privacyPolicyEntry" Button
+                t =    32.03s Tap "privacyPolicyEntry" Button
+                t =    32.03s     Wait for com.red-apps.red-computing to idle
+                t =    32.03s     Find the "privacyPolicyEntry" Button
+                t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+                t =    32.21s     Synthesize event
+                t =    32.50s     Wait for com.red-apps.red-computing to idle
+                t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+                t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+                t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+                t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+                t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+                t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+                t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                t =    36.57s Find the Window (First Match)
+                t =    36.58s Find the "privacyPolicyScroll" ScrollView
+                t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    36.72s Find the NavigationBar (Element at index 0)
+                t =    36.85s Find the "Privacy Policy" NavigationBar
+                t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+                t =    37.06s Find the TabBar (Element at index 0)
+                t =    37.18s Find the "Tab Bar" TabBar
+                t =    37.29s Find the "Tab Bar" TabBar
+                t =    37.39s Checking existence of `Keyboard (First Match)`
+                t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+                t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+                t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+                t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+                t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                t =    39.08s Find the Window (First Match)
+                t =    39.09s Find the "privacyPolicyScroll" ScrollView
+                t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    39.26s Find the NavigationBar (Element at index 0)
+                t =    39.39s Find the "Privacy Policy" NavigationBar
+                t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+                t =    39.59s Find the TabBar (Element at index 0)
+                t =    39.71s Find the "Tab Bar" TabBar
+                t =    39.82s Find the "Tab Bar" TabBar
+                t =    39.92s Checking existence of `Keyboard (First Match)`
+                t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+                t =    40.12s Find the "privacyPolicyContactLink" Link
+                t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+                t =    40.39s Find the "privacyPolicyContactLink" Link
+                t =    40.52s Find the "privacyPolicyContactLink" Link
+                t =    40.63s Find the "privacyPolicyContactLink" Link
+                t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    40.75s     Wait for com.red-apps.red-computing to idle
+                t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+                t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+                t =    40.96s     Synthesize event
+                t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+                t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+                t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+                t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+                t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+                t =    42.84s     Wait for com.red-apps.red-computing to idle
+                t =    42.84s Find the Window (First Match)
+                t =    42.86s Find the "privacyPolicyScroll" ScrollView
+                t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    43.01s Find the NavigationBar (Element at index 0)
+                t =    43.14s Find the "Privacy Policy" NavigationBar
+                t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+                t =    43.36s Find the TabBar (Element at index 0)
+                t =    43.48s Find the "Tab Bar" TabBar
+                t =    43.59s Find the "Tab Bar" TabBar
+                t =    43.70s Checking existence of `Keyboard (First Match)`
+                t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+                t =    43.90s Find the "privacyPolicyContactLink" Link
+                t =    44.03s Find the "privacyPolicyContactLink" Link
+                t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+                t =    44.25s Find the "privacyPolicyContactLink" Link
+                t =    44.37s Find the "privacyPolicyContactLink" Link
+                t =    44.48s Find the "privacyPolicyContactLink" Link
+                t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    44.60s     Wait for com.red-apps.red-computing to idle
+                t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+                t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+                t =    44.81s     Synthesize event
+                t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+                t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+                t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+                t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+                t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+                t =    46.65s     Wait for com.red-apps.red-computing to idle
+                t =    46.66s Find the Window (First Match)
+                t =    46.68s Find the "privacyPolicyScroll" ScrollView
+                t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    46.84s Find the NavigationBar (Element at index 0)
+                t =    46.97s Find the "Privacy Policy" NavigationBar
+                t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+                t =    47.18s Find the TabBar (Element at index 0)
+                t =    47.30s Find the "Tab Bar" TabBar
+                t =    47.41s Find the "Tab Bar" TabBar
+                t =    47.51s Checking existence of `Keyboard (First Match)`
+                t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+                t =    47.70s Find the "privacyPolicyContactLink" Link
+                t =    47.82s Find the "privacyPolicyContactLink" Link
+                t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+                t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+                t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                t =    49.28s Find the Window (First Match)
+                t =    49.29s Find the "privacyPolicyScroll" ScrollView
+                t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    49.43s Find the NavigationBar (Element at index 0)
+                t =    49.55s Find the "Privacy Policy" NavigationBar
+                t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+                t =    49.75s Find the TabBar (Element at index 0)
+                t =    49.87s Find the "Tab Bar" TabBar
+                t =    49.97s Find the "Tab Bar" TabBar
+                t =    50.08s Checking existence of `Keyboard (First Match)`
+                t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+                t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+                t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+                t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+                t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+                t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+                t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+                t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                t =    51.01s     Wait for com.red-apps.red-computing to idle
+                t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+                t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+                t =    51.22s     Synthesize event
+                t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+                t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+                t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+                t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+                t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+                t =    53.08s     Wait for com.red-apps.red-computing to idle
+                t =    53.08s Find the Window (First Match)
+                t =    53.10s Find the "privacyPolicyScroll" ScrollView
+                t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+                t =    53.26s Find the NavigationBar (Element at index 0)
+                t =    53.39s Find the "Privacy Policy" NavigationBar
+                t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+                t =    53.59s Find the TabBar (Element at index 0)
+                t =    53.70s Find the "Tab Bar" TabBar
+                t =    53.81s Find the "Tab Bar" TabBar
+                t =    53.91s Checking existence of `Keyboard (First Match)`
+                t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+                t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+                t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+                t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+                t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+                t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+            /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+                t =    57.73s Tear Down
+                t =    57.73s     Terminate com.red-apps.red-computing:25085
+            Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+            Test Suite 'LearningCPUUITests' failed at 2026-12-11 05:32:35.583.
+            	 Executed 1 test, with 1 failure (0 unexpected) in 58.913 (58.920) seconds
+          
+            Run test case testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()
+              Summary:     t =    57.73s Tear Down
+    t =    57.73s     Terminate com.red-apps.red-computing:25085
+Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+
+              Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' started.
+                  t =     0.01s Start Test at 2026-12-11 05:31:36.669
+              objc[25039]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106ed0310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106f24398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+                  t =     0.13s Set Up
+                  t =     0.13s Open com.red-apps.red-computing
+                  t =     0.13s     Launch com.red-apps.red-computing
+                  t =     2.44s         Setting up automation session
+              2026-12-11 05:31:39.514900-0500 [25039:2682337] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+                  t =     6.13s         Wait for com.red-apps.red-computing to idle
+                  t =    11.50s Waiting 8.0s for "Skip Intro" Button to exist
+                  t =    12.53s     Checking `Expect predicate `existsNoRetry == 1` for object "Skip Intro" Button`
+                  t =    12.56s         Checking existence of `"Skip Intro" Button`
+                  t =    13.32s Find the "Skip Intro" Button
+                  t =    13.69s Tap "onboardingExit" Button
+                  t =    13.69s     Wait for com.red-apps.red-computing to idle
+                  t =    13.69s     Find the "onboardingExit" Button
+                  t =    14.00s     Check for interrupting elements affecting "onboardingExit" Button
+                  t =    14.32s     Synthesize event
+                  t =    14.66s     Wait for com.red-apps.red-computing to idle
+                  t =    14.67s Waiting 8.0s for "onboardingExit" Button to exist
+                  t =    15.70s     Checking `Expect predicate `existsNoRetry == 1` for object "onboardingExit" Button`
+                  t =    15.70s         Checking existence of `"onboardingExit" Button`
+                  t =    16.01s Find the "onboardingExit" Button
+                  t =    16.29s Find the Window (First Match)
+                  t =    16.31s Find the "onboardingExit" Button
+                  t =    16.63s Tap "onboardingExit" Button
+                  t =    16.63s     Wait for com.red-apps.red-computing to idle
+                  t =    16.64s     Find the "onboardingExit" Button
+                  t =    16.91s     Check for interrupting elements affecting "onboardingExit" Button
+                  t =    17.20s     Synthesize event
+                  t =    17.56s     Wait for com.red-apps.red-computing to idle
+                  t =    18.03s Waiting 5.0s for "onboardingExit" Button to not exist
+                  t =    19.07s     Checking `Expect predicate `existsNoRetry == 0` for object "onboardingExit" Button`
+                  t =    19.07s         Checking existence of `"onboardingExit" Button`
+                  t =    19.30s Waiting 5.0s for "Learn" Button to exist
+                  t =    20.32s     Checking `Expect predicate `existsNoRetry == 1` for object "Learn" Button`
+                  t =    20.32s         Checking existence of `"Learn" Button`
+                  t =    20.36s Find the "Learn" Button
+                  t =    20.40s Find the Window (First Match)
+                  t =    20.41s Find the "books.vertical" Button
+                  t =    20.44s Tap "books.vertical" Button
+                  t =    20.44s     Wait for com.red-apps.red-computing to idle
+                  t =    20.44s     Find the "books.vertical" Button
+                  t =    20.46s     Check for interrupting elements affecting "books.vertical" Button
+                  t =    20.66s     Synthesize event
+                  t =    20.96s     Wait for com.red-apps.red-computing to idle
+                  t =    23.21s Find the Window (First Match)
+                  t =    23.23s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    23.43s Find the ScrollView (Element at index 0)
+                  t =    23.56s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    23.65s Find the NavigationBar (Element at index 0)
+                  t =    23.78s Find the "Learn" NavigationBar
+                  t =    23.88s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    23.98s Find the TabBar (Element at index 0)
+                  t =    24.09s Find the "Tab Bar" TabBar
+                  t =    24.19s Find the "Tab Bar" TabBar
+                  t =    24.30s Checking existence of `Keyboard (First Match)`
+                  t =    24.37s Checking existence of `"privacyPolicyEntry" Button`
+                  t =    24.42s Find the "privacyPolicyEntry" Button
+                  t =    24.49s Get all elements bound by index for: Descendants matching type StaticText
+                  t =    24.55s Find the "privacyPolicyEntry" Button
+                  t =    24.60s Find the "privacyPolicyEntry" Button
+                  t =    24.65s Find the "privacyPolicyEntry" Button
+                  t =    24.72s Find the "privacyPolicyEntry" Button
+                  t =    24.78s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 578.5) -> (0.0, -222.0) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    24.78s     Wait for com.red-apps.red-computing to idle
+                  t =    24.78s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    24.87s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    24.97s     Synthesize event
+                  t =    24.98s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    25.07s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    25.16s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    25.25s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    25.35s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    26.68s     Wait for com.red-apps.red-computing to idle
+                  t =    26.69s Find the Window (First Match)
+                  t =    26.70s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    26.82s Find the ScrollView (Element at index 0)
+                  t =    26.93s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    27.04s Find the NavigationBar (Element at index 0)
+                  t =    27.17s Find the "Learn" NavigationBar
+                  t =    27.28s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    27.37s Find the TabBar (Element at index 0)
+                  t =    27.49s Find the "Tab Bar" TabBar
+                  t =    27.61s Find the "Tab Bar" TabBar
+                  t =    27.73s Checking existence of `Keyboard (First Match)`
+                  t =    27.84s Checking existence of `"privacyPolicyEntry" Button`
+                  t =    27.91s Find the "privacyPolicyEntry" Button
+                  t =    28.04s Find the "privacyPolicyEntry" Button
+                  t =    28.12s Get all elements bound by index for: Descendants matching type StaticText
+                  t =    28.20s Find the "privacyPolicyEntry" Button
+                  t =    28.27s Find the "privacyPolicyEntry" Button
+                  t =    28.33s Find the "privacyPolicyEntry" Button
+                  t =    28.41s Find the StaticText (Element at index 0)
+                  t =    28.48s Find the "privacyPolicyEntry" Button
+                  t =    28.54s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    28.54s     Wait for com.red-apps.red-computing to idle
+                  t =    28.55s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    28.66s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    28.79s     Synthesize event
+                  t =    28.80s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    28.89s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    28.99s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    29.09s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    29.19s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    30.64s     Wait for com.red-apps.red-computing to idle
+                  t =    30.65s Find the Window (First Match)
+                  t =    30.65s Get all elements bound by index for: Descendants matching type ScrollView
+                  t =    30.76s Find the ScrollView (Element at index 0)
+                  t =    30.87s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    30.99s Find the NavigationBar (Element at index 0)
+                  t =    31.15s Find the "Learn" NavigationBar
+                  t =    31.28s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    31.39s Find the TabBar (Element at index 0)
+                  t =    31.52s Find the "Tab Bar" TabBar
+                  t =    31.64s Find the "Tab Bar" TabBar
+                  t =    31.74s Checking existence of `Keyboard (First Match)`
+                  t =    31.83s Checking existence of `"privacyPolicyEntry" Button`
+                  t =    31.89s Find the "privacyPolicyEntry" Button
+                  t =    31.97s Find the "privacyPolicyEntry" Button
+                  t =    32.03s Tap "privacyPolicyEntry" Button
+                  t =    32.03s     Wait for com.red-apps.red-computing to idle
+                  t =    32.03s     Find the "privacyPolicyEntry" Button
+                  t =    32.09s     Check for interrupting elements affecting "privacyPolicyEntry" Button
+                  t =    32.21s     Synthesize event
+                  t =    32.50s     Wait for com.red-apps.red-computing to idle
+                  t =    33.10s Waiting 5.0s for "Privacy Policy" NavigationBar to exist
+                  t =    34.13s     Checking `Expect predicate `existsNoRetry == 1` for object "Privacy Policy" NavigationBar`
+                  t =    34.13s         Checking existence of `"Privacy Policy" NavigationBar`
+                  t =    34.29s Waiting 5.0s for "privacyPolicyTitle" StaticText to exist
+                  t =    35.32s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyTitle" StaticText`
+                  t =    35.32s         Checking existence of `"privacyPolicyTitle" StaticText`
+                  t =    35.48s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                  t =    36.50s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                  t =    36.50s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                  t =    36.57s Find the Window (First Match)
+                  t =    36.58s Find the "privacyPolicyScroll" ScrollView
+                  t =    36.62s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    36.72s Find the NavigationBar (Element at index 0)
+                  t =    36.85s Find the "Privacy Policy" NavigationBar
+                  t =    36.96s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    37.06s Find the TabBar (Element at index 0)
+                  t =    37.18s Find the "Tab Bar" TabBar
+                  t =    37.29s Find the "Tab Bar" TabBar
+                  t =    37.39s Checking existence of `Keyboard (First Match)`
+                  t =    37.47s Checking existence of `"privacyPolicyEffectiveDate" StaticText`
+                  t =    37.59s Find the "privacyPolicyEffectiveDate" StaticText
+                  t =    37.72s Find the "privacyPolicyEffectiveDate" StaticText
+                  t =    37.84s Find the "privacyPolicyEffectiveDate" StaticText
+                  t =    38.00s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                  t =    39.03s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                  t =    39.03s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                  t =    39.08s Find the Window (First Match)
+                  t =    39.09s Find the "privacyPolicyScroll" ScrollView
+                  t =    39.16s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    39.26s Find the NavigationBar (Element at index 0)
+                  t =    39.39s Find the "Privacy Policy" NavigationBar
+                  t =    39.49s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    39.59s Find the TabBar (Element at index 0)
+                  t =    39.71s Find the "Tab Bar" TabBar
+                  t =    39.82s Find the "Tab Bar" TabBar
+                  t =    39.92s Checking existence of `Keyboard (First Match)`
+                  t =    40.01s Checking existence of `"privacyPolicyContactLink" Link`
+                  t =    40.12s Find the "privacyPolicyContactLink" Link
+                  t =    40.27s Get all elements bound by index for: Descendants matching type StaticText
+                  t =    40.39s Find the "privacyPolicyContactLink" Link
+                  t =    40.52s Find the "privacyPolicyContactLink" Link
+                  t =    40.63s Find the "privacyPolicyContactLink" Link
+                  t =    40.75s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    40.75s     Wait for com.red-apps.red-computing to idle
+                  t =    40.75s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    40.86s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    40.96s     Synthesize event
+                  t =    40.97s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    41.07s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    41.17s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    41.27s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    41.38s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    42.84s     Wait for com.red-apps.red-computing to idle
+                  t =    42.84s Find the Window (First Match)
+                  t =    42.86s Find the "privacyPolicyScroll" ScrollView
+                  t =    42.91s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    43.01s Find the NavigationBar (Element at index 0)
+                  t =    43.14s Find the "Privacy Policy" NavigationBar
+                  t =    43.25s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    43.36s Find the TabBar (Element at index 0)
+                  t =    43.48s Find the "Tab Bar" TabBar
+                  t =    43.59s Find the "Tab Bar" TabBar
+                  t =    43.70s Checking existence of `Keyboard (First Match)`
+                  t =    43.79s Checking existence of `"privacyPolicyContactLink" Link`
+                  t =    43.90s Find the "privacyPolicyContactLink" Link
+                  t =    44.03s Find the "privacyPolicyContactLink" Link
+                  t =    44.14s Get all elements bound by index for: Descendants matching type StaticText
+                  t =    44.25s Find the "privacyPolicyContactLink" Link
+                  t =    44.37s Find the "privacyPolicyContactLink" Link
+                  t =    44.48s Find the "privacyPolicyContactLink" Link
+                  t =    44.60s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    44.60s     Wait for com.red-apps.red-computing to idle
+                  t =    44.60s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    44.71s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    44.81s     Synthesize event
+                  t =    44.81s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    44.91s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    45.01s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    45.10s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    45.20s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    46.65s     Wait for com.red-apps.red-computing to idle
+                  t =    46.66s Find the Window (First Match)
+                  t =    46.68s Find the "privacyPolicyScroll" ScrollView
+                  t =    46.73s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    46.84s Find the NavigationBar (Element at index 0)
+                  t =    46.97s Find the "Privacy Policy" NavigationBar
+                  t =    47.07s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    47.18s Find the TabBar (Element at index 0)
+                  t =    47.30s Find the "Tab Bar" TabBar
+                  t =    47.41s Find the "Tab Bar" TabBar
+                  t =    47.51s Checking existence of `Keyboard (First Match)`
+                  t =    47.59s Checking existence of `"privacyPolicyContactLink" Link`
+                  t =    47.70s Find the "privacyPolicyContactLink" Link
+                  t =    47.82s Find the "privacyPolicyContactLink" Link
+                  t =    47.93s Find the Target Application 'com.red-apps.red-computing'
+                  t =    48.17s Added attachment named 'AX5 privacy contact and approved metadata'
+                  t =    48.17s Waiting 8.0s for "privacyPolicyScroll" ScrollView to exist
+                  t =    49.20s     Checking `Expect predicate `existsNoRetry == 1` for object "privacyPolicyScroll" ScrollView`
+                  t =    49.20s         Checking existence of `"privacyPolicyScroll" ScrollView`
+                  t =    49.28s Find the Window (First Match)
+                  t =    49.29s Find the "privacyPolicyScroll" ScrollView
+                  t =    49.33s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    49.43s Find the NavigationBar (Element at index 0)
+                  t =    49.55s Find the "Privacy Policy" NavigationBar
+                  t =    49.65s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    49.75s Find the TabBar (Element at index 0)
+                  t =    49.87s Find the "Tab Bar" TabBar
+                  t =    49.97s Find the "Tab Bar" TabBar
+                  t =    50.08s Checking existence of `Keyboard (First Match)`
+                  t =    50.16s Checking existence of `"privacyPolicyWebsiteLink" Link`
+                  t =    50.26s Find the "privacyPolicyWebsiteLink" Link
+                  t =    50.39s Find the "privacyPolicyWebsiteLink" Link
+                  t =    50.51s Get all elements bound by index for: Descendants matching type StaticText
+                  t =    50.63s Find the "privacyPolicyWebsiteLink" Link
+                  t =    50.78s Find the "privacyPolicyWebsiteLink" Link
+                  t =    50.90s Find the "privacyPolicyWebsiteLink" Link
+                  t =    51.01s Press Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) for 0.0 seconds, then drag to Target Application 'com.red-apps.red-computing'[0.00, 0.00] -> (10.0, 556.6) -> (0.0, -251.2) with velocity of 250.00 pixels per second, and then hold for 0.1 seconds 
+                  t =    51.01s     Wait for com.red-apps.red-computing to idle
+                  t =    51.01s     Find the Target Application 'com.red-apps.red-computing'
+                  t =    51.11s     Check for interrupting elements affecting "Red Computing" Application
+                  t =    51.22s     Synthesize event
+                  t =    51.22s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    51.31s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    51.41s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    51.51s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    51.62s         Find the Target Application 'com.red-apps.red-computing'
+                  t =    53.08s     Wait for com.red-apps.red-computing to idle
+                  t =    53.08s Find the Window (First Match)
+                  t =    53.10s Find the "privacyPolicyScroll" ScrollView
+                  t =    53.16s Get all elements bound by index for: Descendants matching type NavigationBar
+                  t =    53.26s Find the NavigationBar (Element at index 0)
+                  t =    53.39s Find the "Privacy Policy" NavigationBar
+                  t =    53.49s Get all elements bound by index for: Descendants matching type TabBar
+                  t =    53.59s Find the TabBar (Element at index 0)
+                  t =    53.70s Find the "Tab Bar" TabBar
+                  t =    53.81s Find the "Tab Bar" TabBar
+                  t =    53.91s Checking existence of `Keyboard (First Match)`
+                  t =    53.99s Checking existence of `"privacyPolicyWebsiteLink" Link`
+                  t =    54.10s Find the "privacyPolicyWebsiteLink" Link
+                  t =    54.22s Find the "privacyPolicyWebsiteLink" Link
+                  t =    57.16s Find the Any (Descendant with identity binding to AX element pid: 25085, elementOrHash.elementID: 4641822016.336)
+                  t =    57.26s Checking existence of `"This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText`
+                  t =    57.36s Find the "This policy explains how David Delano and Caleb Bevan handle information in connection with the Red Computing app, our privacy and support website, and communications you send to us. For privacy questions or requests, contact daviddelano@outlook.com." StaticText
+              /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298: error: -[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks] : Contrast failed
+                  t =    57.73s Tear Down
+                  t =    57.73s     Terminate com.red-apps.red-computing:25085
+              Test Case '-[Red_ComputingAccessibilityTests.LearningCPUUITests testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks]' failed (58.913 seconds).
+              /Users/caleb.iinedibleendd/Documents/Hobbie Life/Tech/Programming projects/Xcode/Developer/Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:test failure:Contrast failed
+            
+** TEST FINISHED **

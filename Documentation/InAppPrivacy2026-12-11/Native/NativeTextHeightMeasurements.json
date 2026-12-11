@@ -1,0 +1,40 @@
+{
+  "source": "f95f54a79c9cf0df083308970a86b940e56c0078948bc6e7e9bf33f08a753675",
+  "note": "Actual native hierarchy frames, rounded by device-interaction to 0.1 point; ratios include line wrapping and are not font point-size ratios. Automated test independently compares actual heights against system line-height growth with existing 3% rounding allowance.",
+  "measurements": {
+    "phone": {
+      "title": {
+        "normalHeightPoints": 67.7,
+        "AX5HeightPoints": 273.3,
+        "actualHeightRatio": 4.036927621861152
+      },
+      "body metadata": {
+        "normalHeightPoints": 20.3,
+        "AX5HeightPoints": 187.3,
+        "actualHeightRatio": 9.226600985221674
+      },
+      "title2 heading": {
+        "normalHeightPoints": 26.3,
+        "AX5HeightPoints": 133.0,
+        "actualHeightRatio": 5.057034220532319
+      }
+    },
+    "tablet": {
+      "title": {
+        "normalHeightPoints": 33.5,
+        "AX5HeightPoints": 137.5,
+        "actualHeightRatio": 4.104477611940299
+      },
+      "body metadata": {
+        "normalHeightPoints": 20.5,
+        "AX5HeightPoints": 125.5,
+        "actualHeightRatio": 6.121951219512195
+      },
+      "title2 heading": {
+        "normalHeightPoints": 26.5,
+        "AX5HeightPoints": 67.0,
+        "actualHeightRatio": 2.5283018867924527
+      }
+    }
+  }
+}

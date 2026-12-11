@@ -1,0 +1,50 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 3,
+    "skipped": 0,
+    "total": 4
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/test-console-log-2026-12-11T06-18-03-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/5D49E693-139F-4248-928C-DF1612F6615F.txt",
+  "results": [
+    {
+      "displayName": "testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/LearningCPUUITests.swift:298 LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks(): Dynamic Type font sizes are partially unsupported"
+      ],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testPrivacyPolicyRouteRetainsLearnSearchAndFilters()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testLearnFiltersSearchNavigationAndInteractiveDismissal()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testTopicSubsectionsAndInlineTermReturn()",
+      "errorMessages": [],
+      "identifier": "LearningCPUUITests/testTopicSubsectionsAndInlineTermReturn()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "4 tests: 3 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 4,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/EA91C7C2-B112-4DA3-BA14-9898030EEFA7/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_06-18-03--0500.xcresult"
+}

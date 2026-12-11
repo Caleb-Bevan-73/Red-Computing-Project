@@ -1,0 +1,19 @@
+{
+  "scope": "Exact final7compiled input snapshot versus full57compiled checkpoint, not a claim that all initial project files stayed unchanged during concurrent work.",
+  "fullInputCount": 104,
+  "finalInputCount": 104,
+  "changedInputs": [
+    "Red Computing/Compatibility/BuildCompatibility.swift",
+    "Red Computing/Models/BuildCatalogSupplement.json",
+    "Red Computing/Models/ComponentCatalog.swift",
+    "Red Computing/Models/ComponentSpecifications.swift",
+    "Red Computing/Models/FilterAdapters.swift",
+    "Red Computing/Models/Filters.swift",
+    "Red Computing/Views/MyBuildsView.swift",
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+    "Red ComputingAccessibilityTests/SearchUITests.swift",
+    "Red ComputingTests/BuildCatalogTests.swift"
+  ],
+  "currentInputsMatchFinalSnapshot": true,
+  "currentMismatches": []
+}

@@ -101,6 +101,13 @@ final class NavigationUITests: XCTestCase {
         // Restrict to content links: a native Back label can name this same
         // article when revisiting it through a meaningful related-guide cycle.
         let button = app.scrollViews.buttons.matching(NSPredicate(format: "label CONTAINS %@", title)).firstMatch
+        if app.navigationBars["Learn"].exists && !button.exists {
+            let search = app.descendants(matching: .any)["articleSearchField"].firstMatch
+            reveal(search)
+            search.tap()
+            search.typeText(title)
+            tap("articleSearchFieldKeyboardDone")
+        }
         reveal(button)
         button.tap()
         XCTAssertTrue(app.navigationBars[title].waitForExistence(timeout: 5))
@@ -217,15 +224,15 @@ final class NavigationUITests: XCTestCase {
         app.launch()
         tab("Learn")
         let input = app.descendants(matching: .any)["articleSearchField"].firstMatch
-        reveal(input); input.tap(); input.typeText("platform")
+        reveal(input); input.tap(); input.typeText("Start with the platform")
         tap("articleSearchFieldKeyboardDone")
         article("Start with the platform")
         tab("Compare")
         tab("Learn")
         XCTAssertTrue(app.navigationBars["Start with the platform"].exists)
         back()
-        XCTAssertEqual(input.value as? String, "platform")
-        XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 1 of 5 articles")
+        XCTAssertEqual(input.value as? String, "Start with the platform")
+        XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 2 of 73 articles")
         XCTAssertEqual(app.navigationBars.buttons["Getting Started"].label, "Getting Started")
         capture("Learn query retained")
     }

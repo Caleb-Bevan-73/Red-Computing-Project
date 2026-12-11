@@ -1,0 +1,26 @@
+FINAL POLICY — LOCAL PUBLICATION PACKAGE
+Effective date: December 11, 2026, selected by the publisher.
+Publisher: David Delano and Caleb Bevan
+Contact: daviddelano@outlook.com
+
+Review PrivacyPolicyDraft.txt or PublishReady/privacy.html. The filename PrivacyPolicyDraft.txt is retained for existing links, but its content is finalized. PolicyDraft.json is the single editable source; render_policy.py regenerates the text and matched website pages.
+
+PUBLIC FILES ONLY
+PublishReady/index.html
+PublishReady/privacy.html
+PublishReady/support.html
+PublishReady/styles.css
+PublishReady/.nojekyll
+Use all five as a matched small site. This set includes the shorter support page; do not mix in styles.css from the separate detailed support-page package. If incorporating the policy into an existing website, preserve its established layout/navigation and verify all paths instead of overwriting it blindly.
+
+The same five files are on Desktop/Red Computing Website - Ready to Publish. The complete internal policy working package remains on Desktop/Red Computing Privacy Policy Draft - 2026-12-10. Do not publish the complete internal package.
+
+GITHUB PAGES
+Check Settings > Pages in your actual repository first. If already configured, add reviewed site content in the existing intended publishing source. If not configured and using the discussed docs route, add the five files under lowercase docs at the repository root; choose Settings > Pages > Deploy from a branch > main > /docs. Respect repository protections and existing site files. These steps have not been performed here. No source visibility change is needed for the already public project.
+
+After deployment use the actual Visit site URL. Open privacy.html and support.html signed out on desktop/phone/tablet. Check readable content, HTTPS, navigation and displayed contact. Confirm the mailbox works. Enter the exact privacy page URL in App Store Connect > App Privacy > Privacy Policy URL, and the support page URL in the version Support URL field. No candidate URL is asserted as live. Easily accessible in-app policy access and accurate App Privacy answers remain separate work; the app code was not changed by this document finalization.
+
+VERIFIED
+Release-mode local draft validator passes with no unresolved factual placeholders. Policy JSON paragraphs match readable TXT and parsed policy HTML. Generated public files contain no DRAFT notices/noindex/placeholder fields; local links and static-resource checks pass. Desktop copies match project bytes. No browser render, live URL verification, independent legal compliance review, selected-uploaded-binary privacy audit or App Store submission verification is claimed.
+
+No publication, remote commit/push, account configuration or App Store submission was performed by this task. December 11, 2026 is the owner-selected effective date, not evidence that any of those actions occurred.

@@ -4,6 +4,8 @@ import Foundation
 
 nonisolated protocol BuildStoring: Sendable {
     func load() async throws -> WorkspaceCommit
+    /// Requires the commit identity from a successful load/save. Callers submit a whole
+    /// workspace and receive the new identity rather than mutating storage state directly.
     func save(_ workspace: BuildWorkspace, replacing id: UUID) async throws -> WorkspaceCommit
     func readRecovery() async throws -> WorkspaceRecovery?
     func writeRecovery(_ recovery: WorkspaceRecovery) async throws

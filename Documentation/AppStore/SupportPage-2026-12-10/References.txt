@@ -1,0 +1,16 @@
+SOURCES CHECKED 2026-12-10
+https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information
+Support URL is required and leads to actual contact information, including legal address/email/phone as may be required by local law. It is for issues, feedback and feature requests. Marketing URL is a separate optional app-information destination. The detailed FAQs are editorial help, not all Apple-mandated sections.
+https://developer.apple.com/app-store/review/guidelines/
+Before You Submit: both app and Support URL should offer easy contact. Section5.1.1: separate public and in-app privacy policy requirements. No approval/compliance certification inferred from a prepared support page.
+https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+GitHub heading anchors/relative links and rendered README navigation. Public rendered repository support page is an interpretation of Apple's functional requirements, not specific Apple endorsement.
+https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+Pages entry file/index.html, publishing roots and public visibility. Use the actual deployed URL rather than inventing a github.io URL.
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+Static Pages hosting/public-repository free eligibility and included github.io domain. GitHub logs visitor IPs for security; reflect actual hosting/provider practices in the finalized privacy policy.
+https://support.apple.com/en-la/108429
+Delete App removes app-related data, whereas Offload preserves documents/data. Exported copies/backups are separate; no recovery guarantee.
+
+PROJECT BASIS
+PROJECT_HISTORY.txt; DOCUMENTATION_INDEX.txt; existing Privacy-2026-12-10/PolicyDraft.json and SiteDraft/support.html; source-reviewed review notes and reviewer guide routes. Current source integrity audit and other agents' changes remain separate. No source code or test results changed by support-page preparation. Actual selected uploaded build not inspected.

@@ -5,7 +5,26 @@ import Foundation
 /// The curated product data used by the editor and comparison screens.
 /// Manufacturer sources and limitations: Documentation/ComponentResearch.txt.
 enum ComponentCatalog {
-    static let parts: [Part] = [
+    private static let expanded: Result<[Part], Error> = BuildCatalogSupplement.bundled.flatMap { snapshot in
+        Result { try snapshot.extending(legacyParts) }
+    }
+
+    static var parts: [Part] {
+        switch expanded {
+        case .success(let parts): parts
+        case .failure: legacyParts
+        }
+    }
+
+    static var loadNotice: String? {
+        if case .failure = expanded {
+            return String(localized: "The expanded component catalog could not be loaded. Original options remain available. Existing selections are retained; no saved build has been replaced.")
+        }
+        return nil
+    }
+
+    // Original identities and detailed verified paths remain stable for existing saves/imports.
+    static let legacyParts: [Part] = [
         Part(id: "7600", name: "Ryzen 5 7600", kind: .cpu,
              detail: "AMD · Ryzen desktop",
              technology: "Explore the Ryzen platform, motherboard requirements, and memory support before selecting your board.",
@@ -15,7 +34,7 @@ enum ComponentCatalog {
              detail: "Intel · LGA1700",
              technology: "Supports DDR4 or DDR5 depending on the motherboard. Check the board’s CPU support list and required BIOS version.",
              resource: "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
-             specifications: .cpu(CPUSpecifications(socket: "LGA1700", memoryGeneration: "DDR5", maximumMemoryGB: 192, twoModuleSpeed: 5600, powerBudgetWatts: 181, powerBudgetNote: "Intel maximum turbo power: 181 W. Enforce Intel power limits; no overclocking."))),
+             specifications: .cpu(CPUSpecifications(socket: "LGA1700", memoryGeneration: "DDR5", maximumMemoryGB: 192, twoModuleSpeed: 5600, powerBudgetWatts: 181, powerBudgetNote: "Intel maximum turbo power: 181 W. Enforce Intel power limits; no overclocking.", additionalMemoryGenerations: ["DDR4"], additionalTwoModuleSpeeds: ["DDR4": 3200]))),
         Part(id: "7800xt", name: "Radeon RX 7800 XT", kind: .gpu,
              detail: "AMD · Radeon graphics",
              technology: "FSR features depend on the game and supported hardware. Upscaling and generated frames are excluded from native raster comparisons.",
@@ -76,11 +95,11 @@ enum ComponentCatalog {
              detail: "750 W · ATX 3.1 · CP-9020295",
              technology: "Fully modular; 62.5 A on +12 V. Includes 24-pin ATX, two EPS 4+4 cables, and alternative native 16-pin or dual 6+2 GPU cabling. Use only the supplied, matching cables.",
              resource: "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
-             specifications: .psu(PowerSupplySpecifications(watts: 750, twelveVoltAmps: 62.5, atx24PinConnectors: 1, epsConnectors: 2, eightPinGPUConnectors: 2, native16PinWatts: 600))),
+             specifications: .psu(PowerSupplySpecifications(watts: 750, twelveVoltAmps: 62.5, atx24PinConnectors: 1, epsConnectors: 2, eightPinGPUConnectors: 2, native16PinWatts: 600, independentEPSCables: 2))),
         Part(id: "CP-9020296", name: "Corsair RM850e (2025)", kind: .psu,
              detail: "850 W · ATX 3.1 · CP-9020296",
              technology: "More power headroom; 70.8 A on +12 V. Same supported cabling paths as the 750 W option. Both are 140 × 150 × 86 mm; case mounting and cable clearance still need checking.",
              resource: "https://www.corsair.com/uk/en/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
-             specifications: .psu(PowerSupplySpecifications(watts: 850, twelveVoltAmps: 70.8, atx24PinConnectors: 1, epsConnectors: 2, eightPinGPUConnectors: 2, native16PinWatts: 600)))
+             specifications: .psu(PowerSupplySpecifications(watts: 850, twelveVoltAmps: 70.8, atx24PinConnectors: 1, epsConnectors: 2, eightPinGPUConnectors: 2, native16PinWatts: 600, independentEPSCables: 2)))
     ]
 }

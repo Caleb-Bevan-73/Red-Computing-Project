@@ -1,0 +1,18 @@
+{
+  "name": "Red Computing Accessibility Integrity Phone Disposable",
+  "udid": "95EC2D68-0EB1-49A4-9BF2-1060C55A606D",
+  "type": "com.apple.CoreSimulator.SimDeviceType.iPhone-17e",
+  "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+  "purpose": "Isolate strict software-keyboard tests from existing DeviceHub window/hardware-keyboard state. Created via supported simctl after sandbox service access failed; host authorized service succeeded.",
+  "existingDevicesAndKeyboardPreferences": "unchanged by agent",
+  "preflight": "NavigationUITests/testKeyboardVisibleNamingActions(): PASS, strict software keyboard visibility/hittability and naming-action geometry retained.",
+  "observedKeyboardFrame": [
+    0,
+    560,
+    390,
+    226
+  ],
+  "manualDeviceHubRequest": "Superseded: no owner action needed; fresh isolated simulator provides working onscreen keyboard without host preference or existing-device changes.",
+  "closingState": "Shutdown (already shut down when cleanup was requested; simctl list independently confirms). Retained for future isolated verification.",
+  "allKeyboardDependentReruns": "Preflight1/1PASS plus remaining7/7PASS, including exact999 numeric entry; allassertionsretained."
+}

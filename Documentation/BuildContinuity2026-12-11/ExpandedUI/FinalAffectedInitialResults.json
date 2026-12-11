@@ -1,0 +1,71 @@
+{
+  "activeTestPlanName": "Red ComputingAccessibilityTests",
+  "counts": {
+    "expectedFailures": 0,
+    "failed": 1,
+    "notRun": 0,
+    "passed": 6,
+    "skipped": 0,
+    "total": 7
+  },
+  "fullConsoleLogsPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/test-console-log-2026-12-11T03-58-17-05-00.txt",
+  "fullSummaryPath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/A1F25387-D1BA-4281-93D2-E6F10A64F1BE.txt",
+  "results": [
+    {
+      "displayName": "testMemoryGenerationFiltersAndPreCPUConflict()",
+      "errorMessages": [
+        "Red Computing/Red ComputingAccessibilityTests/SearchUITests.swift:341 SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict(): XCTAssertTrue failed"
+      ],
+      "identifier": "SearchUITests/testMemoryGenerationFiltersAndPreCPUConflict()",
+      "state": "Failed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testPigtailPSUConnectorCountRemainsSelectable()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testPigtailPSUConnectorCountRemainsSelectable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testExpandedDesktopBuildSelectionSaveAndRelaunch()",
+      "errorMessages": [],
+      "identifier": "SearchUITests/testExpandedDesktopBuildSelectionSaveAndRelaunch()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testMyBuildsAccessibilityAudit()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testMyBuildsAccessibilityAudit()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLoadFailureRemainsDiscoverable()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLoadFailureRemainsDiscoverable()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testLearnSearchAndEmptyResults()",
+      "errorMessages": [],
+      "identifier": "RedComputingAccessibilityTests/testLearnSearchAndEmptyResults()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    },
+    {
+      "displayName": "testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "errorMessages": [],
+      "identifier": "NavigationUITests/testSectionJumpsLargestTextAndLandscapeExposeHeadings()",
+      "state": "Passed",
+      "targetName": "Red ComputingAccessibilityTests"
+    }
+  ],
+  "schemeName": "Red ComputingAccessibilityTests",
+  "summary": "7 tests: 6 passed, 1 failed, 0 skipped, 0 expected failures, 0 not run",
+  "totalResults": 7,
+  "truncated": false,
+  "xcresultBundlePath": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/ActionArtifacts/045D44CE-B063-4887-854F-D4286A37A68A/RunSomeTests/Test-Red ComputingAccessibilityTests-2026.12.11_03-58-17--0500.xcresult"
+}

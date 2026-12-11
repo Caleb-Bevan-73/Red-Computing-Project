@@ -1,0 +1,197 @@
+Device orientation: Unknown
+------------------------
+Application bundle identifier: com.red-apps.red-computing
+Application UI orientation: Portrait
+Application, pid: 61527, label: 'Red Computing'
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+    Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+     Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+      Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+         Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+          Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+           Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+            Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+             NavigationBar, {{0.0, 32.0}, {1032.0, 54.0}}, identifier: 'Compare', hitPoint: {516.0, 59.0}
+             Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+              Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+               Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+                Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+                 ScrollView, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+                  Other, {{0.0, -135.0}, {1032.0, 2419.0}}, hitPoint: {516.0, 688.0}
+                   StaticText, {{115.0, -11.5}, {541.5, 20.5}}, label: 'Compare like workloads. Understand the measurements and estimates.', hitPoint: {385.8, 4.5}
+                   Button, {{115.0, 45.0}, {195.0, 44.0}}, label: 'Component type: GPU', hitPoint: {212.5, 67.0}
+                    Button, {{115.0, 45.0}, {195.0, 44.0}}, hitPoint: {212.5, 67.0}
+                     StaticText, {{115.0, 45.0}, {195.0, 44.0}}, label: 'Component type: GPU', hitPoint: {212.5, 67.0}
+                     Image, {{117.0, 59.0}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {122.8, 67.0}
+                   StaticText, {{135.0, 133.0}, {243.0, 26.5}}, label: 'GPU comparison library', hitPoint: {256.5, 146.2}
+                   Button, {{135.0, 179.5}, {517.0, 44.0}}, label: 'Comparisons are rough estimates and can be wrong. Your results may differ. Learn why.', hitPoint: {393.5, 201.5}
+                    StaticText, {{135.0, 179.5}, {517.0, 44.0}}, label: 'Comparisons are rough estimates and can be wrong. Your results may differ. Learn why.', hitPoint: {393.5, 201.5}
+                    Image, {{136.0, 195.5}, {12.0, 12.0}}, identifier: 'info.circle', label: 'Info', hitPoint: {142.0, 201.5}
+                   Button, {{135.0, 243.5}, {121.0, 34.5}}, label: 'Workload, Raw raster', hitPoint: {195.5, 260.8}
+                    StaticText, {{147.0, 250.5}, {81.0, 20.5}}, label: 'Raw raster', hitPoint: {187.5, 260.8}
+                   Button, {{135.0, 290.0}, {253.0, 34.5}}, label: 'Test suite, Average raster performance', hitPoint: {261.5, 307.2}
+                    StaticText, {{147.0, 297.0}, {213.0, 20.5}}, label: 'Average raster performance', hitPoint: {253.5, 307.2}
+                   Button, {{135.0, 336.5}, {161.0, 44.0}}, label: 'Resolution: 1440p', hitPoint: {215.5, 358.5}
+                    Button, {{135.0, 336.5}, {161.0, 44.0}}, hitPoint: {215.5, 358.5}
+                     StaticText, {{137.0, 348.2}, {159.0, 20.5}}, label: 'Resolution: 1440p', hitPoint: {216.5, 358.5}
+                     Image, {{137.0, 350.5}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {142.8, 358.5}
+                   Button, {{135.0, 400.5}, {343.0, 44.0}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER', hitPoint: {306.5, 422.5}
+                    Button, {{135.0, 400.5}, {343.0, 44.0}}, hitPoint: {306.5, 422.5}
+                     StaticText, {{137.0, 412.2}, {341.0, 20.5}}, label: 'Highlight GPU: GeForce RTX 4070 SUPER', hitPoint: {307.5, 422.5}
+                     Image, {{137.0, 414.5}, {11.5, 16.0}}, identifier: 'chevron.up.chevron.down', label: 'Up And Down Chevrons', hitPoint: {142.8, 422.5}
+                   Button, {{135.0, 464.5}, {762.0, 44.0}}, label: 'Chart scope', value: Collapsed, hitPoint: {516.0, 486.5}
+                    StaticText, {{149.0, 476.2}, {93.0, 20.5}}, label: 'Chart scope', hitPoint: {195.5, 486.5}
+                    Image, {{866.5, 482.5}, {14.5, 8.5}}, identifier: 'chevron.down', label: 'Go Down', hitPoint: {873.8, 486.8}
+                   StaticText, {{135.0, 528.5}, {223.5, 20.5}}, label: 'Average raster performance', hitPoint: {246.8, 538.8}
+                   StaticText, {{135.0, 569.0}, {323.5, 14.5}}, label: 'Average relative performance · RTX 4060 = 100 · not FPS', hitPoint: {296.8, 576.2}
+                   StaticText, {{135.0, 603.5}, {291.0, 18.0}}, label: '86 with measured inputs · 129 estimated', hitPoint: {280.5, 612.5}
+                   Button, {{135.0, 641.5}, {762.0, 28.5}}, label: 'Highlighted GPU details', hitPoint: {516.0, 655.8}
+                    StaticText, {{135.0, 641.5}, {762.0, 28.5}}, label: 'Highlighted GPU details', hitPoint: {516.0, 655.8}
+                    Image, {{889.0, 650.0}, {7.0, 12.0}}, identifier: 'collapsed', hitPoint: {892.5, 656.0}
+                   ScrollView, {{135.0, 690.0}, {762.0, 456.0}}, hitPoint: {516.0, 918.0}
+                    Other, {{135.0, 690.0}, {1920.0, 456.0}}, hitPoint: {583.5, 918.0}
+                     Other, {{135.0, 726.0}, {1920.0, 420.0}}, identifier: 'completeGPUChart', hitPoint: {583.5, 936.0}
+                      Other, {{-1.8, 748.0}, {222.4, 361.3}}, label: '-2 to 0', value: 351 to 154, NVIDIA..., hitPoint: {110.3, 928.7}
+                      Other, {{220.6, 748.0}, {222.4, 361.3}}, label: '0 to 2', value: varies between 351..., hitPoint: {331.8, 928.7}
+                      Other, {{442.9, 748.0}, {222.4, 361.3}}, label: '2 to 4', value: varies between 270..., hitPoint: {554.1, 928.7}
+                      Other, {{665.3, 748.0}, {222.4, 361.3}}, label: '4 to 6', value: varies between 239..., hitPoint: {776.5, 928.7}
+                      Other, {{887.6, 748.0}, {222.4, 361.3}}, label: '6 to 8', value: varies between 197..., hitPoint: {959.8, 928.7}
+                    Other, {{135.0, 1113.0}, {762.0, 30.0}}, label: 'Horizontal scroll bar, 3 pages', value: 0%, hitPoint: {516.0, 1128.0}
+                     Other, {{887.0, 1140.0}, {7.0, 3.0}}, hitPoint: {890.5, 1141.5}
+                    Other, {{135.0, 1113.0}, {762.0, 30.0}}, label: 'Horizontal scroll bar, 3 pages', value: 0%, hitPoint: {516.0, 1128.0}
+                     Other, {{887.0, 1140.0}, {7.0, 3.0}}, hitPoint: {890.5, 1141.5}
+                   StaticText, {{135.0, 1154.0}, {734.5, 14.5}}, label: 'Tap a point or ranked result to select it. Nearby dots are spread sideways within their architecture; height still shows performance.', hitPoint: {502.2, 1161.2}
+                   StaticText, {{135.0, 1188.5}, {118.0, 20.5}}, label: 'Ranked results', hitPoint: {194.0, 1198.8}
+                   StaticText, {{135.0, 1225.0}, {168.0, 20.5}}, label: 'Search GPU rankings', hitPoint: {219.0, 1235.2}
+                   SearchField, {{135.0, 1264.5}, {762.0, 22.0}}, identifier: 'gpuSearchField', label: 'Search GPU rankings', placeholderValue: 'GPU model or architecture', hitPoint: {516.0, 1275.5}
+                    Other, {{135.0, 1272.5}, {762.0, 11.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%, hitPoint: {516.0, 1278.0}
+                     Other, {{138.0, 1280.5}, {756.0, 3.0}}, hitPoint: {516.0, 1282.0}
+                   StaticText, {{135.0, 1313.5}, {751.0, 38.0}}, label: 'Search and minimum values affect rankings only. The chart keeps its selected scope. Highlights do not select editor products. Minimum values are saved separately for each test suite.', hitPoint: {510.5, 1332.5}
+                   StaticText, {{135.0, 1367.5}, {268.5, 14.5}}, identifier: 'gpuSearchCount', label: 'Results: 215 of 215 measurements · Index order', hitPoint: {269.2, 1371.8}
+                  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+                   Other, {{0.0, 0.0}, {1032.0, 116.0}}, hitPoint: {516.0, 58.0}
+                  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+                   Other, {{0.0, 0.0}, {1032.0, 116.0}}, hitPoint: {516.0, 58.0}
+                  Other, {{999.0, 86.0}, {30.0, 1260.0}}, label: 'Vertical scroll bar, 2 pages', value: 19%, hitPoint: {1014.0, 716.0}
+                   Other, {{1026.0, 198.5}, {3.0, 683.5}}, hitPoint: {1027.5, 540.2}
+                  Other, {{999.0, 86.0}, {30.0, 1260.0}}, label: 'Vertical scroll bar, 2 pages', value: 19%, hitPoint: {1014.0, 716.0}
+                   Other, {{1026.0, 198.5}, {3.0, 683.5}}, hitPoint: {1027.5, 540.2}
+             Toolbar, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'Toolbar', label: 'Toolbar', hitPoint: {516.0, 688.0}
+              Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+        Other, {{0.0, 32.0}, {1032.0, 44.0}}, hitPoint: {516.0, 54.0}
+         Button, {{372.2, 36.0}, {108.0, 36.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {426.2, 54.0}
+          Button, {{372.2, 36.0}, {108.0, 36.0}}, identifier: 'pc', label: 'My Builds', hitPoint: {426.2, 54.0}
+         Button, {{480.2, 36.0}, {103.5, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected, hitPoint: {532.0, 54.0}
+          Button, {{480.2, 36.0}, {103.5, 36.0}}, identifier: 'chart.bar.xaxis', label: 'Compare', Selected, hitPoint: {532.0, 54.0}
+         Button, {{583.8, 36.0}, {76.0, 36.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {621.8, 54.0}
+          Button, {{583.8, 36.0}, {76.0, 36.0}}, identifier: 'books.vertical', label: 'Learn', hitPoint: {621.8, 54.0}
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}
+------------------------
+Application bundle identifier: com.apple.springboard
+Application UI orientation: Portrait
+Application, pid: 59942, label: ' ', activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+    RemotePlaceholder, pid: 61459, {{0.0, 0.0}, {0.0, 0.0}}, Disabled, isRemoteLeafPlaceholder: true
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+    RemotePlaceholder, pid: 61459, {{0.0, 0.0}, {0.0, 0.0}}, Disabled, isRemoteLeafPlaceholder: true
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {2064.0, 2752.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'SBSwitcherWindow:Main', hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+    Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+     Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+      ScrollView, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+      Other, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'AppSwitcherContentView', hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+         Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, identifier: 'card:com.red-apps.red-computing:sceneID:com.red-apps.red-computing-8FE0C1B8-0B5B-4314-8508-C221DF8ADA2F', label: 'Red Computing', hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+         Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+          Other, {{-196.0, -294.0}, {1424.0, 1964.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+           Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+            Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+             ScrollView, {{0.0, -688.0}, {1032.0, 2064.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+              Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+               Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+               Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                 Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                    Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                     Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                      Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                         StatusBar, {{0.0, 0.0}, {1032.0, 32.0}}, hitPoint: {516.0, 16.0}, activationBundleId: com.apple.springboard
+                          Other, {{0.0, 0.0}, {1032.0, 32.0}}, hitPoint: {516.0, 16.0}, activationBundleId: com.apple.springboard
+                           Other, {{0.0, 0.0}, {1032.0, 32.0}}, hitPoint: {516.0, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{25.0, 11.0}, {111.5, 10.0}}, hitPoint: {80.8, 16.0}, activationBundleId: com.apple.springboard
+                             StaticText, {{25.0, 7.5}, {38.0, 17.0}}, label: '07:34', hitPoint: {44.0, 16.0}, activationBundleId: com.apple.springboard
+                             StaticText, {{73.0, 7.5}, {63.5, 17.0}}, label: 'Fri Dec 11', hitPoint: {104.8, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{49.0, 7.0}, {18.0, 18.0}}, hitPoint: {58.0, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{146.5, 11.0}, {119.0, 10.0}}, hitPoint: {206.0, 16.0}, activationBundleId: com.apple.springboard
+                             Other, {{146.5, 0.0}, {119.0, 32.0}}, hitPoint: {206.0, 16.0}, activationBundleId: com.apple.springboard
+                              Other, {{146.5, 0.0}, {119.0, 32.0}}, hitPoint: {206.0, 16.0}, activationBundleId: com.apple.springboard
+                               StaticText, {{146.5, 0.0}, {106.5, 32.0}}, label: 'Red Computing', hitPoint: {199.8, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{197.0, 7.0}, {18.0, 18.0}}, hitPoint: {206.0, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{273.5, 11.0}, {732.5, 10.0}}, hitPoint: {639.8, 16.0}, activationBundleId: com.apple.springboard
+                             Other, {{957.0, 8.0}, {18.0, 16.0}}, identifier: '3 of 3 Wi-Fi bars', value: SSID, 3 of 3 Wi-Fi..., hitPoint: {966.0, 16.0}, activationBundleId: com.apple.springboard
+                              Image, {{956.5, 9.0}, {18.5, 13.0}}, identifier: 'wifi', label: 'Wi-Fi', hitPoint: {965.8, 15.5}, activationBundleId: com.apple.springboard
+                             Other, {{979.0, 10.0}, {27.0, 12.0}}, label: '100% battery power', hitPoint: {992.5, 16.0}, activationBundleId: com.apple.springboard
+                            Other, {{964.0, 7.0}, {18.0, 18.0}}, hitPoint: {973.0, 16.0}, activationBundleId: com.apple.springboard
+                      Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                     Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+                Other, {{0.0, 32.0}, {1032.0, 1344.0}}, hitPoint: {516.0, 704.0}, activationBundleId: com.apple.springboard
+               Other, {{1012.0, 1356.0}, {40.0, 40.0}}, identifier: 'resize-grabber', label: 'Resize Red Computing', value: Bottom Right, hitPoint: {1022.0, 1366.0}, activationBundleId: com.apple.springboard
+       Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+        Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+         Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+          Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {516.0, 688.0}}, hitPoint: {258.0, 344.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {258.0, 344.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {258.0, 344.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+ Window, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+  Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+   Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+    Other, {{0.0, 0.0}, {1032.0, 1376.0}}, hitPoint: {516.0, 688.0}, activationBundleId: com.apple.springboard
+     RemotePlaceholder, pid: 62276, {{0.0, 0.0}, {0.0, 0.0}}, Disabled, isRemoteLeafPlaceholder: true

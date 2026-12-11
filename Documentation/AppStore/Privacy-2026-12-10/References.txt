@@ -1,0 +1,49 @@
+PRIVACY REFERENCES — checked 2026-12-10
+
+Apple App Review Guidelines,5.1.1(i)
+https://developer.apple.com/app-store/review/guidelines/#privacy
+Requires policy links in Connect and the app, clear handling/purposes/third-party protection, retention/deletion and choices. Source inspection cannot establish publisher/provider operational facts.
+
+App Privacy fields and disclosure rules
+https://developer.apple.com/help/app-store-connect/reference/app-information/app-privacy/
+https://developer.apple.com/app-store/app-privacy-details/
+https://developer.apple.com/help/app-store-connect/manage-app-information/manage-app-privacy/
+Public policy URL required for all apps; Privacy Choices URL optional. On-device processing alone is not collection for the nutrition label. Support-related optional disclosure has specific criteria, not a blanket exemption. If the publisher collects data from Apple services such as App Analytics, the actual data/use must be considered separately from Apple's own collection. No final Data Not Collected answer is asserted here.
+
+Apple device data removal
+https://support.apple.com/en-la/108429
+Delete App removes the app and related data; Offload App preserves documents/data. Backups and independent exported/shared copies require separate treatment.
+
+GitHub Pages
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+Static hosting; public repository eligibility on GitHub Free; HTTPS support. GitHub explicitly states it logs and stores visitor IP addresses for security. Do not invent a specific provider-log retention period or promise that publisher deletion erases provider records.
+
+Cloudflare hosting alternative
+https://developers.cloudflare.com/pages/get-started/
+https://developers.cloudflare.com/pages/get-started/direct-upload/
+Current documentation recommends Workers Static Assets for new static sites; existing Pages supports prebuilt assets. Provider data terms and selected account/site configuration must be checked if chosen. No Cloudflare account or deployment was accessed.
+
+Local evidence
+SourceReview.json records inspected app paths and hashes. PrivacyInfo.xcprivacy describes accessed APIs/no tracking but does not prove all publisher practices. BuildTransferFiles.swift implements user-chosen imports and conditional seven-day export-folder cleanup; PortableBuild.swift records export version/time and retained metadata. The app's Python CPU importer is maintenance tooling, not a shipped networking feature.
+
+2026-12-11 — Support deletion provider research
+https://support.microsoft.com/en-us/outlook/delete-email-in-outlook-com — standard deletion/recoverable store and purge controls; supports distinguishing publisher deletion from provider recoverable copies.
+https://support.microsoft.com/en-gb/outlook/mail/recover-and-restore-deleted-items-in-outlook — Outlook.com guidance: Deleted Items automatically deleted after30days; items removed from Deleted Items recoverable for30days. These are distinct stages, not one guaranteed30daytotal or universal backup-erasure deadline. Exact owner practices not yet confirmed.
+
+2026-12-11 — Publisher Apple reports and feedback use
+https://developer.apple.com/help/app-store-connect/test-a-beta-version/view-tester-feedback/ — available screenshot/comment/crash/device/tester data, conditional tester email visibility, export and publisher feedback-deletion controls. Apple report availability is not a verified owner retention choice.
+https://developer.apple.com/app-store/app-privacy-details/ — Apple-service data received/collected by publisher must be assessed for actual disclosures; Apple-only collection is separate. Optional feedback exemptions are conditional. Do not assume no collection from no third-party SDK or because copies normally stay in Apple tools.
+
+2026-12-11 — Optional iCloud analysis copies
+https://support.apple.com/en-ca/guide/icloud/mm3b7fcd0c10/icloud — iCloud Drive deletion propagates to connected devices; files normally recoverable30days and can be removedearlier. Not a universalallproviderbackupdeadline.
+https://support.apple.com/en-kw/guide/icloud/mm9cf51c51f4/icloud — selectivepermanentremovalcontrols forrecentlydeletedfiles; no accountactionperformed.
+https://www.apple.com/legal/internet-services/icloud/ — iCloud service subject toApplePrivacyPolicy; providerprocessing distinct from publisherstaffaccess. No AdvancedDataProtection/endtoendencryption configurationclaimed.
+
+2026-12-11 — Hosting confirmed/provider research
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages — visitorIPsecuritylogging; no publisher-specific log access/retention inferred.
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement — securitycontrols, processing/retention/privacyrequests.
+https://www.microsoft.com/en-us/privacy/privacystatement — November2026 statement; Outlook/emailcontent, providersecurity/processing. Publicpolicy is not evidenceofspecialenterprisecontractorverifiedaccountsettings.
+https://www.apple.com/legal/privacy/en-ww/ — providerprivacy/safeguards; doesnotverifyuserdevicepasscodes/ADP/2FA.
+Owner confirmedGitHubPages support-onlypages with noadvertisements/forms/embeddedthirdpartycontent. Currentgeneratedpages have no scripts/remoteembeddedresources perlocalvalidator. Do not construe noowntrackingscripts as GitHubcollectingnohostlogs.

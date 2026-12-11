@@ -1,0 +1,25 @@
+{
+  "modelExecutions": {
+    "expectedFailures": 0,
+    "failed": 0,
+    "notRun": 0,
+    "passed": 168,
+    "skipped": 0,
+    "total": 168
+  },
+  "canonicalModelFunctions": 165,
+  "modelRuntimeWarnings": [],
+  "sourceInputs": 130,
+  "unchangedInputs": 127,
+  "changed": [
+    "Red Computing/Views/CPUComparisonChartView.swift",
+    "Red ComputingAccessibilityTests/LearningCPUUITests.swift",
+    "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift"
+  ],
+  "projectConfigPreserved": true,
+  "sourceAndBuiltResourcesMatch": true,
+  "gitDiffWhitespaceCheck": "Passed",
+  "sourceCompilerDiagnostics": "100Swiftfiles initially0; threeaffectedfiles refreshed0; final app/model build passes",
+  "xcodeSchemeRestored": "Red Computing",
+  "destinationRestored": "Any iOS Device (arm64)"
+}

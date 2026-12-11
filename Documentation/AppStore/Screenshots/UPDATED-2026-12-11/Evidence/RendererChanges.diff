@@ -1,0 +1,75 @@
+--- Dec9/ComposeScreenshots.swift
++++ UPDATED/ComposeScreenshots.swift
+@@ -15,20 +15,26 @@
+     Scene(file: "02-processor-browser.png", title: "Explore your\ncomponent options", description: "Browse processors and review\ncompatibility guidance."),
+     Scene(file: "03-learning.png", title: "Learn before\nyou build", description: "Read practical guides to PC\ncomponents and compatibility."),
+     Scene(file: "04-gpu-comparison.png", title: "Explore GPU\nperformance", description: "Compare relative performance indexes\nwith clearly labeled estimates."),
+-    Scene(file: "05-share-build.png", title: "Share your\nbuild ideas", description: "Copy a summary or share\nan editable build file.")
++    Scene(file: "05-share-build.png", title: "Share your\nbuild ideas", description: "Copy a summary or share\nan editable build file."),
++    Scene(file: "06-privacy-policy.png", title: "Read the\nprivacy policy", description: "Access the full policy inside the app\nand open the public website.")
+ ]
+ let tabletScenes = [
+     Scene(file: "01-components.png", title: "Plan your next PC build", description: "Choose components and review your configuration."),
+     Scene(file: "02-learning-library.png", title: "Find guidance for your build", description: "Search guides to components, compatibility, and GPU performance."),
+     Scene(file: "04-gpu-comparison.png", title: "Explore GPU performance", description: "Compare relative performance indexes with clearly labeled estimates."),
+-    Scene(file: "05-share-build.png", title: "Share your build ideas", description: "Copy a summary or share an editable build file.")
++    Scene(file: "05-share-build.png", title: "Share your build ideas", description: "Copy a summary or share an editable build file."),
++    Scene(file: "06-privacy-policy.png", title: "Read the privacy policy", description: "Access the full policy inside the app and open the public website.")
+ ]
+ 
+ enum RenderError: Error {
+-    case invalidArguments, missingImage(String), graphicsContext, textOverflow(String), encoding
++    case invalidArguments, missingImage(String), unexpectedNativeDimensions(String), graphicsContext, textOverflow(String), encoding
+ }
+ 
+-guard CommandLine.arguments.count == 2 else { throw RenderError.invalidArguments }
++guard CommandLine.arguments.count == 2 ||
++        (CommandLine.arguments.count == 3 && CommandLine.arguments[2] == "--phone-only") else {
++    throw RenderError.invalidArguments
++}
++let phoneOnly = CommandLine.arguments.count == 3
+ let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
+ let outputRoot = root.appendingPathComponent("Upload", isDirectory: true)
+ let fm = FileManager.default
+@@ -66,6 +72,11 @@
+         guard let source = CGImageSourceCreateWithURL(sourceURL as CFURL, nil),
+               let native = CGImageSourceCreateImageAtIndex(source, 0, nil) else {
+             throw RenderError.missingImage(sourceURL.path)
++        }
++        // Device-tool state captures can be point-sized. Artwork must use full-pixel
++        // simulator exports; reject reduced sources before cropping or scaling them.
++        guard native.width == (tablet ? 2064 : 1206), native.height == (tablet ? 2752 : 2622) else {
++            throw RenderError.unexpectedNativeDimensions(sourceURL.path)
+         }
+         // Remove only the system status strip; retain all app content below its safe-area boundary.
+         let cropTop = tablet ? 64 : 186
+@@ -118,7 +129,7 @@
+         path.lineWidth = 1.5 * scale
+         path.stroke()
+         NSGraphicsContext.restoreGraphicsState()
+-        let outputURL = folder.appendingPathComponent(scene.file)
++        let outputURL = folder.appendingPathComponent("UPDATED-" + scene.file)
+         guard let result = context.makeImage(),
+               let destination = CGImageDestinationCreateWithURL(outputURL as CFURL, UTType.png.identifier as CFString, 1, nil) else {
+             throw RenderError.encoding
+@@ -126,7 +137,7 @@
+         CGImageDestinationAddImage(destination, result, nil)
+         guard CGImageDestinationFinalize(destination) else { throw RenderError.encoding }
+         records.append([
+-            "file": "Upload/\(outputFolder)/\(scene.file)", "source": "\(sourceFolder)/\(scene.file)",
++            "file": "Upload/\(outputFolder)/UPDATED-\(scene.file)", "source": "\(sourceFolder)/\(scene.file)",
+             "width": width, "height": height, "cropTopPixels": cropTop,
+             "sourceWidth": native.width, "sourceHeight": native.height,
+             "title": scene.title.replacingOccurrences(of: "\n", with: " "),
+@@ -140,6 +151,9 @@
+ 
+ try render(scenes: phoneScenes, sourceFolder: "iPhone-Medium", outputFolder: "iPhone-Medium-1206x2622", width: 1206, height: 2622, tablet: false)
+ try render(scenes: phoneScenes, sourceFolder: "iPhone-Medium", outputFolder: "iPhone-Large-1320x2868", width: 1320, height: 2868, tablet: false)
+-try render(scenes: tabletScenes, sourceFolder: "iPad-13", outputFolder: "iPad-13-2064x2752", width: 2064, height: 2752, tablet: true)
++if !phoneOnly {
++    try render(scenes: tabletScenes, sourceFolder: "iPad-13", outputFolder: "iPad-13-2064x2752", width: 2064, height: 2752, tablet: true)
++}
+ let data = try JSONSerialization.data(withJSONObject: ["images": records], options: [.prettyPrinted, .sortedKeys])
+-try data.write(to: root.appendingPathComponent("LayoutRecipe.json"))
++// Incremental review never replaces the complete final recipe.
++try data.write(to: root.appendingPathComponent(phoneOnly ? "PhoneLayoutRecipe.json" : "LayoutRecipe.json"))

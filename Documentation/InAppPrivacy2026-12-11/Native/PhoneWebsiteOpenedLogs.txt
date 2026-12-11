@@ -1,0 +1,59 @@
+2026-12-11 06:54:39.246401-0500 [51184:2904140] [XPC] [C:1] Ignoring activation message because no connection exists for 1
+
+2026-12-11 06:54:45.447920-0500 [51184:2903655] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+
+2026-12-11 06:54:45.524985-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:45.528407-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:45.577756-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:45.577949-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+objc[51184]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108df8310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.eqM2Aj/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108d3c398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+
+2026-12-11 06:54:47.591581-0500 [51184:2903655] [AXValidations] AX Safe category class 'SLHighlightDisambiguationPillViewAccessibility' was not found!
+
+2026-12-11 06:54:58.036350-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:58.040496-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:58.040555-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:54:58.040581-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.352534-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.352673-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.352704-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.620388-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.620512-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:09.620543-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:10.247580-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:10.247658-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:10.247684-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:10.247709-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.210334-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.210594-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.210680-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.211160-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.211195-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+2026-12-11 06:55:26.211220-0500 [51184:2903655] [API] cannot add handler to 0 from 0 - dropping
+
+sandbox_extension_issue_file failed for /Red-Computing-Project/privacy.html: 2 (No such file or directory)
+
+2026-12-11 06:55:38.015912-0500 [51184:2903655] [open] unable to make sandbox extension: [2: No such file or directory]
