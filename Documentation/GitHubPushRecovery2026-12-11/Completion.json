@@ -1,0 +1,22 @@
+{
+  "sourceCommit": "390aa0268dfeba53d6af540bc1640885bfbcc293",
+  "verifiedRemoteMain": "390aa0268dfeba53d6af540bc1640885bfbcc293",
+  "verifiedBy": [
+    "git ls-remote",
+    "independent connected GitHub API ref lookup"
+  ],
+  "originalMorningCommit": "aeb550fefbbefe12c466e279da81558642220c1f",
+  "originalExistingMerge": "d5e668052ed255ba1d8bd823abb1dcfab23cffd8",
+  "exactMorningMessageUsed": true,
+  "originalWorkingFilesPreserved": 133,
+  "newFileDeletions": [],
+  "historyRewritten": false,
+  "forcePushUsed": false,
+  "contributorBranchesAndOtherRefsUnchanged": true,
+  "stashUnchanged": true,
+  "canonicalOrigin": "https://github.com/Caleb-Bevan-73/Red-Computing-Project.git",
+  "recoveryBackup": "/private/tmp/Red-Computing-GitHub-Recovery-20261211-204933",
+  "freshAppBuild": "PASS1.012seconds/errors[]; existing behavior/source not changed by recovery",
+  "originalFailureCause": "No original failing error log supplied; do not assert it. Actual repository rename redirect and local command-sandbox tracking restriction were resolved.",
+  "next": "Documentation-only completion receipt commit uses the same exact morning message; verify its remote tip matches local HEAD. This receipt identifies the code/source commit, avoiding self-referential hashes."
+}
