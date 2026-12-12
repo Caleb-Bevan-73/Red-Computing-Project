@@ -1,4 +1,6 @@
 // Selects comparison options through the native menu's real scrolling surface.
+// Drive comparison choices through the actual native menu surface.
+// A similarly named background element must not be mistaken for a visible menu option.
 
 import Foundation
 import XCTest
@@ -6,6 +8,7 @@ import XCUIAutomation
 
 @MainActor
 extension XCUIApplication {
+    // Choose an option from the actual comparison menu rather than a similarly named background element.
     func tapComparisonMenuOption(_ title: String, file: StaticString = #filePath, line: UInt = #line) {
         let option = buttons[title].firstMatch
         if option.waitForExistence(timeout: 1), option.isHittable {
@@ -56,6 +59,7 @@ extension XCUIApplication {
         recordMenuFailure(title, file: file, line: line)
     }
 
+    // Retain the current hierarchy and screenshot when the native menu choice cannot be completed.
     private func recordMenuFailure(_ title: String, file: StaticString, line: UInt) {
         let hierarchy = XCTAttachment(string: debugDescription)
         hierarchy.name = "Native comparison menu could not reveal " + title

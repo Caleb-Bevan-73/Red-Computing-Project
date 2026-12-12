@@ -1,4 +1,6 @@
 // Defines the portable build format and inert metadata retained for future re-export.
+// Represent the public build-transfer format and optional metadata it preserves.
+// A foreign namespace stays distinct from a locally recognized catalog reference.
 
 import Foundation
 
@@ -20,7 +22,9 @@ nonisolated enum BuildTransferError: LocalizedError {
 
 nonisolated struct PortableComponent: Codable, Equatable, Sendable, Identifiable {
     var fields: [String: TransferJSON]
+    // Category used to group this record and apply the appropriate presentation or matching rules.
     var category: String { fields["category"]?.string ?? "" }
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { category }
     var product: [String: TransferJSON]? { fields["product"]?.object }
     var namespace: String? { product?["namespace"]?.string }
@@ -33,7 +37,9 @@ nonisolated struct PortableComponent: Codable, Equatable, Sendable, Identifiable
 
 /// Only transport provenance/extensions live here, never another editable build.
 nonisolated struct TransferRetention: Codable, Equatable, Sendable {
+    // Optional root-level JSON fields retained without allowing them to replace known format controls.
     var rootFields: [String: TransferJSON] = [:]
+    // Ordered transferred component entries, including supported opaque optional data.
     var entries: [PortableComponent] = []
 }
 
@@ -41,6 +47,7 @@ nonisolated struct PortableBuild: Equatable, Sendable {
     static let format = "com.red-apps.red-computing.build"
     static let catalogNamespace = "com.red-apps.red-computing.catalog"
     let suggestedName: String
+    // Originating app version carried with a transferred or shared build.
     let sourceVersion: String
     let exportedAt: String
     let retention: TransferRetention
@@ -59,6 +66,8 @@ extension PartKind {
         }
     }
 
+    // Resolve a supported wire-format category to the local enum without interpreting arbitrary unfamiliar
+    // categories.
     nonisolated static func transferKind(_ id: String) -> PartKind? {
         allCases.first { $0.transferID == id }
     }

@@ -1,13 +1,23 @@
 // Presents GPU learning and catalog browsing without modifying the user's build workspace.
+// Present GPU study context, source information, and catalog reading destinations.
+// The content explains comparison evidence without turning an estimate into a measured result.
 
 import SwiftUI
 
 struct GPULearningView: View {
+    // Retain this observable presentation model across SwiftUI body evaluations.
     @State private var viewModel = GPULearningViewModel()
 
+    // Describe the interface for the current state; this property is not a one-time drawing command.
+    // SwiftUI reevaluates it when the dependencies read here change.
     var body: some View {
+        // Let content scroll through the available viewport instead of assuming it fits on one screen.
         ScrollView {
+            // Arrange these child views vertically; the declared alignment and spacing control their shared
+            // layout.
             VStack(alignment: .leading, spacing: 20) {
+                // Display native text; its value comes from this composition or the model values passed
+                // into it.
                 Text("Get to know GPU comparisons").font(.title.bold())
                 LinkedGuideText("Think of these charts as a starting point. Comparisons are rough estimates of what you might experience, can contain errors, and may differ from your own findings. Circles represent measured inputs, normalized in the relative index. Diamonds represent estimates. Neither promises a particular result on your PC.")
                 Text("Compare like with like").font(.headline)
@@ -32,16 +42,24 @@ struct GPULearningView: View {
                 LinkedGuideText("A laptop name does not imply desktop performance. Chip size, clocks, memory bandwidth, configured power and cooling all matter. The index uses the variant’s own available specifications, not a fixed laptop penalty. Some older mobile and professional GPUs need an adjacent-revision assumption (Maxwell to Maxwell 2.0, or GCN 1.0 to GCN 2.0). Those extra estimates are low confidence and have detailed provenance in the catalog. GPUs without enough information remain unrated.")
                 LinkedGuideText("Workstation cards can play games. Their professional value can come from certified drivers, larger memory, reliability and application-specific optimizations—not a guaranteed higher score in every task. Select CAD, Blender or Local AI to see the available workload-specific measurements. We neither lower gaming scores just because a card is professional nor boost professional scores just because it has a workstation label.")
                 if let url = URL(string: "https://www.nvidia.com/en-us/products/workstations/professional-laptops/") {
+                    // Delegate activation of this destination to the URL-opening environment; showing the
+                    // link alone does not fetch it.
                     Link("Professional GPU features and certifications", destination: url).frame(minHeight: 44, alignment: .leading)
                 }
                 Text("Explore the hardware").font(.headline)
                 LinkedGuideText("The catalog includes named variants from 2008 onward for AMD and NVIDIA, and from the first Arc generation for Intel. Some GPUs have no result in a particular test—that means we don’t have a comparable measurement, not that the GPU has no performance. Model-family medians combine tested configurations and aren’t measurements of every memory or power variant.")
                 LinkedGuideText("Desktop and Laptop filters cover consumer GPUs. Workstation includes both desktop and mobile professional GPUs; Laptop includes consumer laptop GPUs. Launch years can be approximate; entries with unknown years appear with the full year range. The catalog is not an exhaustive list of every partner board or laptop configuration.")
+                // Use the shared typed guide route so educational links follow the caller’s existing
+                // navigation context.
                 GuideLink(destination: .gpuCatalog) { Label("Browse the GPU catalog", systemImage: "list.bullet") }
+                    // Apply the chosen control appearance while the enclosing button or link retains its
+                    // action.
                     .buttonStyle(.bordered)
                 Text("Explore the tests and sources").font(.headline)
                 LinkedGuideText("Open a test below to see how it was run. Different systems and software versions stay in separate tests so you can make a fairer comparison. Blender and local AI currently have a small measured sample; older and mobile hardware coverage varies.")
                 if let error = viewModel.loadError { Text(error).foregroundStyle(WorkshopTheme.secondaryText) }
+                // Build repeated child views from these values; the supplied identity lets SwiftUI
+                // associate each child with its data.
                 ForEach(viewModel.studies) { study in
                     DisclosureGroup(study.displayTitle) { GPUStudySourceView(study: study) }
                 }
@@ -55,33 +73,55 @@ struct GPULearningView: View {
                 DisclosureGroup("Data source and license notices") {
                     Text(viewModel.sourceNotice)
                         .font(.caption).textSelection(.enabled)
+                        // Preserve the full vertical text measurement while still allowing horizontal
+                        // wrapping.
                         .fixedSize(horizontal: false, vertical: true)
                 }
 
             }
+            // Inset this view at this point in the modifier chain; modifier order affects the resulting
+            // layout.
             .padding(24)
+            // Apply the declared size and alignment constraints at this point in the view’s modifier chain.
             .frame(maxWidth: 850, alignment: .leading)
             .frame(maxWidth: .infinity)
         }
+        // Set the title exposed by the surrounding navigation container.
         .navigationTitle("Learn about GPUs")
     }
 }
 
 struct GPULearnCatalogView: View {
+    // Retain this observable presentation model across SwiftUI body evaluations.
     @State private var viewModel = GPUComparisonViewModel()
 
+    // Describe the interface for the current state; this property is not a one-time drawing command.
+    // SwiftUI reevaluates it when the dependencies read here change.
     var body: some View {
+        // Create bindings to properties of the existing observable reference without creating another model
+        // instance.
         @Bindable var viewModel = viewModel
+        // Let content scroll through the available viewport instead of assuming it fits on one screen.
         ScrollView {
+            // Arrange these child views vertically; the declared alignment and spacing control their shared
+            // layout.
             VStack(alignment: .leading, spacing: 16) {
+                // Display native text; its value comes from this composition or the model values passed
+                // into it.
                 Text("Explore GPU names, specifications, and available tests. Select an entry to learn more.")
+                // Bind editable text to its source of truth so typing updates the owning presentation
+                // state.
                 TextField("Search GPUs", text: $viewModel.query).textFieldStyle(.roundedBorder)
                 GPUSelectionDetailView(viewModel: viewModel)
                 GPUCatalogListView(viewModel: viewModel)
             }
+            // Inset this view at this point in the modifier chain; modifier order affects the resulting
+            // layout.
             .padding(24)
         }
+        // Set the title exposed by the surrounding navigation container.
         .navigationTitle("GPU catalog")
+        // Synchronize when this view appears; appearance can happen more than once during navigation.
         .onAppear {
             viewModel.showLaptop = true
             viewModel.showWorkstation = true

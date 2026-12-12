@@ -1,0 +1,24 @@
+{
+  "files": 114,
+  "SwiftFilesWithIdenticalNonCommentTokenStreams": 106,
+  "PythonFilesWithIdenticalSyntaxTrees": 8,
+  "wholeLineCommentInsertionsOnly": true,
+  "commentLinesAdded": 4077,
+  "sourceParseErrors": 0,
+  "nonCodeAppResourcesChecked": 27,
+  "resourceMismatches": [],
+  "rawBuildWarnings": {
+    "AppBuild": [
+      "2026-12-11 12:03:31.098 appintentsmetadataprocessor[79608:3277622] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+    ],
+    "UnitBuild": [
+      "2026-12-11 12:02:43.650 appintentsmetadataprocessor[79450:3276128] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+      "2026-12-11 12:02:41.704 appintentsmetadataprocessor[79434:3276038] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+    ],
+    "UIBuild": [
+      "2026-12-11 12:02:58.614 appintentsmetadataprocessor[79538:3276825] warning: Metadata extraction skipped, no AppIntents.framework dependency found",
+      "2026-12-11 12:02:41.704 appintentsmetadataprocessor[79434:3276038] warning: Metadata extraction skipped, no AppIntents.framework dependency found"
+    ]
+  },
+  "sourceLocationNote": "Existing UI helper #filePath/#line diagnostics naturally refer to updated source lines; no production source-location expressions found."
+}

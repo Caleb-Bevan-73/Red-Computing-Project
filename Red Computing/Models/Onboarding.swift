@@ -1,4 +1,6 @@
 // Defines introduction preferences and milestones for guidance through the real build editor.
+// Describe introduction pages, lesson steps, and progress values independently of views.
+// The view model decides when these values should produce a presentation.
 
 import Foundation
 
@@ -7,7 +9,9 @@ nonisolated enum OnboardingPresentation: String { case welcome, tour, chooseDraf
 nonisolated enum IntroductionDisposition: String, Codable { case unseen, offered, skipped, viewed, returning }
 nonisolated enum BuildLesson: String, Codable, CaseIterable, Identifiable {
     case select, inspect, understand, save
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { rawValue }
+    // Text used as the visible title or control label for this value.
     var title: String {
         switch self {
         case .select: String(localized: "Choose a component")
@@ -24,6 +28,8 @@ nonisolated enum BuildLesson: String, Codable, CaseIterable, Identifiable {
         case .save: String(localized: "Use the normal Save controls below. Draft changes and named snapshots are separate. A partial build is fine. Guidance finishes only when a named snapshot is successfully kept on this device.")
         }
     }
+    // Return the lesson steps applicable to the current component categories instead of assuming every
+    // category exists.
     static func available(catalog: [Part]) -> [Self] {
         let kinds = Set(catalog.map(\.kind))
         // Keep the declared lesson order while omitting steps the catalog cannot
@@ -41,6 +47,7 @@ nonisolated enum BuildLesson: String, Codable, CaseIterable, Identifiable {
 nonisolated struct OnboardingProgress: Codable, Equatable {
     // Content revision is independent of app/product versions. Existing dispositions survive updates.
     var contentVersion = 1
+    // Recorded introduction disposition, separate from whether any build data exists.
     var introduction: IntroductionDisposition = .unseen
     var lesson: BuildLesson?
     // Last successfully guided snapshot; a nonnil lesson represents unfinished current guidance.
@@ -48,15 +55,20 @@ nonisolated struct OnboardingProgress: Codable, Equatable {
 }
 
 nonisolated struct OnboardingVideo {
+    // Resource reference supplied by the model rather than a URL guessed by a view.
     let resource: String
+    // Width-to-height ratio used to reserve the media presentation area.
     let aspectRatio: Double
 }
 
 nonisolated struct OnboardingPage: Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Text used as the visible title or control label for this value.
     let title: String
     let text: String
     let image: String
+    // Human-readable alternative text for the onboarding image.
     let imageDescription: String
     var video: OnboardingVideo?
 

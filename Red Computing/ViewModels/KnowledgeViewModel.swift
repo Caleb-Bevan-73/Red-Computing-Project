@@ -1,25 +1,38 @@
 // Prepares the searchable learning library and its article selection state.
+// Prepare article search results, topic groups, filter facets, and result counts.
+// The original library remains intact while the current query and criteria produce visible results.
 
 import Foundation
 import Observation
 
+// Observation makes properties read by a view participate in its automatic UI updates.
 @MainActor
 @Observable
 final class KnowledgeViewModel {
+    // User-entered search text, kept separate from the prepared records and active filter criteria.
     var query = "" { didSet { applySearch() } }
+    // Shared filter presentation state used by both active summaries and editing controls.
     let filters = FilterViewModel()
+    // Number matching text before the remaining filter criteria narrow the visible list.
     private(set) var textMatchCount = 0
     private(set) var articles: [GuideArticle] = []
     private(set) var libraryIsEmpty = true
     private(set) var totalCount = 0
     private(set) var topics: [GuideTopic] = []
     var isSearching: Bool { !query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || filters.activeCount > 0 }
+    // Implementation dependency or cache excluded from Observation-driven view invalidation.
     @ObservationIgnored private var library: [GuideArticle]
+    // Locale used by this presentation or matching operation; raw record identifiers are not localized.
     @ObservationIgnored private var locale: Locale
+    // Prepared search records, kept aligned with their original domain values.
     @ObservationIgnored private var records: [SearchRecord<GuideArticle>] = []
 
+    // Retain the supplied library and locale, connect filter changes, and prepare the initial search
+    // records.
     convenience init() { self.init(library: GuideArticle.library) }
 
+    // Retain the supplied library and locale, connect filter changes, and prepare the initial search
+    // records.
     init(library: [GuideArticle], locale: Locale = .current) {
         self.library = library
         self.locale = Locale(identifier: locale.identifier)
@@ -27,18 +40,24 @@ final class KnowledgeViewModel {
         prepare()
     }
 
+    // Replace the content source and rebuild derived search/topic data without inventing new article
+    // identities.
     func replaceLibrary(_ library: [GuideArticle]) {
         guard self.library != library else { return }
         self.library = library
         prepare()
     }
 
+    // Reprepare locale-dependent lookup data when locale changes rather than rewriting displayed article
+    // text.
     func updateLocale(_ locale: Locale) {
         guard self.locale.identifier != locale.identifier else { return }
         self.locale = Locale(identifier: locale.identifier)
         prepare()
     }
 
+    // Normalize searchable fields and derive filter choices from the original library before applying the
+    // query.
     private func prepare() {
         // Rebuild normalized documents when library or locale changes, not for each
         // keystroke. Derive category choices from the whole library before applying search.
@@ -49,6 +68,8 @@ final class KnowledgeViewModel {
         applySearch()
     }
 
+    // Update text-match counts, filtered articles, and visible topic groups from the retained source
+    // library.
     private func applySearch() {
         let matches = LocalSearch.results(records, query: SearchQuery(query, locale: locale))
         // Keep the text-only count distinct from filtered results so the view can

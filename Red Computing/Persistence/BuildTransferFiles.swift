@@ -1,4 +1,6 @@
 // Coordinates bounded imports and temporary export files for the system sharing interfaces.
+// Read security-scoped imports and prepare temporary editable-build attachments.
+// The codec validates document contents; this service handles file access and attachment lifetime concerns.
 
 import Foundation
 import CoreTransferable
@@ -22,6 +24,8 @@ nonisolated struct BuildTransferAttachment: Transferable, Sendable {
 actor BuildTransferFiles {
     static let shared = BuildTransferFiles()
 
+    // Access the incoming file's permitted scope, enforce size limits, and return validated portable build
+    // data.
     func read(_ url: URL) throws -> PortableBuild {
         guard url.isFileURL else { throw BuildTransferError.unavailable }
         // Balance access only if the URL granted a security scope. An app-owned local
@@ -47,6 +51,8 @@ actor BuildTransferFiles {
         return try BuildTransferCodec.decode(result.get())
     }
 
+    // Encode the frozen configuration into a temporary editable-build attachment for an explicit share
+    // action.
     func prepare(configuration: BuildConfiguration, title: String, sourceVersion: String, date: Date,
                  names: [String: String]) throws -> BuildTransferAttachment {
         let data = try BuildTransferCodec.data(configuration: configuration, title: title,
@@ -68,6 +74,7 @@ actor BuildTransferFiles {
         return BuildTransferAttachment(url: url)
     }
 
+    // Create a usable attachment filename from the export title without making the title a directory path.
     nonisolated static func filename(_ title: String) -> String {
         let allowed = CharacterSet.alphanumerics.union(CharacterSet(charactersIn: "-_ "))
         // The display title is not a path. Restrict the filename to a small character

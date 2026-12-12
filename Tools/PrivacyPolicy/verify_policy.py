@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Compare approved English policy, bundled content, and optional live/built copies.
 
 Run from the project root after any owner-approved policy revision. This is an
@@ -11,7 +13,10 @@ import json
 from pathlib import Path
 
 
+# Collect ordered policy headings, paragraphs, and metadata from HTML for comparison with approved
+# structured content.
 class PolicyHTML(HTMLParser):
+    # Start a fresh HTML extraction state for one policy document.
     def __init__(self):
         super().__init__()
         self.in_section = False
@@ -21,6 +26,7 @@ class PolicyHTML(HTMLParser):
         self.metadata = ""
         self.in_metadata = False
 
+    # Track the current HTML element so only the intended visible policy content is collected.
     def handle_starttag(self, tag, attrs):
         if tag == "section":
             self.in_section = True
@@ -31,12 +37,14 @@ class PolicyHTML(HTMLParser):
         if tag == "h1" or self.in_section and tag in ("h2", "p"):
             self.tag, self.value = tag, ""
 
+    # Accumulate text from the policy elements currently being tracked.
     def handle_data(self, data):
         if self.tag:
             self.value += data
         if self.in_metadata:
             self.metadata += data
 
+    # Finish the current extracted element and retain its ordered text for later comparison.
     def handle_endtag(self, tag):
         if tag == self.tag:
             self.nodes.append((tag, self.value))
@@ -47,15 +55,19 @@ class PolicyHTML(HTMLParser):
             self.in_metadata = False
 
 
+# Stop validation with a specific message when an approval or consistency condition is not satisfied.
 def require(condition, message):
     if not condition:
         raise SystemExit("FAIL: " + message)
 
 
+# Hash the exact bytes so legal-text differences cannot be hidden by an equal filename.
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# Compare authoritative source, bundled policy, and explicitly supplied live/built copies without publishing
+# or rewriting them.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--built-app", type=Path)

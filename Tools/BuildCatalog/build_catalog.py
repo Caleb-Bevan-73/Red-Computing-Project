@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Generate offline build parts from the unchanged comparison snapshots.
 
 The original GPU source must match the hash already recorded in GPUDataNotice.
@@ -28,6 +30,7 @@ GPU_BUS_ALIASES = {
 }
 
 
+# Read the bundled CPU or GPU snapshot through an explicit read-only SQLite connection.
 def read_database(kind):
     path = ROOT / 'Red Computing/Models' / f'{kind}Data.sqlite'
     with sqlite3.connect(f'file:{path}?mode=ro', uri=True) as db:
@@ -35,6 +38,8 @@ def read_database(kind):
         return [dict(r) for r in db.execute(f'SELECT * FROM {kind.lower()} ORDER BY vendor, name, id')]
 
 
+# Return the reason a CPU is excluded from installable build parts; None means this exclusion rule permits
+# it.
 def cpu_exclusion(r):
     if r['category'] not in ('desktop', 'workstation'):
         return 'Laptop processor; not a desktop build component.'
@@ -43,6 +48,8 @@ def cpu_exclusion(r):
     return None
 
 
+# Normalize a documented socket and apply only the explicitly listed platform supplements before deriving
+# memory choices.
 def cpu_platform(r):
     # The source sometimes omits row-spanned sockets. Limit supplements to the
     # manufacturer-documented modern platforms; do not guess older missing facts.
@@ -61,6 +68,8 @@ def cpu_platform(r):
     return socket, memory
 
 
+# Reject mobile, aggregate, integrated, or unsupported installation records; unreviewed interfaces stop
+# generation.
 def gpu_exclusion(r, raw):
     if r['mobile'] or r['category'] == 'laptop':
         return 'Laptop/mobile hardware; not a desktop add-in card.'
@@ -77,10 +86,13 @@ def gpu_exclusion(r, raw):
     return None
 
 
+# Construct the common product dictionary while keeping category-specific specification fields explicit.
 def product(id, name, kind, detail, technology, resource, **specs):
     return dict(id=id, name=name, kind=kind, detail=detail, technology=technology, resource=resource, **specs)
 
 
+# Assemble the explicitly maintained motherboard, memory, storage, and PSU records alongside their source
+# evidence.
 def curated_products():
     result = []
     boards = [
@@ -131,6 +143,8 @@ def curated_products():
     return result
 
 
+# Join eligible snapshot records with curated parts, preserving legacy IDs and recording
+# provenance/exclusions.
 def build(gpu_source):
     raw_bytes = gpu_source.read_bytes()
     if hashlib.sha256(raw_bytes).hexdigest() != GPU_HASH:
@@ -175,6 +189,7 @@ def build(gpu_source):
     products += curated_products()
     if len({r['id'] for r in products}) != len(products):
         raise ValueError('Duplicate build product identity')
+    # Track exact source bytes with a digest; a familiar filename alone does not establish provenance.
     snapshot = dict(version=1, legacyLinks={v: k for k, v in LEGACY.items()}, products=products,
         excludedCPU=excluded_cpu, excludedGPU=excluded_gpu,
         sourceHashes={name: hashlib.sha256((ROOT / 'Red Computing/Models' / name).read_bytes()).hexdigest()

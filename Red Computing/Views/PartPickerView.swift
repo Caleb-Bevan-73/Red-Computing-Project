@@ -1,12 +1,18 @@
 // Connects a component category to candidate browsing and workspace-validated selection.
+// Show quick product choices and a route to the complete category browser.
+// Both routes use the same build selection state and prepared compatibility rules.
 
 import SwiftUI
 
 struct PartPickerView: View {
+    // Typed category that selects the applicable component or presentation path.
     let kind: PartKind
+    // Presentation model supplying this view with prepared state and user-action methods.
     let viewModel: MyBuildsViewModel
     let onBrowse: (PartKind) -> Void
+    // Retain search as local state for this view identity instead of recreating it in body.
     @State private var search: ComponentSearchViewModel
+    // Two-way access to the caller-owned is browsing value; edits flow back through this binding.
     @Binding private var isBrowsing: Bool
 
     init(kind: PartKind, viewModel: MyBuildsViewModel, isBrowsing: Binding<Bool>, onBrowse: @escaping (PartKind) -> Void = { _ in }) {
@@ -19,15 +25,29 @@ struct PartPickerView: View {
         _search = State(initialValue: ComponentSearchViewModel(kind: kind, workspace: viewModel, prepareImmediately: false))
     }
 
+    // Describe the interface for the current state; this property is not a one-time drawing command.
+    // SwiftUI reevaluates it when the dependencies read here change.
     var body: some View {
+        // Arrange these child views vertically; the declared alignment and spacing control their shared
+        // layout.
         VStack(alignment: .leading, spacing: 8) {
+            // Display native text; its value comes from this composition or the model values passed into
+            // it.
             Text(kind.title).font(.headline)
                 .accessibilityAddTraits(.isHeader)
             if let unavailable = viewModel.unavailableSelection(for: kind) {
+                // Supply readable text and a symbol together; the surrounding label style controls their
+                // presentation.
                 Label("Unavailable selection: \(unavailable). Replace or remove it explicitly.", systemImage: "exclamationmark.triangle")
                     .font(.subheadline)
+                // Keep the activation closure separate from the label: constructing the view does not run
+                // the action.
                 Button("Remove unavailable \(kind.title)") { viewModel.select("", for: kind) }
+                    // Apply the chosen control appearance while the enclosing button or link retains its
+                    // action.
                     .buttonStyle(WorkshopButtonStyle())
+                    // Prevent activation when the supplied condition is true while keeping the control
+                    // visible.
                     .disabled(!viewModel.canEdit)
             }
             Menu {
@@ -50,10 +70,14 @@ struct PartPickerView: View {
                 Label(viewModel.selectionLabel(for: kind),
                       systemImage: "chevron.up.chevron.down")
                     .multilineTextAlignment(.leading)
+                    // Preserve the full vertical text measurement while still allowing horizontal wrapping.
                     .fixedSize(horizontal: false, vertical: true)
+                    // Apply the declared size and alignment constraints at this point in the view’s
+                    // modifier chain.
                     .frame(minWidth: 44, minHeight: 44, alignment: .leading)
                     .contentShape(Rectangle())
             }
+            // Supply an explicit human-readable name for assistive technologies.
             .accessibilityLabel(viewModel.selectionLabel(for: kind))
             .disabled(!viewModel.canEdit)
             .accessibilityValue("\(kind.title), \(viewModel.option(for: viewModel.configuration[kind], kind: kind)?.status.rawValue ?? (viewModel.unavailableSelection(for: kind) == nil ? "No selection" : "Unavailable selection"))")
@@ -71,6 +95,7 @@ struct PartPickerView: View {
                     .contentShape(Rectangle())
             }
         }
+        // Describe how a destination is rendered within the current navigation hierarchy.
         .navigationDestination(isPresented: $isBrowsing) {
             PartSelectionView(search: search).onAppear { onBrowse(kind) }
         }

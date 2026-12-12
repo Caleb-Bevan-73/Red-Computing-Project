@@ -1,4 +1,6 @@
 // Exercises build sharing and import flows through the app's visible controls.
+// Reading these checks: BuildSharingUITests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import XCTest
 import XCUIAutomation
@@ -9,22 +11,33 @@ final class BuildSharingUITests: XCTestCase {
     private var usesDisposableDevice = false
     private var files: [URL] = []
 
+    // Require the disposable-device test environment and prepare this case’s isolated launch configuration.
     override func setUpWithError() throws {
         continueAfterFailure = false
         let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
         try XCTSkipUnless(device.contains("Red Computing Accessibility "), "Disposable simulators only.")
         usesDisposableDevice = true
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
+    // Release the test process and restore the native state specified by this suite after an approved
+    // disposable run.
     override func tearDownWithError() throws {
         guard usesDisposableDevice else { return }
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         for url in files { try? FileManager.default.removeItem(at: url) }
     }
 
+    // Use the helper’s bounded native scrolling and exposure checks before the caller interacts with this
+    // target.
     private func reveal(_ element: XCUIElement) {
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(element.waitForExistence(timeout: 8))
         for _ in 0..<14 {
             let viewport = app.scrollViews.firstMatch.frame
@@ -49,6 +62,7 @@ final class BuildSharingUITests: XCTestCase {
         XCTFail("The control could not be fully exposed: \(element.label)")
     }
 
+    // Keep actual native screenshot evidence with the test result so a later failure can be inspected.
     private func capture(_ name: String) {
         let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         attachment.name = name
@@ -56,15 +70,24 @@ final class BuildSharingUITests: XCTestCase {
         add(attachment)
     }
 
+    // Choose an editor section through the real jump menu instead of directly setting a hidden scroll
+    // offset.
     private func jump(to section: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let menu = app.buttons["buildSectionJump"]
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(menu.wait(for: \.isHittable, toEqual: true, timeout: 5))
         menu.tap()
         let destination = app.buttons[section].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(destination.waitForExistence(timeout: 5))
         destination.tap()
     }
 
+    // Dismiss the system-owned share surface through the suite’s native dismissal workflow.
     private func dismissNativeShareSheet(_ name: String) {
         let activity = app.otherElements["ActivityListView"].firstMatch
         // A cold iPad system share service took about 12 seconds to expose
@@ -80,6 +103,8 @@ final class BuildSharingUITests: XCTestCase {
             // Keep the entire drag on its native header/card so the containing
             // Share Build task cannot receive an app-wide dismissal gesture.
             let header = popover.navigationBars.firstMatch
+            // Wait for the expected native element before interacting, so transition timing is not mistaken
+            // for readiness.
             XCTAssertTrue(header.waitForExistence(timeout: 5))
             let start = header.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.25))
             let end = popover.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95))
@@ -88,7 +113,11 @@ final class BuildSharingUITests: XCTestCase {
         } else if let dismissRegion = dismissRegions.allElementsBoundByIndex.first(where: { $0.isHittable }) {
             dismissActivityPopover(using: dismissRegion)
         } else {
+            // Look up an element in the accessibility tree; a query alone does not prove that it exists or
+            // is tappable.
             let close = app.buttons["Close"].firstMatch
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(close.wait(for: \.isHittable, toEqual: true, timeout: 5))
             close.tap()
         }
@@ -107,8 +136,11 @@ final class BuildSharingUITests: XCTestCase {
                       "Canceling system sharing must preserve the Share Build task")
     }
 
+    // Dismiss the iPad system activity popover using the existing native dismissal strategy.
     private func dismissActivityPopover(using region: XCUIElement) {
         let popover = app.popovers.containing(.other, identifier: "ActivityListView").firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(popover.waitForExistence(timeout: 5))
         let screen = app.frame
         let bounds = region.frame.intersection(screen)
@@ -133,6 +165,8 @@ final class BuildSharingUITests: XCTestCase {
     private func selectCPU() {
         // Use the same logical section access a person can use at large text.
         jump(to: "Components")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
@@ -149,17 +183,25 @@ final class BuildSharingUITests: XCTestCase {
             ],
             "optionalFutureField": ["retain": true]
         ]
+        // Give this fixture a fresh identity instead of depending on an existing persisted record.
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("redbuild")
         try JSONSerialization.data(withJSONObject: object).write(to: url)
         files.append(url)
         return url
     }
 
+    // Verify the scenario: empty Sharing And File Picker Cancellation.
     func testEmptySharingAndFilePickerCancellation() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let share = app.buttons["Share Current Configuration"]
         reveal(share)
         share.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.staticTexts["Choose a component first"].waitForExistence(timeout: 5))
         app.navigationBars.buttons["Done"].tap()
         let importer = app.buttons["Import Build"]
@@ -190,18 +232,27 @@ final class BuildSharingUITests: XCTestCase {
         }
         XCTAssertTrue(share.waitForExistence(timeout: 5))
         reveal(importer)
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(importer.isHittable)
         XCTAssertFalse(app.buttons["confirmBuildImport"].exists)
     }
 
+    // Verify the scenario: current Summary Copy And Native Share Sheets.
     func testCurrentSummaryCopyAndNativeShareSheets() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         selectCPU()
         jump(to: "Saved Builds")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let share = app.buttons["Share Current Configuration"]
         reveal(share)
         share.tap()
         let summary = app.staticTexts["shareSummaryPreview"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(summary.waitForExistence(timeout: 5))
         XCTAssertTrue(summary.label.contains("Ryzen 5 7600"))
         XCTAssertTrue(summary.label.contains("Not selected"))
@@ -226,14 +277,21 @@ final class BuildSharingUITests: XCTestCase {
         XCTAssertTrue(selected.exists)
     }
 
+    // Verify the scenario: incoming Cold Warm Confirm Cancel And Process Relaunch.
     func testIncomingColdWarmConfirmCancelAndProcessRelaunch() throws {
         let url = try fixture()
         app.open(url)
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let confirm = app.buttons["confirmBuildImport"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(confirm.waitForExistence(timeout: 10))
         XCTAssertTrue(app.staticTexts["importSummaryPreview"].label.contains("Unsupported category: cooling"))
         capture("Incoming build preview before confirmation")
         app.buttons["Cancel"].firstMatch.tap()
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         selectCPU()
         app.open(url)
@@ -271,6 +329,7 @@ final class BuildSharingUITests: XCTestCase {
         let selected = app.buttons["Ryzen 5 7600"].firstMatch
         reveal(selected)
         XCTAssertTrue(selected.exists)
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         app.launch()
         reveal(saved)
@@ -287,13 +346,20 @@ final class BuildSharingUITests: XCTestCase {
         XCTAssertTrue(retained.exists)
     }
 
+    // Verify the scenario: open Imported Build From Another Tab Protects Draft.
     func testOpenImportedBuildFromAnotherTabProtectsDraft() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         selectCPU()
         jump(to: "Components")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let browse = app.buttons["Browse CPU options and compatibility"]
         reveal(browse)
         browse.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Processor"].waitForExistence(timeout: 5))
         app.buttons["Compare"].firstMatch.tap()
         app.open(try fixture())
@@ -312,6 +378,8 @@ final class BuildSharingUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["My Builds"].waitForExistence(timeout: 5),
                       "Explicit Open Imported Build must reveal the editor, not a retained component browser")
         XCTAssertFalse(app.navigationBars["Processor"].exists)
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(app.buttons["buildSectionJump"].isHittable)
         let selected = app.buttons["Ryzen 5 7600"].firstMatch
         reveal(selected)
@@ -319,25 +387,39 @@ final class BuildSharingUITests: XCTestCase {
         capture("Open imported build reveals editor and protects dirty draft from another tab")
     }
 
+    // Verify the scenario: unsupported Incoming File Does Not Change Workspace.
     func testUnsupportedIncomingFileDoesNotChangeWorkspace() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         selectCPU()
         let url = try fixture(version: 999)
         app.open(url)
         let message = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "newer format")).firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(message.waitForExistence(timeout: 8))
         XCTAssertFalse(app.buttons["confirmBuildImport"].exists)
         app.buttons["Dismiss Message"].tap()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let selected = app.buttons["Ryzen 5 7600"].firstMatch
         reveal(selected)
         XCTAssertTrue(selected.exists)
     }
 
+    // Verify the scenario: largest Text Share And Import Preview.
     func testLargestTextShareAndImportPreview() throws {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         selectCPU()
         jump(to: "Saved Builds")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let share = app.buttons["Share Current Configuration"]
         reveal(share)
         share.tap()

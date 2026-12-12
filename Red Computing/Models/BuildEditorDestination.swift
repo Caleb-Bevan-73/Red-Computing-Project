@@ -1,4 +1,6 @@
 // Defines mutually exclusive editor destinations so competing sheets cannot open together.
+// Represent destinations within the build editor without storing view instances.
+// Clearing the editor path returns to its root while the workspace keeps its current data.
 
 /// Presentation destinations that can cover the editor when guidance is requested.
 /// Clearing these routes changes navigation only, never component or saved-build data.
@@ -22,5 +24,6 @@ nonisolated struct BuildEditorNavigation {
         }
     }
 
+    // Clear pushed editor destinations; the caller's existing workspace remains the source of build data.
     mutating func returnToEditor() { destinations.removeAll() }
 }

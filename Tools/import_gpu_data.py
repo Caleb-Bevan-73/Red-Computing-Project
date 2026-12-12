@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Rebuild bundled GPU data from pinned catalog and attributed benchmark sources.
 
 Usage: python3 Tools/import_gpu_data.py --cache /tmp/red-gpu-import
@@ -29,13 +31,16 @@ SPEC = 'https://www.spec.org/gwpg/gpc.data/viewperf15/summary.html'
 NOTEBOOK = 'https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html'
 
 
+# Collect source HTML table cells for the explicit parsing rules used by this importer.
 class Tables(HTMLParser):
+    # Initialize per-document table extraction state before the HTML parser receives input.
     # Collect table cells as plain text; source-specific interpretation happens
     # later so this parser does not guess which column represents a GPU score.
     def __init__(self):
         super().__init__()
         self.tables, self.table, self.row, self.cell = [], None, None, None
 
+    # Track table and cell boundaries encountered in the cached or downloaded source HTML.
     def handle_starttag(self, tag, attrs):
         if tag == 'table':
             self.table = []
@@ -47,10 +52,12 @@ class Tables(HTMLParser):
             if tag == 'br' and self.cell is not None:
                 self.cell += ' / '
 
+    # Retain text belonging to the current source table cell.
     def handle_data(self, data):
         if self.cell is not None:
             self.cell += data
 
+    # Finalize accumulated table/cell text at the corresponding closing tag.
     def handle_endtag(self, tag):
         if tag in ('td', 'th') and self.cell is not None:
             if self.row is not None:
@@ -65,6 +72,7 @@ class Tables(HTMLParser):
             self.table = None
 
 
+# Normalize a source name into the importer’s explicit matching representation.
 def key(name):
     # Only typography/vendor prefixes are normalized. Variant suffixes survive.
     name = re.sub(r'^(Nvidia |AMD |Intel )', '', name, flags=re.I)
@@ -72,6 +80,8 @@ def key(name):
     return re.sub(r'\s+', '', name).casefold()
 
 
+# Coordinate the maintenance import, estimates, notices, and final database artifact from explicit
+# command-line arguments.
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--cache', type=Path, default=Path('/tmp/red-gpu-import'))
@@ -79,6 +89,8 @@ def main():
     args.cache.mkdir(parents=True, exist_ok=True)
     provenance = []
 
+    # Use the maintenance cache or fetch the requested public source; this network helper is never part of
+    # app runtime.
     def fetch(name, url):
         # Reuse cached bytes and record their hashes for provenance. Published
         # benchmark pages can change even when their URLs remain the same.
@@ -90,6 +102,7 @@ def main():
         provenance.append({'file': name, 'url': url, 'sha256': hashlib.sha256(raw).hexdigest()})
         return raw.decode()
 
+    # Parse source HTML into the table representation used by the importer’s supported extraction rules.
     def tables(name, url):
         p = Tables()
         p.feed(fetch(name, url))
@@ -170,6 +183,7 @@ def main():
     by_key = {key(g['name']): g for g in catalog}
     failures = []
 
+    # Resolve a supported source label to its catalog record using the importer’s declared matching policy.
     def resolve(name):
         # Match explicit aliases and normalized names only. Unresolved identities
         # accumulate for the final failure instead of borrowing a similar GPU's score.
@@ -183,10 +197,13 @@ def main():
 
     studies, measurements = [], []
 
+    # Append the study metadata that explains a distinct benchmark context.
     def study(id, mode, title, unit, source, notes, resolutions, configurations, date):
         studies.append(dict(id=id, mode=mode, title=title, unit=unit, sourceURL=source,
                             notes=notes, resolutions=resolutions, configurations=configurations, published=date))
 
+    # Append one measurement with its product/study identity and the conditions needed to interpret the
+    # score.
     def measure(study_id, name, value, resolution='', configuration='Standard', context='', low=None, source=None):
         # Pre-Arc Intel and CPU-specific integrated AMD measurements are outside
         # this discrete-GPU benchmark import. Do not alias different APUs together.

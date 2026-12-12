@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Build the bundled relational CPU snapshot from cached public HTML (no app networking).
 Requires beautifulsoup4 for this maintenance script only. Usage:
   python3 build_cpu_data.py --sources /path/to/cached/html --output 'Red Computing/Models/CPUData.sqlite'
@@ -24,10 +26,14 @@ WIKI_PAGES = [
 DATE = "2026-12-10"
 
 
+# Normalize extracted page text before interpreting a table field; the HTML itself is not bundled as article
+# prose.
 def clean(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Expand row and column spans so every logical cell can be resolved without treating a missing cell as
+# numeric zero.
 def table_grid(table):
     """Expand row/column spans without interpreting missing values as zeros."""
     rows = []
@@ -68,6 +74,8 @@ def table_grid(table):
     return rows
 
 
+# Extract a supported numeric value from source text while keeping unavailable information distinct from
+# zero.
 def number(text):
     # A range is not an exact specification; preserve it as text elsewhere.
     text = text.strip()
@@ -77,15 +85,18 @@ def number(text):
     return float(m[1]) if m else None
 
 
+# Interpret the source core/thread-count representation through the importer’s explicit parsing rules.
 def counts(text):
     m = re.fullmatch(r"(\d+)(?:\s*\((\d+)\))?", text.strip())
     return (int(m[1]), int(m[2]) if m[2] else None) if m else (None, None)
 
 
+# Build a deterministic identifier component from normalized source text.
 def slug(text):
     return re.sub("[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+# Normalize a matching key without replacing the original readable catalog name.
 def norm(text):
     text = (
         re.sub(r"\s*\(\$.*", "", text)
@@ -98,7 +109,11 @@ def norm(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
+# Read cached catalog tables into typed record dictionaries, retaining source revision and identity
+# information.
 def read_catalog(folder):
+    # Prepare an ID lookup once before processing individual products, keeping identity separate from list
+    # position.
     records = {}
     sources = []
     skipped = Counter()
@@ -134,6 +149,7 @@ def read_catalog(folder):
                 for i in range(width)
             ]
 
+            # Resolve a supported column label within the table currently being interpreted.
             def column(regex):
                 return next(
                     (i for i, h in enumerate(hs) if re.search(regex, h, re.I)), None
@@ -206,6 +222,7 @@ def read_catalog(folder):
                     if dm and int(dm[1]) > 10:
                         continue
 
+                # Read the selected source cell through this table’s column mapping.
                 def value(i):
                     return row[i] if i is not None and i < len(row) else ""
 
@@ -356,6 +373,8 @@ def read_catalog(folder):
     )
 
 
+# Parse cached study evidence separately from the hardware catalog so workload provenance stays attached to
+# measurements.
 def read_studies(folder, catalog):
     lookup = {}
     for r in catalog:
@@ -468,6 +487,8 @@ def read_studies(folder, catalog):
     return studies, measurements, unmatched
 
 
+# Fill only eligible gaps using the documented matching and anchor rules, marking every generated result as
+# estimated.
 def interpolate(catalog, studies, measurements):
     byid = {r["id"]: r for r in catalog}
     est = []
@@ -477,6 +498,7 @@ def interpolate(catalog, studies, measurements):
         measured = [m for m in measurements if m["studyID"] == study["id"]]
         measuredids = {m["cpuID"] for m in measured}
 
+        # Read the supported frequency coordinate used by this study’s interpolation rule.
         def feature(r):
             if not r["cores"] or not r["threads"] or not r["cache"]:
                 return None
@@ -484,6 +506,7 @@ def interpolate(catalog, studies, measurements):
             # Use one recorded clock coordinate, without inventing cross-core scaling.
             return r["baseGHz"] if study["kind"] == "multi" else r["boostGHz"]
 
+        # Build the peer-group key so unrelated CPU configurations do not become interpolation anchors.
         # Mirror CPURecord.matchesInterpolationConfiguration in the app loader.
         # The loader independently rejects estimates that violate this peer grouping.
         def group(r):
@@ -550,6 +573,8 @@ def interpolate(catalog, studies, measurements):
     return est
 
 
+# Parse explicit input/output arguments, prepare the snapshot, and write the maintenance artifact after
+# validation.
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--sources", type=Path, required=True)
@@ -613,6 +638,7 @@ def main():
     assert not db.execute("PRAGMA foreign_key_check").fetchall()
     db.execute("VACUUM")
     db.close()
+    # Track exact source bytes with a digest; a familiar filename alone does not establish provenance.
     report = dict(
         date=DATE,
         catalogCount=len(catalog),

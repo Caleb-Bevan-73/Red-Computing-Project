@@ -1,4 +1,6 @@
 // Provides the curated build parts and their documented specifications and source references.
+// Combine the small original catalog with validated bundled supplement records.
+// Quick choices remain a subset of the full catalog, rather than replacing searchable products.
 
 import Foundation
 
@@ -9,6 +11,7 @@ enum ComponentCatalog {
         Result { try snapshot.extending(legacyParts) }
     }
 
+    // Full selectable catalog exposed to build editing and browsing.
     static var parts: [Part] {
         switch expanded {
         case .success(let parts): parts

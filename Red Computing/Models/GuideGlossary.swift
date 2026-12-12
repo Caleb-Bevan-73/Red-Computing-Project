@@ -1,8 +1,11 @@
 // Resolves whole technical terms to stable in-app destinations, without substring links.
+// Turn approved glossary phrases into internal destinations within guide text.
+// Keep the displayed prose intact while adding only recognized navigation links.
 
 import Foundation
 
 struct GuideText: Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
     let content: AttributedString
 }
@@ -24,6 +27,8 @@ enum GuideGlossary {
         return try? NSRegularExpression(pattern: "(?<![\\p{L}\\p{N}_])(?:" + terms.joined(separator: "|") + ")(?![\\p{L}\\p{N}_])", options: [.caseInsensitive])
     }()
 
+    // Accept only recognized internal guide identifiers; a URL-shaped string alone is not a valid article
+    // route.
     static func destination(for url: URL, library: [GuideArticle] = GuideArticle.library) -> GuideDestination? {
         // Accept only the internal article-link shape and an existing library ID.
         // An unknown destination must not be treated as an external URL or a different guide.
@@ -33,6 +38,7 @@ enum GuideGlossary {
         return GuideDestination(id: id)
     }
 
+    // Find approved glossary phrases and apply internal links without replacing the original visible prose.
     static func linkedText(_ text: String, excluding articleID: String? = nil) -> AttributedString {
         var result = AttributedString(text)
         guard let expression else { return result }
@@ -52,6 +58,7 @@ enum GuideGlossary {
 }
 
 struct GuideTopic: Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
     let articles: [GuideArticle]
 }

@@ -1,4 +1,6 @@
 // Defines tab, guide, and editor-section destinations independently of their SwiftUI presentation.
+// Represent tabs, guide destinations, component detail references, and editor sections.
+// These values describe navigation intent without coupling domain models to rendered views.
 
 import Foundation
 
@@ -8,6 +10,7 @@ nonisolated enum WorkspaceTab: String, Hashable {
 
 /// IDs identify destinations; routes never own a second mutable build or article.
 nonisolated struct GuideDestination: Hashable, Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
 
     static let gpuLearning = Self(id: "gpu-learning")
@@ -31,16 +34,21 @@ nonisolated struct GuideDestination: Hashable, Identifiable {
 }
 
 nonisolated struct CPURecordReference: Hashable {
+    // Reference used to resolve a CPU from the relevant catalog.
     let cpuID: String
+    // Stable reference to the study whose evidence is currently being interpreted.
     let studyID: String
+    // Whether explicitly labeled estimated evidence participates in the current presentation.
     let includeEstimates: Bool
 }
 
 nonisolated enum BuildSection: String, CaseIterable, Identifiable {
     case savedBuilds, components, compatibility, resources
 
+    // Identifies this value within its owning collection or stored snapshot.
     var id: Self { self }
 
+    // Text used as the visible title or control label for this value.
     var title: String {
         switch self {
         case .savedBuilds: String(localized: "Saved Builds")

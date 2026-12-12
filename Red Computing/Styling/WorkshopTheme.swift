@@ -1,4 +1,6 @@
 // Centralizes adaptive colors and typography used throughout the workshop interface.
+// Centralize semantic colors, chart series colors, and the reusable button appearance.
+// Button styling reflects enabled and pressed states while leaving actions to the calling view.
 
 import SwiftUI
 import UIKit
@@ -39,6 +41,7 @@ enum WorkshopTheme {
         chartColor(light: (0, 0.35, 0.65), dark: (0.55, 0.79, 1))
     ]
 
+    // Choose a repeatable series color from the palette rather than generating colors during each render.
     private static func chartColor(light: (CGFloat, CGFloat, CGFloat),
                                    dark: (CGFloat, CGFloat, CGFloat)) -> Color {
         Color(uiColor: UIColor { traits in
@@ -55,9 +58,13 @@ enum WorkshopTheme {
 }
 
 struct WorkshopButtonStyle: ButtonStyle {
+    // Whether the button should use the stronger filled treatment.
     var prominent = false
+    // Enabled state inherited from the surrounding control environment.
     @Environment(\.isEnabled) private var isEnabled
 
+    // Render the supplied button label with the current enabled/pressed state, leaving action ownership
+    // with Button.
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .multilineTextAlignment(.leading)

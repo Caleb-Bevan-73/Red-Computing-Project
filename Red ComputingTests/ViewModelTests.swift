@@ -1,4 +1,6 @@
 // Checks presentation models for article content and contextual part resources.
+// Reading these checks: ViewModelTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import Foundation
 import Testing
@@ -6,8 +8,10 @@ import Testing
 
 @MainActor
 struct ViewModelTests {
+    // Verify the scenario: comparison Keeps GPU State When Switching Categories.
     @Test func comparisonKeepsGPUStateWhenSwitchingCategories() {
         let model = ComparisonViewModel()
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.comparisonKinds == [.cpu, .gpu])
         model.gpuComparison.resolution = "4K"
         model.gpuComparison.selectedGPU = "amd-radeon-rx-7800-xt"
@@ -22,9 +26,11 @@ struct ViewModelTests {
         #expect(model.gpuComparison.query == "RX")
     }
 
+    // Verify the scenario: knowledge Search And Article Navigation Remain Consistent.
     @Test func knowledgeSearchAndArticleNavigationRemainConsistent() {
         let model = KnowledgeViewModel()
         model.query = "DDR5"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.articles.contains { $0.id == "compatibility" })
         #expect(model.articles.contains { $0.id == "ram-basics" })
         model.query = "no-matching-article"
@@ -40,9 +46,11 @@ struct ViewModelTests {
         #expect(detail.relatedArticles.allSatisfy { $0.category == detail.article.category })
     }
 
+    // Verify the scenario: component Resources Preserve Manufacturer And Guide Destinations.
     @Test func componentResourcesPreserveManufacturerAndGuideDestinations() {
         for part in ComponentCatalog.parts {
             let model = PartResourceViewModel(part: part)
+            // Compare actual and expected values; the equality check is an assertion, not an assignment.
             #expect(model.part == part)
             #expect(model.guideArticle.id == (part.kind == .gpu ? "features" : "compatibility"))
             if case .motherboard(let specs) = part.specifications {

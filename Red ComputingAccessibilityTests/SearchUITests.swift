@@ -1,4 +1,6 @@
 // Exercises search and filter flows, including keyboard entry and accessible result feedback.
+// Reading these checks: SearchUITests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import XCTest
 import XCUIAutomation
@@ -9,20 +11,29 @@ final class SearchUITests: XCTestCase {
     private var usesDisposableDevice = false
     private var minimumKeypadDismissPoint: CGPoint?
 
+    // Require the disposable-device test environment and prepare this case’s isolated launch configuration.
     override func setUpWithError() throws {
         continueAfterFailure = false
         let device = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
         try XCTSkipUnless(device.contains("Red Computing Accessibility "), "Disposable simulators only.")
         usesDisposableDevice = true
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
+    // Release the test process and restore the native state specified by this suite after an approved
+    // disposable run.
     override func tearDownWithError() throws {
         guard usesDisposableDevice else { return }
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
     }
 
+    // Dismiss an actually present numeric keypad rather than assuming every environment shows the same
+    // keyboard state.
     @discardableResult
     private func dismissMinimumKeypadIfPresent() -> Bool {
         let keypad = app.popovers.containing(.key, identifier: "1").firstMatch
@@ -38,13 +49,19 @@ final class SearchUITests: XCTestCase {
         app.coordinate(withNormalizedOffset: .zero)
             .withOffset(CGVector(dx: point.x - screen.minX, dy: point.y - screen.minY)).tap()
         XCTAssertTrue(keypad.waitForNonExistence(timeout: 5))
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["filtersDone"].waitForExistence(timeout: 5),
                       "Dismiss only the native keypad, preserving the Filters task")
         return true
     }
 
+    // Use the helper’s bounded native scrolling and exposure checks before the caller interacts with this
+    // target.
     private func reveal(_ element: XCUIElement) {
         dismissMinimumKeypadIfPresent()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(element.waitForExistence(timeout: 8))
         for _ in 0..<40 {
             // The native popover can appear after input or a presentation
@@ -73,6 +90,8 @@ final class SearchUITests: XCTestCase {
                     viewport = viewport.intersection(visibleArea)
                 }
             }
+            // Look up an element in the accessibility tree; a query alone does not prove that it exists or
+            // is tappable.
             let filterDone = app.buttons["filtersDone"]
             if filterDone.exists {
                 // SwiftUI exposes the sheet scroll frame behind safe-area
@@ -140,6 +159,8 @@ final class SearchUITests: XCTestCase {
             if keyboardButton.exists {
                 capture("Native iPad input assistant before showing keyboard")
                 keyboardButton.tap()
+                // Look up an element in the accessibility tree; a query alone does not prove that it exists
+                // or is tappable.
                 let showKeyboard = app.buttons["Show Keyboard"]
                 if showKeyboard.waitForExistence(timeout: 2) {
                     showKeyboard.tap()
@@ -162,17 +183,24 @@ final class SearchUITests: XCTestCase {
         }
     }
 
+    // Dismiss search editing through the native keyboard action before continuing with content
+    // interactions.
     private func finishSearchEditing(_ id: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let done = app.buttons[id + "KeyboardDone"]
         reveal(done)
         done.tap()
         XCTAssertTrue(app.keyboards.firstMatch.waitForNonExistence(timeout: 5))
     }
 
+    // Finish numeric-field editing through the available native keyboard controls.
     private func finishMinimumEditing() {
         let input = field("filterMinimum-minimum-benchmark")
         let originalValue = input.value as? String
         dismissMinimumKeypadIfPresent()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let done = app.buttons["Done Editing Minimum"]
         clear("Done Editing Minimum")
         // Native iPad input can consume the first tap to dismiss/reposition
@@ -197,11 +225,14 @@ final class SearchUITests: XCTestCase {
     // This helper taps a named button; the button determines reset, dismissal,
     // or editing completion. The helper does not erase text by itself.
     private func clear(_ id: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let button = app.buttons[id]
         reveal(button)
         button.tap()
     }
 
+    // Keep actual native screenshot evidence with the test result so a later failure can be inspected.
     private func capture(_ name: String) {
         let shot = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         shot.name = name
@@ -218,17 +249,26 @@ final class SearchUITests: XCTestCase {
     }
 
     private func browse(_ rawCategory: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let button = app.buttons["Browse \(rawCategory) options and compatibility"]
         reveal(button)
         button.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field("componentSearchField").waitForExistence(timeout: 5))
     }
 
+    // Verify the scenario: component Scope Filtering Validation And Hidden Selection.
     func testComponentScopeFilteringValidationAndHiddenSelection() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         chooseCPU()
         browse("Motherboard")
         enter("Z790", in: "componentSearchField")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let blocked = app.buttons["Select ASUS TUF GAMING Z790-PLUS WIFI"]
         reveal(blocked)
         XCTAssertFalse(blocked.isEnabled)
@@ -237,6 +277,8 @@ final class SearchUITests: XCTestCase {
         reveal(filter)
         filter.tap()
         app.buttons["filtersDone"].tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Text matches are excluded")).firstMatch.waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("0 of 7"))
         clear("Reset Filters")
@@ -266,14 +308,21 @@ final class SearchUITests: XCTestCase {
         capture("Component search clear preserves selection")
     }
 
+    // Verify the scenario: expanded Desktop Build Selection Save And Relaunch.
     func testExpandedDesktopBuildSelectionSaveAndRelaunch() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         browse("CPU")
         enter("9800X3D", in: "componentSearchField")
         XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("1 of 886"))
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let cpu = app.buttons["Select Ryzen 7 9800X3D"]
         reveal(cpu)
         cpu.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["Remove Processor"].waitForExistence(timeout: 5))
         app.navigationBars.buttons.firstMatch.tap()
         browse("GPU")
@@ -294,6 +343,7 @@ final class SearchUITests: XCTestCase {
         reveal(saved)
         XCTAssertTrue(saved.exists)
         capture("Expanded desktop build saved")
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         app.launch()
         XCTAssertTrue(app.buttons["Ryzen 7 9800X3D"].waitForExistence(timeout: 8))
@@ -302,7 +352,10 @@ final class SearchUITests: XCTestCase {
         capture("Expanded desktop build survives relaunch")
     }
 
+    // Verify the scenario: pigtail PSU Connector Count Remains Selectable.
     func testPigtailPSUConnectorCountRemainsSelectable() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         chooseCPU()
         clear("Choose Graphics card")
@@ -311,6 +364,8 @@ final class SearchUITests: XCTestCase {
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ASUS TUF GAMING B650-PLUS WIFI")).firstMatch.tap()
         clear("Choose Power supply")
         let supply = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Corsair RM650e (2025)")).firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(supply.waitForExistence(timeout: 5))
         XCTAssertTrue(supply.isEnabled, "Two EPS ends must not be mistaken for one connector")
         supply.tap()
@@ -318,7 +373,10 @@ final class SearchUITests: XCTestCase {
         capture("Pigtail PSU with two EPS connectors selected")
     }
 
+    // Verify the scenario: memory Generation Filters And Pre CPU Conflict.
     func testMemoryGenerationFiltersAndPreCPUConflict() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         clear("Choose Motherboard")
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "ASUS TUF GAMING B650-PLUS WIFI")).firstMatch.tap()
@@ -327,6 +385,8 @@ final class SearchUITests: XCTestCase {
         enter("DDR4", in: "componentSearchField")
         finishSearchEditing("componentSearchField")
         XCTAssertTrue(app.staticTexts["componentSearchCount"].label.contains("2 of 9"))
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let blocked = app.buttons["Select Kingston FURY Beast 32 GB DDR4-3200 kit"]
         reveal(blocked)
         XCTAssertFalse(blocked.isEnabled, "The known DDR5 motherboard conflict is independent of CPU selection")
@@ -350,11 +410,15 @@ final class SearchUITests: XCTestCase {
         capture("Dual-generation CPU remains in each supported memory filter")
     }
 
+    // Select the intended measured raster context through the app’s controls before checking study-specific
+    // results.
     private func chooseMeasuredRasterStudy() {
         let suite = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Test suite")).firstMatch
         reveal(suite)
         suite.tap()
         app.tapComparisonMenuOption("2026 published raster table")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let scope = app.buttons["Chart scope"].firstMatch
         reveal(scope)
         scope.tap()
@@ -365,7 +429,10 @@ final class SearchUITests: XCTestCase {
         scope.tap()
     }
 
+    // Verify the scenario: GPU Rankings Keep Chart Highlight And Query Across Resolution.
     func testGPURankingsKeepChartHighlightAndQueryAcrossResolution() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         chooseMeasuredRasterStudy()
@@ -386,13 +453,20 @@ final class SearchUITests: XCTestCase {
         capture("GPU cleared rankings full chart preserved")
     }
 
+    // Verify the scenario: saved Search Uses Snapshot And Cancel Protects Dirty Editor.
     func testSavedSearchUsesSnapshotAndCancelProtectsDirtyEditor() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         chooseCPU()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let save = app.buttons["Save as New"]
         reveal(save)
         save.tap()
         let name = field("buildNameField")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(name.waitForExistence(timeout: 5))
         name.tap()
         name.typeText("Search Snapshot")
@@ -422,7 +496,10 @@ final class SearchUITests: XCTestCase {
         capture("Snapshot search retains dirty current CPU after cancellation")
     }
 
+    // Verify the scenario: learn Category Multiword Navigation And Clear.
     func testLearnCategoryMultiwordNavigationAndClear() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         enter("DDR5 essentials", in: "articleSearchField")
@@ -440,8 +517,13 @@ final class SearchUITests: XCTestCase {
         capture("Learn search clear restores library")
     }
 
+    // Verify the scenario: largest Text Inputs Clear And Keyboard Across Scopes.
     func testLargestTextInputsClearAndKeyboardAcrossScopes() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         enter("Long cafe build 7600", in: "savedBuildSearchField")
         XCTAssertGreaterThanOrEqual(field("savedBuildSearchField").frame.height, 44)
@@ -471,7 +553,10 @@ final class SearchUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["articleSearchCount"].label.contains("73 of 73"))
     }
 
+    // Verify the scenario: RAM Filters Live ORAND Dismissal And Reset.
     func testRAMFiltersLiveORANDDismissalAndReset() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         browse("RAM")
         clear("componentFilters")
@@ -501,7 +586,10 @@ final class SearchUITests: XCTestCase {
         capture("RAM filters reset preserves search")
     }
 
+    // Verify the scenario: benchmark Minimum Keyboard Resolution And Hidden Highlight.
     func testBenchmarkMinimumKeyboardResolutionAndHiddenHighlight() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         chooseMeasuredRasterStudy()
@@ -513,6 +601,8 @@ final class SearchUITests: XCTestCase {
         clear("filtersDone")
         XCTAssertTrue(app.staticTexts["hiddenGPUHighlight"].exists)
         XCTAssertTrue(app.descendants(matching: .any)["completeGPUChart"].firstMatch.exists)
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let countBefore = app.staticTexts["gpuSearchCount"].label
         let resolution = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Resolution:")).firstMatch
         reveal(resolution)
@@ -534,7 +624,10 @@ final class SearchUITests: XCTestCase {
         capture("Benchmark filter reset restores rankings and highlight")
     }
 
+    // Verify the scenario: learn Filters Search Navigation And Interactive Dismissal.
     func testLearnFiltersSearchNavigationAndInteractiveDismissal() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         clear("articleFilters")
@@ -564,8 +657,13 @@ final class SearchUITests: XCTestCase {
         capture("Learn reset preserves search")
     }
 
+    // Verify the scenario: largest Text Filter Sheet Wraps And Keyboard Works.
     func testLargestTextFilterSheetWrapsAndKeyboardWorks() throws {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         chooseMeasuredRasterStudy()
@@ -575,6 +673,8 @@ final class SearchUITests: XCTestCase {
         XCTAssertGreaterThanOrEqual(input.frame.height, 44)
         XCTAssertLessThanOrEqual(input.frame.maxX, app.frame.maxX)
         finishMinimumEditing()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let notice = app.staticTexts["filterValidation-minimum-benchmark"]
         reveal(notice)
         XCTAssertLessThanOrEqual(notice.frame.maxX, app.frame.maxX)

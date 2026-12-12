@@ -1,4 +1,6 @@
 // Exercises tab and guide navigation while checking that build editing state is preserved.
+// Reading these checks: NavigationUITests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import XCTest
 import XCUIAutomation
@@ -8,22 +10,30 @@ final class NavigationUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
     private var usesDisposableDevice = false
 
+    // Require the disposable-device test environment and prepare this case’s isolated launch configuration.
     override func setUpWithError() throws {
         continueAfterFailure = false
         try XCTSkipUnless((ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? "").contains("Red Computing Accessibility "),
                           "Disposable simulators only.")
         usesDisposableDevice = true
         XCUIDevice.shared.orientation = .portrait
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
+    // Release the test process and restore the native state specified by this suite after an approved
+    // disposable run.
     override func tearDownWithError() throws {
         guard usesDisposableDevice else { return }
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         XCUIDevice.shared.orientation = .portrait
     }
 
+    // Keep actual native screenshot evidence with the test result so a later failure can be inspected.
     private func capture(_ name: String) {
         let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
         attachment.name = name
@@ -31,12 +41,18 @@ final class NavigationUITests: XCTestCase {
         add(attachment)
     }
 
+    // Use the helper’s bounded native scrolling and exposure checks before the caller interacts with this
+    // target.
     private func reveal(_ element: XCUIElement) {
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(element.waitForExistence(timeout: 8), "Missing \(element)")
         if element.identifier == "buildSectionJump" {
             let window = app.windows.firstMatch.frame
             print("NAVIGATION_PINNED_MENU app=\(app.frame) window=\(window) frame=\(element.frame) hittable=\(element.isHittable)")
             if !element.isHittable || !window.contains(element.frame) { capture("Pinned menu geometry") }
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(element.isHittable)
             XCTAssertTrue(window.contains(element.frame))
             return
@@ -50,6 +66,8 @@ final class NavigationUITests: XCTestCase {
                 let top = max(viewport.minY, bar.frame.maxY)
                 viewport = CGRect(x: viewport.minX, y: top, width: viewport.width, height: max(0, viewport.maxY - top))
             }
+            // Look up an element in the accessibility tree; a query alone does not prove that it exists or
+            // is tappable.
             let jump = app.buttons["buildSectionJump"]
             if jump.exists && jump.isHittable {
                 let top = max(viewport.minY, jump.frame.maxY)
@@ -79,19 +97,32 @@ final class NavigationUITests: XCTestCase {
         XCTFail("Could not expose " + element.label)
     }
 
+    // Run the existing visibility checks before invoking a native tap, rather than treating a matching
+    // label as sufficient.
     private func tap(_ name: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let button = app.buttons[name].firstMatch
         reveal(button)
         button.tap()
     }
 
+    // Activate the pinned task tab through its native control without scrolling content to search for it.
     private func tab(_ name: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let button = app.buttons[name].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(button.waitForExistence(timeout: 5))
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(button.isHittable)
         button.tap()
     }
 
+    // Choose an editor section through the real jump menu instead of directly setting a hidden scroll
+    // offset.
     private func jump(_ title: String) {
         tap("buildSectionJump")
         app.buttons[title].firstMatch.tap()
@@ -110,17 +141,26 @@ final class NavigationUITests: XCTestCase {
         }
         reveal(button)
         button.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars[title].waitForExistence(timeout: 5))
     }
 
+    // Use the native Back control so the case exercises the existing navigation hierarchy.
     private func back() {
         let button = app.navigationBars.buttons.element(boundBy: 0)
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(button.waitForExistence(timeout: 5))
         button.tap()
     }
 
     private func cancelProtectedSwitch() {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let save = app.buttons["Save and Continue"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(save.waitForExistence(timeout: 5))
         if app.buttons["Cancel"].exists { app.buttons["Cancel"].tap() }
         else {
@@ -137,17 +177,26 @@ final class NavigationUITests: XCTestCase {
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Ryzen 5 7600")).firstMatch.tap()
     }
 
+    // Verify the scenario: GPU Index Learning Catalog And Canonical Shortcut.
     func testGPUIndexLearningCatalogAndCanonicalShortcut() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tab("Compare")
         capture("Merged comparison overview")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let index = app.staticTexts["Average relative performance · RTX 4060 = 100 · not FPS"]
         reveal(index)
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(index.isHittable)
         capture("Merged comparison relative index")
         let learning = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "Learn why.")).firstMatch
         reveal(learning)
         learning.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Learn about GPUs"].waitForExistence(timeout: 5))
         capture("Merged GPU learning")
         tap("Browse the GPU catalog")
@@ -161,7 +210,10 @@ final class NavigationUITests: XCTestCase {
         capture("Index and nested GPU routes return to canonical comparison")
     }
 
+    // Verify the scenario: compare Shortcut Retains Controls And Dirty Build Context.
     func testCompareShortcutRetainsControlsAndDirtyBuildContext() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         chooseCPU()
         tab("Compare")
@@ -174,7 +226,11 @@ final class NavigationUITests: XCTestCase {
         XCTAssertTrue(app.buttons["Ryzen 5 7600"].firstMatch.exists)
         jump("Resources")
         tap("openCompareTab")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Compare"].waitForExistence(timeout: 5))
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(app.buttons["Resolution: 4K"].isHittable, "Explicit shortcut reveals retained controls")
         XCTAssertTrue(app.buttons["Highlight GPU: GeForce RTX 4090"].isHittable)
         capture("Compare shortcut reveals retained controls")
@@ -192,7 +248,10 @@ final class NavigationUITests: XCTestCase {
         capture("Canonical Compare and retained editor")
     }
 
+    // Verify the scenario: contextual Guide Related History And Swipe Back Preserve Browser Query.
     func testContextualGuideRelatedHistoryAndSwipeBackPreserveBrowserQuery() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         jump("Components")
         tap("Browse CPU options and compatibility")
@@ -203,6 +262,8 @@ final class NavigationUITests: XCTestCase {
             .first { $0.label.contains("guide") || $0.label.contains("platform") }
         guard let guide else { XCTFail("Missing contextual component guide"); return }
         reveal(guide); guide.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Start with the platform"].waitForExistence(timeout: 5))
         article("Before you order")
         article("Start with the platform")
@@ -220,7 +281,10 @@ final class NavigationUITests: XCTestCase {
         capture("Contextual native return")
     }
 
+    // Verify the scenario: learn Query And Article Path Survive Tabs.
     func testLearnQueryAndArticlePathSurviveTabs() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tab("Learn")
         let input = app.descendants(matching: .any)["articleSearchField"].firstMatch
@@ -237,15 +301,24 @@ final class NavigationUITests: XCTestCase {
         capture("Learn query retained")
     }
 
+    // Verify the scenario: section Jumps Largest Text And Landscape Expose Headings.
     func testSectionJumpsLargestTextAndLandscapeExposeHeadings() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         for (title, id) in [("Saved Builds", "buildSection-savedBuilds"), ("Components", "coreComponentsHeading"),
                             ("Compatibility", "buildSection-compatibility"), ("Resources", "buildSection-resources")] {
             jump(title)
             let heading = app.descendants(matching: .any)[id].firstMatch
+            // Wait for the expected native element before interacting, so transition timing is not mistaken
+            // for readiness.
             XCTAssertTrue(heading.waitForExistence(timeout: 5))
             XCTAssertEqual(heading.label, title)
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(heading.isHittable)
             XCTAssertGreaterThanOrEqual(heading.frame.minY, app.buttons["buildSectionJump"].frame.maxY - 2)
             XCTAssertTrue(app.windows.firstMatch.frame.contains(heading.frame))
@@ -258,12 +331,17 @@ final class NavigationUITests: XCTestCase {
         capture("Landscape section navigation")
     }
 
+    // Verify the scenario: new Open Cancel Naming And Dismissal Preserve Work.
     func testNewOpenCancelNamingAndDismissalPreserveWork() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         chooseCPU()
         jump("Saved Builds")
         tap("Save")
         let input = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(input.waitForExistence(timeout: 5)); input.tap(); input.typeText("Navigation Snapshot")
         tap("submitBuildName")
         XCTAssertTrue(input.waitForNonExistence(timeout: 5))
@@ -295,8 +373,13 @@ final class NavigationUITests: XCTestCase {
         capture("Canceled replacement retains draft")
     }
 
+    // Verify the scenario: largest Text Guide Title And External Label.
     func testLargestTextGuideTitleAndExternalLabel() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tab("Learn")
         article("Start with the platform")
@@ -307,17 +390,26 @@ final class NavigationUITests: XCTestCase {
         let source = app.descendants(matching: .any)
             .matching(NSPredicate(format: "label == %@", "Intel platform compatibility (External)")).firstMatch
         reveal(source)
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(source.isHittable)
         capture("Largest text external source label")
         back()
         XCTAssertTrue(app.navigationBars["Learn"].exists)
     }
 
+    // Verify the scenario: keyboard Visible Naming Actions.
     func testKeyboardVisibleNamingActions() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         jump("Saved Builds"); tap("Save")
         let input = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(input.waitForExistence(timeout: 5)); input.tap()
         input.typeText("Visible Keyboard Navigation")
         XCTAssertEqual(input.value as? String, "Visible Keyboard Navigation")
@@ -338,7 +430,11 @@ final class NavigationUITests: XCTestCase {
         XCTAssertGreaterThan(visible.height, 100, "A focused field alone is not proof of a visible keyboard")
         XCTAssertGreaterThan(visible.width, 100)
         for id in ["cancelBuildName", "submitBuildName"] {
+            // Look up an element in the accessibility tree; a query alone does not prove that it exists or
+            // is tappable.
             let action = app.buttons[id]
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(action.isHittable)
             XCTAssertLessThanOrEqual(action.frame.maxY, keyboard.frame.minY)
         }

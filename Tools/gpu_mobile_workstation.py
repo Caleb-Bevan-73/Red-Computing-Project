@@ -1,17 +1,28 @@
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Fill mobile/pro raster gaps without a category-based performance multiplier."""
 import math
 import statistics
 
 
+# Fill eligible mobile/workstation average gaps using explicit peer assumptions, not a generic category
+# multiplier.
 def extend_mobile_workstation(catalog, measurements, raw):
+    # Prepare an ID lookup once before processing individual products, keeping identity separate from list
+    # position.
     specs = {g['id']: g for g in raw}
+    # Prepare an ID lookup once before processing individual products, keeping identity separate from list
+    # position.
     records = {g['id']: g for g in catalog}
     # Explicit, narrow adjacent-revision assumptions; never compare shader counts
     # across unrelated architectures (in particular, no Intel A/B generation jump).
     related = {'Maxwell': 'Maxwell 2.0', 'GCN 1.0': 'GCN 2.0'}
+    # Freeze the input pool so results appended later in this pass do not recursively become new source
+    # evidence.
     original = list(measurements)
     # Use a fixed source snapshot so new mobile/pro estimates do not recursively
     # seed more predictions. Every appended row retains its estimation method.
+    # Process each resolution separately so scores from different test conditions are not mixed.
     for resolution in ['1080p', '1440p', '4K']:
         averages = {m['gpuID']: m for m in original if m['studyID'] == 'raster-average' and m['resolution'] == resolution}
         # Volta has a historical measured index but no modern FPS table. Calibrate

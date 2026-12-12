@@ -1,11 +1,17 @@
 // Defines stable learning destinations and the articles available in the in-app library.
+// Define article identity and the basic built-in reading entries.
+// Article text and source citations are content data; views decide how to present them.
 
 import Foundation
 
 struct GuideArticle: Identifiable, Hashable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Text used as the visible title or control label for this value.
     let title: String
+    // Category used to group this record and apply the appropriate presentation or matching rules.
     let category: String
+    // System symbol name used to illustrate the associated content or action.
     let icon: String
     let summary: String
     let body: String

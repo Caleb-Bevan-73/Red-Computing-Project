@@ -1,4 +1,6 @@
 // Checks documented component relationships without treating missing specifications as a pass.
+// Compare selected catalog specifications and return individual compatibility findings.
+// Missing evidence remains unknown; these checks do not certify an entire physical PC.
 
 import Foundation
 
@@ -8,6 +10,7 @@ enum BuildCompatibility {
     /// Prepared once per catalog for candidate browsing. Preserve the original
     /// first-match policy even if malformed source data repeats a category/ID.
     struct CatalogIndex {
+        // Catalog values or lookups owned by this component; selection rules remain separate.
         private var parts: [PartKind: [String: Part]] = [:]
 
         init(_ catalog: [Part]) {
@@ -16,15 +19,18 @@ enum BuildCompatibility {
             }
         }
 
+        // Resolve a category/ID pair from the prepared lookup; absence remains an unavailable product.
         func part(_ kind: PartKind, id: String) -> Part? { parts[kind]?[id] }
     }
 
+    // Resolve the selected parts, then collect findings for the entire supported build configuration.
     static func evaluate(_ configuration: BuildConfiguration, catalog: [Part]) -> [CompatibilityCheck] {
         evaluate(configuration) { kind in
             catalog.first { $0.kind == kind && $0.id == configuration[kind] }
         }
     }
 
+    // Resolve the selected parts, then collect findings for the entire supported build configuration.
     private static func evaluate(_ configuration: BuildConfiguration, part: (PartKind) -> Part?) -> [CompatibilityCheck] {
         var checks = PartKind.allCases.compactMap { kind -> CompatibilityCheck? in
             guard !configuration[kind].isEmpty, part(kind) == nil else { return nil }
@@ -40,12 +46,16 @@ enum BuildCompatibility {
         return checks
     }
 
+    // Temporarily substitute a candidate into a value copy so browsing can assess it without editing the
+    // real build.
     static func checks(for candidate: Part, in configuration: BuildConfiguration, catalog: [Part]) -> [CompatibilityCheck] {
         var proposed = configuration
         proposed[candidate.kind] = candidate.id
         return evaluate(proposed, catalog: catalog).filter { $0.kinds.contains(candidate.kind) }
     }
 
+    // Temporarily substitute a candidate into a value copy so browsing can assess it without editing the
+    // real build.
     static func checks(for candidate: Part, in configuration: BuildConfiguration, catalog: CatalogIndex) -> [CompatibilityCheck] {
         var proposed = configuration
         proposed[candidate.kind] = candidate.id
@@ -53,10 +63,12 @@ enum BuildCompatibility {
             .filter { $0.kinds.contains(candidate.kind) }
     }
 
+    // Construct a consistently identified finding so separate views can render the same result predictably.
     private static func check(_ id: String, _ kinds: Set<PartKind>, _ status: CompatibilityStatus, _ message: String) -> CompatibilityCheck {
         CompatibilityCheck(id: id, kinds: kinds, status: status, message: message)
     }
 
+    // Check documented socket and exact CPU-support evidence, keeping firmware qualifications explicit.
     private static func cpuBoard(cpu: Part?, board: Part?) -> CompatibilityCheck {
         let kinds: Set<PartKind> = [.cpu, .motherboard]
         guard let cpu, let board,
@@ -81,6 +93,8 @@ enum BuildCompatibility {
         }
     }
 
+    // Check known memory incompatibilities first, then qualify capacity, module count, speed, and kit
+    // support.
     private static func memory(cpu: Part?, board: Part?, ram: Part?) -> [CompatibilityCheck] {
         let kinds: Set<PartKind> = [.cpu, .motherboard, .ram]
         guard let ram, case .ram(let kit) = ram.specifications else {
@@ -121,6 +135,7 @@ enum BuildCompatibility {
         ]
     }
 
+    // Match the documented interface and physical size, then report the slot and installation assumptions.
     private static func storage(board: Part?, drive: Part?) -> CompatibilityCheck {
         let kinds: Set<PartKind> = [.motherboard, .storage]
         guard let board, let drive,
@@ -136,6 +151,8 @@ enum BuildCompatibility {
                      "\(storage.formFactor) \(storage.interface) fits \(motherboard.recommendedStorageSlot). This one-drive build assumes that slot is free. \(motherboard.installationNote)")
     }
 
+    // Check the documented graphics connection and bandwidth path; physical enclosure fit is outside this
+    // rule.
     private static func graphics(cpu: Part?, board: Part?, gpu: Part?) -> CompatibilityCheck {
         let kinds: Set<PartKind> = [.cpu, .motherboard, .gpu]
         // Slot type is independent of missing CPU/BIOS evidence.
@@ -167,6 +184,8 @@ enum BuildCompatibility {
                      "GPU interface: PCIe \(gpuGeneration).0 x\(gpuLanes) works in the primary PCIe \(boardGeneration).0 x\(boardLanes) slot, negotiating the lower generation. Physical card fit, firmware and driver support remain unchecked.")
     }
 
+    // Combine published PSU guidance, explicit planning allowances, and connector evidence into separate
+    // findings.
     private static func power(cpu: Part?, gpu: Part?, board: Part?, psu: Part?) -> [CompatibilityCheck] {
         var result: [CompatibilityCheck] = []
         let powerKinds: Set<PartKind> = [.cpu, .gpu, .psu]

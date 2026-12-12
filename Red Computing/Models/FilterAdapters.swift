@@ -1,10 +1,13 @@
 // Connects each domain model to the typed fields that its filter controls may inspect.
+// Choose which typed attributes can be filtered for each screen's data.
+// The shared filter engine consumes these extractors instead of parsing product names.
 
 import Foundation
 
 /// The only category-to-facet mapping. New attributes extend this adapter;
 /// matching, summaries, resets and controls consume the same definitions.
 enum FilterAdapters {
+    // Describe filter capabilities from the selected component kind's typed specification fields.
     static func components(_ kind: PartKind) -> [FilterDefinition<PartOption>] {
         // Each definition stores a typed extractor closure; it does not evaluate a
         // selection yet. The shared engine later runs these extractors against candidate options.
@@ -64,6 +67,7 @@ enum FilterAdapters {
                                         explanation: "Conditional and unknown results may remain. Selectable does not mean fully compatible.")]
     }
 
+    // Expose the study's numeric unit as a minimum filter instead of assuming every measurement is FPS.
     // Use the selected study's unit for the same numeric predicate. Changing the
     // label to FPS must never imply conversion of an index or another workload's score.
     static func comparison(unit: String) -> [FilterDefinition<GPUComparisonPoint>] {

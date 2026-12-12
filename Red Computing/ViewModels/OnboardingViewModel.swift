@@ -1,8 +1,11 @@
 // Coordinates welcome, tour, and build guidance using actual workspace operation outcomes.
+// Coordinate introduction eligibility, page progress, guided lessons, and completion feedback.
+// Existing build work and competing presentations constrain when a new lesson may start.
 
 import Foundation
 import Observation
 
+// Observation makes properties read by a view participate in its automatic UI updates.
 @MainActor
 @Observable
 final class OnboardingViewModel {
@@ -11,17 +14,28 @@ final class OnboardingViewModel {
     let lessons: [BuildLesson]
     private(set) var progress: OnboardingProgress
     private(set) var presentation: OnboardingPresentation?
+    // Current position within the introduction page sequence.
     private(set) var pageIndex = 0
+    // Whether the guided lesson is currently shown independently of welcome-page presentation.
     private(set) var guideActive = false
+    // Saved-build result used by the explicit guided-completion presentation.
     private(set) var completedBuild: SavedBuild?
+    // Progress-storage failure exposed without treating an unsuccessful write as persisted progress.
     private(set) var settingsError: String?
+    // Whether another presentation currently prevents onboarding from taking over.
     private var externalPresentationActive = false
+    // Component categories already inspected during the current guided lesson.
     private var inspectedKinds: Set<PartKind> = []
+    // Prevents repeatedly applying initial introduction-eligibility logic.
     private var evaluated = false
+    // Whether the guide is awaiting the result of its requested new-build operation.
     private var awaitingNewBuild = false
     private var submitNewAfterDismiss = false
+    // Identity of the last consumed build outcome, avoiding duplicate completion handling.
     private var lastOperationID: UUID?
 
+    // Inject progress storage and the workspace, then use available component categories to prepare guided
+    // steps.
     init(workspace: MyBuildsViewModel, settings: any OnboardingProgressStoring) {
         self.workspace = workspace
         self.settings = settings
@@ -55,16 +69,20 @@ final class OnboardingViewModel {
         case .save, nil: false
         }
     }
+    // Record a component interaction only when it belongs to the guided flow being tracked.
     func didInspect(_ kind: PartKind) {
         guard guideActive, lesson == .inspect, workspace.catalogParts.contains(where: { $0.kind == kind }) else { return }
         if workspace.selectedParts.isEmpty || workspace.selectedParts.contains(where: { $0.kind != kind }) {
             inspectedKinds.insert(kind)
         }
     }
+    // Request the next lesson step through the same validation used by other lesson transitions.
     func advanceLesson() { if canAdvanceLesson { moveLesson(1) } }
 
     var canResume: Bool { progress.lesson != nil }
 
+    // Decide initial introduction eligibility once, using explicit installation and stored-progress
+    // evidence.
     func evaluateEligibility() {
         guard !evaluated, workspace.availability != .loading else { return }
         // Evaluate automatic welcome once after storage finishes loading. A later
@@ -82,6 +100,7 @@ final class OnboardingViewModel {
         presentation = .welcome
     }
 
+    // Request tour presentation only when current workspace/presentation conditions allow it.
     func showTour(includeWelcome: Bool = false) {
         guard canPresent, !guideActive else { return }
         completedBuild = nil
@@ -89,28 +108,35 @@ final class OnboardingViewModel {
         presentation = includeWelcome ? .welcome : .tour
     }
 
+    // Move from the active welcome to the first tour page; this method does not itself persist an
+    // introduction disposition.
     func finishWelcome() {
         guard presentation == .welcome else { return }
         pageIndex = 0
         presentation = .tour
     }
 
+    // Prevent onboarding from competing with an active import or other higher-priority presentation.
     func setExternalPresentationActive(_ active: Bool) {
         externalPresentationActive = active
         if active { interruptPresentation() }
     }
 
+    // End the current onboarding presentation while preserving the progress needed for an explicit resume.
     private func interruptPresentation() {
         submitNewAfterDismiss = false
         awaitingNewBuild = false
         presentation = nil
     }
 
+    // Move within the supported introduction-page range and preserve the progression policy in the view
+    // model.
     func movePage(_ delta: Int) {
         guard presentation == .tour else { return }
         pageIndex = min(max(pageIndex + delta, 0), OnboardingPage.pages.count - 1)
     }
 
+    // Finish the introduction path and leave ordinary app exploration under the user's control.
     func explore() {
         if presentation == .tour || presentation == .welcome {
             if presentation == .tour && pageIndex == OnboardingPage.pages.count - 1 {
@@ -123,6 +149,7 @@ final class OnboardingViewModel {
         presentation = nil
     }
 
+    // Request a guided build without discarding existing work or bypassing the workspace's own protections.
     func requestGuide() {
         guard canPresent else { return }
         if presentation == .tour { progress.introduction = .viewed }
@@ -133,6 +160,7 @@ final class OnboardingViewModel {
         persist()
     }
 
+    // Continue the current editable workspace rather than create a separate hidden guided configuration.
     func continueDraft(resume: Bool = false) {
         guard canPresent else { return }
         awaitingNewBuild = false
@@ -147,6 +175,7 @@ final class OnboardingViewModel {
         persist()
     }
 
+    // Ask the workspace to create a build through its normal unsaved-work and commit workflow.
     func startNewBuild() {
         guard canPresent else { return }
         lastOperationID = workspace.buildOperation?.id
@@ -156,6 +185,7 @@ final class OnboardingViewModel {
         submitNewAfterDismiss = true
     }
 
+    // Submit deferred navigation only after the current onboarding presentation has actually dismissed.
     func presentationDidDismiss() {
         // Wait for the chooser sheet to finish dismissing before opening the editor's
         // normal unsaved-changes or naming UI. Consume the flag so dismissal cannot submit twice.
@@ -165,6 +195,8 @@ final class OnboardingViewModel {
         workspace.newBuild()
     }
 
+    // Handle each identified workspace outcome once, distinguishing saved success from failure or
+    // cancellation.
     func consumeBuildOperation() {
         // SwiftUI may notify more than once while state changes. Consume each operation
         // identity once; a repeated observation must not restart guidance or completion.
@@ -192,6 +224,7 @@ final class OnboardingViewModel {
         persist()
     }
 
+    // Advance only to a supported guided step and persist the resulting progress.
     func moveLesson(_ delta: Int) {
         guard let lesson, let index = lessons.firstIndex(of: lesson) else { return }
         // Skipping the save instruction exits unfinished; it never manufactures success.
@@ -200,6 +233,7 @@ final class OnboardingViewModel {
         persist()
     }
 
+    // Leave the guided interface while retaining its recorded progress for an explicit later resume.
     func exitGuide() {
         guideActive = false
         awaitingNewBuild = false
@@ -207,13 +241,17 @@ final class OnboardingViewModel {
         persist()
     }
 
+    // Resume the recorded lesson only when the current app and workspace state permit it.
     func resumeGuide() {
         guard canResume else { requestGuide(); return }
         continueDraft(resume: true)
     }
 
+    // Close the guided completion feedback without changing the saved build it describes.
     func dismissCompletion() { completedBuild = nil }
 
+    // Write progress through the injected settings store and expose failures without claiming persistence
+    // succeeded.
     private func persist() {
         do { try settings.save(progress); settingsError = nil }
         catch { settingsError = "Getting Started progress could not be kept. Your build uses its normal storage. You can continue using the app." }

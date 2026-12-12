@@ -1,0 +1,575 @@
+{
+  "backupDirectory": "/var/folders/5r/l2m4_8zx4nv6l_m568fsltwh0000gn/T/red-computing-comment-review-lmb99se4",
+  "files": [
+    {
+      "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+      "SHA256": "4882df24ccc6aacafd43409270568d623196efb2fdf85bac50454781e2bfa528",
+      "lines": 226
+    },
+    {
+      "path": "Red Computing/Models/BuildCatalogSupplement.swift",
+      "SHA256": "f899b335b3203fb7ca848669dfbc5bc7bcf3acd5b04a2f270ab6976ebb3e7765",
+      "lines": 98
+    },
+    {
+      "path": "Red Computing/Models/BuildConfiguration.swift",
+      "SHA256": "3f2c0cb9c2190578a1d8695b3e8ebfed0a718bedfe344c234c4bf5fa18369a49",
+      "lines": 83
+    },
+    {
+      "path": "Red Computing/Models/BuildEditorDestination.swift",
+      "SHA256": "546d6b11390d8f9cbd873cbb0fd6ebfb39dbcc1564393b4c1b8cb9bbfcee7a54",
+      "lines": 26
+    },
+    {
+      "path": "Red Computing/Models/BuildShareSnapshot.swift",
+      "SHA256": "31ab537f0b2e9a60f58e7fac2f0cf2161ac52866a87c1a3edd2def98765b344d",
+      "lines": 84
+    },
+    {
+      "path": "Red Computing/Models/BuildTransferCodec.swift",
+      "SHA256": "e57a125ece8d94fcd9a1540af7a0da78f51ae1c4fbf1b22dc1360e7c266a7ed1",
+      "lines": 182
+    },
+    {
+      "path": "Red Computing/Models/BuildWorkspace.swift",
+      "SHA256": "8a363b0963267fe3fba07d5d02b7384d50a638e4c2fc8911438c9a470814caa8",
+      "lines": 10
+    },
+    {
+      "path": "Red Computing/Models/CPUComparisonData.swift",
+      "SHA256": "6fcb7446fb69139479e100dc91c0663551de325e79805090538523fec249907d",
+      "lines": 267
+    },
+    {
+      "path": "Red Computing/Models/CompatibilityCheck.swift",
+      "SHA256": "a35737499e8a4e0d0dd9254ebb97387379abeaa29f9e086b42d28961ff5e51a1",
+      "lines": 28
+    },
+    {
+      "path": "Red Computing/Models/ComponentCatalog.swift",
+      "SHA256": "8c26e1d3ee7757b44b334c499f876d5b9b776db10a8c64cd677097bb5972f35d",
+      "lines": 105
+    },
+    {
+      "path": "Red Computing/Models/ComponentSpecifications.swift",
+      "SHA256": "eccce6c1a328f4d670902cb0452078d3b9ff741392d71ecbae43096d77fa9c4a",
+      "lines": 113
+    },
+    {
+      "path": "Red Computing/Models/FilterAdapters.swift",
+      "SHA256": "6e265b062728918abeb481798144056989029fbc47ef32d333429160521e88d3",
+      "lines": 79
+    },
+    {
+      "path": "Red Computing/Models/Filters.swift",
+      "SHA256": "ce082e4d48d804c622b4051d93e597a4e0629ab09d3adcb56f509fa47026ce84",
+      "lines": 214
+    },
+    {
+      "path": "Red Computing/Models/GPUComparisonData.swift",
+      "SHA256": "97a184f57a276809e88830b7d9b6b4059a8d326933be5a84bf73f1a068a8755e",
+      "lines": 214
+    },
+    {
+      "path": "Red Computing/Models/GuideArticle.swift",
+      "SHA256": "b5383bdce6d65dedfa9f3c076014a25b2f12ed28d0d665e229307b3a053a01fa",
+      "lines": 57
+    },
+    {
+      "path": "Red Computing/Models/GuideGlossary.swift",
+      "SHA256": "fc315ad157725118d6865a048ac243d062206dd0b8b8d375ba0670743f3124e4",
+      "lines": 57
+    },
+    {
+      "path": "Red Computing/Models/LearningLibrary.swift",
+      "SHA256": "0ee20a220cad8c8389d1b85375aeb0e9df6e25566d31e83bfdfcd36c22b4381b",
+      "lines": 732
+    },
+    {
+      "path": "Red Computing/Models/LocalSearch.swift",
+      "SHA256": "23f055bca9cb7cf3ba5ad37fc2a4fc78591f8cd730246fb1307503dc0914b042",
+      "lines": 69
+    },
+    {
+      "path": "Red Computing/Models/Onboarding.swift",
+      "SHA256": "8a30c0a5f1a5801b16f069e55fbb118c0ca3d84343d743bff48d1b6c282073e7",
+      "lines": 80
+    },
+    {
+      "path": "Red Computing/Models/Part.swift",
+      "SHA256": "1365e876da5c337906cdcc0efb196207f51fb43cc63b34bf052013846f058293",
+      "lines": 17
+    },
+    {
+      "path": "Red Computing/Models/PartKind.swift",
+      "SHA256": "bb725a7b1260724e5bcfa3ab9895f3351305a7998aaee987a042dc5fce8abfe8",
+      "lines": 24
+    },
+    {
+      "path": "Red Computing/Models/PartOption.swift",
+      "SHA256": "a899eb73170e34a1724dccf0f24172971e7b4c0ce39f40ea7f3c4f47ac715cf8",
+      "lines": 18
+    },
+    {
+      "path": "Red Computing/Models/PortableBuild.swift",
+      "SHA256": "d313226bcc2005b0da1f630fb784e1189371957a4fd09020c0cf7a49f50a71b6",
+      "lines": 65
+    },
+    {
+      "path": "Red Computing/Models/PrivacyPolicy.swift",
+      "SHA256": "8803179a5c9ef47962c48d1a72ea56bb571da05d71e71aec457d9ab5ac98da91",
+      "lines": 56
+    },
+    {
+      "path": "Red Computing/Models/SavedBuild.swift",
+      "SHA256": "05c962d0b11bea19a472208efed2115440e7df916573d2df76cf77e27fd9a8ae",
+      "lines": 9
+    },
+    {
+      "path": "Red Computing/Models/SearchAdapters.swift",
+      "SHA256": "7f434a3839de05c436292de68fea94fc5213374d4ff69912c199485e8f22ca74",
+      "lines": 80
+    },
+    {
+      "path": "Red Computing/Models/TransferJSON.swift",
+      "SHA256": "d3f24f5dd7d1dea0c896ec94e1bb32342ffd6baf9ce16f14d61393f2e76f72f8",
+      "lines": 152
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceNavigation.swift",
+      "SHA256": "e0661fffbf34878c0191cc735fb4eb1d004ae5c4527f065664a72ca90c13c571",
+      "lines": 61
+    },
+    {
+      "path": "Red Computing/Models/WorkspaceStorageState.swift",
+      "SHA256": "f4320b5298b33adaf05b26d5590b43f0c5e2a11ac3e7dc031bd28e5b5ff0ab71",
+      "lines": 60
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStore.swift",
+      "SHA256": "f76f3952bb02a96604c739ecaf5d35ad0d5cff4d279144d309820efb4c03c3c7",
+      "lines": 375
+    },
+    {
+      "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+      "SHA256": "4b13ca6e27971156ff0fcba50e1024368492f305b9b874f84eace6df7d1ed013",
+      "lines": 63
+    },
+    {
+      "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+      "SHA256": "b4a99ce1d16153b9dff7d6213cfb7add8ed1e64efebd02f31a9017d4e1d2e51c",
+      "lines": 79
+    },
+    {
+      "path": "Red Computing/Persistence/OnboardingSettings.swift",
+      "SHA256": "2860c09e4d47d8488162746f166c5bbaf55f7fb31897286897053f535c0f83d9",
+      "lines": 60
+    },
+    {
+      "path": "Red Computing/Red_ComputingApp.swift",
+      "SHA256": "7eac125be4fdbdab85790eae358ebfc3c992c956d0521c6f6253a336f3adb09f",
+      "lines": 21
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+      "SHA256": "1ab2095686abd47c47c338592ecd9f70b70b258e46909f9ef52dba0cbc49cc71",
+      "lines": 24
+    },
+    {
+      "path": "Red Computing/Styling/WorkshopTheme.swift",
+      "SHA256": "0af6015cbd40aada22dbade2ad28e2533c4189a40ebc2db6e64dd400a1c611a4",
+      "lines": 79
+    },
+    {
+      "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+      "SHA256": "ab6d4eeaa8aab94a15ba49a6b7ddcffed40a7b664170e3ce3768b917a7936c6f",
+      "lines": 55
+    },
+    {
+      "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+      "SHA256": "30f631b061569acd480d31aa1a4d437b2dd7a2ec3bb85fa59a1c27a6f443a9bd",
+      "lines": 136
+    },
+    {
+      "path": "Red Computing/ViewModels/CPUComparisonViewModel.swift",
+      "SHA256": "81383719fac5a6e06ede59db7422d2385c8922768983a277f5282c88ca7d8f5a",
+      "lines": 169
+    },
+    {
+      "path": "Red Computing/ViewModels/CPURecordDetailViewModel.swift",
+      "SHA256": "10ffd94a087c88c6b88cc4742777fad40f34bd30f8c9e8fc77ada434b0681d19",
+      "lines": 44
+    },
+    {
+      "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+      "SHA256": "6d540872a89d45b2fd71628dad7bac62c291b224a31ccbb8817a2f566513a889",
+      "lines": 38
+    },
+    {
+      "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+      "SHA256": "46b42f0cb58d17c46b2445a537633358a4e455ec0fd9b971b2865168153e4f7a",
+      "lines": 100
+    },
+    {
+      "path": "Red Computing/ViewModels/FilterViewModel.swift",
+      "SHA256": "e1277bee12b442c2c0647423c74d0aca1355d1d1b53621c8fc65509d25fc709a",
+      "lines": 144
+    },
+    {
+      "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+      "SHA256": "ff9356b793352092e1a503ea8de16433b04f7c48c09febc5c97c08d7ff3cc8a5",
+      "lines": 329
+    },
+    {
+      "path": "Red Computing/ViewModels/GPULearningViewModel.swift",
+      "SHA256": "284f51c9793e901313f812503e127a0c2e50e5942bfa998f2ed0fa3a34bd9822",
+      "lines": 32
+    },
+    {
+      "path": "Red Computing/ViewModels/InlineGuideViewModel.swift",
+      "SHA256": "137c6884f7c4c1d242bbc16830dbb637d56050f172b9b3b9800d79183eae96c1",
+      "lines": 19
+    },
+    {
+      "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+      "SHA256": "8ec106ad8fa62837ccf744a02cd18641537b7bd2db603517843cc4d941dd0663",
+      "lines": 74
+    },
+    {
+      "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+      "SHA256": "2b26aadec408300a43afc1e3731b3e74374ba1944ccb65e0b2b98d7bc062e329",
+      "lines": 757
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+      "SHA256": "14549193f1092f8fc9c66ac24b5731b2b81ca4d3eb9179983d5a2dedf6fd3b74",
+      "lines": 94
+    },
+    {
+      "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+      "SHA256": "3107fe1645dd885c9cef00b8d57bab81702232a165c551ef1653231ad876b9a7",
+      "lines": 221
+    },
+    {
+      "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+      "SHA256": "e0c9f59811852a15a675690fa87dbcf46e3122dde1fc87fba2038976548f5a33",
+      "lines": 24
+    },
+    {
+      "path": "Red Computing/ViewModels/PrivacyPolicyViewModel.swift",
+      "SHA256": "4aaca40aea602258b210706c0023152190b921e9c59c1a63d1fbf1c1595e6953",
+      "lines": 45
+    },
+    {
+      "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+      "SHA256": "beb41247895d811c75ac0b0738f7d188d114636b79d9f3b529bc131e1cc1777a",
+      "lines": 34
+    },
+    {
+      "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+      "SHA256": "215e6b0343812800a4867bc01db3a7f40ee0a624fcb4928b2b10ab570e708003",
+      "lines": 36
+    },
+    {
+      "path": "Red Computing/Views/ArticleDetailView.swift",
+      "SHA256": "266f510b6ccd813f24b5faff183ca7bcfa63fcb51ad712528aeefcc54358d497",
+      "lines": 52
+    },
+    {
+      "path": "Red Computing/Views/ArticleLinkView.swift",
+      "SHA256": "918ca3490920f65463258d76ccd2c60339d3478211e72312109c9e075b475954",
+      "lines": 44
+    },
+    {
+      "path": "Red Computing/Views/BuildCompatibilityView.swift",
+      "SHA256": "42526c50db45d031a7ea002294b806ce949106b54c148938cecf4bcbf76dfaf9",
+      "lines": 20
+    },
+    {
+      "path": "Red Computing/Views/BuildNameView.swift",
+      "SHA256": "0b4a78639e164d2137eaf44b47a1fccc1fff6f228e55b096234f6089322a766e",
+      "lines": 79
+    },
+    {
+      "path": "Red Computing/Views/BuildSectionHeading.swift",
+      "SHA256": "31ca9554f72ea74c66d5072adce37b5f9e975c65aaf450d9bfcff46413625df1",
+      "lines": 42
+    },
+    {
+      "path": "Red Computing/Views/BuildStorageStatusView.swift",
+      "SHA256": "d3f8316993b788648a8b997420230e680201941f34c7f592f9b9419988b46ee5",
+      "lines": 144
+    },
+    {
+      "path": "Red Computing/Views/BuildTransferViews.swift",
+      "SHA256": "39825b8cda6a84b7c74a3e5044f5698c298c49536f5dc30da9048987b355273a",
+      "lines": 172
+    },
+    {
+      "path": "Red Computing/Views/CPUComparisonChartView.swift",
+      "SHA256": "d8c4f9b22b16f2efb978328142d00d3ca75b68f97fb6a532bbacf3b7f2a01f49",
+      "lines": 367
+    },
+    {
+      "path": "Red Computing/Views/ComparisonView.swift",
+      "SHA256": "f7b1f3b68508b83727a4a94e2af95c667c6731ad0a48b5d5680716a07cd5c2d0",
+      "lines": 64
+    },
+    {
+      "path": "Red Computing/Views/CompatibilityCheckView.swift",
+      "SHA256": "7cff48c1fbc80cfd87cd88ffc7cec07721fd884b1bf05b0b2388960d3eeb944c",
+      "lines": 19
+    },
+    {
+      "path": "Red Computing/Views/ContentView.swift",
+      "SHA256": "6969d0c9685fc367ae674ed34b76e0adfed33bea53263b56586fcea2587a2c00",
+      "lines": 121
+    },
+    {
+      "path": "Red Computing/Views/FilterViews.swift",
+      "SHA256": "c5403a59083d0ccbbf05ab8924475f72a327c3246be1848f4aa9610ae8815290",
+      "lines": 189
+    },
+    {
+      "path": "Red Computing/Views/GPUComparisonChartView.swift",
+      "SHA256": "8fc538ba66f25ca0bff86b1a8cbd893b0d68826b59c47b4acc90a1168e1efd5c",
+      "lines": 516
+    },
+    {
+      "path": "Red Computing/Views/GPULearningView.swift",
+      "SHA256": "316ac7507c1ddd2ed783f6c5fa04a45f2260f078c59bf300c2275cf56db8f39e",
+      "lines": 90
+    },
+    {
+      "path": "Red Computing/Views/GuideDestinationView.swift",
+      "SHA256": "6841a43bdea53b93384a64325025ae4869624b31134a3bcdcdc62a89cb76ff6f",
+      "lines": 55
+    },
+    {
+      "path": "Red Computing/Views/KnowledgeView.swift",
+      "SHA256": "35075d892bd032843127ddded9c3009c3492d16a472d046423f3aa3f8c945d8a",
+      "lines": 119
+    },
+    {
+      "path": "Red Computing/Views/LearningTopicView.swift",
+      "SHA256": "51db3705ed562e600ea387000c0a72f66281f26b235a124883cb598afee9eedd",
+      "lines": 59
+    },
+    {
+      "path": "Red Computing/Views/LinkedGuideText.swift",
+      "SHA256": "ca48100282c63bc0e13d31dfeec8a53001e5f72d060bdcd7b3cdeaee038cf4f4",
+      "lines": 46
+    },
+    {
+      "path": "Red Computing/Views/MyBuildsView.swift",
+      "SHA256": "7da3474d8b8a82e507371b41a956cd21c11144fd9543d486e0c0ec63a4ac130f",
+      "lines": 166
+    },
+    {
+      "path": "Red Computing/Views/OnboardingMediaView.swift",
+      "SHA256": "3cffd384aa0114a4ab29444c35cf4130f3fd3d1a47ef8db81bbdeb75c9c6847a",
+      "lines": 64
+    },
+    {
+      "path": "Red Computing/Views/OnboardingViews.swift",
+      "SHA256": "650f913e4c14edaea046a9dd2f405706745ecfc580c77c5e554e470cf8d34ffb",
+      "lines": 231
+    },
+    {
+      "path": "Red Computing/Views/PageIntroView.swift",
+      "SHA256": "c417bee2d73eb66b0181309814a8f628621935d32526eee79cd74423ff1d7772",
+      "lines": 29
+    },
+    {
+      "path": "Red Computing/Views/PartPickerView.swift",
+      "SHA256": "29e68447281674c2135458620f04e043df590cb5d0ee2970d4a7e95ab1f536e3",
+      "lines": 78
+    },
+    {
+      "path": "Red Computing/Views/PartResourceView.swift",
+      "SHA256": "bf27ccf48c33b7b9a166aa9bcb3f416423586d40c1608edcc432f61dc049a4c0",
+      "lines": 40
+    },
+    {
+      "path": "Red Computing/Views/PartSelectionView.swift",
+      "SHA256": "8ebf63265d0f4d5a03928021e90753a2b004d69847229e53f568ba86f35b5d49",
+      "lines": 90
+    },
+    {
+      "path": "Red Computing/Views/PrivacyPolicyView.swift",
+      "SHA256": "d7f0a0e133c78b91fcbb43bae10c7c83c1da014d0c0113d5b48a5bf77ef88aa7",
+      "lines": 101
+    },
+    {
+      "path": "Red Computing/Views/SavedBuildsView.swift",
+      "SHA256": "c34fa1333b5af1ee03f3dd0f7340eca1cfddff6e371cb63bb32dd617b44716f9",
+      "lines": 113
+    },
+    {
+      "path": "Red Computing/Views/ScopedSearchField.swift",
+      "SHA256": "8cbd0201dafde65d75256e2b84819781b081a0d2ef3418df94c6367829c9cedb",
+      "lines": 47
+    },
+    {
+      "path": "Red ComputingTests/BuildCatalogTests.swift",
+      "SHA256": "c832113149a8c5fd3722f4191429d820d3fb379bdad6bcb280c38817f43161db",
+      "lines": 232
+    },
+    {
+      "path": "Red ComputingTests/BuildSharingTests.swift",
+      "SHA256": "c8d91fc2eae5a8118c1d9c909f43af8390aaf426735c1c330b25f022fcfcab26",
+      "lines": 495
+    },
+    {
+      "path": "Red ComputingTests/CPUComparisonTests.swift",
+      "SHA256": "4a8be561fb83c336b39ed8816679643a8b1ad89cebd22e454da907e3d038c87b",
+      "lines": 138
+    },
+    {
+      "path": "Red ComputingTests/ComponentBuildTests.swift",
+      "SHA256": "0260a4e0555b4879940a096668c0f08c0f4fc43e534037fd9271b4c6e58fa3bc",
+      "lines": 233
+    },
+    {
+      "path": "Red ComputingTests/FilterTests.swift",
+      "SHA256": "76498afc98fdd5d9e07cc3ef1550e83d1c379907f0602a5b293ab3a60da98981",
+      "lines": 360
+    },
+    {
+      "path": "Red ComputingTests/GPUComparisonTests.swift",
+      "SHA256": "e1bebe7dbe98af796e014133c043eb07c2abf3146b7f766ce361189943d68b04",
+      "lines": 398
+    },
+    {
+      "path": "Red ComputingTests/GPUScoreFixture.swift",
+      "SHA256": "a89774a8793d0f1cac4862413dcbafdd7990f5ae789a5947d5569b858f47ed90",
+      "lines": 48
+    },
+    {
+      "path": "Red ComputingTests/LearningLibraryTests.swift",
+      "SHA256": "5506b7d6480dc96374b934690683df19ebd3abeb10bd11ad46b1c6e54cae57c4",
+      "lines": 74
+    },
+    {
+      "path": "Red ComputingTests/NavigationTests.swift",
+      "SHA256": "65473c75a1a8dc7305ec41dfed8f69bab12fc9dcf40b08cadb3a6f01d70979bd",
+      "lines": 146
+    },
+    {
+      "path": "Red ComputingTests/OnboardingTests.swift",
+      "SHA256": "d7a134dcb083d67b43d4a93af721533a9df0c117d867cebc0c6e0e69bf5d1740",
+      "lines": 299
+    },
+    {
+      "path": "Red ComputingTests/PrivacyPolicyTests.swift",
+      "SHA256": "32e156c222e568f1adb368dbaf907a776d9a8c4d93b97f644871f5c2850e773d",
+      "lines": 59
+    },
+    {
+      "path": "Red ComputingTests/ReliableStateTests.swift",
+      "SHA256": "a4ebf3b13bc38791d1fa39a259ab7395c2a862668aaa20f4835b689750b8192e",
+      "lines": 409
+    },
+    {
+      "path": "Red ComputingTests/SavedBuildsTests.swift",
+      "SHA256": "cd7968f8a892381fc06f2d4f17a5d90eba2a54e1e37a80e89d991791679c825b",
+      "lines": 266
+    },
+    {
+      "path": "Red ComputingTests/SearchTests.swift",
+      "SHA256": "045154b2124418e9411e1ab76a86d3f3de766f7999574a8a89e4ead8e4ec7d96",
+      "lines": 344
+    },
+    {
+      "path": "Red ComputingTests/ViewModelTests.swift",
+      "SHA256": "e5f1347a87f1e84515b715260e273197418a16b437a3491daf3270b2623f6524",
+      "lines": 55
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+      "SHA256": "3aabbca8a35d1184ea06e9961e042b4fe5a4b8f4dd8e0a8e69cae6980c1d01bf",
+      "lines": 334
+    },
+    {
+      "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+      "SHA256": "5c7cd9df2faddca865fc59a8e56527fec6c155ad2f90d52aa591e6c0a31a764a",
+      "lines": 128
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+      "SHA256": "fc62b45b52c6b35d942b443b39f15577cf6a44da7d1d7f982214b9439a639236",
+      "lines": 360
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/ComparisonMenuInteraction.swift",
+      "SHA256": "4a83d2f95aaad3e695b41137e50ebfe99458c62377062017b7a706d186a7626a",
+      "lines": 73
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/LearningCPUUITests.swift",
+      "SHA256": "a2e94f4347d573f761228a3efd9515a10013ce83b36dee5835f89e9e1028022b",
+      "lines": 387
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/NavigationUITests.swift",
+      "SHA256": "742b4aecc083f0ebae25bf51788ddc4a3c413292c072c92d2000766990a8b52b",
+      "lines": 350
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+      "SHA256": "7aba9244cd127342fe8464a0635adbf8f489bf76a3f7a15c2754ae80634be977",
+      "lines": 266
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+      "SHA256": "12d03391ebecc93888d2015ef818c814e8598bb21539c8b563bde88395d6e6ad",
+      "lines": 702
+    },
+    {
+      "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+      "SHA256": "ff48840046bd04e842c7ba3b880016c32c83766f2d60d47eff7499385fb1964f",
+      "lines": 595
+    },
+    {
+      "path": "Tools/BuildCatalog/build_catalog.py",
+      "SHA256": "11dc99e591e0d0263d82fd05772a352fa7aadd62cc51ae6abde1e52c4cecb286",
+      "lines": 198
+    },
+    {
+      "path": "Tools/CPUData/build_cpu_data.py",
+      "SHA256": "28b1d1de9aa7989e1ca16b9dd7c12e2003aa912b032a9dcf4b6c9d2c43027290",
+      "lines": 644
+    },
+    {
+      "path": "Tools/PrivacyPolicy/verify_policy.py",
+      "SHA256": "6648b6a14a26094e07300b4c4c3286392762573815f6003410a3ceef8452c568",
+      "lines": 114
+    },
+    {
+      "path": "Tools/gpu_average.py",
+      "SHA256": "d628d24c0bdc3cb0d07cff3e2621c7d9bf0073cfc44b5618bc7a6e06a5949b6d",
+      "lines": 35
+    },
+    {
+      "path": "Tools/gpu_estimates.py",
+      "SHA256": "1fa3b194f2f063b7de9ee58b2e31639824f9cbb738aca7b69420068019612bb1",
+      "lines": 146
+    },
+    {
+      "path": "Tools/gpu_mobile_workstation.py",
+      "SHA256": "a80c1f6af60f7765a41f9eff48a00ea3fc58dbe1c6a83919e861360b2074226f",
+      "lines": 73
+    },
+    {
+      "path": "Tools/gpu_sqlite.py",
+      "SHA256": "0729da3036f6c274b3d466123e34ec9bae413fa1ec1974d68e6d757dcfc38990",
+      "lines": 49
+    },
+    {
+      "path": "Tools/import_gpu_data.py",
+      "SHA256": "6b1036bd73f66322f8fc4f1e50d36b7e9312a74cd22f29b5a2c109d370c66d7e",
+      "lines": 429
+    }
+  ]
+}

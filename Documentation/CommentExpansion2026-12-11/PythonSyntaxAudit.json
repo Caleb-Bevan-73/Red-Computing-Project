@@ -1,0 +1,58 @@
+[
+  {
+    "path": "Tools/BuildCatalog/build_catalog.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "11dc99e591e0d0263d82fd05772a352fa7aadd62cc51ae6abde1e52c4cecb286",
+    "afterSHA256": "a83557fd1bd640378edf032a023cd97112763e7e048a849a5cbfa4fca537e440",
+    "addedCommentLines": 15
+  },
+  {
+    "path": "Tools/CPUData/build_cpu_data.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "28b1d1de9aa7989e1ca16b9dd7c12e2003aa912b032a9dcf4b6c9d2c43027290",
+    "afterSHA256": "fe61ebdd0d146ac5dbc89992d9f84a8b720b0775e887a1c5330f12f1f782196c",
+    "addedCommentLines": 26
+  },
+  {
+    "path": "Tools/PrivacyPolicy/verify_policy.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "6648b6a14a26094e07300b4c4c3286392762573815f6003410a3ceef8452c568",
+    "afterSHA256": "2078eacdddfbc4f8212396e1952e838488d03777c66d6901a47266bb07e2608e",
+    "addedCommentLines": 12
+  },
+  {
+    "path": "Tools/gpu_average.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "d628d24c0bdc3cb0d07cff3e2621c7d9bf0073cfc44b5618bc7a6e06a5949b6d",
+    "afterSHA256": "939b91dbadaed28d33455765f7760cc4bb745ecdce021898957e0cff129673a5",
+    "addedCommentLines": 7
+  },
+  {
+    "path": "Tools/gpu_estimates.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "1fa3b194f2f063b7de9ee58b2e31639824f9cbb738aca7b69420068019612bb1",
+    "afterSHA256": "79330a38c0e4b9371e52625afad0e877dc718d7e750d469af264e72c913de65b",
+    "addedCommentLines": 15
+  },
+  {
+    "path": "Tools/gpu_mobile_workstation.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "a80c1f6af60f7765a41f9eff48a00ea3fc58dbe1c6a83919e861360b2074226f",
+    "afterSHA256": "5f56c795b1a6f37f0f34a7422dfbc8d0d72439eedc174c61bb363eb1b3364989",
+    "addedCommentLines": 11
+  },
+  {
+    "path": "Tools/gpu_sqlite.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "0729da3036f6c274b3d466123e34ec9bae413fa1ec1974d68e6d757dcfc38990",
+    "afterSHA256": "3b8ded351a4fc8e34f57e80b824c9d539572a4f2d0bfab9ff28072d22b5447c9",
+    "addedCommentLines": 4
+  },
+  {
+    "path": "Tools/import_gpu_data.py",
+    "syntaxTreeIdentical": true,
+    "beforeSHA256": "6b1036bd73f66322f8fc4f1e50d36b7e9312a74cd22f29b5a2c109d370c66d7e",
+    "afterSHA256": "0a8a01490590ca89a1733f8887af4db442c126ebe6a06a8d27524f7eb6782f6f",
+    "addedCommentLines": 17
+  }
+]

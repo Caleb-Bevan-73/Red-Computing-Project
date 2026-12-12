@@ -1,11 +1,16 @@
 // Owns active filter criteria and localized input while preserving choices that become unavailable.
+// Own the user's editable choices and minimum text for a screen's filter controls.
+// Display summaries and remembered facets explain active criteria even when a capability disappears.
 
 import Foundation
 import Observation
 
 struct ActiveFilterSummary: Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: FilterID
+    // Text used as the visible title or control label for this value.
     let title: LocalizedStringResource
+    // Additional readable context shown with the primary product or record name.
     let detail: String
 }
 
@@ -14,15 +19,22 @@ struct ActiveFilterSummary: Identifiable {
 @MainActor
 @Observable
 final class FilterViewModel {
+    // Available filter controls and their display choices for the current source data.
     private(set) var facets: [FilterFacet] = []
+    // Typed requirements currently applied by the filter engine.
     private(set) var criteria: [FilterID: FilterCriterion] = [:]
+    // Original minimum-field text, including incomplete input that must remain visible while editing.
     private(set) var minimumInputs: [FilterID: String] = [:]
+    // Callback that tells the owning presentation model to recompute results after a filter edit.
     @ObservationIgnored var onChange: (() -> Void)?
+    // Locale used by this presentation or matching operation; raw record identifiers are not localized.
     @ObservationIgnored private var locale = Locale.current
+    // Previously available facet descriptions used to explain still-active criteria.
     @ObservationIgnored private var rememberedFacets: [FilterID: FilterFacet] = [:]
 
     var activeCount: Int { criteria.count }
 
+    // Update available controls while remembering descriptions needed to explain still-active criteria.
     /// Refreshes available controls and number formatting without silently removing active requirements.
     func synchronize(_ facets: [FilterFacet], locale: Locale) {
         if self.locale.identifier != locale.identifier {
@@ -38,6 +50,8 @@ final class FilterViewModel {
         // Do not clear criteria when a choice/capability disappears from the source.
     }
 
+    // Read the selected categorical values without exposing the criteria dictionary's representation to
+    // views.
     /// Keep removed active choices individually editable without changing the
     /// base options used for facet derivation or broadening the predicate.
     func choices(for facet: FilterFacet) -> [FilterChoice] {
@@ -50,11 +64,13 @@ final class FilterViewModel {
         }
     }
 
+    // Check one categorical choice so rows can show the correct selection affordance.
     func isSelected(_ value: FilterChoiceValue, for id: FilterID) -> Bool {
         if case .choices(let selected) = criteria[id] { return selected.contains(value) }
         return false
     }
 
+    // Update one group's selected set, then notify the owning screen to recompute its results.
     func setChoice(_ value: FilterChoiceValue, for id: FilterID, selected: Bool) {
         var values: Set<FilterChoiceValue> = []
         if case .choices(let existing) = criteria[id] { values = existing }
@@ -63,13 +79,16 @@ final class FilterViewModel {
         onChange?()
     }
 
+    // Expose whether the flag criterion is active for this capability.
     func isEnabled(_ id: FilterID) -> Bool { criteria[id] == .flag }
 
+    // Add or remove the flag requirement and notify the result-producing model.
     func setEnabled(_ enabled: Bool, for id: FilterID) {
         criteria[id] = enabled ? .flag : nil
         onChange?()
     }
 
+    // Keep the editable text and its parsed criterion together, including an explicit invalid-input state.
     func setMinimum(_ text: String, for id: FilterID) {
         // Keep exactly what the user typed for editing, alongside a separately parsed
         // criterion. Invalid text remains active and can show an explanation instead of vanishing.
@@ -78,12 +97,14 @@ final class FilterViewModel {
         onChange?()
     }
 
+    // Clear one active requirement and its corresponding editable minimum text.
     func remove(_ id: FilterID) {
         criteria[id] = nil
         minimumInputs[id] = nil
         onChange?()
     }
 
+    // Clear active criteria and minimum-field text, then request a result refresh.
     func reset() {
         criteria = [:]
         minimumInputs = [:]
@@ -132,6 +153,7 @@ final class FilterViewModel {
         }
     }
 
+    // Explain a minimum input using the facet's supported range and current validation state.
     func minimumNotice(for facet: FilterFacet) -> String? {
         if criteria[facet.id] == .invalidMinimum {
             return String(localized: "Enter a finite, nonnegative number using the decimal separator for your locale. Leave blank for no minimum.", locale: locale)

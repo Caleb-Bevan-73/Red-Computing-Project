@@ -1,4 +1,6 @@
 // Checks typed component compatibility rules and selection behavior for complete and incomplete builds.
+// Reading these checks: ComponentBuildTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import Foundation
 import Testing
@@ -24,8 +26,10 @@ struct ComponentBuildTests {
         }
     }
 
+    // Verify the scenario: expanded Catalog Preserves Original Verified Platform Paths.
     @Test func expandedCatalogPreservesOriginalVerifiedPlatformPaths() {
         for kind in PartKind.allCases {
+            // Compare actual and expected values; the equality check is an assertion, not an assignment.
             #expect(ComponentCatalog.parts.filter { $0.kind == kind }.count > 2)
         }
         #expect(Set(ComponentCatalog.parts.map(\.id)).count == ComponentCatalog.parts.count)
@@ -52,8 +56,10 @@ struct ComponentBuildTests {
         }
     }
 
+    // Verify the scenario: exact CPU And BIOS Support Are Distinguished.
     @Test func exactCPUAndBIOSSupportAreDistinguished() {
         let amd = checks(fullBuild())
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(amd.first { $0.id == "cpu-board" }?.status == .compatible)
         let intel = checks(fullBuild(cpu: "14600k"))
         #expect(intel.first { $0.id == "cpu-board" }?.status == .conditional)
@@ -68,6 +74,7 @@ struct ComponentBuildTests {
         #expect(checks(fullBuild(), catalog: missingSpecs).first { $0.id == "cpu-board" }?.status == .unknown)
     }
 
+    // Verify the scenario: memory Generation Module Count Capacity And Profiles Are Checked.
     @Test func memoryGenerationModuleCountCapacityAndProfilesAreChecked() {
         let build = fullBuild()
         for kit in [
@@ -75,6 +82,7 @@ struct ComponentBuildTests {
             MemorySpecifications(generation: "DDR5", modules: 8, capacityGB: 64, speed: 4800, profile: "XMP"),
             MemorySpecifications(generation: "DDR5", modules: 2, capacityGB: 256, speed: 4800, profile: "XMP")
         ] {
+            // Record whether the required condition holds; a failed expectation identifies the regression.
             #expect(checks(build, catalog: replacing(.ram, with: .ram(kit), in: build))
                 .first { $0.id == "memory" }?.status == .incompatible)
         }
@@ -84,12 +92,14 @@ struct ComponentBuildTests {
         #expect(checks(build).first { $0.id == "memory-qualification" }?.status == .unknown)
     }
 
+    // Verify the scenario: storage Connections And Power Requirements Are Checked.
     @Test func storageConnectionsAndPowerRequirementsAreChecked() {
         let build = fullBuild()
         for drive in [
             StorageSpecifications(interface: "SATA", formFactor: "M.2 2280", capacityGB: 1000),
             StorageSpecifications(interface: "PCIe NVMe", formFactor: "M.2 22110", capacityGB: 1000)
         ] {
+            // Record whether the required condition holds; a failed expectation identifies the regression.
             #expect(checks(build, catalog: replacing(.storage, with: .storage(drive), in: build))
                 .first { $0.id == "storage" }?.status == .incompatible)
         }
@@ -103,8 +113,10 @@ struct ComponentBuildTests {
         #expect(checks(build).first { $0.id == "storage" }?.status == .conditional)
     }
 
+    // Verify the scenario: incomplete And Unknown Parts Do Not Pass Checks.
     @Test func incompleteAndUnknownPartsDoNotPassChecks() {
         let result = checks(BuildConfiguration())
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(result.allSatisfy { $0.status == .unknown })
         var build = fullBuild()
         build.ramID = "unknown-kit"
@@ -112,14 +124,19 @@ struct ComponentBuildTests {
         #expect(checks(build).contains { $0.id == "missing-RAM" && $0.status == .unknown })
     }
 
+    // Verify the scenario: selection Replacement Removal And Conflict Recovery.
     @Test func selectionReplacementRemovalAndConflictRecovery() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let model = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await model.waitForIdle()
         model.cpuID = "7600"
         await model.waitForIdle()
         model.select("tuf-z790-plus-wifi", for: .motherboard)
         await model.waitForIdle()
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(model.configuration.motherboardID.isEmpty)
         #expect(model.errorMessage != nil)
         model.select("tuf-b650-plus-wifi", for: .motherboard)
@@ -161,13 +178,19 @@ struct ComponentBuildTests {
         #expect(!restored.compatibilityChecks.contains { $0.status == .incompatible })
     }
 
+    // Verify the scenario: new Selections Survive Save Copy Cancel And Relaunch.
     @Test func newSelectionsSurviveSaveCopyCancelAndRelaunch() async throws {
+        // Create isolated workspace files for this scenario; the test owns their cleanup.
         let fixture = try WorkspaceTestFixture()
+        // Run fixture cleanup when this scope exits, including an early exit caused by a thrown error.
         defer { fixture.cleanup() }
         let store = fixture.store()
         let initial = try await store.load()
         _ = try await store.save(BuildWorkspace(configuration: fullBuild()), replacing: initial.id)
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let model = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await model.waitForIdle()
         model.save()
         await model.waitForIdle()
@@ -175,6 +198,8 @@ struct ComponentBuildTests {
         await model.waitForIdle()
         model.submitName()
         await model.waitForIdle()
+        // Require this prerequisite before continuing; failure stops the case rather than using invalid
+        // setup data.
         let original = try #require(model.savedBuilds.first)
         model.select("KF548C38BBK2-64", for: .ram)
         await model.waitForIdle()
@@ -182,6 +207,7 @@ struct ComponentBuildTests {
         await model.waitForIdle()
         model.cancelSwitch()
         await model.waitForIdle()
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.configuration.ramID == "KF548C38BBK2-64" && model.hasUnsavedChanges)
         #expect(model.savedBuilds.first == original)
         model.saveAsNew()
@@ -208,18 +234,26 @@ struct ComponentBuildTests {
         #expect(restored.configuration == original.configuration)
     }
 
+    // Verify the scenario: version One Saved JSON Loads With New Selections Unset.
     @Test func versionOneSavedJSONLoadsWithNewSelectionsUnset() async throws {
+        // Give this fixture a fresh identity instead of depending on an existing persisted record.
         let id = UUID()
         let legacy: [String: Any] = [
             "savedBuilds": [["id": id.uuidString, "name": "Old build", "configuration": ["cpuID": "7600", "gpuID": "4070s"]]],
             "configuration": ["cpuID": "7600", "gpuID": "4070s"],
             "activeBuildID": id.uuidString
         ]
+        // Create isolated workspace files for this scenario; the test owns their cleanup.
         let fixture = try WorkspaceTestFixture()
+        // Run fixture cleanup when this scope exits, including an early exit caused by a thrown error.
         defer { fixture.cleanup() }
         fixture.defaults.set(try JSONSerialization.data(withJSONObject: legacy), forKey: "buildWorkspace.v1")
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let model = MyBuildsViewModel(store: fixture.store(), catalog: ComponentCatalog.parts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await model.waitForIdle()
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(model.storageAvailable)
         #expect(model.configuration == BuildConfiguration(cpuID: "7600", gpuID: "4070s"))
         #expect(model.savedBuilds.first?.configuration == model.configuration)

@@ -1,12 +1,16 @@
 // Retains comparison selections across CPU and GPU panels; keeps CPU and GPU study state independent.
+// Keep CPU and GPU presentation models together behind one component-kind selection.
+// A comparison selection is separate from the component choices saved in a build.
 
 import Foundation
 import Observation
 
+// Observation makes properties read by a view participate in its automatic UI updates.
 @MainActor
 @Observable
 final class ComparisonViewModel {
     let comparisonKinds: [PartKind] = [.cpu, .gpu]
+    // Typed category that selects the applicable component or presentation path.
     var kind: PartKind = .gpu
     private let linkedParts: [PartKind: [String: Part]]
 
@@ -17,10 +21,14 @@ final class ComparisonViewModel {
     // panels changes composition, not which view model owns each study's search/filter state.
     let cpuComparison = CPUComparisonViewModel()
 
+    // Create or accept the comparison presentation models and the available component kinds at the
+    // composition boundary.
     convenience init() {
         self.init(catalog: ComponentCatalog.parts)
     }
 
+    // Create or accept the comparison presentation models and the available component kinds at the
+    // composition boundary.
     init(catalog: [Part]) {
         var links: [PartKind: [String: Part]] = [:]
         for part in catalog {

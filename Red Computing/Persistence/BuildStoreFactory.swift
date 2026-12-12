@@ -1,10 +1,14 @@
 // Creates live or explicitly isolated test storage without redirecting the user's normal workspace.
+// Choose the workspace directory and file-access implementation at the composition boundary.
+// Isolated test workspaces use their own paths and failure fixtures, not the user's normal files.
 
 import Foundation
 
 /// App composition is separate from storage transactions. Keep conditional
 /// UI-test construction with its debug-only implementation in this file.
 extension BuildStore {
+    // Create the store at the app's composition boundary, using an isolated namespace only for explicit
+    // test runs.
     @MainActor
     static func live() -> BuildStore {
         let support = URL.applicationSupportDirectory.appendingPathComponent("RedComputing", isDirectory: true)
@@ -30,6 +34,7 @@ nonisolated struct WorkspaceUITestFiles: WorkspaceFileAccess {
     let fixture: String
     private let local = LocalWorkspaceFiles()
 
+    // Delegate ordinary file reads except where the selected UI-test fixture intentionally models an error.
     func read(_ url: URL) throws -> Data? {
         if url.lastPathComponent == "workspace.json" {
             if fixture == "unreadable" { return Data("isolated malformed workspace".utf8) }
@@ -38,6 +43,7 @@ nonisolated struct WorkspaceUITestFiles: WorkspaceFileAccess {
         return try local.read(url)
     }
 
+    // Delegate ordinary writes except where the selected fixture deliberately simulates a storage failure.
     func write(_ data: Data, to url: URL) throws {
         if fixture == "writeFailureOnce" && url.lastPathComponent == "workspace.json" {
             let marker = url.deletingLastPathComponent().appendingPathComponent("injected-write-failure")
@@ -57,7 +63,10 @@ nonisolated struct WorkspaceUITestFiles: WorkspaceFileAccess {
         try local.write(data, to: url)
     }
 
+    // Forward directory creation to the real local-file implementation used by this adapter.
     func createDirectory(_ url: URL) throws { try local.createDirectory(url) }
+    // Forward removal through the same local-file implementation rather than bypassing the injected
+    // adapter.
     func remove(_ url: URL) throws { try local.remove(url) }
 }
 #endif

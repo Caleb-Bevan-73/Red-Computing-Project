@@ -1,4 +1,6 @@
 // Checks destination coordination and preservation of editor state during navigation.
+// Reading these checks: NavigationTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import Foundation
 import Testing
@@ -7,6 +9,7 @@ import UIKit
 
 @MainActor
 struct NavigationTests {
+    // Verify the scenario: navigation Symbols Resolve In Supported Runtime.
     @Test func navigationSymbolsResolveInSupportedRuntime() {
         let symbols = BuildSection.allCases.map(\.symbol) +
             ["pc", "chart.bar.xaxis", "books.vertical", "list.bullet", "arrow.up.right.square",
@@ -14,6 +17,7 @@ struct NavigationTests {
         for symbol in symbols { #expect(UIImage(systemName: symbol) != nil, "Missing SF Symbol: \(symbol)") }
     }
 
+    // Verify the scenario: compare Shortcut Reveals Surface Without Changing Origin Or Controls.
     @Test func compareShortcutRevealsSurfaceWithoutChangingOriginOrControls() {
         let navigation = WorkspaceNavigationViewModel()
         let comparison = ComparisonViewModel()
@@ -23,6 +27,7 @@ struct NavigationTests {
         comparison.gpuComparison.query = "Radeon"
         navigation.editor[presenting: .component(.cpu)] = true
         navigation.comparisonPath = [.init(id: "raster"), .init(id: "features"), .init(id: "raster")]
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(navigation.openCompare(presentationActive: false))
         #expect(navigation.selectedTab == .compare)
         #expect(navigation.comparisonPath.isEmpty)
@@ -36,10 +41,12 @@ struct NavigationTests {
         #expect(navigation.comparisonSurfaceRequest == 2)
     }
 
+    // Verify the scenario: active Presentation Rejects Request Without Deferred Navigation.
     @Test func activePresentationRejectsRequestWithoutDeferredNavigation() {
         let navigation = WorkspaceNavigationViewModel()
         navigation.selectedTab = .learn
         navigation.comparisonPath = [.init(id: "raster")]
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(!navigation.openCompare(presentationActive: true))
         #expect(navigation.selectedTab == .learn)
         #expect(navigation.comparisonSurfaceRequest == 0)
@@ -49,11 +56,13 @@ struct NavigationTests {
         #expect(navigation.comparisonPath == [.init(id: "raster")])
     }
 
+    // Verify the scenario: editor Repeated And Competing Requests Never Stack Or Replay.
     @Test func editorRepeatedAndCompetingRequestsNeverStackOrReplay() {
         var editor = BuildEditorNavigation()
         editor[presenting: .component(.cpu)] = true
         editor[presenting: .component(.cpu)] = true
         editor[presenting: .purchaseChecklist] = true
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(editor[presenting: .component(.cpu)])
         #expect(!editor[presenting: .purchaseChecklist])
         editor[presenting: .component(.cpu)] = false
@@ -63,7 +72,9 @@ struct NavigationTests {
         #expect(!editor[presenting: .purchaseChecklist])
     }
 
+    // Verify the scenario: guides Resolve I Ds Without Substitution And Keep Meaningful History.
     @Test func guidesResolveIDsWithoutSubstitutionAndKeepMeaningfulHistory() {
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(GuideArticle.compatibility.id == "compatibility")
         #expect(GuideArticle.raster.id == "raster")
         #expect(GuideArticle.features.id == "features")
@@ -87,9 +98,13 @@ struct NavigationTests {
         #expect(navigation.comparisonPath.count == 3)
     }
 
+    // Verify the scenario: exploration And Canceled Replacement Preserve Dirty Authoritative Workspace.
     @Test func explorationAndCanceledReplacementPreserveDirtyAuthoritativeWorkspace() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let workspace = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await workspace.waitForIdle()
         workspace.select("7600", for: .cpu)
         await workspace.waitForIdle()
@@ -99,6 +114,7 @@ struct NavigationTests {
         navigation.openCompare(presentationActive: false)
         navigation.selectedTab = .learn
         navigation.revealEditor()
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(workspace.configuration == configuration)
         #expect(workspace.hasUnsavedChanges)
         #expect(store.savedWorkspaces.count == writes)
@@ -119,12 +135,17 @@ struct NavigationTests {
         #expect(workspace.activeBuildID != nil, "Canceled New Build must not replay after a later save")
     }
 
+    // Verify the scenario: missing Saved ID And Failed Save Do Not Navigate Or Replace.
     @Test func missingSavedIDAndFailedSaveDoNotNavigateOrReplace() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let workspace = MyBuildsViewModel(store: store, catalog: ComponentCatalog.parts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await workspace.waitForIdle()
         workspace.openBuild(UUID())
         await workspace.waitForIdle()
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(workspace.activeBuildID == nil)
         #expect(workspace.errorMessage != nil)
         workspace.select("7600", for: .cpu)

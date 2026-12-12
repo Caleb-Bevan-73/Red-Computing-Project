@@ -1,4 +1,6 @@
 // Authored learning content. Stable IDs keep saved routes valid as the library grows.
+// Hold the expanded educational library and the aliases used to discover its topics.
+// These are bundled content strings; changing a comment must never rewrite article wording.
 
 import Foundation
 
@@ -6,6 +8,8 @@ extension GuideArticle {
     // Article IDs are navigation/link keys, independent of titles and topic order.
     // Keep them stable when editing prose so existing glossary destinations still resolve.
     static let expandedLibrary: [GuideArticle] = [
+        // Canonical reading entry buy-new: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "buy-new", title: "Buying new: where your money goes", category: "Buying parts new",
             icon: "book.closed", summary: "Warranty, returns, and total platform cost.",
@@ -18,6 +22,8 @@ extension GuideArticle {
                 """,
             source: "https://www.microcenter.com/site/content/bundle-and-save.aspx", sourceTitle: "Micro Center bundle deals",
             subsection: "Shop smarter"),
+        // Canonical reading entry buy-used: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "buy-used", title: "Buying used: value and tradeoffs", category: "Buying parts used",
             icon: "book.closed", summary: "Decide where used hardware makes sense.",
@@ -30,6 +36,8 @@ extension GuideArticle {
                 """,
             source: "https://www.meta.com/safety/scam-protection-center/marketplace-trust-safety/", sourceTitle: "Meta Marketplace safety guidance",
             subsection: "Value and pricing"),
+        // Canonical reading entry sold-listings: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "sold-listings", title: "Find market value with sold listings", category: "Buying parts used",
             icon: "book.closed", summary: "Use completed sales, not optimistic asking prices.",
@@ -42,6 +50,8 @@ extension GuideArticle {
                 """,
             source: "https://www.ebay.com/help/selling/selling-tools/product-research?id=4853", sourceTitle: "eBay Product Research",
             subsection: "Value and pricing"),
+        // Canonical reading entry used-checklist: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "used-checklist", title: "Inspect, test, then pay", category: "Buying parts used",
             icon: "book.closed", summary: "A practical local-purchase checklist.",
@@ -54,6 +64,8 @@ extension GuideArticle {
                 """,
             source: "https://www.meta.com/safety/scam-protection-center/marketplace-trust-safety/", sourceTitle: "Meta Marketplace safety guidance",
             subsection: "Inspect and test"),
+        // Canonical reading entry cpu-basics: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "cpu-basics", title: "CPU: the processor", category: "CPUs",
             icon: "book.closed", summary: "Game logic, responsiveness, and compute work.",
@@ -66,6 +78,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Understand and choose"),
+        // Canonical reading entry cpu-compatibility: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "cpu-compatibility", title: "CPU compatibility and upgrade paths", category: "CPUs",
             icon: "book.closed", summary: "A matching socket is only the first check.",
@@ -78,6 +92,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/support/articles/000092149/processors.html", sourceTitle: "Intel processor compatibility",
             subsection: "Compatibility"),
+        // Canonical reading entry cpu-comparisons: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "cpu-comparisons", title: "CPU catalog & understanding comparisons", category: "CPUs",
             icon: "book.closed", summary: "AMD and Intel, 2008–2026: sources and estimates.",
@@ -92,6 +108,8 @@ extension GuideArticle {
                 """,
             source: "https://en.wikipedia.org/wiki/List_of_Intel_processors", sourceTitle: "Wikipedia CPU lists",
             subsection: "Benchmarks"),
+        // Canonical reading entry ram-basics: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "ram-basics", title: "RAM: working memory", category: "RAM",
             icon: "book.closed", summary: "Capacity first, then bandwidth and latency.",
@@ -104,6 +122,8 @@ extension GuideArticle {
                 """,
             source: "https://www.kingston.com/en/blog/pc-performance/ddr-memory-generation-differences", sourceTitle: "Kingston memory generations",
             subsection: "Understand and choose"),
+        // Canonical reading entry ram-compatibility: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "ram-compatibility", title: "RAM kits, channels, and profiles", category: "RAM",
             icon: "book.closed", summary: "Avoid mixing assumptions with guaranteed support.",
@@ -116,6 +136,8 @@ extension GuideArticle {
                 """,
             source: "https://www.kingston.com/en/blog/pc-performance/ddr-memory-generation-differences", sourceTitle: "Kingston memory compatibility",
             subsection: "Compatibility"),
+        // Canonical reading entry gpu-basics: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "gpu-basics", title: "GPU: graphics and parallel work", category: "GPUs",
             icon: "book.closed", summary: "Match graphics hardware to your actual applications.",
@@ -128,6 +150,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Understand and choose"),
+        // Canonical reading entry gpu-compatibility: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "gpu-compatibility", title: "GPU fit, power, and display connections", category: "GPUs",
             icon: "book.closed", summary: "Check the exact board and complete system.",
@@ -140,6 +164,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Compatibility"),
+        // Canonical reading entry case-basics: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "case-basics", title: "Case: fit, airflow, and access", category: "Cases",
             icon: "book.closed", summary: "Protect the build and let it breathe.",
@@ -152,6 +178,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Understand and choose"),
+        // Canonical reading entry cooling: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "cooling", title: "Cooling, noise, and sustained performance", category: "Cases",
             icon: "book.closed", summary: "Move heat out without creating new problems.",
@@ -164,6 +192,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Cooling and assembly"),
+        // Canonical reading entry motherboard-basics: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "motherboard-basics", title: "Motherboard: the platform", category: "Motherboards",
             icon: "book.closed", summary: "Connections, support, and expansion.",
@@ -176,6 +206,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Understand and choose"),
+        // Canonical reading entry motherboard-sizes: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "motherboard-sizes", title: "ATX, microATX, and Mini-ITX", category: "Motherboards",
             icon: "book.closed", summary: "Match board dimensions to the case.",
@@ -188,6 +220,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Compatibility"),
+        // Canonical reading entry peripherals: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "peripherals", title: "Peripherals: match the way you work", category: "Peripherals and displays",
             icon: "book.closed", summary: "Monitors, keyboards, mice, audio, and connections.",
@@ -200,6 +234,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Peripherals"),
+        // Canonical reading entry monitor-buying: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "monitor-buying", title: "Buying a monitor", category: "Peripherals and displays",
             icon: "book.closed", summary: "Resolution, motion, text, and real room conditions.",
@@ -212,6 +248,8 @@ extension GuideArticle {
                 """,
             source: "https://www.dell.com/en-us/lp/monitors", sourceTitle: "Dell monitor information",
             subsection: "Choose a display"),
+        // Canonical reading entry ips: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "ips", title: "IPS panels", category: "Peripherals and displays",
             icon: "book.closed", summary: "Wide viewing angles and versatile color work.",
@@ -224,6 +262,8 @@ extension GuideArticle {
                 """,
             source: "https://www.dell.com/en-us/shopping/monitor-features", sourceTitle: "Dell display technologies",
             subsection: "Panel types"),
+        // Canonical reading entry va: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "va", title: "VA panels", category: "Peripherals and displays",
             icon: "book.closed", summary: "Strong LCD contrast with model-specific motion.",
@@ -236,6 +276,8 @@ extension GuideArticle {
                 """,
             source: "https://www.dell.com/en-us/shopping/monitor-features", sourceTitle: "Dell display technologies",
             subsection: "Panel types"),
+        // Canonical reading entry tn: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "tn", title: "TN panels", category: "Peripherals and displays",
             icon: "book.closed", summary: "Speed-focused options with viewing-angle tradeoffs.",
@@ -248,6 +290,8 @@ extension GuideArticle {
                 """,
             source: "https://www.dell.com/en-us/shopping/monitor-features", sourceTitle: "Dell display technologies",
             subsection: "Panel types"),
+        // Canonical reading entry oled: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "oled", title: "OLED displays", category: "Peripherals and displays",
             icon: "book.closed", summary: "Per-pixel light, fast motion, and static-content tradeoffs.",
@@ -260,6 +304,8 @@ extension GuideArticle {
                 """,
             source: "https://www.asus.com/blog/oled-monitor-buying-guide/", sourceTitle: "ASUS OLED buying guide",
             subsection: "Panel types"),
+        // Canonical reading entry qd-oled: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "qd-oled", title: "QD-OLED displays", category: "Peripherals and displays",
             icon: "book.closed", summary: "OLED emission with quantum-dot color conversion.",
@@ -272,6 +318,8 @@ extension GuideArticle {
                 """,
             source: "https://www.asus.com/blog/oled-monitor-buying-guide/", sourceTitle: "ASUS OLED buying guide",
             subsection: "Panel types"),
+        // Canonical reading entry mini-led: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "mini-led", title: "Mini LED and local dimming", category: "Peripherals and displays",
             icon: "book.closed", summary: "A backlight technology, not a competing LCD panel type.",
@@ -284,6 +332,8 @@ extension GuideArticle {
                 """,
             source: "https://www.asus.com/displays-desktops/monitors/proart/proart-display-pa27ucx/", sourceTitle: "ASUS Mini LED display example",
             subsection: "Panel types"),
+        // Canonical reading entry tandem-oled: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "tandem-oled", title: "Tandem OLED displays", category: "Peripherals and displays",
             icon: "book.closed", summary: "Stacked emissive layers; verify the actual monitor.",
@@ -296,6 +346,8 @@ extension GuideArticle {
                 """,
             source: "https://press.asus.com/news/press-releases/rog-swift-oled-pg27ucwm-pg32ucwm/", sourceTitle: "ASUS Tandem RGB OLED announcement",
             subsection: "Panel types"),
+        // Canonical reading entry balance: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "balance", title: "Avoid bottlenecks by matching the workload", category: "PC building essentials",
             icon: "book.closed", summary: "There is no universal bottleneck percentage.",
@@ -308,6 +360,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/what-is-bottlenecking-my-pc.html", sourceTitle: "Intel bottleneck guide",
             subsection: "Plan a balanced build"),
+        // Canonical reading entry networking: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "networking", title: "Wired or Wi-Fi?", category: "PC building essentials",
             icon: "book.closed", summary: "Use Ethernet when practical; choose Wi-Fi deliberately.",
@@ -320,6 +374,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/wired-vs-wifi-gaming.html", sourceTitle: "Intel Wi-Fi versus Ethernet",
             subsection: "Connectivity"),
+        // Canonical reading entry assembly: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "assembly", title: "Assembly and first-boot essentials", category: "PC building essentials",
             icon: "book.closed", summary: "Manuals, power, mounting, and a patient first boot.",
@@ -332,6 +388,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Build and check"),
+        // Canonical reading entry storage-guide: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "storage-guide", title: "Storage: SSDs, NVMe, and backups", category: "Storage and power",
             icon: "book.closed", summary: "Faster access and enough space for real projects.",
@@ -344,6 +402,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Storage"),
+        // Canonical reading entry power-guide: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "power-guide", title: "Power supplies and safe connections", category: "Storage and power",
             icon: "book.closed", summary: "Capacity, quality, connectors, and platform needs.",
@@ -356,6 +416,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Power"),
+        // Canonical reading entry cores: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "cores", title: "CPU cores and threads", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -364,6 +426,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry clocks: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "clocks", title: "Clock speed and boost", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -372,6 +436,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry cache: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "cache", title: "Processor cache", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -380,6 +446,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry architecture: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "architecture", title: "Processor architecture", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -388,6 +456,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry socket: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "socket", title: "CPU socket", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -396,6 +466,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry chipset: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "chipset", title: "Motherboard chipset", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -404,6 +476,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry bios: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "bios", title: "BIOS and UEFI firmware", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -412,6 +486,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry form-factor: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "form-factor", title: "Form factor", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -420,6 +496,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry ddr: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "ddr", title: "DDR memory generations", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -428,6 +506,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry memory-speed: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "memory-speed", title: "Memory speed and latency", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -436,6 +516,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry memory-profiles: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "memory-profiles", title: "XMP, EXPO, and the QVL", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -444,6 +526,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry vram: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "vram", title: "VRAM: graphics memory", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -452,6 +536,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry pcie: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "pcie", title: "PCIe lanes and generations", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -460,6 +546,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry fps: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "fps", title: "FPS, frame times, and 1% lows", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -468,6 +556,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry resolution: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "resolution", title: "Resolution and refresh rate", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -476,6 +566,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry ray-tracing: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "ray-tracing", title: "Ray tracing", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -484,6 +576,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry upscaling: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "upscaling", title: "Upscaling", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -492,6 +586,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry frame-generation: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "frame-generation", title: "Frame generation", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -500,6 +596,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry bottleneck: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "bottleneck", title: "Bottlenecks", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -508,6 +606,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry thermals: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "thermals", title: "Thermal throttling and airflow", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -516,6 +616,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry psu: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "psu", title: "PSU: power supply", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -524,6 +626,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry tdp: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "tdp", title: "TDP and power limits", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -532,6 +636,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry ssd: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "ssd", title: "SSDs and hard drives", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -540,6 +646,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry nvme: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "nvme", title: "NVMe, SATA, and M.2", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -548,6 +656,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry ethernet: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "ethernet", title: "Ethernet: wired networking", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -556,6 +666,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry wifi: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "wifi", title: "Wi-Fi and Bluetooth", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -564,6 +676,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry usb: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "usb", title: "USB and USB-C", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -572,6 +686,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry display-ports: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "display-ports", title: "DisplayPort and HDMI", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -580,6 +696,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry hdr: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "hdr", title: "HDR, SDR, and local dimming", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -588,6 +706,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry adaptive-sync: keep this ID stable for internal destinations while
+        // editing its display content.
         GuideArticle(
             id: "adaptive-sync", title: "Adaptive sync and display response", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -596,6 +716,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry burn-in: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "burn-in", title: "OLED burn-in and text clarity", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -604,6 +726,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry lcd: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "lcd", title: "LCD and display backlights", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -612,6 +736,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry benchmark: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "benchmark", title: "Benchmarks and relative indices", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -620,6 +746,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry compute: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "compute", title: "Raw compute and applications", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -628,6 +756,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry drivers: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "drivers", title: "Drivers and operating-system support", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -636,6 +766,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry backup: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "backup", title: "Backups and storage health", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -644,6 +776,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry static: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "static", title: "Static precautions and safe assembly", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -652,6 +786,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry market-value: keep this ID stable for internal destinations while editing
+        // its display content.
         GuideArticle(
             id: "market-value", title: "Market value and comparable sales", category: "PC terms",
             icon: "book.closed", summary: "A plain-language explanation and practical checks.",
@@ -660,6 +796,8 @@ extension GuideArticle {
                 """,
             source: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html", sourceTitle: "Building guide",
             subsection: "Definitions"),
+        // Canonical reading entry sqlite: keep this ID stable for internal destinations while editing its
+        // display content.
         GuideArticle(
             id: "sqlite", title: "SQLite and offline snapshots", category: "PC terms",
             icon: "book.closed", summary: "How a bundled hardware catalog works.",

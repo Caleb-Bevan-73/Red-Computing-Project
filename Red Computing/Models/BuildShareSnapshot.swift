@@ -1,23 +1,36 @@
 // Captures a fixed export preview; later edits to the live build cannot change this snapshot.
+// Freeze build selections and compatibility wording for one sharing session.
+// Later editor changes must not alter the preview or exported content already being prepared.
 
 import Foundation
 
 struct BuildShareRow: Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Text used as the visible title or control label for this value.
     let title: String
     let selection: String
+    // Resource reference supplied by the model rather than a URL guessed by a view.
     let resource: URL?
+    // Whether this selection lacks enough recognized evidence to present it as verified.
     let unverified: Bool
 }
 
 /// Values captured at preview creation; no live editor reference is retained.
 struct BuildShareSnapshot {
+    // Current configuration value used by this part of the build workflow.
     let configuration: BuildConfiguration
+    // Text used as the visible title or control label for this value.
     let title: String
+    // Time associated with this sharing snapshot, not a live clock refreshed during rendering.
     let generatedAt: Date
+    // Originating app version carried with a transferred or shared build.
     let sourceVersion: String
+    // Prepared display rows; each row retains the selection context needed by its reader.
     let rows: [BuildShareRow]
+    // Compatibility findings that still need attention in the exported snapshot.
     let outstandingChecks: [String]
+    // Readable descriptions of transfer content that this app preserves without editing.
     let retainedDetails: String?
     // Sharing requires a real local or retained product reference. Named workspace
     // snapshots may still be empty; that separate editing policy does not relax the transfer format.
@@ -26,6 +39,8 @@ struct BuildShareSnapshot {
             || configuration.transferRetention?.entries.contains(where: \.hasSelection) == true
     }
 
+    // Resolve the selected IDs once, capturing readable rows and outstanding checks for this sharing
+    // session.
     init(configuration: BuildConfiguration, title: String, catalog: [Part], date: Date = .now,
          sourceVersion: String = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0") {
         self.configuration = configuration
@@ -70,6 +85,8 @@ struct BuildShareSnapshot {
         } else { retainedDetails = nil }
     }
 
+    // Produce the readable export from this frozen snapshot, adding source links only when explicitly
+    // requested.
     func summary(title: String, includeLinks: Bool) -> String {
         var lines = [title, String(localized: "Shared from Red Computing"), ""]
         for row in rows {

@@ -1,0 +1,800 @@
+[
+  {
+    "path": "Red Computing/Compatibility/BuildCompatibility.swift",
+    "addedCommentLines": 19,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "4882df24ccc6aacafd43409270568d623196efb2fdf85bac50454781e2bfa528",
+    "afterSHA256": "c72c2d15dfcf9536c29137dba0ed1ca7d4c20329a30d02ff6c7a876960b89a04"
+  },
+  {
+    "path": "Red Computing/Models/BuildCatalogSupplement.swift",
+    "addedCommentLines": 15,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "f899b335b3203fb7ca848669dfbc5bc7bcf3acd5b04a2f270ab6976ebb3e7765",
+    "afterSHA256": "6ab75be0eae1c6516b4f090dbbc635a8e202f2dfab2be538657d887cf441d7c7"
+  },
+  {
+    "path": "Red Computing/Models/BuildConfiguration.swift",
+    "addedCommentLines": 12,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "3f2c0cb9c2190578a1d8695b3e8ebfed0a718bedfe344c234c4bf5fa18369a49",
+    "afterSHA256": "abd6c9c74b1f5ec6ed9f016120be4885da7ca349742bf26b24bfbd821e09c825"
+  },
+  {
+    "path": "Red Computing/Models/BuildEditorDestination.swift",
+    "addedCommentLines": 3,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "546d6b11390d8f9cbd873cbb0fd6ebfb39dbcc1564393b4c1b8cb9bbfcee7a54",
+    "afterSHA256": "6ca9a4431130b08d7a03acd04885784a585dba920600a5b41f7dbf27928491bd"
+  },
+  {
+    "path": "Red Computing/Models/BuildShareSnapshot.swift",
+    "addedCommentLines": 17,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "31ab537f0b2e9a60f58e7fac2f0cf2161ac52866a87c1a3edd2def98765b344d",
+    "afterSHA256": "feb1860a8485f3def8c8189c39ea9695be5434262a34f095bb921c96cd36f119"
+  },
+  {
+    "path": "Red Computing/Models/BuildTransferCodec.swift",
+    "addedCommentLines": 32,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e57a125ece8d94fcd9a1540af7a0da78f51ae1c4fbf1b22dc1360e7c266a7ed1",
+    "afterSHA256": "3b6ad2111cca90619f265131c7a99113ab54cb21628830e60cf82330b907f39a"
+  },
+  {
+    "path": "Red Computing/Models/BuildWorkspace.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8a363b0963267fe3fba07d5d02b7384d50a638e4c2fc8911438c9a470814caa8",
+    "afterSHA256": "3763dd5f35fd1ab00173bce0b9cacb0fd11b51b67956185083f89f6104744bfa"
+  },
+  {
+    "path": "Red Computing/Models/CPUComparisonData.swift",
+    "addedCommentLines": 43,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6fcb7446fb69139479e100dc91c0663551de325e79805090538523fec249907d",
+    "afterSHA256": "638a736f4b78a8db1f247c195725b278de460ece5bc368234671410ffc2a8ca3"
+  },
+  {
+    "path": "Red Computing/Models/CompatibilityCheck.swift",
+    "addedCommentLines": 6,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a35737499e8a4e0d0dd9254ebb97387379abeaa29f9e086b42d28961ff5e51a1",
+    "afterSHA256": "ad1b9857cb95c3b8007cf2bb985173d70832cb8eadeb03ca9dff04b5899007da"
+  },
+  {
+    "path": "Red Computing/Models/ComponentCatalog.swift",
+    "addedCommentLines": 3,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8c26e1d3ee7757b44b334c499f876d5b9b776db10a8c64cd677097bb5972f35d",
+    "afterSHA256": "e8d0c687f0d74a6bde12cdb4174ffc3fc8e0f1cda93e31de0f576eda1429bb23"
+  },
+  {
+    "path": "Red Computing/Models/ComponentSpecifications.swift",
+    "addedCommentLines": 43,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "eccce6c1a328f4d670902cb0452078d3b9ff741392d71ecbae43096d77fa9c4a",
+    "afterSHA256": "948d7ef4ea78aaa4529dd33455c563341bd988510d94bcde5a42c627fc641cb6"
+  },
+  {
+    "path": "Red Computing/Models/FilterAdapters.swift",
+    "addedCommentLines": 4,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6e265b062728918abeb481798144056989029fbc47ef32d333429160521e88d3",
+    "afterSHA256": "6616fecd36901f9929cfae1499bc8bcfccede483de948d1a29b5a3bdf7570c01"
+  },
+  {
+    "path": "Red Computing/Models/Filters.swift",
+    "addedCommentLines": 35,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "ce082e4d48d804c622b4051d93e597a4e0629ab09d3adcb56f509fa47026ce84",
+    "afterSHA256": "6209211abe0dfef1f1cf9bebbc5575690f327965feda7b3da48f01be35f7afea"
+  },
+  {
+    "path": "Red Computing/Models/GPUComparisonData.swift",
+    "addedCommentLines": 40,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "97a184f57a276809e88830b7d9b6b4059a8d326933be5a84bf73f1a068a8755e",
+    "afterSHA256": "ce39aba1ac017f965b12432892f8d763ed861b23699eb9944be690f1565ab07c"
+  },
+  {
+    "path": "Red Computing/Models/GuideArticle.swift",
+    "addedCommentLines": 6,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "b5383bdce6d65dedfa9f3c076014a25b2f12ed28d0d665e229307b3a053a01fa",
+    "afterSHA256": "e2e5d940f78a93e1e3a16d65bd3954e4d3cf7adc56095b1332f9b2f37ad214cc"
+  },
+  {
+    "path": "Red Computing/Models/GuideGlossary.swift",
+    "addedCommentLines": 7,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "fc315ad157725118d6865a048ac243d062206dd0b8b8d375ba0670743f3124e4",
+    "afterSHA256": "b77175626984e4c5b8132f91ecdf020c5c38b42d1a6ad4d7cad3fc6b07beed4c"
+  },
+  {
+    "path": "Red Computing/Models/LearningLibrary.swift",
+    "addedCommentLines": 138,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "0ee20a220cad8c8389d1b85375aeb0e9df6e25566d31e83bfdfcd36c22b4381b",
+    "afterSHA256": "c8d796c13ca0b4f99f0cff48b62873ac36680da67e00725f4a5cb16dae175331"
+  },
+  {
+    "path": "Red Computing/Models/LocalSearch.swift",
+    "addedCommentLines": 17,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "23f055bca9cb7cf3ba5ad37fc2a4fc78591f8cd730246fb1307503dc0914b042",
+    "afterSHA256": "52b25734d7084f9e52c6e633477dcc097f31c5bbb878f5554d1de322c94def5e"
+  },
+  {
+    "path": "Red Computing/Models/Onboarding.swift",
+    "addedCommentLines": 12,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8a30c0a5f1a5801b16f069e55fbb118c0ca3d84343d743bff48d1b6c282073e7",
+    "afterSHA256": "a11faeb129ec4d27d1b1cf74aacfebac51dc0c9e249177c10b5f0c321d5f3dda"
+  },
+  {
+    "path": "Red Computing/Models/Part.swift",
+    "addedCommentLines": 10,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "1365e876da5c337906cdcc0efb196207f51fb43cc63b34bf052013846f058293",
+    "afterSHA256": "3547f6a863c1f54190053783f268606b1772a6a135c69f9b081827b892521623"
+  },
+  {
+    "path": "Red Computing/Models/PartKind.swift",
+    "addedCommentLines": 4,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "bb725a7b1260724e5bcfa3ab9895f3351305a7998aaee987a042dc5fce8abfe8",
+    "afterSHA256": "f340c7bd4c537e8eb46aaa272aa81bae4b34f77713e7194c278b7a5659936f2e"
+  },
+  {
+    "path": "Red Computing/Models/PartOption.swift",
+    "addedCommentLines": 4,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a899eb73170e34a1724dccf0f24172971e7b4c0ce39f40ea7f3c4f47ac715cf8",
+    "afterSHA256": "ba6e5872e0913af122cc5191edd54f7a50407fc16b8e1ffc502b7c07f28e85be"
+  },
+  {
+    "path": "Red Computing/Models/PortableBuild.swift",
+    "addedCommentLines": 9,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d313226bcc2005b0da1f630fb784e1189371957a4fd09020c0cf7a49f50a71b6",
+    "afterSHA256": "9897115330c8352241397d388f213cefe32df0bcec46d8ea1cfd9a0c4d133a46"
+  },
+  {
+    "path": "Red Computing/Models/PrivacyPolicy.swift",
+    "addedCommentLines": 17,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8803179a5c9ef47962c48d1a72ea56bb571da05d71e71aec457d9ab5ac98da91",
+    "afterSHA256": "a2c6c54613bad506b624f04e0068bec862c9c5141c8b817b9966604e8c744c57"
+  },
+  {
+    "path": "Red Computing/Models/SavedBuild.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "05c962d0b11bea19a472208efed2115440e7df916573d2df76cf77e27fd9a8ae",
+    "afterSHA256": "8c743845231ddbc30aeba6275ce9ac5a31432faa535b4adac8cca6e8b980178e"
+  },
+  {
+    "path": "Red Computing/Models/SearchAdapters.swift",
+    "addedCommentLines": 10,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "7f434a3839de05c436292de68fea94fc5213374d4ff69912c199485e8f22ca74",
+    "afterSHA256": "061e1f0b0b359bb0e8319591695d502bdf5129e2efda1b4913a4765c9a319ffd"
+  },
+  {
+    "path": "Red Computing/Models/TransferJSON.swift",
+    "addedCommentLines": 29,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d3f24f5dd7d1dea0c896ec94e1bb32342ffd6baf9ce16f14d61393f2e76f72f8",
+    "afterSHA256": "f5a3adbf6e80aa4d064804d90536005b7f56bb6bac6d1a96cfe1d415c87b416d"
+  },
+  {
+    "path": "Red Computing/Models/WorkspaceNavigation.swift",
+    "addedCommentLines": 8,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e0661fffbf34878c0191cc735fb4eb1d004ae5c4527f065664a72ca90c13c571",
+    "afterSHA256": "f504bb9ca2ce0ce135e964e84983941dec54e3defac442b158cab818bacf7ae3"
+  },
+  {
+    "path": "Red Computing/Models/WorkspaceStorageState.swift",
+    "addedCommentLines": 8,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "f4320b5298b33adaf05b26d5590b43f0c5e2a11ac3e7dc031bd28e5b5ff0ab71",
+    "afterSHA256": "7b3404a5a719d78d981f652aee90deaa4f8b688c9dc5659affc0f85b35726150"
+  },
+  {
+    "path": "Red Computing/Persistence/BuildStore.swift",
+    "addedCommentLines": 73,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "f76f3952bb02a96604c739ecaf5d35ad0d5cff4d279144d309820efb4c03c3c7",
+    "afterSHA256": "4586a46d41efd0755afd2ae0ccb49a179a44843cea10d312f170105fb4dc1418"
+  },
+  {
+    "path": "Red Computing/Persistence/BuildStoreFactory.swift",
+    "addedCommentLines": 9,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "4b13ca6e27971156ff0fcba50e1024368492f305b9b874f84eace6df7d1ed013",
+    "afterSHA256": "8c942eedb7a11d0452db0b43471a9c0e5001967100376eb40e331bf3f43a1fb3"
+  },
+  {
+    "path": "Red Computing/Persistence/BuildTransferFiles.swift",
+    "addedCommentLines": 7,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "b4a99ce1d16153b9dff7d6213cfb7add8ed1e64efebd02f31a9017d4e1d2e51c",
+    "afterSHA256": "f461e4fa5bab60ab80d0a94a8d07cd2b1125ac7dd0a2e42b701f540ce7ffcf32"
+  },
+  {
+    "path": "Red Computing/Persistence/OnboardingSettings.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "2860c09e4d47d8488162746f166c5bbaf55f7fb31897286897053f535c0f83d9",
+    "afterSHA256": "ad8f78020bdbb9f35e18a0a34d2ddf2b1f4bf1b6f7ec03bc4a97b5236120da55"
+  },
+  {
+    "path": "Red Computing/Red_ComputingApp.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "7eac125be4fdbdab85790eae358ebfc3c992c956d0521c6f6253a336f3adb09f",
+    "afterSHA256": "44d5f1d7246ad6fdecf99a245e6ff06877c4a951cf624c1c0707547c4caaea20"
+  },
+  {
+    "path": "Red Computing/Styling/WorkshopCardModifier.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "1ab2095686abd47c47c338592ecd9f70b70b258e46909f9ef52dba0cbc49cc71",
+    "afterSHA256": "dd8b14a517fde0a7bffc849707c6a316ad4e2026eb32b91690cb90caffc22eaf"
+  },
+  {
+    "path": "Red Computing/Styling/WorkshopTheme.swift",
+    "addedCommentLines": 7,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "0af6015cbd40aada22dbade2ad28e2533c4189a40ebc2db6e64dd400a1c611a4",
+    "afterSHA256": "5f47fcf5195f088ff0680b346d7b5979e8bb4c64da1f92cc30f0fbf180d67d2e"
+  },
+  {
+    "path": "Red Computing/ViewModels/ArticleDetailViewModel.swift",
+    "addedCommentLines": 13,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "ab6d4eeaa8aab94a15ba49a6b7ddcffed40a7b664170e3ce3768b917a7936c6f",
+    "afterSHA256": "7a47f1d15497c7b70b9ea417ccee67c19b489c7e77d97fc87a49feea16f92a5a"
+  },
+  {
+    "path": "Red Computing/ViewModels/BuildTransferViewModel.swift",
+    "addedCommentLines": 41,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "30f631b061569acd480d31aa1a4d437b2dd7a2ec3bb85fa59a1c27a6f443a9bd",
+    "afterSHA256": "acad0a45f6882a3e21b830444421323bca0dd131f565f9aa6e54b9ea10e3372d"
+  },
+  {
+    "path": "Red Computing/ViewModels/CPUComparisonViewModel.swift",
+    "addedCommentLines": 39,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "81383719fac5a6e06ede59db7422d2385c8922768983a277f5282c88ca7d8f5a",
+    "afterSHA256": "e8f79376776bdc69ad28e0d76cf18800e5dad84eae78d566dcd398be8fc24db8"
+  },
+  {
+    "path": "Red Computing/ViewModels/CPURecordDetailViewModel.swift",
+    "addedCommentLines": 6,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "10ffd94a087c88c6b88cc4742777fad40f34bd30f8c9e8fc77ada434b0681d19",
+    "afterSHA256": "0feb5a4a4664f08462d642ae853f791205a8b61aa41b4636e5c588d06b843fa5"
+  },
+  {
+    "path": "Red Computing/ViewModels/ComparisonViewModel.swift",
+    "addedCommentLines": 8,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6d540872a89d45b2fd71628dad7bac62c291b224a31ccbb8817a2f566513a889",
+    "afterSHA256": "1f4ab2636b96685c1c95dddcb00e6a5a5da8630b3ebcb6b86d502a443d708354"
+  },
+  {
+    "path": "Red Computing/ViewModels/ComponentSearchViewModel.swift",
+    "addedCommentLines": 32,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "46b42f0cb58d17c46b2445a537633358a4e455ec0fd9b971b2865168153e4f7a",
+    "afterSHA256": "b8523c3951f925a07ae619fadb2c6dda3ece4503f409785d03fe571851241f46"
+  },
+  {
+    "path": "Red Computing/ViewModels/FilterViewModel.swift",
+    "addedCommentLines": 22,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e1277bee12b442c2c0647423c74d0aca1355d1d1b53621c8fc65509d25fc709a",
+    "afterSHA256": "e4d96a050710ec36985ed5864aca29fb8079649e99129378e5612106b84f1e29"
+  },
+  {
+    "path": "Red Computing/ViewModels/GPUComparisonViewModel.swift",
+    "addedCommentLines": 63,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "ff9356b793352092e1a503ea8de16433b04f7c48c09febc5c97c08d7ff3cc8a5",
+    "afterSHA256": "ed4d95c7bc8c9dbcadd276f3de32c76a30a680183b4609199e8343d48df1f3c4"
+  },
+  {
+    "path": "Red Computing/ViewModels/GPULearningViewModel.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "284f51c9793e901313f812503e127a0c2e50e5942bfa998f2ed0fa3a34bd9822",
+    "afterSHA256": "89cc31f3f53be732f28da9e14027b3b7a0bdd404bbd55bb6fbe7104ea65b7131"
+  },
+  {
+    "path": "Red Computing/ViewModels/InlineGuideViewModel.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "137c6884f7c4c1d242bbc16830dbb637d56050f172b9b3b9800d79183eae96c1",
+    "afterSHA256": "3cd3999b91f59bba808f50222bfd8409c07fc5d6185d03ff1918516886f2cca1"
+  },
+  {
+    "path": "Red Computing/ViewModels/KnowledgeViewModel.swift",
+    "addedCommentLines": 21,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8ec106ad8fa62837ccf744a02cd18641537b7bd2db603517843cc4d941dd0663",
+    "afterSHA256": "7e43d0539b30786a5b103c557f9121e72f385f95ba36278d69d03fc38c8287f9"
+  },
+  {
+    "path": "Red Computing/ViewModels/MyBuildsViewModel.swift",
+    "addedCommentLines": 149,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "2b26aadec408300a43afc1e3731b3e74374ba1944ccb65e0b2b98d7bc062e329",
+    "afterSHA256": "021e60612d2026aab28de93d48b3b66d962c1a58e00cc5e200a2e01be230f0ec"
+  },
+  {
+    "path": "Red Computing/ViewModels/OnboardingPlaybackViewModel.swift",
+    "addedCommentLines": 25,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "14549193f1092f8fc9c66ac24b5731b2b81ca4d3eb9179983d5a2dedf6fd3b74",
+    "afterSHA256": "6c6de0f48e1ac34bd4cfb3d860c3b526ffe466e16387239b69922c66b185388d"
+  },
+  {
+    "path": "Red Computing/ViewModels/OnboardingViewModel.swift",
+    "addedCommentLines": 38,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "3107fe1645dd885c9cef00b8d57bab81702232a165c551ef1653231ad876b9a7",
+    "afterSHA256": "03ee668e9a58a45db740ce23e711950416b424d764b7d68f0a59d4983a28eddd"
+  },
+  {
+    "path": "Red Computing/ViewModels/PartResourceViewModel.swift",
+    "addedCommentLines": 5,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e0c9f59811852a15a675690fa87dbcf46e3122dde1fc87fba2038976548f5a33",
+    "afterSHA256": "a4378ebe8497df9cf84ca9d96b631372fb86207e56f072a5647acccf8ad48bee"
+  },
+  {
+    "path": "Red Computing/ViewModels/PrivacyPolicyViewModel.swift",
+    "addedCommentLines": 10,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "4aaca40aea602258b210706c0023152190b921e9c59c1a63d1fbf1c1595e6953",
+    "afterSHA256": "8429e185fd9b9fcec1b6c68d9ca936c5dd1f03ca3405d82356c877d503ab422a"
+  },
+  {
+    "path": "Red Computing/ViewModels/SavedBuildSearchViewModel.swift",
+    "addedCommentLines": 12,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "beb41247895d811c75ac0b0738f7d188d114636b79d9f3b529bc131e1cc1777a",
+    "afterSHA256": "ef84f8f659281e9ddf5f204f3d292eeae2ba962a3d239e563d46dfd6ced66795"
+  },
+  {
+    "path": "Red Computing/ViewModels/WorkspaceNavigationViewModel.swift",
+    "addedCommentLines": 8,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "215e6b0343812800a4867bc01db3a7f40ee0a624fcb4928b2b10ab570e708003",
+    "afterSHA256": "4cca4aad9c4cc660ac7f89bf71fa94f12427e990d997618facacdb51ad52f226"
+  },
+  {
+    "path": "Red Computing/Views/ArticleDetailView.swift",
+    "addedCommentLines": 26,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "266f510b6ccd813f24b5faff183ca7bcfa63fcb51ad712528aeefcc54358d497",
+    "afterSHA256": "dae6ddad855884c2854a23e6801a5dea05d58c00ee49f2cbbc23fbd9fa9f5381"
+  },
+  {
+    "path": "Red Computing/Views/ArticleLinkView.swift",
+    "addedCommentLines": 20,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "918ca3490920f65463258d76ccd2c60339d3478211e72312109c9e075b475954",
+    "afterSHA256": "22c2f74e79ec9cc67fa756ec9134ec11c17eeaee53967891cd9062919a3a01ea"
+  },
+  {
+    "path": "Red Computing/Views/BuildCompatibilityView.swift",
+    "addedCommentLines": 14,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "42526c50db45d031a7ea002294b806ce949106b54c148938cecf4bcbf76dfaf9",
+    "afterSHA256": "00a9c786fb5ed95cab271e1a416adcee3f87e03678061ef7d3cf251331e4f092"
+  },
+  {
+    "path": "Red Computing/Views/BuildNameView.swift",
+    "addedCommentLines": 44,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "0b4a78639e164d2137eaf44b47a1fccc1fff6f228e55b096234f6089322a766e",
+    "afterSHA256": "11d12137b7e1cb426645df35bf16b3acba031f565219a0e4392ce8d4bc6b5666"
+  },
+  {
+    "path": "Red Computing/Views/BuildSectionHeading.swift",
+    "addedCommentLines": 23,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "31ca9554f72ea74c66d5072adce37b5f9e975c65aaf450d9bfcff46413625df1",
+    "afterSHA256": "9b3d9d420173c3700a3d7a860f15d38537418a17381152fbf60f57cf5d69ffb3"
+  },
+  {
+    "path": "Red Computing/Views/BuildStorageStatusView.swift",
+    "addedCommentLines": 52,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d3f8316993b788648a8b997420230e680201941f34c7f592f9b9419988b46ee5",
+    "afterSHA256": "3b9700d80741b6aefc02f763ce86af668798e4c8492349f971dbdadd9ee7d17d"
+  },
+  {
+    "path": "Red Computing/Views/BuildTransferViews.swift",
+    "addedCommentLines": 90,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "39825b8cda6a84b7c74a3e5044f5698c298c49536f5dc30da9048987b355273a",
+    "afterSHA256": "4779b00bd7a6731b814d84e5f48a513157a4386d83fac376444a63c7b2345fbe"
+  },
+  {
+    "path": "Red Computing/Views/CPUComparisonChartView.swift",
+    "addedCommentLines": 180,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d8c4f9b22b16f2efb978328142d00d3ca75b68f97fb6a532bbacf3b7f2a01f49",
+    "afterSHA256": "40128ed46c8f1a975425fc6b4221c1228b35c412845ef03395cb1c7693172312"
+  },
+  {
+    "path": "Red Computing/Views/ComparisonView.swift",
+    "addedCommentLines": 28,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "f7b1f3b68508b83727a4a94e2af95c667c6731ad0a48b5d5680716a07cd5c2d0",
+    "afterSHA256": "6a67efbb9fb8c81a73cb0a1b448d72556dde15fc056e25de1d5c1e37af085b4f"
+  },
+  {
+    "path": "Red Computing/Views/CompatibilityCheckView.swift",
+    "addedCommentLines": 10,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "7cff48c1fbc80cfd87cd88ffc7cec07721fd884b1bf05b0b2388960d3eeb944c",
+    "afterSHA256": "345d95b1b2cb5590dc83ddb269b1dabf084f65e32f0a68e036c5cceb3fc4aeb9"
+  },
+  {
+    "path": "Red Computing/Views/ContentView.swift",
+    "addedCommentLines": 42,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6969d0c9685fc367ae674ed34b76e0adfed33bea53263b56586fcea2587a2c00",
+    "afterSHA256": "53898b816368bb6ac7f80c3c1a1084d5c527db6f9d07cc25814f569665841417"
+  },
+  {
+    "path": "Red Computing/Views/FilterViews.swift",
+    "addedCommentLines": 89,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "c5403a59083d0ccbbf05ab8924475f72a327c3246be1848f4aa9610ae8815290",
+    "afterSHA256": "99f25ca8bf8ccbcd5d2dbc5dfd9273e2a324ea5aae5a478613817a5fabeadfc1"
+  },
+  {
+    "path": "Red Computing/Views/GPUComparisonChartView.swift",
+    "addedCommentLines": 180,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8fc538ba66f25ca0bff86b1a8cbd893b0d68826b59c47b4acc90a1168e1efd5c",
+    "afterSHA256": "c8b500c5d48487e2820fd03055471f3eb814f6127fa1a32fc1acf69bf691c70c"
+  },
+  {
+    "path": "Red Computing/Views/GPULearningView.swift",
+    "addedCommentLines": 40,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "316ac7507c1ddd2ed783f6c5fa04a45f2260f078c59bf300c2275cf56db8f39e",
+    "afterSHA256": "98ee45b4cd84db23a8962d8a933970b499ca9f1d81ff53fa9e11fac03742f344"
+  },
+  {
+    "path": "Red Computing/Views/GuideDestinationView.swift",
+    "addedCommentLines": 15,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6841a43bdea53b93384a64325025ae4869624b31134a3bcdcdc62a89cb76ff6f",
+    "afterSHA256": "79a5e92e8c1b9871b27cd2147d5d4f0c608740ecd349fb83f0c9e2e9cf65676d"
+  },
+  {
+    "path": "Red Computing/Views/KnowledgeView.swift",
+    "addedCommentLines": 50,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "35075d892bd032843127ddded9c3009c3492d16a472d046423f3aa3f8c945d8a",
+    "afterSHA256": "50e31c9a0484a6ccc6e01c00472717a73b0588cdbcc028934a148e5d4ed61f23"
+  },
+  {
+    "path": "Red Computing/Views/LearningTopicView.swift",
+    "addedCommentLines": 30,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "51db3705ed562e600ea387000c0a72f66281f26b235a124883cb598afee9eedd",
+    "afterSHA256": "9ba3455b44161715f3cd158cc008bf366f354a60382a17d5703b4b62bb75e40f"
+  },
+  {
+    "path": "Red Computing/Views/LinkedGuideText.swift",
+    "addedCommentLines": 16,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "ca48100282c63bc0e13d31dfeec8a53001e5f72d060bdcd7b3cdeaee038cf4f4",
+    "afterSHA256": "2546ae290e456006d6fa7168cb3d2eef889f7aafdfec69eda3cdebf1feb05641"
+  },
+  {
+    "path": "Red Computing/Views/MyBuildsView.swift",
+    "addedCommentLines": 47,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "7da3474d8b8a82e507371b41a956cd21c11144fd9543d486e0c0ec63a4ac130f",
+    "afterSHA256": "95a453451f834eab1bbc4c3a26321aa0482b39fea6089b71682110c880a43905"
+  },
+  {
+    "path": "Red Computing/Views/OnboardingMediaView.swift",
+    "addedCommentLines": 26,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "3cffd384aa0114a4ab29444c35cf4130f3fd3d1a47ef8db81bbdeb75c9c6847a",
+    "afterSHA256": "c12b607bdcac00656735eabc4b35908bf2675d7c4b5300ac73d8c39790c1629f"
+  },
+  {
+    "path": "Red Computing/Views/OnboardingViews.swift",
+    "addedCommentLines": 87,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "650f913e4c14edaea046a9dd2f405706745ecfc580c77c5e554e470cf8d34ffb",
+    "afterSHA256": "ae6337904a5630d0b49bc1c4a386c55d73212be66a83312d71c79fc65a1c9845"
+  },
+  {
+    "path": "Red Computing/Views/PageIntroView.swift",
+    "addedCommentLines": 17,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "c417bee2d73eb66b0181309814a8f628621935d32526eee79cd74423ff1d7772",
+    "afterSHA256": "16bd9498a954f199b507ff89496fb52e8b71004c675c2a3e549585cdb8ade131"
+  },
+  {
+    "path": "Red Computing/Views/PartPickerView.swift",
+    "addedCommentLines": 25,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "29e68447281674c2135458620f04e043df590cb5d0ee2970d4a7e95ab1f536e3",
+    "afterSHA256": "63de8d6f0607458c504faf6dd7bbce627f613999b1bf2472253d393382eec85a"
+  },
+  {
+    "path": "Red Computing/Views/PartResourceView.swift",
+    "addedCommentLines": 22,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "bf27ccf48c33b7b9a166aa9bcb3f416423586d40c1608edcc432f61dc049a4c0",
+    "afterSHA256": "ceb5907d7774f8be0855df97e0dfc950168195f64e1f628c1807987c331e7d86"
+  },
+  {
+    "path": "Red Computing/Views/PartSelectionView.swift",
+    "addedCommentLines": 43,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8ebf63265d0f4d5a03928021e90753a2b004d69847229e53f568ba86f35b5d49",
+    "afterSHA256": "77781dee9bfe8aa793016710854b92e5268c6edae07fd9ec7a9cb94fd460fb5c"
+  },
+  {
+    "path": "Red Computing/Views/PrivacyPolicyView.swift",
+    "addedCommentLines": 59,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d7f0a0e133c78b91fcbb43bae10c7c83c1da014d0c0113d5b48a5bf77ef88aa7",
+    "afterSHA256": "b4d4fd24a574b7f66d546740b9eb8f468bf67725618af516d440d267c99498b6"
+  },
+  {
+    "path": "Red Computing/Views/SavedBuildsView.swift",
+    "addedCommentLines": 36,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "c34fa1333b5af1ee03f3dd0f7340eca1cfddff6e371cb63bb32dd617b44716f9",
+    "afterSHA256": "01893f7bf22596854e28a438e7a680e47f5de3883f640e977f5ede8ac4d079de"
+  },
+  {
+    "path": "Red Computing/Views/ScopedSearchField.swift",
+    "addedCommentLines": 22,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "8cbd0201dafde65d75256e2b84819781b081a0d2ef3418df94c6367829c9cedb",
+    "afterSHA256": "6a5bd4675f1e0b35c834420aa29097ab6d4ea57bf3b260da286b37e515474e27"
+  },
+  {
+    "path": "Red ComputingTests/BuildCatalogTests.swift",
+    "addedCommentLines": 51,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "c832113149a8c5fd3722f4191429d820d3fb379bdad6bcb280c38817f43161db",
+    "afterSHA256": "4b6cdfd4ce88c3c32943b99a1bbe216ed97d6ca433ff81d489cc2d3bf8eee8b0"
+  },
+  {
+    "path": "Red ComputingTests/BuildSharingTests.swift",
+    "addedCommentLines": 109,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "c8d91fc2eae5a8118c1d9c909f43af8390aaf426735c1c330b25f022fcfcab26",
+    "afterSHA256": "833c0cfe9751d4444c47b2e50ede28f483a558c8433da5ede0ef652e9ddd0ee9"
+  },
+  {
+    "path": "Red ComputingTests/CPUComparisonTests.swift",
+    "addedCommentLines": 29,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "4a8be561fb83c336b39ed8816679643a8b1ad89cebd22e454da907e3d038c87b",
+    "afterSHA256": "5d374e4d683437eabc24f87a7b8f0a65b91acbc452e6aef0d39fea818959cc87"
+  },
+  {
+    "path": "Red ComputingTests/ComponentBuildTests.swift",
+    "addedCommentLines": 34,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "0260a4e0555b4879940a096668c0f08c0f4fc43e534037fd9271b4c6e58fa3bc",
+    "afterSHA256": "5be311532d23ecc8d01830ba15ae7c29ef0637a0158d2a6a92fdcad131632870"
+  },
+  {
+    "path": "Red ComputingTests/FilterTests.swift",
+    "addedCommentLines": 58,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "76498afc98fdd5d9e07cc3ef1550e83d1c379907f0602a5b293ab3a60da98981",
+    "afterSHA256": "96b5c8bdb639b0f48d2ea7f1e601975391523f71846bd88144d705c92cb0bb5f"
+  },
+  {
+    "path": "Red ComputingTests/GPUComparisonTests.swift",
+    "addedCommentLines": 114,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e1bebe7dbe98af796e014133c043eb07c2abf3146b7f766ce361189943d68b04",
+    "afterSHA256": "27bdd2f90173ef43e4049d5bd7f40efa2a2b72a9f05d78911ec12b91e749f50d"
+  },
+  {
+    "path": "Red ComputingTests/GPUScoreFixture.swift",
+    "addedCommentLines": 3,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a89774a8793d0f1cac4862413dcbafdd7990f5ae789a5947d5569b858f47ed90",
+    "afterSHA256": "b808eebdbcd829482719680efe5b7ea47675ec08ebe7b70482794a47015292ff"
+  },
+  {
+    "path": "Red ComputingTests/LearningLibraryTests.swift",
+    "addedCommentLines": 10,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "5506b7d6480dc96374b934690683df19ebd3abeb10bd11ad46b1c6e54cae57c4",
+    "afterSHA256": "fe19e63cbe4a51fbf3b08281ec5c7ef5e4e1428e27bd9d56975e041fe479667a"
+  },
+  {
+    "path": "Red ComputingTests/NavigationTests.swift",
+    "addedCommentLines": 21,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "65473c75a1a8dc7305ec41dfed8f69bab12fc9dcf40b08cadb3a6f01d70979bd",
+    "afterSHA256": "2c896fec9b88a3d403f7af29bd6cb7a569e2db599e93590425b84b1b0ecda1bf"
+  },
+  {
+    "path": "Red ComputingTests/OnboardingTests.swift",
+    "addedCommentLines": 63,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d7a134dcb083d67b43d4a93af721533a9df0c117d867cebc0c6e0e69bf5d1740",
+    "afterSHA256": "4a535e50d3987f27959335e5ea02ab1e1f863edb6fa8ae247afc173b6a214ffc"
+  },
+  {
+    "path": "Red ComputingTests/PrivacyPolicyTests.swift",
+    "addedCommentLines": 13,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "32e156c222e568f1adb368dbaf907a776d9a8c4d93b97f644871f5c2850e773d",
+    "afterSHA256": "eef4226caefdcb6eb0ccaf9647f256927c0f4e059078166cbeae5b2fcb123310"
+  },
+  {
+    "path": "Red ComputingTests/ReliableStateTests.swift",
+    "addedCommentLines": 106,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a4ebf3b13bc38791d1fa39a259ab7395c2a862668aaa20f4835b689750b8192e",
+    "afterSHA256": "bbb8d7589bc20fed3425c7247320e0ea94bc4f4cba3fb3131ac078da81f04682"
+  },
+  {
+    "path": "Red ComputingTests/SavedBuildsTests.swift",
+    "addedCommentLines": 47,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "cd7968f8a892381fc06f2d4f17a5d90eba2a54e1e37a80e89d991791679c825b",
+    "afterSHA256": "37c640421f225d1f32f5cfc4a18928df287776d72a932fa7674abf7a8fc32c90"
+  },
+  {
+    "path": "Red ComputingTests/SearchTests.swift",
+    "addedCommentLines": 63,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "045154b2124418e9411e1ab76a86d3f3de766f7999574a8a89e4ead8e4ec7d96",
+    "afterSHA256": "a22bfa347eeafd30a0aabbb3f2e27d46af207382705831cabbbe8e48907ec559"
+  },
+  {
+    "path": "Red ComputingTests/ViewModelTests.swift",
+    "addedCommentLines": 8,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "e5f1347a87f1e84515b715260e273197418a16b437a3491daf3270b2623f6524",
+    "afterSHA256": "2ac3dd3c7e767f956858bd725d5e24b28db7a0b348767c797942dc69839afc84"
+  },
+  {
+    "path": "Red ComputingTests/WorkspaceStorageTests.swift",
+    "addedCommentLines": 93,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "3aabbca8a35d1184ea06e9961e042b4fe5a4b8f4dd8e0a8e69cae6980c1d01bf",
+    "afterSHA256": "dadb41940a56d5fdcd32f841402f10fd0535e754564fe10fa40eb9fd0f959e54"
+  },
+  {
+    "path": "Red ComputingTests/WorkspaceTestSupport.swift",
+    "addedCommentLines": 27,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "5c7cd9df2faddca865fc59a8e56527fec6c155ad2f90d52aa591e6c0a31a764a",
+    "afterSHA256": "a678fca5923c8ca558e42dc216c62e524c0215f47d6f82e493b08241b5d4f93a"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/BuildSharingUITests.swift",
+    "addedCommentLines": 82,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "fc62b45b52c6b35d942b443b39f15577cf6a44da7d1d7f982214b9439a639236",
+    "afterSHA256": "ff8569882cde0bde9b2db5cce68010445afb974ac4b73b0d86ab867e85dca4a6"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/ComparisonMenuInteraction.swift",
+    "addedCommentLines": 4,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "4a83d2f95aaad3e695b41137e50ebfe99458c62377062017b7a706d186a7626a",
+    "afterSHA256": "aa03259072101ad9b036e2129573d0c30241d54fb8c75fa4121858f5f199f1d4"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/LearningCPUUITests.swift",
+    "addedCommentLines": 88,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a2e94f4347d573f761228a3efd9515a10013ce83b36dee5835f89e9e1028022b",
+    "afterSHA256": "c6a2d56b53f8a62658aac0a6f4ffa6d556c116ae63a7bd464b5ef6d0dac94efd"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/NavigationUITests.swift",
+    "addedCommentLines": 96,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "742b4aecc083f0ebae25bf51788ddc4a3c413292c072c92d2000766990a8b52b",
+    "afterSHA256": "b2fd7c1e5d970a126634f261f008cf13ef56c15f1e5153b75db07153f66850b0"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/OnboardingUITests.swift",
+    "addedCommentLines": 64,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "7aba9244cd127342fe8464a0635adbf8f489bf76a3f7a15c2754ae80634be977",
+    "afterSHA256": "7e8eb555aa5f4f39867384129af7ad5234db11fadf425d1d81b6ca9cbee8cd54"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/Red_ComputingAccessibilityTests.swift",
+    "addedCommentLines": 180,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "12d03391ebecc93888d2015ef818c814e8598bb21539c8b563bde88395d6e6ad",
+    "afterSHA256": "68766eaa9644ea2645f7fc49af8b03882235d6b921f5c778454898d84762c105"
+  },
+  {
+    "path": "Red ComputingAccessibilityTests/SearchUITests.swift",
+    "addedCommentLines": 100,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "ff48840046bd04e842c7ba3b880016c32c83766f2d60d47eff7499385fb1964f",
+    "afterSHA256": "fcdd2e27af40700cf0eccc16dfdb4def593e195b8fa04608dc297acafc6a2f74"
+  },
+  {
+    "path": "Tools/BuildCatalog/build_catalog.py",
+    "addedCommentLines": 15,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "11dc99e591e0d0263d82fd05772a352fa7aadd62cc51ae6abde1e52c4cecb286",
+    "afterSHA256": "a83557fd1bd640378edf032a023cd97112763e7e048a849a5cbfa4fca537e440"
+  },
+  {
+    "path": "Tools/CPUData/build_cpu_data.py",
+    "addedCommentLines": 26,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "28b1d1de9aa7989e1ca16b9dd7c12e2003aa912b032a9dcf4b6c9d2c43027290",
+    "afterSHA256": "fe61ebdd0d146ac5dbc89992d9f84a8b720b0775e887a1c5330f12f1f782196c"
+  },
+  {
+    "path": "Tools/PrivacyPolicy/verify_policy.py",
+    "addedCommentLines": 12,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6648b6a14a26094e07300b4c4c3286392762573815f6003410a3ceef8452c568",
+    "afterSHA256": "2078eacdddfbc4f8212396e1952e838488d03777c66d6901a47266bb07e2608e"
+  },
+  {
+    "path": "Tools/gpu_average.py",
+    "addedCommentLines": 7,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "d628d24c0bdc3cb0d07cff3e2621c7d9bf0073cfc44b5618bc7a6e06a5949b6d",
+    "afterSHA256": "939b91dbadaed28d33455765f7760cc4bb745ecdce021898957e0cff129673a5"
+  },
+  {
+    "path": "Tools/gpu_estimates.py",
+    "addedCommentLines": 15,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "1fa3b194f2f063b7de9ee58b2e31639824f9cbb738aca7b69420068019612bb1",
+    "afterSHA256": "79330a38c0e4b9371e52625afad0e877dc718d7e750d469af264e72c913de65b"
+  },
+  {
+    "path": "Tools/gpu_mobile_workstation.py",
+    "addedCommentLines": 11,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "a80c1f6af60f7765a41f9eff48a00ea3fc58dbe1c6a83919e861360b2074226f",
+    "afterSHA256": "5f56c795b1a6f37f0f34a7422dfbc8d0d72439eedc174c61bb363eb1b3364989"
+  },
+  {
+    "path": "Tools/gpu_sqlite.py",
+    "addedCommentLines": 4,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "0729da3036f6c274b3d466123e34ec9bae413fa1ec1974d68e6d757dcfc38990",
+    "afterSHA256": "3b8ded351a4fc8e34f57e80b824c9d539572a4f2d0bfab9ff28072d22b5447c9"
+  },
+  {
+    "path": "Tools/import_gpu_data.py",
+    "addedCommentLines": 17,
+    "onlyWholeLineCommentsInserted": true,
+    "beforeSHA256": "6b1036bd73f66322f8fc4f1e50d36b7e9312a74cd22f29b5a2c109d370c66d7e",
+    "afterSHA256": "0a8a01490590ca89a1733f8887af4db442c126ebe6a06a8d27524f7eb6782f6f"
+  }
+]

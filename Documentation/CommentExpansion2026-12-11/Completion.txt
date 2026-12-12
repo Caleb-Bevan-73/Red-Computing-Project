@@ -1,0 +1,34 @@
+RED COMPUTING — DENSE COMMENT EXPANSION COMPLETE
+December11,2026. Requested documentation changes only; no feature or architecture rewrite.
+
+User request and coverage
+User explicitly requested substantially denser comments across the codebase, including simple operations, stopping short of annotating every sensible line. Added4,077whole-line comments to114activecodefiles:82productionSwift,17Swiftunit-test/supportfiles,7SwiftUI-test/supportfiles,8activemaintenancePythonfiles. Originalcommentswerepreserved. Closingbraces/imports/repeatedliteralrowsare not individually narrated. Historicalcapture/scriptcopiesandimmutableevidencearenotbulk-edited. The standalone SwiftTokenAudit.swift in this documentation directory is internal verification tooling, not an app target/dependency.
+
+What was explained
+File responsibilities and MVVM boundaries; stored properties/IDs/category references; Observation/State/Bindable/environment/focus; native text/bindings/layout/modifier order; navigation/task/sheet/link/action lifecycles; decoded policy metadata and offline-loading/failure contracts. Detailed method and internal-step notes cover actor/FIFO ordering, commit tokens versus edit revisions, primary/backup/recovery distinctions, migration journals, immutable sharing snapshots, bounded JSON/foreign optional metadata, typed filters/localized minima/search buckets, catalog caching/pagination, CPU/GPU measurement joins/study/scope/rankings separation, chart clusters/hit testing/overlap selection, onboarding progression and stale media generation checks. Tests explain fixtures, pre-action baselines, async waiting, native accessibility queries, input/assertion helpers, viewport geometry and qualified audit handling. Pythoncomments explain maintenance-only scope, source matching/identity, fixed evidence pools, estimation assumptions, structured snapshots and validation/publication boundaries. No generators/networked maintenance tasks were executed.
+
+Strict preservation evidence
+Files.json records eachbefore/afterhash andcommentcount. CommentChanges.diff is a reviewable task-only diff against the actual starting files, including files already dirty/untracked from earlier work. A strict subsequence check proved every original line survives byte-for-byte and every inserted line is a whole-line // or # comment: no executable code or existing comment was replaced.
+SwiftTokensBefore.json/SwiftTokensAfter.json:106/106exacttoken-kind/textfingerprintsmatch, includingallstrings/numbers;bothhave0parseerrors. UsedSwiftParser/SwiftSyntaxalreadyavailableintheXcodetoolchain, notanaddedpackage. PythonSyntaxAudit.json:8/8ASTsincludingdocstrings/typecommentsidentical(excludingsourcepositionattributes). Existing#filePath/#lineonlyinUItestfailure-locationhelpernaturallyreferstoupdatedsourcelines; noproduction source-locationexpressionsfound. No claimofbyte-identicaldebugbinariesorunchangeddiagnosticlinepositions.
+All27non-Swiftappresourcesinthepriorprivacyreceiptstillbyte-match:legalJSON,CPU/GPUdata/notices,assetsandmediaunchanged. No signing/bundleidentity/buildsettings/catalogdata/retention/analytics/accountchange. MVVM and assertion logic remain intact. Existing screenshots still depict the same UI; prior exact source hashes remain historical receipts and were not rewritten to hide the comment-only delta.
+
+Current code-only checkpoint
+4f324eb8ebeba73aaaa5e99cd739228ba5dc054710b5b4bad8d8daba9d159e8d
+SourceAfter.json hashes114activecodefiles, a different receipt scope from the prior133app/test/resource checkpoint. Keep these scopes distinct.
+
+Actual final verification
+AppBuild.json — ordinary RedComputing/device target BuildProject PASS8.540seconds/errors[]. An earlierappbuild12.167secondsalso passed before the last comment wording refinements; final8.540is the closing result.
+UnitBuild.json — RedComputingTests/genericSimulator buildForTestingPASS27.745seconds/errors[].
+UIBuild.json — RedComputingAccessibilityTests/genericSimulator buildForTestingPASS3.373seconds/errors[].
+IssueNavigator0warning/errorissues atclosing. Rawlogs retainknownAppIntentsmetadata-extraction/no-frameworkdependencywarning:1app/2unit/2UIoccurrences(thelogcanrepeatacachedappwarning); no newwarningcategory. No import/framework/suppression was added to silence it. No runtime unit/UI suites rerun for this comment-only change; compile checks and full executable-syntax comparisons are the actual verification, not a new178/61test-passclaim.
+Initialauditutilityattemptlackedpermissionforitsdefaultcompiler cache; rerunusedatask-localmodulecacheandcompleted. No systemcache/servicewasdeleted,restarted,orinstalled. The application was not affected by this tooling issue.
+
+git diff --check is recorded at close. Xcode restored original RedComputing/Any iOSDevicearm64; no active build/tests/device sessions initiated by this task. Genericbuild-for-testingdidnotrunorinstalltheapp. No subagents/deviceverificationneededforcomment-onlywork. No archive/upload/submission/publication/Gitmutation.
+
+Durable review and references
+PROJECT_HISTORY.txt and DOCUMENTATION_INDEX.txt updated with request, scope, sources, decisions,checks,andlimits. SwiftTokenAudit.swift/SwiftFilePaths.jsonretaintheread-onlyauditimplementation/inputs. Temporaryinsertionplans/backupsremainintheinternalBefore.jsonbackupDirectoryifneeded; source/proof hashes/task-onlydiffarealso durablehere. No personal machine paths were added to production comments; internal audit paths are not app resources.
+AppleDocumentationSearch: SwiftUI Managing model data/Model data and Observation explain automatic dependency updates and bindings. Primary SwiftSyntax parser/trivia/source-accuracy documentation supports excluding comments while retaining full code tokens:
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+https://developer.apple.com/documentation/swiftui/model-data
+https://github.com/swiftlang/swift-syntax/blob/main/Sources/SwiftParser/SwiftParser.docc/SwiftParser.md
+https://github.com/swiftlang/swift-syntax/blob/main/Sources/SwiftSyntax/Documentation.docc/Working%20with%20SwiftSyntax.md

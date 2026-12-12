@@ -1,4 +1,6 @@
 // Persists introduction preferences separately from saved builds and workspace recovery.
+// Persist introduction and guided-build progress separately from build configurations.
+// The protocol lets tests supply progress storage without changing the app's presentation logic.
 
 import Foundation
 
@@ -16,6 +18,7 @@ final class OnboardingSettings: OnboardingProgressStoring {
 
     init(defaults: UserDefaults) { self.defaults = defaults }
 
+    // Choose ordinary progress storage or the existing isolated test namespace at the composition boundary.
     static func live() -> OnboardingSettings {
         #if DEBUG
         let env = ProcessInfo.processInfo.environment
@@ -45,6 +48,7 @@ final class OnboardingSettings: OnboardingProgressStoring {
         #endif
     }
 
+    // Decode saved progress or return the documented initial state; loading does not advance a lesson.
     func load() -> OnboardingProgress {
         guard let data = defaults.data(forKey: key) else { return OnboardingProgress() }
         // Unknown/corrupt settings must not trigger unexpected branding over existing work.
@@ -52,6 +56,7 @@ final class OnboardingSettings: OnboardingProgressStoring {
             ?? OnboardingProgress(introduction: .returning)
     }
 
+    // Encode the requested progress and report failure rather than claiming an unsuccessful write was kept.
     func save(_ progress: OnboardingProgress) throws {
         // Encode before replacing the preference. If encoding throws, the existing
         // progress value remains available; this operation never writes workspace files.

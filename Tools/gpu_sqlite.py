@@ -1,7 +1,11 @@
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Write the app's relational, read-only GPU database atomically."""
 import sqlite3
 
 
+# Build a sibling SQLite artifact, validate its tables and foreign keys, then publish it after the
+# transaction commits.
 def write_database(path, catalog, studies, measurements):
     # Assemble and validate a sibling file before replacing the app's database.
     # A failed import must not publish a partially written resource.

@@ -1,4 +1,6 @@
 // Loads the generated build catalog without making UI or persistence own product data.
+// Decode the bundled catalog supplement and join it to the original selections.
+// The comparison link and build-part identity are separate so saved IDs remain stable.
 
 import Foundation
 
@@ -13,12 +15,19 @@ struct BuildCatalogSupplement: Decodable {
     let sourceHashes: [String: String]
 
     struct Product: Decodable {
+        // Identifies this value within its owning collection or stored snapshot.
         let id: String
+        // Readable name kept separately from the identifier used to resolve this record.
         let name: String
+        // Typed category that selects the applicable component or presentation path.
         let kind: PartKind
+        // Additional readable context shown with the primary product or record name.
         let detail: String
+        // Catalog-provided technology description; it is not inferred from a benchmark score.
         let technology: String
+        // Resource reference supplied by the model rather than a URL guessed by a view.
         let resource: String
+        // Optional cross-reference into comparison data, separate from the build catalog identity.
         let comparisonID: String?
         let quickChoice: Bool?
         let cpu: CPUSpecifications?
@@ -28,6 +37,8 @@ struct BuildCatalogSupplement: Decodable {
         let storage: StorageSpecifications?
         let psu: PowerSupplySpecifications?
 
+        // Translate one decoded product record into the typed Part used by editing and compatibility
+        // checks.
         func part() throws -> Part {
             let candidates: [ComponentSpecifications?] = [
                 cpu.map(ComponentSpecifications.cpu), gpu.map(ComponentSpecifications.gpu),
@@ -59,6 +70,7 @@ struct BuildCatalogSupplement: Decodable {
 
     static let bundled: Result<BuildCatalogSupplement, Error> = Result { try load() }
 
+    // Locate the bundled supplement and decode it locally; no catalog request is sent to a server.
     static func load(bundle: Bundle = .main) throws -> Self {
         guard let url = bundle.url(forResource: "BuildCatalogSupplement", withExtension: "json") else {
             throw CatalogError.missingResource
@@ -66,6 +78,7 @@ struct BuildCatalogSupplement: Decodable {
         return try decode(Data(contentsOf: url))
     }
 
+    // Check the supplement schema and product identities before it can extend the original catalog.
     static func decode(_ data: Data) throws -> Self {
         let snapshot = try JSONDecoder().decode(Self.self, from: data)
         guard snapshot.version == 1, !snapshot.products.isEmpty,
@@ -77,6 +90,8 @@ struct BuildCatalogSupplement: Decodable {
         return snapshot
     }
 
+    // Join validated supplemental parts to legacy choices while preserving the original selection
+    // identities.
     func extending(_ original: [Part]) throws -> [Part] {
         guard Set(legacyLinks.keys).isSubset(of: Set(original.map(\.id))) else {
             throw CatalogError.invalidData

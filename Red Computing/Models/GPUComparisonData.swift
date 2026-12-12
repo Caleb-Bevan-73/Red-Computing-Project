@@ -1,4 +1,6 @@
 // Loads and validates bundled GPU records, studies, and measurements from read-only SQLite.
+// Decode the bundled GPU comparison snapshot into typed catalog and study records.
+// Measurements carry their workload context and estimate status alongside the numeric value.
 
 import Foundation
 import SQLite3
@@ -6,7 +8,9 @@ import SQLite3
 /// Groups consumer desktop, consumer laptop, and professional hardware for browsing.
 enum GPUCategory: String, Codable, CaseIterable, Identifiable {
     case desktop, laptop, workstation
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { rawValue }
+    // Text used as the visible title or control label for this value.
     var title: String {
         switch self {
         case .desktop: "Desktop"
@@ -18,7 +22,9 @@ enum GPUCategory: String, Codable, CaseIterable, Identifiable {
 
 enum GPUWorkload: String, Codable, CaseIterable, Identifiable {
     case raster, enhanced, blender, cad, ai
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { rawValue }
+    // Text used as the visible title or control label for this value.
     var title: String {
         switch self {
         case .raster: "Raw raster"
@@ -32,19 +38,32 @@ enum GPUWorkload: String, Codable, CaseIterable, Identifiable {
 
 /// Identifies a hardware variant independently of the tests that happen to include it.
 struct GPURecord: Codable, Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Readable name kept separately from the identifier used to resolve this record.
     let name: String
+    // Source catalog vendor name used for grouping and filtering.
     let vendor: String
+    // Architecture grouping retained from the GPU catalog.
     let architecture: String
+    // Category used to group this record and apply the appropriate presentation or matching rules.
     let category: GPUCategory
+    // Whether the source identifies this GPU record as a mobile variant.
     let mobile: Bool
+    // Release-year value from the snapshot, rather than a date inferred at runtime.
     let year: Int?
+    // Documented graphics memory capacity, when the snapshot supplies it.
     let memoryGB: Double?
+    // Source label for the graphics memory technology.
     let memoryType: String?
+    // Source power value in watts when supplied; missing values remain absent.
     let powerW: Double?
+    // Citation or source destination retained with the record; reading a local value does not fetch it.
     let sourceURL: String
+    // Marks a family/aggregate record separately from a specific product variant.
     var aggregate: Bool? = nil
 
+    // Additional readable context shown with the primary product or record name.
     var detail: String {
         var fields = [vendor.uppercased(), architecture]
         if let year { fields.append(String(year)) }
@@ -57,32 +76,44 @@ struct GPURecord: Codable, Identifiable {
 
 /// Describes one test's units and conditions; scores from different studies are not interchangeable.
 struct GPUStudy: Codable, Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
     let mode: GPUWorkload
+    // Text used as the visible title or control label for this value.
     let title: String
+    // Unit that explains how the associated numeric values should be read.
     let unit: String
+    // Citation or source destination retained with the record; reading a local value does not fetch it.
     let sourceURL: String
+    // Study context and limitations retained with this snapshot.
     let notes: String
     let resolutions: [String]
     let configurations: [String]
     var displayTitle: String {
         title.replacingOccurrences(of: "Tom’s Hardware · ", with: "")
     }
+    // Publication metadata supplied by the study snapshot.
     let published: String
 }
 
 /// Stores one result and its provenance, including whether it is an estimate.
 struct GPUMeasurement: Codable, Identifiable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Reference used to resolve a GPU from the relevant catalog.
     let gpuID: String
+    // Stable reference to the study whose evidence is currently being interpreted.
     let studyID: String
     let value: Double
     let resolution: String
     let configuration: String
     let context: String
     let low: Double?
+    // Citation or source destination retained with the record; reading a local value does not fetch it.
     let sourceURL: String?
+    // Distinguishes a labeled estimate from evidence classified as measured input.
     var estimated: Bool? = nil
+    // Method label retained with an estimated GPU measurement.
     var estimateMethod: String? = nil
 }
 
@@ -90,6 +121,7 @@ struct GPUMeasurement: Codable, Identifiable {
 struct GPUComparisonPoint: Identifiable {
     let gpu: GPURecord
     let measurement: GPUMeasurement
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { measurement.id }
 }
 
@@ -113,6 +145,7 @@ struct GPUComparisonDataset {
         try load()
     }
 
+    // Open the read-only comparison snapshot and resolve its typed catalog, studies, and measurements.
     static func load(bundle: Bundle = .main) throws -> GPUComparisonDataset {
         guard let url = bundle.url(forResource: "GPUData", withExtension: "sqlite") else {
             throw DataError.missingResource("GPUData.sqlite")
@@ -120,6 +153,7 @@ struct GPUComparisonDataset {
         return try load(databaseURL: url)
     }
 
+    // Open the read-only comparison snapshot and resolve its typed catalog, studies, and measurements.
     /// Opens the bundled schema read-only, reconstructs ordered study options, and validates relationships.
     static func load(databaseURL: URL) throws -> GPUComparisonDataset {
         var database: OpaquePointer?
@@ -128,6 +162,8 @@ struct GPUComparisonDataset {
             throw DataError.invalidData
         }
         defer { sqlite3_close(database) }
+        // Walk SQLite rows and pass complete column values into the decoder rather than constructing
+        // view-specific records.
         func rows(_ sql: String) throws -> [[String: Any]] {
             var statement: OpaquePointer?
             guard sqlite3_prepare_v2(database, sql, -1, &statement, nil) == SQLITE_OK else {
@@ -176,6 +212,8 @@ struct GPUComparisonDataset {
                 }.compactMap { $0["value"] as? String }
             }
         }
+        // Decode one typed record from its stored representation; malformed contents become an explicit
+        // load failure.
         // Convert typed SQL columns into the existing Codable models; no JSON resource or blob is stored.
         func decode<T: Decodable>(_ type: T.Type, _ records: [[String: Any]]) throws -> T {
             try JSONDecoder().decode(type, from: JSONSerialization.data(withJSONObject: records))
@@ -188,6 +226,8 @@ struct GPUComparisonDataset {
         return data
     }
 
+    // Check the linked dataset before charts use it, keeping invalid values and broken references out of
+    // presentation.
     /// Rejects duplicate IDs, dangling references, invalid scores, and unsupported test conditions.
     func validate() throws {
         let gpuIDs = Set(catalog.map(\.id))

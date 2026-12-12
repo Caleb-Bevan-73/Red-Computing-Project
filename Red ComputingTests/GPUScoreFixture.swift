@@ -1,9 +1,12 @@
 // Provides small GPU datasets with explicit scores so comparison tests do not depend on bundled data.
+// Keep expected GPU score fixtures separate from production measurement lookup.
+// These reference values let the comparison cases check normalization and retained measured evidence.
 
 import Foundation
 @testable import Red_Computing
 
 struct GPUScoreFixture {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
     let fullHD: Double
     let quadHD: Double

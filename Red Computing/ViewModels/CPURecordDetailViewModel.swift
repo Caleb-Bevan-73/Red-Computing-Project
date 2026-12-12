@@ -1,8 +1,11 @@
 // Resolves immutable CPU reference routes without owning comparison controls or a second build.
+// Resolve a CPU detail reference against the asynchronously loaded comparison dataset.
+// A missing record or load failure becomes presentation state rather than a forced unwrap.
 
 import Foundation
 import Observation
 
+// Observation makes properties read by a view participate in its automatic UI updates.
 @MainActor
 @Observable
 final class CPURecordDetailViewModel {
@@ -11,12 +14,15 @@ final class CPURecordDetailViewModel {
     private(set) var cpu: CPURecord?
     private(set) var result: CPUComparisonPoint?
     private(set) var study: CPUStudy?
+    // Readable load-failure state; nil means there is no currently published loading error.
     private(set) var loadError: String?
 
+    // Retain the exact CPU/study reference needed to resolve the detail screen.
     init(reference: CPURecordReference) {
         self.reference = reference
     }
 
+    // Resolve the requested catalog record and optional study result from the shared validated dataset.
     func load() async {
         guard !didLoad else { return }
         // One attempt belongs to this immutable route/view-model lifetime. This detail

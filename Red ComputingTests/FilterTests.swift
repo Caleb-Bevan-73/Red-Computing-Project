@@ -1,4 +1,6 @@
 // Checks typed filter matching, numeric input, unavailable values, and filter state synchronization.
+// Reading these checks: FilterTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import Foundation
 import Testing
@@ -11,6 +13,7 @@ struct FilterTests {
     // A new screen/category and facet need only typed extractors. No production
     // category enum, matcher, summary, reset or control code knows this fixture.
     private struct StorageFixture {
+        // Identifies this value within its owning collection or stored snapshot.
         let id: Int
         let connection: String?
         let capacity: Double?
@@ -27,6 +30,7 @@ struct FilterTests {
         ]
     }
 
+    // Verify the scenario: pure Predicates ORAND Inclusive And Unknown.
     @Test func purePredicatesORANDInclusiveAndUnknown() {
         let fixtures = [
             StorageFixture(id: 1, connection: "USB", capacity: 10, removable: true),
@@ -37,6 +41,7 @@ struct FilterTests {
         func matches(_ criteria: [FilterID: FilterCriterion]) -> [Int] {
             fixtures.filter { FilterEngine.matches($0, definitions: futureStorage, criteria: criteria) }.map(\.id)
         }
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(matches([:]) == [1, 2, 3])
         #expect(matches([connection: .choices([])]) == [1, 2, 3])
         #expect(matches([connection: .choices([.text("USB"), .text("SATA")])]) == [1, 2])
@@ -52,8 +57,10 @@ struct FilterTests {
         #expect(FilterEngine.matches(expanded[3], definitions: futureStorage, criteria: [connection: .choices([.text("Future connection")])]))
     }
 
+    // Verify the scenario: minimum Parsing Locale And Invalid Input.
     @Test func minimumParsingLocaleAndInvalidInput() {
         let measured = FilterDefinition<Double>(id: .minimumBenchmark, title: "Minimum", attribute: .minimum(unit: .framesPerSecond, value: { $0 }))
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(!measured.matches(.nan, criterion: .minimum(0)))
         #expect(!measured.matches(.infinity, criterion: .minimum(0)))
         #expect(FilterEngine.minimum(" \n ", locale: english) == nil)
@@ -69,7 +76,9 @@ struct FilterTests {
         }
     }
 
+    // Verify the scenario: units And Real Descriptors Are Explicit.
     @Test func unitsAndRealDescriptorsAreExplicit() {
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(FilterUnit.storageGigabytes.label(1_000, locale: english) == "1 TB")
         #expect(FilterUnit.storageGigabytes.label(2_000, locale: english) == "2 TB")
         #expect(FilterUnit.storageGigabytes.label(1_024, locale: english) == "1024 GB")
@@ -83,12 +92,17 @@ struct FilterTests {
         #expect(FilterAdapters.components(.storage).map(\.id) == [.capacity, .storageInterface, .formFactor, .hideKnownIncompatible])
     }
 
+    // Verify the scenario: new Catalog Values Flow Through Existing Adapter And Locale Retains Precision.
     @Test func newCatalogValuesFlowThroughExistingAdapterAndLocaleRetainsPrecision() async {
         let future = Part(id: "fixture-storage", name: "Fixture storage", kind: .storage, detail: "", technology: "", resource: "",
                           specifications: .storage(StorageSpecifications(interface: "Future interface", formFactor: "Future form", capacityGB: 4_000)))
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts + [future])
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let storage = ComponentSearchViewModel(kind: .storage, workspace: owner, locale: english)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(storage.filters.facets.first { $0.id == .capacity }?.choices.contains { $0.value == .integer(4_000) && $0.title == "4 TB" } == true)
         storage.filters.setChoice(.text("Future interface"), for: .storageInterface, selected: true)
         storage.filters.setChoice(.text("Future form"), for: .formFactor, selected: true)
@@ -106,6 +120,7 @@ struct FilterTests {
         #expect(FilterEngine.minimum(filters.minimumInputs[.minimumBenchmark] ?? "", locale: arabic) == .minimum(1.23456))
     }
 
+    // Verify the scenario: unavailable Choice Retained With Units Until Explicit Reset.
     @Test func unavailableChoiceRetainedWithUnitsUntilExplicitReset() {
         let definition = FilterDefinition<Int>(id: .capacity, title: "Total kit capacity",
             attribute: .choices(unit: .gigabytes, value: { .integer($0) }))
@@ -113,6 +128,7 @@ struct FilterTests {
         filters.synchronize([definition.facet(in: [32, 64], locale: english)], locale: english)
         filters.setChoice(.integer(64), for: .capacity, selected: true)
         filters.synchronize([definition.facet(in: [32, 128], locale: english)], locale: english)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(filters.activeCount == 1 && filters.isSelected(.integer(64), for: .capacity))
         #expect(filters.summaries[0].detail.contains("64 GB (unavailable)"))
         #expect(filters.facets[0].choices.map(\.value) == [.integer(32), .integer(128)])
@@ -130,9 +146,14 @@ struct FilterTests {
         #expect(filters.criteria.isEmpty && filters.minimumInputs.isEmpty)
     }
 
+    // Verify the scenario: component Choices Combine With Search And Preserve Selection And Category
+    // Isolation.
     @Test func componentChoicesCombineWithSearchAndPreserveSelectionAndCategoryIsolation() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.select("KF548C38BBK2-32", for: .ram)
         await owner.waitForIdle()
@@ -141,6 +162,7 @@ struct FilterTests {
         let board = ComponentSearchViewModel(kind: .motherboard, workspace: owner, locale: english)
         let originalIDs = ram.results.map(\.id)
         ram.filters.setChoice(.integer(64), for: .capacity, selected: true)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(ram.results.map(\.id) == ["KF548C38BBK2-64"])
         #expect(ram.hiddenSelection != nil && owner.configuration.ramID == "KF548C38BBK2-32")
         #expect(ram.filters.facets.first { $0.id == .capacity }?.choices.count == 2)
@@ -159,9 +181,13 @@ struct FilterTests {
         #expect(store.savedWorkspaces.count == writes)
     }
 
+    // Verify the scenario: build Refresh Uses Cached Checks And Selection Still Validates.
     @Test func buildRefreshUsesCachedChecksAndSelectionStillValidates() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -172,6 +198,7 @@ struct FilterTests {
         }
         board.hideKnownIncompatible = true
         board.filters.setChoice(.text("LGA1700"), for: .socket, selected: true)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(board.results.isEmpty && checks == 2)
         board.query = "Z790"
         board.filters.reset()
@@ -190,12 +217,17 @@ struct FilterTests {
         #expect(owner.configuration.motherboardID.isEmpty && owner.validationMessage != nil)
     }
 
+    // Verify the scenario: unknown Values Visible Until Spec Requirement Is Active.
     @Test func unknownValuesVisibleUntilSpecRequirementIsActive() async {
         let mystery = Part(id: "unknown", name: "Unknown memory", kind: .ram, detail: "", technology: "", resource: "")
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: [mystery])
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let ram = ComponentSearchViewModel(kind: .ram, workspace: owner, locale: english)
         ram.hideKnownIncompatible = true
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(ram.results.count == 1 && ram.results[0].status == .unknown)
         ram.filters.setChoice(.integer(32), for: .capacity, selected: true)
         #expect(ram.results.isEmpty && ram.textMatchCount == 1 && ram.totalCount == 1)
@@ -204,11 +236,16 @@ struct FilterTests {
         #expect(ram.results.count == 1)
     }
 
+    // Verify the scenario: psu Minimum Is Inclusive And Not Planning Power.
     @Test func psuMinimumIsInclusiveAndNotPlanningPower() async {
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let psu = ComponentSearchViewModel(kind: .psu, workspace: owner, locale: english)
         psu.filters.setMinimum("750", for: .minimumWatts)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(psu.results.count == 2)
         psu.filters.setMinimum("750.1", for: .minimumWatts)
         #expect(psu.results.count == 1)
@@ -218,7 +255,10 @@ struct FilterTests {
         #expect(psu.results.count == 2)
     }
 
+    // Verify the scenario: benchmark Threshold Resolution Ties Chart And Highlight.
     @Test func benchmarkThresholdResolutionTiesChartAndHighlight() {
+        // Exercise prepared comparison state directly, so data and selection behavior can be checked
+        // without drawing a chart.
         let model = GPUComparisonViewModel(scores: [
             GPUScoreFixture(id: "Beta987", fullHD: 100, quadHD: 40, ultraHD: 20),
             GPUScoreFixture(id: "A", fullHD: 100, quadHD: 60, ultraHD: 30),
@@ -226,6 +266,7 @@ struct FilterTests {
         ], locale: english)
         model.selectedGPU = "Beta987"
         model.filters.setMinimum("60", for: .minimumBenchmark)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.filteredResults.map { $0.gpu.id } == ["A", "C"])
         #expect(model.highlightIsHidden && model.selectedGPU == "Beta987")
         #expect(model.plottedResults.count == 3 && model.catalog.count == 3)
@@ -244,11 +285,15 @@ struct FilterTests {
         #expect(model.filters.activeCount == 1 && model.filteredResults.isEmpty)
     }
 
+    // Verify the scenario: benchmark Refresh Keeps Unavailable Minimum And Highlight.
     @Test func benchmarkRefreshKeepsUnavailableMinimumAndHighlight() {
+        // Exercise prepared comparison state directly, so data and selection behavior can be checked
+        // without drawing a chart.
         let model = GPUComparisonViewModel(scores: GPUScoreFixture.sample, locale: english)
         let selected = model.selectedGPU
         model.filters.setMinimum("150", for: .minimumBenchmark)
         model.replaceDataset(.fixture([GPUScoreFixture(id: "Future GPU", fullHD: 10, quadHD: 8, ultraHD: 5)]))
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.filteredResults.isEmpty && model.selectedGPU == selected)
         #expect(model.filters.criteria[.minimumBenchmark] == .minimum(150))
         #expect(model.filters.minimumNotice(for: model.filters.facets[0]) != nil)
@@ -256,9 +301,11 @@ struct FilterTests {
         #expect(model.filters.criteria[.minimumBenchmark] == .minimum(150))
     }
 
+    // Verify the scenario: learn Category Search Reset And Source Refresh.
     @Test func learnCategorySearchResetAndSourceRefresh() {
         let learn = KnowledgeViewModel(library: GuideArticle.library, locale: english)
         learn.filters.setChoice(.text("BUILD ESSENTIALS"), for: .articleCategory, selected: true)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(learn.articles.count == 2)
         learn.query = "DDR5"
         #expect(learn.articles.map(\.id) == ["compatibility"])
@@ -279,6 +326,8 @@ struct FilterTests {
         #expect(learn.articles.count == 2)
     }
 
+    // Verify the scenario: indexed Compatibility Exactly Matches Original Lookup Including Duplicate
+    // Policy.
     @Test func indexedCompatibilityExactlyMatchesOriginalLookupIncludingDuplicatePolicy() {
         let original = ComponentCatalog.legacyParts
         let duplicate = Part(id: "7600", name: "Duplicate must not win", kind: .cpu, detail: "", technology: "", resource: "")
@@ -288,6 +337,8 @@ struct FilterTests {
             for candidate in catalog {
                 let old = BuildCompatibility.checks(for: candidate, in: configuration, catalog: catalog)
                 let prepared = BuildCompatibility.checks(for: candidate, in: configuration, catalog: index)
+                // Compare actual and expected values; the equality check is an assertion, not an
+                // assignment.
                 #expect(old.count == prepared.count)
                 for (first, second) in zip(old, prepared) {
                     #expect(first.id == second.id && first.kinds == second.kinds)
@@ -299,12 +350,16 @@ struct FilterTests {
         #expect(index.part(.motherboard, id: "7600") == nil)
     }
 
+    // Verify the scenario: larger Component Workload Caches Compatibility Across Filter Updates.
     @Test func largerComponentWorkloadCachesCompatibilityAcrossFilterUpdates() async {
         let fixtures = (0..<1_000).map { index in
             Part(id: "fixture-ram-\(index)", name: "Fixture RAM \(index)", kind: .ram, detail: "Synthetic memory", technology: "DDR5", resource: "",
                  specifications: .ram(MemorySpecifications(generation: "DDR5", modules: 2, capacityGB: index.isMultiple(of: 2) ? 64 : 32, speed: 4_800, profile: "JEDEC")))
         }
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: fixtures + ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -318,6 +373,7 @@ struct FilterTests {
         model.filters.setChoice(.integer(64), for: .capacity, selected: true)
         for _ in 0..<10 {
             model.query = "Fixture"
+            // Compare actual and expected values; the equality check is an assertion, not an assignment.
             #expect(model.results.count == 500)
             model.query = "fixture-ram-998"
             #expect(model.results.map(\.id) == ["fixture-ram-998"])
@@ -335,6 +391,7 @@ struct FilterTests {
         print("FILTER_COMPONENT_WORKLOAD catalog=1012 scoped=1002 preparation_ms=\((prepared-start)*1000) queries=20 combined_query_ms=\((queried-prepared)*1000) build_refresh_ms=\((refreshed-refreshStart)*1000) compatibility_calls=\(checks)")
     }
 
+    // Verify the scenario: larger Combined Filter Workload.
     @Test func largerCombinedFilterWorkload() {
         let fixtures = (0..<5_000).map { index in
             GuideArticle(id: "filter-\(index)", title: "Cooling guide \(index)", category: index.isMultiple(of: 2) ? "Mounting" : "Power",
@@ -354,6 +411,7 @@ struct FilterTests {
             }
         }
         let finished = ProcessInfo.processInfo.systemUptime
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(checksum == 50_010 && model.articles.count == 2_500 && model.totalCount == 5_000)
         print("FILTER_WORKLOAD items=5000 queries=40 preparation_ms=\((prepared-start)*1000) combined_query_ms=\((finished-prepared)*1000) checksum=\(checksum)")
     }

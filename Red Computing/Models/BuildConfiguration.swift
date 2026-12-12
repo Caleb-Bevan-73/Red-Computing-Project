@@ -1,13 +1,21 @@
 // Stores selected component IDs and preserves unfamiliar imported details until the user edits them.
+// Store the selected identifier for each of the six supported component categories.
+// Empty identifiers mean no selection; retained transfer metadata travels with the configuration.
 
 import Foundation
 
 nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
+    // Reference used to resolve a CPU from the relevant catalog.
     var cpuID = ""
+    // Reference used to resolve a GPU from the relevant catalog.
     var gpuID = ""
+    // Reference to the motherboard selection; an empty value represents no selection.
     var motherboardID = ""
+    // Reference to the memory-kit selection; an empty value represents no selection.
     var ramID = ""
+    // Reference to the storage-drive selection; an empty value represents no selection.
     var storageID = ""
+    // Reference to the power-supply selection; an empty value represents no selection.
     var psuID = ""
     var transferRetention: TransferRetention?
 
@@ -57,6 +65,8 @@ nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
         case cpuID, gpuID, motherboardID, ramID, storageID, psuID, transferRetention
     }
 
+    // Construct a configuration from supplied selections or decoded fields, retaining the format's default
+    // handling.
     init(cpuID: String = "", gpuID: String = "", motherboardID: String = "",
          ramID: String = "", storageID: String = "", psuID: String = "") {
         self.cpuID = cpuID
@@ -67,6 +77,8 @@ nonisolated struct BuildConfiguration: Codable, Equatable, Sendable {
         self.psuID = psuID
     }
 
+    // Construct a configuration from supplied selections or decoded fields, retaining the format's default
+    // handling.
     // Version-one snapshots contain only CPU/GPU IDs. Missing selections stay unset.
     init(from decoder: any Decoder) throws {
         let values = try decoder.container(keyedBy: CodingKeys.self)

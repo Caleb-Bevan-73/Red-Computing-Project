@@ -1,4 +1,6 @@
 // Exercises editor controls and adaptive layouts through accessibility identifiers and visible outcomes.
+// Reading these checks: Red_ComputingAccessibilityTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import XCTest
 import XCUIAutomation
@@ -10,8 +12,10 @@ final class RedComputingAccessibilityTests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
     private var usesDisposableDevice = false
 
+    // Require the disposable-device test environment and prepare this case’s isolated launch configuration.
     override func setUpWithError() throws {
         continueAfterFailure = true
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = nil
         // Each normal-size test starts from a known baseline. Sizing audits and
@@ -23,15 +27,24 @@ final class RedComputingAccessibilityTests: XCTestCase {
         usesDisposableDevice = true
     }
 
+    // Release the test process and restore the native state specified by this suite after an approved
+    // disposable run.
     override func tearDownWithError() throws {
         guard usesDisposableDevice else { return }
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
     }
 
+    // Verify the scenario: onboarding Tour Accessibility Audit.
     func testOnboardingTourAccessibilityAudit() throws {
         continueAfterFailure = false
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_ONBOARDING"] = "enabled"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.staticTexts["Your parts. Your decisions."].waitForExistence(timeout: 8))
         try audit("Onboarding first feature page")
         reveal(app.buttons["Play demonstration"])
@@ -40,7 +53,10 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Onboarding page navigation")
     }
 
+    // Verify the scenario: my Builds Accessibility Audit.
     func testMyBuildsAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         // Dismiss iPadOS window-shelf chrome that can cover the initial content.
         // This blank intro-area tap changes no build data or audit exclusions.
@@ -50,8 +66,11 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("My Builds components")
     }
 
+    // Verify the scenario: compatibility Disclosure Accessibility Audit.
     func testCompatibilityDisclosureAccessibilityAudit() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         let disclosure = app.descendants(matching: .any)
             .matching(NSPredicate(format: "label CONTAINS %@", "Case dimensions, ATX motherboard/PSU")).firstMatch
@@ -60,17 +79,25 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Compatibility disclosure")
     }
 
+    // Verify the scenario: compare Accessibility Audit.
     func testCompareAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         try audit("Compare")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let scope = app.buttons["Chart scope"].firstMatch
         reveal(scope)
         revealFully(scope)
         try audit("Compare chart controls fully exposed")
     }
 
+    // Verify the scenario: learn Accessibility Audit.
     func testLearnAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         try audit("Learn")
@@ -78,26 +105,38 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Learn scrolled")
     }
 
+    // Verify the scenario: CPU Comparison Accessibility Audit.
     func testCPUComparisonAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Compare"].firstMatch.tap()
         app.buttons["Component type: GPU"].tap()
         app.tapComparisonMenuOption("CPU")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.staticTexts["cpuPlottedCount"].waitForExistence(timeout: 10))
         try audit("CPU comparison")
         app.swipeUp()
         try audit("CPU comparison scrolled")
     }
 
+    // Verify the scenario: filter Sheets Accessibility Audit.
     func testFilterSheetsAccessibilityAudit() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         app.buttons["articleFilters"].tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["filtersDone"].waitForExistence(timeout: 5))
         try audit("Learn filters sheet")
         app.buttons["filtersDone"].tap()
         app.buttons["Compare"].firstMatch.tap()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let filters = app.buttons["gpuFilters"]
         reveal(filters)
         filters.tap()
@@ -105,13 +144,20 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Benchmark filters sheet")
     }
 
+    // Verify the scenario: article Accessibility Audit.
     func testArticleAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         let search = app.descendants(matching: .any)["articleSearchField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(search.waitForExistence(timeout: 5))
         search.tap()
         search.typeText("Start with the platform")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let done = app.buttons["articleSearchFieldKeyboardDone"]
         XCTAssertTrue(done.waitForExistence(timeout: 5))
         done.tap()
@@ -126,16 +172,23 @@ final class RedComputingAccessibilityTests: XCTestCase {
         try audit("Article source and related guides")
     }
 
+    // Verify the scenario: processor Selection And Removal.
     func testProcessorSelectionAndRemoval() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["New Build"].tap()
         if app.buttons["Discard Changes"].exists { app.buttons["Discard Changes"].tap() }
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Ryzen 5 7600")).firstMatch.tap()
         let selected = app.buttons["Ryzen 5 7600"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(selected.waitForExistence(timeout: 5))
         selected.tap()
         app.buttons["None / Remove selection"].tap()
@@ -143,18 +196,28 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue((choose.value as? String)?.contains("No selection") == true)
     }
 
+    // Verify the scenario: naming Sheet Accessibility Audit.
     func testNamingSheetAccessibilityAudit() throws {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Save as New"].tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.descendants(matching: .any)["buildNameField"].firstMatch.waitForExistence(timeout: 5))
         try audit("Naming sheet")
     }
 
+    // Verify the scenario: naming Field Hit Region.
     func testNamingFieldHitRegion() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Save as New"].tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         field.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
             .withOffset(CGVector(dx: 0, dy: 18)).tap()
@@ -162,12 +225,18 @@ final class RedComputingAccessibilityTests: XCTestCase {
         app.buttons["cancelBuildName"].tap()
     }
 
+    // Verify the scenario: partial Build Naming Copy And Cancel.
     func testPartialBuildNamingCopyAndCancel() throws {
         continueAfterFailure = false
+        // Give this fixture a fresh identity instead of depending on an existing persisted record.
         let originalName = "Accessibility partial build with a long descriptive name \(UUID().uuidString.prefix(6))"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["New Build"].tap()
         if app.buttons["Discard Changes"].exists { app.buttons["Discard Changes"].tap() }
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
@@ -176,6 +245,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         reveal(save, upward: false)
         save.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         XCTAssertEqual(field.label, "Build name")
         enterBuildName(originalName, in: field)
@@ -225,16 +296,25 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(app.staticTexts["New Build"].exists)
     }
 
+    // Verify the scenario: learn Search And Empty Results.
     func testLearnSearchAndEmptyResults() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         app.buttons["Learn"].firstMatch.tap()
         let field = app.descendants(matching: .any)["articleSearchField"].firstMatch
+        // Assert the exact field contents so a partial keyboard edit cannot masquerade as the intended
+        // query.
         func expectSearchValue(_ text: String) {
             let input = app.descendants(matching: .any).matching(NSPredicate(
                 format: "identifier == %@ AND value == %@", "articleSearchField", text)).firstMatch
+            // Wait for the expected native element before interacting, so transition timing is not mistaken
+            // for readiness.
             XCTAssertTrue(input.waitForExistence(timeout: 5), "Expected search input: \(text)")
         }
+        // Send real deletion input and verify the resulting field value instead of assuming a fixed key
+        // count cleared it.
         func eraseUsingBackspace(_ text: String) {
             expectSearchValue(text)
             // A batched delete event left real characters behind in the failed recording.
@@ -253,6 +333,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         // Exercise the padded control near its lower edge, beyond the text glyph bounds.
         field.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
             .withOffset(CGVector(dx: 0, dy: 18)).tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.keyboards.firstMatch.waitForExistence(timeout: 5))
         field.typeText("DDR5")
         let match = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Start with the platform")).firstMatch
@@ -270,6 +352,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
             "articleSearchCount", "Results: 73 of 73 articles")).firstMatch
         XCTAssertTrue(restoredCount.waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["articleSearchCount"].label, "Results: 73 of 73 articles")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let essentials = app.buttons["learnTopic-PC building essentials"]
         reveal(essentials)
         essentials.tap()
@@ -277,15 +361,24 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(match.waitForExistence(timeout: 5))
     }
 
+    // Verify the scenario: largest Text Naming Actions And Long Name.
     func testLargestTextNamingActionsAndLongName() throws {
         continueAfterFailure = false
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
         defer { app.launchArguments = [] }
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let copy = app.buttons["Save as New"]
         reveal(copy)
         copy.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         // Fail if the size override did not actually enlarge the rendered field.
         XCTAssertGreaterThanOrEqual(field.frame.height, 60)
@@ -299,6 +392,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(keyboard.exists)
         XCTAssertLessThanOrEqual(field.frame.maxY, min(save.frame.minY, cancel.frame.minY))
         for action in [save, cancel] {
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(action.isHittable)
             XCTAssertLessThanOrEqual(action.frame.maxY, keyboard.frame.minY)
             XCTAssertGreaterThanOrEqual(action.frame.height, 44)
@@ -314,6 +409,7 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(field.waitForNonExistence(timeout: 5))
     }
 
+    // Verify the scenario: app Headings Scale Through Largest Text Size.
     func testAppHeadingsScaleThroughLargestTextSize() throws {
         continueAfterFailure = false
         let pages = [("My Builds", "Your next build"), ("Compare", "An equal playing field."),
@@ -323,14 +419,21 @@ final class RedComputingAccessibilityTests: XCTestCase {
                                                compatibleWith: UITraitCollection(preferredContentSizeCategory: .large))
         let largestFont = UIFont.preferredFont(forTextStyle: .largeTitle,
                                               compatibleWith: UITraitCollection(preferredContentSizeCategory: .accessibilityExtraExtraExtraLarge))
+        // Keep the expected value explicit for comparison with the operation’s actual result.
         let expectedGrowth = largestFont.lineHeight / standardFont.lineHeight
         print("SYSTEM LARGE TITLE METRICS: \(standardFont.lineHeight) -> \(largestFont.lineHeight)")
         for category in ["UICTContentSizeCategoryL", "UICTContentSizeCategoryAccessibilityXXXL"] {
+            // Supply arguments for the next app launch; changing this array does not reconfigure an already
+            // running process.
             app.launchArguments = ["-UIPreferredContentSizeCategoryName", category]
+            // Launch the installed app using the arguments and test-workspace configuration prepared for
+            // this case.
             app.launch()
             for (tab, title) in pages {
                 app.buttons[tab].firstMatch.tap()
                 let heading = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", title)).firstMatch
+                // Wait for the expected native element before interacting, so transition timing is not
+                // mistaken for readiness.
                 XCTAssertTrue(heading.waitForExistence(timeout: 5))
                 if category == "UICTContentSizeCategoryL" {
                     standardHeights[tab] = heading.frame.height
@@ -346,29 +449,43 @@ final class RedComputingAccessibilityTests: XCTestCase {
                     add(capture)
                 }
             }
+            // End the process; persisted fixture files remain separate from the process’s in-memory state.
             app.terminate()
         }
     }
 
+    // Verify the scenario: load Failure Remains Discoverable.
     func testLoadFailureRemainsDiscoverable() throws {
         // Debug-only file adapter affects only this test's isolated directory.
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "unreadable"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["Retry Loading Saved Builds"].waitForExistence(timeout: 5))
         try audit("Load failure")
     }
 
+    // Verify the scenario: storage Survives Process Relaunch.
     func testStorageSurvivesProcessRelaunch() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
         app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Ryzen 5 7600")).firstMatch.tap()
         saveNamedBuild("Relaunch Build")
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         app.launch()
         let saved = app.buttons["Open saved build Relaunch Build"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(saved.waitForExistence(timeout: 5))
         XCTAssertTrue(saved.isSelected)
         reveal(app.buttons["Ryzen 5 7600"].firstMatch)
@@ -376,14 +493,23 @@ final class RedComputingAccessibilityTests: XCTestCase {
         captureStorage("Committed build after real process relaunch")
     }
 
+    // Verify the scenario: scratch Recovery Choice Survives Process Relaunch.
     func testScratchRecoveryChoiceSurvivesProcessRelaunch() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         saveNamedBuild("Stored Original")
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "unreadable"
         app.launch()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["Retry Loading Saved Builds"].waitForExistence(timeout: 5))
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let choose = app.buttons["Choose Processor"].firstMatch
         reveal(choose)
         choose.tap()
@@ -416,19 +542,28 @@ final class RedComputingAccessibilityTests: XCTestCase {
         captureStorage("Other workspace retained after selection and relaunch")
     }
 
+    // Verify the scenario: failed Named Save Retains Name And Retries Without Duplicate.
     func testFailedNamedSaveRetainsNameAndRetriesWithoutDuplicate() throws {
         continueAfterFailure = false
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let saveAsNew = app.buttons["Save as New"]
         // Failure injection belongs to the save, after durable bootstrap has
         // enabled workspace management, rather than to initial file creation.
         XCTAssertTrue(saveAsNew.wait(for: \.isEnabled, toEqual: true, timeout: 5))
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "writeFailureOnce"
         app.launch()
         XCTAssertTrue(saveAsNew.wait(for: \.isEnabled, toEqual: true, timeout: 5))
         saveAsNew.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         enterBuildName("Retry Name", in: field)
         let submit = app.buttons["submitBuildName"]
@@ -453,15 +588,24 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertEqual(saved.count, 1)
     }
 
+    // Verify the scenario: backup Warning Does Not Hide Committed Snapshot.
     func testBackupWarningDoesNotHideCommittedSnapshot() throws {
         continueAfterFailure = false
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "backupFailure"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         saveNamedBuild("Backup Warning")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let saved = app.buttons["Open saved build Backup Warning"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(saved.waitForExistence(timeout: 5))
         XCTAssertTrue(app.buttons["Retry Backup"].exists)
         captureStorage("Successful workspace commit with backup warning")
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = nil
         app.launch()
@@ -470,10 +614,16 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(app.buttons["Retry Backup"].waitForNonExistence(timeout: 5))
     }
 
+    // Verify the scenario: future Storage Keeps Other Tabs Usable.
     func testFutureStorageKeepsOtherTabsUsable() throws {
         continueAfterFailure = false
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_STORAGE_FIXTURE"] = "future"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.buttons["Retry Loading Saved Builds"].waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["Save as New"].isEnabled)
         XCTAssertFalse(app.buttons["Restore Last Good Backup"].exists)
@@ -482,26 +632,37 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any)["articleSearchField"].firstMatch.waitForExistence(timeout: 5))
     }
 
+    // Enter the name through the visible native field, preserving the test’s normal naming and keyboard
+    // path.
     private func enterBuildName(_ name: String, in field: XCUIElement) {
         field.tap()
         // Keyboard presentation moves the native footer. Establish real input
         // readiness before typing or resolving a consequential Save tap point.
         let keyboard = app.keyboards.firstMatch
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(keyboard.wait(for: \.isHittable, toEqual: true, timeout: 5))
         XCTAssertGreaterThanOrEqual(keyboard.frame.intersection(app.frame).height, 100)
         field.typeText(name)
         XCTAssertEqual(field.value as? String, name)
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let submit = app.buttons["submitBuildName"]
         XCTAssertTrue(submit.wait(for: \.isEnabled, toEqual: true, timeout: 5))
         XCTAssertTrue(submit.isHittable)
         XCTAssertLessThanOrEqual(submit.frame.maxY, keyboard.frame.minY)
     }
 
+    // Exercise the real naming and save controls before checking the saved-build result.
     private func saveNamedBuild(_ name: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let save = app.buttons["Save as New"]
         reveal(save, upward: false)
         save.tap()
         let field = app.descendants(matching: .any)["buildNameField"].firstMatch
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         enterBuildName(name, in: field)
         app.buttons["submitBuildName"].tap()
@@ -509,6 +670,7 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Save Build"].waitForNonExistence(timeout: 5))
     }
 
+    // Attach the native storage-state evidence needed to inspect a failed recovery or persistence scenario.
     private func captureStorage(_ name: String) {
         let capture = XCTAttachment(screenshot: app.screenshot())
         capture.name = name
@@ -516,6 +678,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         add(capture)
     }
 
+    // Use the helper’s bounded native scrolling and exposure checks before the caller interacts with this
+    // target.
     private func reveal(_ element: XCUIElement, upward: Bool = true) {
         guard element.waitForExistence(timeout: 5) else {
             XCTFail("Missing element: \(element)")
@@ -555,9 +719,13 @@ final class RedComputingAccessibilityTests: XCTestCase {
         hierarchy.lifetime = .keepAlways
         add(hierarchy)
         captureStorage("Unexposed control: \(element.label)")
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(element.isHittable, "Could not expose \(element.label)")
     }
 
+    // Measure exposed scrolling regions after accounting for overlapping native navigation, tabs, and
+    // reserved onboarding controls.
     private func scrollViewports(containing element: XCUIElement) -> [CGRect] {
         app.scrollViews.containing(NSPredicate(format: "label == %@", element.label))
             .allElementsBoundByIndex.map { scroll in
@@ -567,6 +735,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
                     // includes the pinned footer. Measure only the actually exposed region;
                     // the existing strict full-exposure contrast recheck remains required.
                     let header = app.navigationBars.matching(identifier: "Getting Started").allElementsBoundByIndex.first(where: { $0.isHittable })
+                    // Look up an element in the accessibility tree; a query alone does not prove that it
+                    // exists or is tappable.
                     let skip = app.buttons["onboardingExit"]
                     let top = header.map { max(viewport.minY, $0.frame.maxY) } ?? viewport.minY
                     let bottom = skip.exists ? min(viewport.maxY, skip.frame.minY - 16) : viewport.maxY
@@ -605,6 +775,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
             }.filter { !$0.isEmpty }
     }
 
+    // Identify a contrast target not fully contained in its measured scrolling viewport; the caller decides
+    // logging and recheck behavior.
     private func clippedContrastElement(_ issue: XCUIAccessibilityAuditIssue) -> XCUIElement? {
         guard issue.auditType == .contrast, let element = issue.element,
               !element.label.isEmpty, !element.frame.isEmpty else { return nil }
@@ -613,6 +785,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         return element
     }
 
+    // Expose the entire reported text frame before the focused contrast recheck; partial visibility is not
+    // sufficient.
     private func revealFully(_ element: XCUIElement) {
         for _ in 0..<12 {
             let viewports = scrollViewports(containing: element)
@@ -636,6 +810,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         XCTAssertTrue(viewports.allSatisfy { $0.contains(element.frame) }, "Expose all of \(element.label) before measuring contrast")
     }
 
+    // Run the suite’s explicitly qualified audit and re-expose partially clipped contrast findings before
+    // checking them again.
     // The issue handler's true means handled/ignored, not passed.
     // Initially partially visible contrast targets are rechecked after full exposure.
     private func audit(_ screen: String) throws {
@@ -646,6 +822,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         var partiallyVisible: [XCUIElement] = []
         var types: XCUIAccessibilityAuditType = [.contrast, .hitRegion, .textClipped,
                                                 .sufficientElementDescription, .trait]
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let tabs = ["My Builds", "Compare", "Learn"].map { app.buttons[$0].firstMatch }
         let hasNativeTopTabs = tabs.allSatisfy {
             $0.exists && $0.isHittable && $0.frame.maxY < app.frame.midY
@@ -663,6 +841,8 @@ final class RedComputingAccessibilityTests: XCTestCase {
         // Measure contrast before audits that may resize text. Keep every
         // requested category and the existing strict issue handling enabled.
         for category in [XCUIAccessibilityAuditType.contrast, types.subtracting(.contrast)] {
+            // Run the requested automated audit; any issue handler below remains distinct from human
+            // accessibility verification.
             try app.performAccessibilityAudit(for: category) { issue in
                 // iOS 27.2 can measure SwiftUI text outside its scroll viewport.
                 // Log offscreen reports. Recheck initially partial text only after

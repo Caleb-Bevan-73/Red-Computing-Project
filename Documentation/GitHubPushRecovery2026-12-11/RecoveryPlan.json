@@ -1,0 +1,19 @@
+{
+  "request": "Resolve GitHub upload; preserve work; push main using exact morning commit message.",
+  "originalHEAD": "d5e668052ed255ba1d8bd823abb1dcfab23cffd8",
+  "morningCommit": "aeb550fefbbefe12c466e279da81558642220c1f",
+  "morningMessage": "Final Commit before First App Store Review: I have added everything we need before first app store review! there is still work to be done but this is a great first release app! - Caleb\n",
+  "originalRemote": "https://github.com/Caleb-Bevan-73/Red-Computing.git",
+  "canonicalRemote": "https://github.com/Caleb-Bevan-73/Red-Computing-Project.git",
+  "backup": "/private/tmp/Red-Computing-GitHub-Recovery-20261211-204933",
+  "verifiedWorkingFiles": 133,
+  "initialPush": {
+    "remoteAcceptedHEAD": "d5e668052ed255ba1d8bd823abb1dcfab23cffd8",
+    "transferMiB": 292.55,
+    "remoteMessage": "This repository moved; use Red-Computing-Project.git",
+    "localTrackingWarning": "origin/main.lock: Operation not permitted from command sandbox",
+    "exitCode": 0
+  },
+  "plan": "Preserve existing commits and merge; include current pending project/comment/docs updates in a new fast-forward commit with identical morning message. No reset, deletion, force-push or new merge. Optional scope question had no answer; default include-current-updates was stated after reasonable response time.",
+  "originalUserPushFailureCause": "No original failing log supplied; do not claim a proven cause. Observed renamed remote and sandbox tracking-write restriction are recorded separately."
+}

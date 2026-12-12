@@ -1,12 +1,20 @@
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """Explicit, reproducible raster heuristics. Never overwrite measured results."""
 import math
 import statistics
 
 
+# Append labeled raster estimates only for eligible gaps while retaining the original measurement evidence.
 def add_estimates(catalog, measurements, raw):
+    # Prepare an ID lookup once before processing individual products, keeping identity separate from list
+    # position.
     specs = {g['id']: g for g in raw}
+    # Prepare an ID lookup once before processing individual products, keeping identity separate from list
+    # position.
     records = {g['id']: g for g in catalog}
     # Bridge Alchemist only through the measured A770/A750-to-B580 game results.
+    # Process each resolution separately so scores from different test conditions are not mixed.
     for resolution in ['1080p','1440p','4K']:
         review = {m['gpuID']: m['value'] for m in measurements if m['studyID'] == 'raster-b580' and m['resolution'] == resolution}
         b580 = next(g['id'] for g in catalog if g['name'] == 'Arc B580')
@@ -22,10 +30,14 @@ def add_estimates(catalog, measurements, raw):
     # Despite this historical variable name, the snapshot also includes the
     # explicitly labeled Arc projections above; their estimation flags are retained.
     measured = list(measurements)
+    # Require positive numeric compute and bandwidth inputs before a record may participate in specification
+    # scaling.
     # Freeze the input pool so predictions added below cannot become their own
     # training peers during the same pass.
     def usable(g):
         return all(isinstance(g.get(k), (int, float)) and g[k] > 0 for k in ('fp32', 'memoryBandwidth'))
+    # Use the nearest supported peers and bounded specification ratios to estimate a missing value,
+    # returning its peer provenance.
     def predict(target, anchors):
         candidates = []
         for source, score in anchors:
@@ -63,6 +75,7 @@ def add_estimates(catalog, measurements, raw):
 
     errors = []
     for suite in ['raster-2022', 'raster-current']:
+        # Process each resolution separately so scores from different test conditions are not mixed.
         for resolution in ['1080p', '1080p Medium', '1440p', '4K']:
             direct = [m for m in measured if m['studyID'] == suite and m['resolution'] == resolution]
             if not direct:
@@ -94,6 +107,7 @@ def add_estimates(catalog, measurements, raw):
     # Calibrate each vendor/resolution only on exact GPUs measured in both suites.
     existing = {(m['gpuID'], m['studyID'], m['resolution']) for m in measurements}
     older = [m for m in measurements if m['studyID'] == 'raster-2022']
+    # Process each resolution separately so scores from different test conditions are not mixed.
     for resolution in ['1080p', '1440p', '4K']:
         for vendor in ['amd', 'nvidia', 'intel']:
             historical = {m['gpuID']: m['value'] for m in measured
@@ -127,6 +141,7 @@ def add_estimates(catalog, measurements, raw):
     for vendor in ['amd', 'nvidia', 'intel']:
         baseline = {m['gpuID']: m['value'] for m in measured if m['studyID'] == 'raster-current'
                     and m['resolution'] == '1080p' and records[m['gpuID']]['vendor'] == vendor}
+        # Process each resolution separately so scores from different test conditions are not mixed.
         for resolution in ['1440p', '4K']:
             ratios = [m['value'] / baseline[m['gpuID']] for m in measured if m['studyID'] == 'raster-current'
                       and m['resolution'] == resolution and m['gpuID'] in baseline]

@@ -1,11 +1,15 @@
 // Typed CPU catalog and study records loaded from a validated, read-only SQLite snapshot.
+// Load and validate CPU catalog, study, and measurement records from the bundled database.
+// Product identity and study evidence stay separate, and estimates retain their provenance.
 
 import Foundation
 import SQLite3
 
 nonisolated enum CPUWorkload: String, Codable, CaseIterable, Identifiable, Sendable {
     case gaming, compute
+    // Identifies this value within its owning collection or stored snapshot.
     var id: Self { self }
+    // Text used as the visible title or control label for this value.
     var title: LocalizedStringResource {
         switch self {
         case .gaming: "Gaming"
@@ -15,30 +19,46 @@ nonisolated enum CPUWorkload: String, Codable, CaseIterable, Identifiable, Senda
 }
 
 nonisolated struct CPURecord: Codable, Identifiable, Sendable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Readable name kept separately from the identifier used to resolve this record.
     let name: String
+    // Source catalog vendor name used for grouping and filtering.
     let vendor: String
+    // Source catalog family label used for grouping and readable context.
     let family: String
+    // Category used to group this record and apply the appropriate presentation or matching rules.
     let category: String
+    // Release-year value from the snapshot, rather than a date inferred at runtime.
     let year: Int
+    // Original readable release-date detail retained alongside structured fields.
     let releaseText: String
+    // Documented processor core count; optional absence is not treated as zero.
     let cores: Int?
+    // Documented hardware thread count, distinct from the number of physical cores.
     let threads: Int?
+    // Published base frequency in gigahertz when the record supplies it.
     let baseGHz: Double?
+    // Published boost frequency in gigahertz when the record supplies it.
     let boostGHz: Double?
+    // Documented CPU socket used by compatibility matching.
     let socket: String?
     let memory: String?
     let power: String?
     let cache: String?
+    // Citation or source destination retained with the record; reading a local value does not fetch it.
     let sourceURL: String
     let sourceRevision: String?
 
+    // Require matching configuration evidence before treating two records as compatible interpolation
+    // inputs.
     /// Defines which recorded CPU configurations may share interpolation anchors; it does not establish equal real-world performance.
     func matchesInterpolationConfiguration(of other: CPURecord) -> Bool {
         // Missing core/thread/cache evidence disqualifies a peer. Unknown data must
         // not make two processors look like a valid matching configuration.
         guard let cores, let threads, let cache, !cache.isEmpty,
               let otherCache = other.cache else { return false }
+        // Normalize comparison text for matching; the source labels remain available for display.
         // Ignore source formatting differences in cache text, while retaining the
         // actual specification. X3D and standard variants remain separate in the comparison below.
         func normalized(_ value: String) -> String {
@@ -50,21 +70,31 @@ nonisolated struct CPURecord: Codable, Identifiable, Sendable {
             && name.uppercased().contains("X3D") == other.name.uppercased().contains("X3D")
     }
 
+    // Additional readable context shown with the primary product or record name.
     var detail: String {
         [vendor.uppercased(), String(year), category, family].joined(separator: " · ")
     }
 }
 
 nonisolated struct CPUStudy: Codable, Identifiable, Sendable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
     let mode: CPUWorkload
+    // Text used as the visible title or control label for this value.
     let title: String
+    // Unit that explains how the associated numeric values should be read.
     let unit: String
+    // Citation or source destination retained with the record; reading a local value does not fetch it.
     let sourceURL: String
+    // Study context and limitations retained with this snapshot.
     let notes: String
+    // Date identifying the bundled study snapshot rather than the current date.
     let snapshotDate: String
+    // Typed category that selects the applicable component or presentation path.
     let kind: String
 
+    // Expose the study's supported interpolation coordinate rather than deriving an arbitrary performance
+    // multiplier.
     func interpolationCoordinate(for cpu: CPURecord) -> Double? {
         // Use the same coordinate as the offline importer: base clock for multi-thread
         // studies, boost clock otherwise. This is a heuristic coordinate, not a universal speed rating.
@@ -73,21 +103,27 @@ nonisolated struct CPUStudy: Codable, Identifiable, Sendable {
 }
 
 nonisolated struct CPUMeasurement: Codable, Identifiable, Sendable {
+    // Identifies this value within its owning collection or stored snapshot.
     let id: String
+    // Reference used to resolve a CPU from the relevant catalog.
     let cpuID: String
+    // Stable reference to the study whose evidence is currently being interpreted.
     let studyID: String
     let value: Double
+    // Distinguishes a labeled estimate from evidence classified as measured input.
     let estimated: Bool
     let method: String
     // Anchor IDs identify measurement rows, not CPU rows. Estimate validation can
     // therefore verify their study, measured status, hardware configuration, and score.
     let anchorLowID: String?
+    // Upper evidence anchor used by this estimate, retained for provenance.
     let anchorHighID: String?
 }
 
 nonisolated struct CPUComparisonPoint: Identifiable, Sendable {
     let cpu: CPURecord
     let measurement: CPUMeasurement
+    // Identifies this value within its owning collection or stored snapshot.
     var id: String { measurement.id }
 }
 
@@ -106,11 +142,13 @@ nonisolated struct CPUComparisonDataset: Sendable {
         }
     }
 
+    // Return validated bundled CPU data, reading the local snapshot when the loading path requires it.
     static func load(bundle: Bundle = .main) throws -> Self {
         guard let url = bundle.url(forResource: "CPUData", withExtension: "sqlite") else { throw DataError.missingResource }
         return try load(databaseURL: url)
     }
 
+    // Return validated bundled CPU data, reading the local snapshot when the loading path requires it.
     static func load(databaseURL: URL) throws -> Self {
         var db: OpaquePointer?
         guard sqlite3_open_v2(databaseURL.path, &db, SQLITE_OPEN_READONLY, nil) == SQLITE_OK else {
@@ -118,6 +156,8 @@ nonisolated struct CPUComparisonDataset: Sendable {
             throw DataError.invalidData
         }
         defer { sqlite3_close(db) }
+        // Read each SQLite result through a typed decoding path, keeping database handling out of view
+        // layout.
         func rows<T: Decodable>(_ type: T.Type, sql: String) throws -> T {
             var statement: OpaquePointer?
             guard sqlite3_prepare_v2(db, sql, -1, &statement, nil) == SQLITE_OK else { throw DataError.invalidData }
@@ -163,6 +203,8 @@ nonisolated struct CPUComparisonDataset: Sendable {
         return result
     }
 
+    // Reject inconsistent identities, invalid measurement values, and unsupported evidence relationships at
+    // the data boundary.
     func validate() throws {
         guard !catalog.isEmpty, !studies.isEmpty,
               Set(catalog.map(\.id)).count == catalog.count,
@@ -246,6 +288,7 @@ actor CPUDataStore {
     static let shared = CPUDataStore()
     private var cached: CPUComparisonDataset?
 
+    // Return validated bundled CPU data, reading the local snapshot when the loading path requires it.
     func load() throws -> CPUComparisonDataset {
         if let cached { return cached }
         let data = try CPUComparisonDataset.load()

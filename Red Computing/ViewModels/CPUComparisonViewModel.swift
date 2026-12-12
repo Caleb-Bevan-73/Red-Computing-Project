@@ -1,8 +1,11 @@
 // Owns CPU comparison presentation. Chart scope and searchable rankings remain independent.
+// Prepare CPU studies, chart points, rankings, selection, and search results for the interface.
+// Loading and display state stay here; bundled record validation remains in the data model.
 
 import Foundation
 import Observation
 
+// Observation makes properties read by a view participate in its automatic UI updates.
 @MainActor
 @Observable
 final class CPUComparisonViewModel {
@@ -12,30 +15,46 @@ final class CPUComparisonViewModel {
             studyID = studies.first { $0.mode == mode }?.id ?? ""
         }
     }
+    // Stable reference to the study whose evidence is currently being interpreted.
     var studyID = "" { didSet { refresh() } }
+    // Source catalog vendor name used for grouping and filtering.
     var vendor = "all" { didSet { refresh() } }
+    // Category used to group this record and apply the appropriate presentation or matching rules.
     var category = "desktop" { didSet { refresh() } }
+    // Lower release-year boundary of the chart/catalog scope.
     var earliestYear = 2008 { didSet { refresh() } }
+    // Upper release-year boundary of the chart/catalog scope.
     var latestYear = 2026 { didSet { refresh() } }
+    // Whether explicitly labeled estimated evidence participates in the current presentation.
     var includeEstimates = true { didSet { refresh() } }
+    // User-entered search text, kept separate from the prepared records and active filter criteria.
     var query = "" { didSet { applySearch() } }
     var selectedCPU = ""
+    // Number of catalog rows currently exposed before requesting another page.
     var catalogLimit = 40
+    // A changed query or scope starts the rendered rankings at its first bounded page.
     var rankingLimit = 30
     private(set) var catalog: [CPURecord] = []
     private(set) var studies: [CPUStudy] = []
     private(set) var plottedResults: [CPUComparisonPoint] = []
     private(set) var rankedResults: [CPUComparisonPoint] = []
     private(set) var visibleCatalog: [CPURecord] = []
+    // Number matching text before the remaining filter criteria narrow the visible list.
     private(set) var textMatchCount = 0
+    // Readable load-failure state; nil means there is no currently published loading error.
     private(set) var loadError: String?
     private(set) var isLoading = false
     let sourceNotice = CPUDataNotice.text
     private var didLoad = false
+    // Implementation dependency or cache excluded from Observation-driven view invalidation.
     @ObservationIgnored private var measurements: [CPUMeasurement] = []
+    // Prepared search records, kept aligned with their original domain values.
     @ObservationIgnored private var records: [SearchRecord<CPURecord>] = []
+    // Implementation dependency or cache excluded from Observation-driven view invalidation.
     @ObservationIgnored private var cpuByID: [String: CPURecord] = [:]
+    // Implementation dependency or cache excluded from Observation-driven view invalidation.
     @ObservationIgnored private var scopedCatalog: [CPURecord] = []
+    // Locale used by this presentation or matching operation; raw record identifiers are not localized.
     @ObservationIgnored private var locale = Locale.current
     private var studyFilters: [String: FilterViewModel] = [:]
 
@@ -73,11 +92,17 @@ final class CPUComparisonViewModel {
         install(data)
     }
 
+    // Load the shared CPU dataset once, suppress overlapping reads, and leave failed loading eligible for
+    // an explicit retry.
     func loadIfNeeded() async {
         // A view can request loading again after navigation or body reconstruction.
         // Suppress overlapping reads and preserve controls after the first successful install.
         guard !didLoad, !isLoading else { return }
+        // Publish loading before awaiting the data actor so another appearance cannot start an overlapping
+        // request.
         isLoading = true
+        // Clear the busy indicator on both success and failure, leaving a failed attempt eligible for
+        // retry.
         defer { isLoading = false }
         do {
             let data = try await CPUDataStore.shared.load()
@@ -89,15 +114,20 @@ final class CPUComparisonViewModel {
         }
     }
 
+    // Clear the load feedback and request loading again through the existing guarded loading path.
     func retry() async {
         loadError = nil
         await loadIfNeeded()
     }
 
+    // Install source arrays and lookup caches before changing observed study state that triggers derived
+    // refreshes.
     private func install(_ data: CPUComparisonDataset) {
         catalog = data.catalog
         studies = data.studies
         measurements = data.measurements
+        // Build the CPU join lookup before changing studyID, whose observer will immediately recompute
+        // presentation.
         cpuByID = Dictionary(data.catalog.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         prepareSearch()
         didLoad = true
@@ -107,6 +137,7 @@ final class CPUComparisonViewModel {
         selectedCPU = plottedResults.first?.cpu.id ?? catalog.first?.id ?? ""
     }
 
+    // Reprepare localized search and filter presentation only when the locale actually changes.
     func updateLocale(_ locale: Locale) {
         guard self.locale.identifier != locale.identifier else { return }
         self.locale = Locale(identifier: locale.identifier)
@@ -114,11 +145,14 @@ final class CPUComparisonViewModel {
         refresh()
     }
 
+    // Normalize approved CPU search fields once for the current catalog and locale.
     private func prepareSearch() {
         records = catalog.map { SearchRecord($0, primary: [$0.name, $0.id],
             fields: [$0.detail, $0.socket ?? "", $0.memory ?? ""], locale: locale) }
     }
 
+    // Restore the model's scope/filter defaults while keeping its explicit search and selection behavior
+    // centralized.
     func resetFilters() {
         vendor = "all"
         category = "desktop"
@@ -129,6 +163,7 @@ final class CPUComparisonViewModel {
         // Search and highlighted hardware remain the user's explicit choices.
     }
 
+    // Rebuild dependent chart/catalog/ranking presentation from the selected study and current scope.
     private func refresh() {
         // Build the hardware scope independently of query/minimum criteria. These
         // comparisons also make an inverted year range empty without constructing an invalid range.
@@ -136,6 +171,7 @@ final class CPUComparisonViewModel {
             (vendor == "all" || $0.vendor == vendor) && (category == "all" || $0.category == category)
                 && $0.year >= earliestYear && $0.year <= latestYear
         }
+        // Prepare the hardware-scope membership set independently of rankings text and minimum criteria.
         let ids = Set(scopedCatalog.map(\.id))
         // Join included measurements to their scoped CPU record. A catalog-only CPU
         // has no invented zero score; deterministic ID ties preserve a stable ranking order.
@@ -150,9 +186,12 @@ final class CPUComparisonViewModel {
         applySearch()
     }
 
+    // Apply ranking text and criteria to prepared records without changing the source study's measurements.
     private func applySearch() {
         let query = SearchQuery(query, locale: locale)
         let ids = Set(records.filter { $0.matches(query) }.map { $0.item.id })
+        // Narrow the already ordered measurements for ranking only; the underlying chart data is left
+        // intact.
         let textMatches = plottedResults.filter { ids.contains($0.cpu.id) }
         textMatchCount = textMatches.count
         // Refine the already ordered plot results without writing back to plottedResults

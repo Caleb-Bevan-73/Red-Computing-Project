@@ -1,4 +1,6 @@
 // Exercises the actual bundled CPU data and linked learning pages in isolated workspaces.
+// Reading these checks: LearningCPUUITests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import XCTest
 import XCUIAutomation
@@ -9,19 +11,27 @@ final class LearningCPUUITests: XCTestCase {
     private let app = XCUIApplication(bundleIdentifier: "com.red-apps.red-computing")
     private var usesDisposableDevice = false
 
+    // Require the disposable-device test environment and prepare this case’s isolated launch configuration.
     override func setUpWithError() throws {
         continueAfterFailure = false
         try XCTSkipUnless((ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? "")
             .contains("Red Computing Accessibility "), "Disposable simulators only.")
         usesDisposableDevice = true
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_WORKSPACE"] = UUID().uuidString
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
     }
 
+    // Release the test process and restore the native state specified by this suite after an approved
+    // disposable run.
     override func tearDownWithError() throws {
         if usesDisposableDevice { app.terminate() }
     }
 
+    // Use the helper’s bounded native scrolling and exposure checks before the caller interacts with this
+    // target.
     private func reveal(_ element: XCUIElement, maximumGestures: Int = 30, scrollViewIdentifier: String? = nil) {
         let identifiedScrollView = scrollViewIdentifier.map { app.scrollViews[$0].firstMatch }
         if let identifiedScrollView {
@@ -89,11 +99,17 @@ final class LearningCPUUITests: XCTestCase {
         XCTFail("Could not reveal " + element.description)
     }
 
+    // Run the existing visibility checks before invoking a native tap, rather than treating a matching
+    // label as sufficient.
     private func tap(_ id: String) {
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let element = app.buttons[id].firstMatch
         if ["Learn", "Compare", "My Builds", "buildSectionJump"].contains(id) {
             // Pinned task navigation is outside the scrolling reading viewport.
             XCTAssertTrue(element.waitForExistence(timeout: 5))
+            // Require that the native element can actually receive interaction, not merely that its label
+            // exists in the tree.
             XCTAssertTrue(element.isHittable)
             XCTAssertTrue(app.windows.firstMatch.frame.contains(element.frame))
         } else {
@@ -102,6 +118,7 @@ final class LearningCPUUITests: XCTestCase {
         element.tap()
     }
 
+    // Keep actual native screenshot evidence with the test result so a later failure can be inspected.
     private func capture(_ name: String) {
         let attachment = XCTAttachment(screenshot: app.screenshot())
         attachment.name = name
@@ -109,13 +126,20 @@ final class LearningCPUUITests: XCTestCase {
         add(attachment)
     }
 
+    // Verify the scenario: topic Subsections And Inline Term Return.
     func testTopicSubsectionsAndInlineTermReturn() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Learn")
         tap("learnTopic-CPUs")
         let basics = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "CPU: the processor")).firstMatch
         reveal(basics); basics.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["CPU: the processor"].waitForExistence(timeout: 5))
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let link = app.links["Clock speed"].firstMatch
         reveal(link); link.tap()
         XCTAssertTrue(app.navigationBars["Clock speed and boost"].waitForExistence(timeout: 5))
@@ -126,12 +150,19 @@ final class LearningCPUUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["CPUs"].waitForExistence(timeout: 5))
     }
 
+    // Verify the scenario: CPU Workloads SQ Lite Results And Retained Search Across Tabs.
     func testCPUWorkloadsSQLiteResultsAndRetainedSearchAcrossTabs() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Compare")
         tap("Component type: GPU")
         app.tapComparisonMenuOption("CPU")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let count = app.staticTexts["cpuPlottedCount"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(count.waitForExistence(timeout: 10))
         XCTAssertTrue(count.label.contains("29 measured inputs"))
         XCTAssertTrue(count.label.contains("estimates"))
@@ -149,11 +180,16 @@ final class LearningCPUUITests: XCTestCase {
         capture("CPU raw compute retains chart scope with no ranking matches")
     }
 
+    // Verify the scenario: CPU Reference And Canonical Compare Return.
     func testCPUReferenceAndCanonicalCompareReturn() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Compare")
         tap("Component type: GPU")
         app.tapComparisonMenuOption("CPU")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.staticTexts["cpuPlottedCount"].waitForExistence(timeout: 10))
         let detail = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Details and sources for")).firstMatch
         reveal(detail); detail.tap()
@@ -165,20 +201,33 @@ final class LearningCPUUITests: XCTestCase {
         app.tapComparisonMenuOption("Resources")
         tap("openCompareTab")
         XCTAssertTrue(app.navigationBars["Compare"].waitForExistence(timeout: 5))
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(app.buttons["Component type: CPU"].isHittable)
         capture("CPU reference and nested guide return to canonical comparison")
     }
 
+    // Verify the scenario: largest Text Shopping And Panel Articles.
     func testLargestTextShoppingAndPanelArticles() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Learn")
         tap("learnTopic-Buying parts new")
         let article = app.buttons.containing(NSPredicate(format: "label CONTAINS %@", "Buying new: where your money goes")).firstMatch
         reveal(article); article.tap()
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Buying new: where your money goes"].waitForExistence(timeout: 5))
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let source = app.links["Micro Center bundle deals (External)"].firstMatch
         reveal(source)
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(source.isHittable)
         capture("AX5 shopping advice and source remain reachable")
         app.navigationBars.buttons.firstMatch.tap()
@@ -190,18 +239,28 @@ final class LearningCPUUITests: XCTestCase {
         capture("AX5 individual panel article")
     }
 
+    // Verify the scenario: largest Text Motherboard Topic Remains Readable And Opens.
     func testLargestTextMotherboardTopicRemainsReadableAndOpens() {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Learn")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let title = app.staticTexts["Motherboards"].firstMatch
         reveal(title)
         XCTAssertTrue(app.windows.firstMatch.frame.contains(title.frame))
         capture("AX5 full motherboard topic label")
         tap("learnTopic-Motherboards")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Motherboards"].waitForExistence(timeout: 5))
     }
 
+    // Verify the scenario: CPU Ranking Title Scales Through Largest Text Size.
     func testCPURankingTitleScalesThroughLargestTextSize() throws {
         let normalFont = UIFont.preferredFont(forTextStyle: .headline,
             compatibleWith: UITraitCollection(preferredContentSizeCategory: .large))
@@ -211,11 +270,17 @@ final class LearningCPUUITests: XCTestCase {
         // line-height ratio. A generous fixed minimum alone would not prove that text actually scaled.
         var normalHeight: CGFloat?
         for category in ["UICTContentSizeCategoryL", "UICTContentSizeCategoryAccessibilityXXXL"] {
+            // Supply arguments for the next app launch; changing this array does not reconfigure an already
+            // running process.
             app.launchArguments = ["-UIPreferredContentSizeCategoryName", category]
+            // Launch the installed app using the arguments and test-workspace configuration prepared for
+            // this case.
             app.launch()
             tap("Compare")
             tap("Component type: GPU")
             app.tapComparisonMenuOption("CPU")
+            // Wait for the expected native element before interacting, so transition timing is not mistaken
+            // for readiness.
             XCTAssertTrue(app.staticTexts["cpuPlottedCount"].waitForExistence(timeout: 10))
             let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Highlight Ryzen 7 9850X3D,")).firstMatch
             reveal(row)
@@ -229,10 +294,14 @@ final class LearningCPUUITests: XCTestCase {
                 normalHeight = title.frame.height
             }
             capture("CPU ranking title at " + category)
+            // End the process; persisted fixture files remain separate from the process’s in-memory state.
             app.terminate()
         }
     }
+    // Verify the scenario: privacy Policy Route Retains Learn Search And Filters.
     func testPrivacyPolicyRouteRetainsLearnSearchAndFilters() {
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
         tap("Learn")
         tap("articleFilters")
@@ -245,11 +314,15 @@ final class LearningCPUUITests: XCTestCase {
         search.tap()
         search.typeText("no-such-policy-guide")
         tap("articleSearchFieldKeyboardDone")
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let results = app.staticTexts["articleSearchCount"].label
         let filters = app.staticTexts["articleFiltersCount"].label
         XCTAssertTrue(results.contains("0 of"))
         XCTAssertTrue(filters.contains("1"))
         tap("privacyPolicyEntry")
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(app.navigationBars["Privacy Policy"].waitForExistence(timeout: 5))
         XCTAssertEqual(app.staticTexts["privacyPolicyTitle"].label, "Red Computing Privacy Policy")
         XCTAssertEqual(app.staticTexts["privacyPolicyEffectiveDate"].label, "Effective date: December 11, 2026")
@@ -271,13 +344,25 @@ final class LearningCPUUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Privacy Policy"].waitForExistence(timeout: 5))
     }
 
+    // Verify the scenario: privacy Policy Largest Text Has Complete Ordered Sections And Accessible Links.
     func testPrivacyPolicyLargestTextHasCompleteOrderedSectionsAndAccessibleLinks() throws {
+        // Supply arguments for the next app launch; changing this array does not reconfigure an already
+        // running process.
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryL"]
+        // Configure the next test launch without editing the app’s normal scheme environment.
         app.launchEnvironment["RED_COMPUTING_TEST_ONBOARDING"] = "enabled"
         app.launchEnvironment["RED_COMPUTING_TEST_REDUCE_MOTION"] = "enabled"
+        // Launch the installed app using the arguments and test-workspace configuration prepared for this
+        // case.
         app.launch()
+        // Look up an element in the accessibility tree; a query alone does not prove that it exists or is
+        // tappable.
         let introSkip = app.buttons["Skip Intro"]
+        // Wait for the expected native element before interacting, so transition timing is not mistaken for
+        // readiness.
         XCTAssertTrue(introSkip.waitForExistence(timeout: 8))
+        // Require that the native element can actually receive interaction, not merely that its label
+        // exists in the tree.
         XCTAssertTrue(introSkip.isHittable)
         introSkip.tap()
         let tourSkip = app.buttons["onboardingExit"]
@@ -300,6 +385,7 @@ final class LearningCPUUITests: XCTestCase {
             standardHeights[identifier] = text.frame.height
         }
         capture("Policy semantic text at standard size")
+        // End the process; persisted fixture files remain separate from the process’s in-memory state.
         app.terminate()
         app.launchArguments = ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
         app.launch()
@@ -332,6 +418,8 @@ final class LearningCPUUITests: XCTestCase {
             auditTypes.subtract(.dynamicType)
             print("NATIVE TOP-TAB FONT AUDIT LIMITATION: policy title/body/heading growth checked against system metrics; native bar large-content viewing remains a human check.")
         }
+        // Run the requested automated audit; any issue handler below remains distinct from human
+        // accessibility verification.
         try app.performAccessibilityAudit(for: auditTypes) { issue in
             let viewport = self.app.scrollViews["privacyPolicyScroll"].firstMatch
             let windowFrame = self.app.windows.firstMatch.frame

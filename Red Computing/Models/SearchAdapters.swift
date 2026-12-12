@@ -1,31 +1,39 @@
 // Chooses approved search fields for each model, without inventing missing hardware information.
+// Select the approved searchable fields for products, articles, GPUs, and saved builds.
+// Prepared records retain their original item so matches can return the exact domain value.
 
 import Foundation
 
 struct SavedBuildSearchRow: Identifiable {
     let build: SavedBuild
     let selectionSummary: String
+    // Identifies this value within its owning collection or stored snapshot.
     var id: UUID { build.id }
 }
 
 /// Approved fields only: no inferred brands, aliases, URLs or compatibility prose.
 enum SearchAdapters {
+    // Prepare searchable catalog fields while preserving the original Part as the returned match value.
     static func component(_ part: Part, locale: Locale) -> SearchRecord<Part> {
         SearchRecord(part, primary: [part.name, part.id],
             fields: [part.kind.title, part.kind.transferID, part.detail, part.technology] + descriptors(part.specifications),
             locale: locale)
     }
 
+    // Prepare article identity, title, category, and reading fields for local educational search.
     static func article(_ article: GuideArticle, locale: Locale) -> SearchRecord<GuideArticle> {
         SearchRecord(article, primary: [article.title],
             fields: [article.category, article.summary, article.body], locale: locale)
     }
 
+    // Prepare the GPU's approved catalog descriptors for search independently of chart measurements.
     static func gpu(_ gpu: GPURecord, locale: Locale) -> SearchRecord<GPURecord> {
         SearchRecord(gpu, primary: [gpu.name, gpu.id],
                      fields: [gpu.architecture, gpu.detail], locale: locale)
     }
 
+    // Prepare a named build and its readable selections without making retained foreign fields into local
+    // products.
     static func savedBuild(_ build: SavedBuild, catalog: [PartKind: [String: Part]], locale: Locale) -> SearchRecord<SavedBuildSearchRow> {
         var fields: [String] = []
         var descriptions: [String] = []
@@ -58,6 +66,7 @@ enum SearchAdapters {
                             primary: [build.name], fields: fields, locale: locale)
     }
 
+    // Prepare ID lookups so saved-build summaries do not repeatedly scan every expanded catalog record.
     static func catalogLookup(_ catalog: [Part]) -> [PartKind: [String: Part]] {
         var result: [PartKind: [String: Part]] = [:]
         // Resolve names within their component category as well as ID; identical
@@ -66,6 +75,7 @@ enum SearchAdapters {
         return result
     }
 
+    // Collect the selected category's readable descriptors while retaining unavailable-selection context.
     private static func descriptors(_ specs: ComponentSpecifications) -> [String] {
         switch specs {
         case .unknown, .gpu, .psu: []

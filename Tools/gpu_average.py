@@ -1,7 +1,11 @@
+# Maintenance tooling only: the Swift app consumes its prepared resources and does not execute this module.
+# Maintenance inputs and outputs are separate from the app’s offline resource-reading path.
 """A relative average, not a fictitious common FPS benchmark."""
 import statistics
 
 
+# Normalize each contributing suite to its own reference GPU before calculating a separate relative average
+# Index.
 def add_raster_average(catalog, studies, measurements):
     # Normalize each suite against its own RTX 4060 result before combining
     # scores: raw FPS from different game mixes would not share a fair baseline.
@@ -13,7 +17,10 @@ def add_raster_average(catalog, studies, measurements):
         resolutions=['1080p','1440p','4K'], configurations=['Standard'], published='Compiled 2026-12-06'))
     # Derived averages read a fixed input snapshot, never rows this pass appends.
     # Study IDs also keep this relative index separate from its contributing suites.
+    # Freeze the input pool so results appended later in this pass do not recursively become new source
+    # evidence.
     original = list(measurements)
+    # Process each resolution separately so scores from different test conditions are not mixed.
     for resolution in ['1080p','1440p','4K']:
         baselines = {m['studyID']: m['value'] for m in original if m['gpuID'] == reference
                      and m['studyID'] in source_ids and m['resolution'] == resolution and not m.get('estimated')}

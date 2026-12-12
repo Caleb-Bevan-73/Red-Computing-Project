@@ -1,4 +1,6 @@
 // Checks search normalization, field selection, relevance, and independence from the editable draft.
+// Reading these checks: SearchTests keeps its fixtures and expected outcomes together.
+// Each case sets up its own scenario, performs the operation, then asserts the promised behavior.
 
 import Foundation
 import Testing
@@ -8,9 +10,11 @@ import Testing
 struct SearchTests {
     private let english = Locale(identifier: "en_US")
 
+    // Verify the scenario: literal Normalization And Punctuation Across Locales.
     @Test func literalNormalizationAndPunctuationAcrossLocales() {
         for locale in ["en_US", "fr_FR", "ja_JP"].map(Locale.init(identifier:)) {
             let records = [SearchRecord("sku", primary: ["Café ＡＢ－１２"], fields: ["Mémoire C++ [kit]"], locale: locale)]
+            // Compare actual and expected values; the equality check is an assertion, not an assignment.
             #expect(LocalSearch.results(records, query: SearchQuery("  memoire\n AB-12   CAFE ", locale: locale)) == ["sku"])
             #expect(LocalSearch.results(records, query: SearchQuery("C++ [kit]", locale: locale)) == ["sku"])
             #expect(LocalSearch.results(records, query: SearchQuery("ab12", locale: locale)).isEmpty)
@@ -20,6 +24,7 @@ struct SearchTests {
         }
     }
 
+    // Verify the scenario: relevance Is Small Stable And Restores Source Order.
     @Test func relevanceIsSmallStableAndRestoresSourceOrder() {
         let values = [
             SearchRecord("body", primary: ["Other"], fields: ["Alpha"], locale: english),
@@ -28,29 +33,38 @@ struct SearchTests {
             SearchRecord("prefix", primary: ["Alpha Pro"], fields: [], locale: english),
             SearchRecord("exact-tie", primary: ["ALPHA"], fields: [], locale: english)
         ]
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(LocalSearch.results(values, query: SearchQuery("alpha", locale: english)) ==
                 ["exact", "exact-tie", "phrase", "prefix", "body"])
         #expect(LocalSearch.results(values, query: SearchQuery("", locale: english)) ==
                 ["body", "phrase", "exact", "prefix", "exact-tie"])
     }
 
+    // Verify the scenario: synthetic Future Descriptor Uses The Same Matcher.
     @Test func syntheticFutureDescriptorUsesTheSameMatcher() {
         let future = SearchRecord("future-cooling", primary: ["Cooler-7"], fields: ["Cooling", "AM5 mounting"], locale: english)
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(LocalSearch.results([future], query: SearchQuery("mounting cooling", locale: english)) == ["future-cooling"])
         #expect(LocalSearch.results([future], query: SearchQuery("cooler7", locale: english)).isEmpty)
     }
 
+    // Verify the scenario: component Adapter Uses Actual Metadata And Keeps SK Us Distinct.
     @Test func componentAdapterUsesActualMetadataAndKeepsSKUsDistinct() {
         let records = ComponentCatalog.legacyParts.map { SearchAdapters.component($0, locale: english) }
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(LocalSearch.results(records, query: SearchQuery("processor AM5", locale: english)).map(\.id) == ["7600"])
         #expect(LocalSearch.results(records, query: SearchQuery("KF548C38BBK2-32", locale: english)).map(\.id) == ["KF548C38BBK2-32"])
         #expect(LocalSearch.results(records, query: SearchQuery("KF548C38BBK232", locale: english)).isEmpty)
         #expect(LocalSearch.results(records, query: SearchQuery("NVIDIA graphics", locale: english)).map(\.id) == ["4070s"])
     }
 
+    // Verify the scenario: text Changes Do Not Recheck Compatibility Or Write Workspace.
     @Test func textChangesDoNotRecheckCompatibilityOrWriteWorkspace() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
@@ -62,6 +76,7 @@ struct SearchTests {
         let initialEvaluations = evaluations
         let writes = store.savedWorkspaces.count
         search.query = "Z790"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(search.results.count == 1 && search.results[0].canSelect == false)
         search.hideKnownIncompatible = true
         #expect(search.textMatchCount == 1 && search.results.isEmpty)
@@ -89,15 +104,20 @@ struct SearchTests {
         #expect(owner.validationMessage != nil)
     }
 
+    // Verify the scenario: hidden Selection Is Retained Until Explicit Removal.
     @Test func hiddenSelectionIsRetainedUntilExplicitRemoval() async {
         let store = MemoryBuildStore()
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.cpuID = "7600"
         await owner.waitForIdle()
         let search = ComponentSearchViewModel(kind: .cpu, workspace: owner, locale: english)
         search.query = "Core"
         search.hideKnownIncompatible = true
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(search.hiddenSelection == "Ryzen 5 7600")
         #expect(owner.cpuID == "7600")
         search.query = " \n "
@@ -108,8 +128,12 @@ struct SearchTests {
         #expect(owner.cpuID.isEmpty)
     }
 
+    // Verify the scenario: deferred Category Session Prepares Only When Opened And Retains Query.
     @Test func deferredCategorySessionPreparesOnlyWhenOpenedAndRetainsQuery() async {
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         var evaluations = 0
         let search = ComponentSearchViewModel(kind: .motherboard, workspace: owner, locale: english, prepareImmediately: false) {
@@ -118,6 +142,7 @@ struct SearchTests {
         }
         search.query = "Z790"
         search.hideKnownIncompatible = true
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(evaluations == 0)
         search.synchronize(locale: english)
         #expect(evaluations == 2 && search.query == "Z790" && search.hideKnownIncompatible)
@@ -127,27 +152,39 @@ struct SearchTests {
         #expect(evaluations == 2)
     }
 
+    // Verify the scenario: unknown Options Remain Selectable And Unverified Under Filter.
     @Test func unknownOptionsRemainSelectableAndUnverifiedUnderFilter() async {
         let unknown = Part(id: "mystery-board", name: "Mystery board", kind: .motherboard,
                            detail: "Synthetic descriptor", technology: "Undocumented", resource: "")
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts + [unknown])
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let search = ComponentSearchViewModel(kind: .motherboard, workspace: owner, locale: english)
         search.query = "mystery"
         search.hideKnownIncompatible = true
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(search.results.count == 1)
         #expect(search.results[0].canSelect && search.results[0].status == .unknown)
     }
 
+    // Verify the scenario: empty Sources Are Distinct From No Matches.
     @Test func emptySourcesAreDistinctFromNoMatches() async {
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: [])
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let components = ComponentSearchViewModel(kind: .cpu, workspace: owner)
         components.query = "CPU"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(components.totalCount == 0 && components.textMatchCount == 0 && components.results.isEmpty)
         let learn = KnowledgeViewModel(library: [])
         learn.query = "guide"
         #expect(learn.libraryIsEmpty && learn.articles.isEmpty)
+        // Exercise prepared comparison state directly, so data and selection behavior can be checked
+        // without drawing a chart.
         let gpu = GPUComparisonViewModel(scores: [])
         gpu.query = "RTX"
         #expect(gpu.filteredResults.isEmpty && gpu.plottedResults.isEmpty)
@@ -156,13 +193,18 @@ struct SearchTests {
         #expect(saved.results.isEmpty)
     }
 
+    // Verify the scenario: saved Search Uses Snapshots UUI Ds And Protected Opening.
     @Test func savedSearchUsesSnapshotsUUIDsAndProtectedOpening() async throws {
+        // Give this fixture a fresh identity instead of depending on an existing persisted record.
         let a = SavedBuild(id: UUID(), name: "Café PC", configuration: BuildConfiguration(cpuID: "7600"))
         let b = SavedBuild(id: UUID(), name: "Café PC", configuration: BuildConfiguration(cpuID: "14600k"))
         let missing = SavedBuild(id: UUID(), name: "Legacy", configuration: BuildConfiguration(cpuID: "obsolete-cpu"))
         let store = MemoryBuildStore()
         store.workspace = BuildWorkspace(savedBuilds: [a, b, missing], configuration: a.configuration, activeBuildID: a.id)
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: store, catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         owner.gpuID = "7800xt"
         await owner.waitForIdle()
@@ -171,6 +213,7 @@ struct SearchTests {
         let search = SavedBuildSearchViewModel()
         search.synchronize(builds: owner.savedBuilds, catalog: owner.catalogParts, locale: english)
         search.query = "cafe"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(search.results.map(\.id) == [a.id, b.id])
         search.query = "7800xt"
         #expect(search.results.isEmpty)
@@ -190,12 +233,17 @@ struct SearchTests {
         #expect(search.results.map(\.id) == [a.id, b.id, missing.id])
     }
 
+    // Verify the scenario: saved Index Invalidates For New Snapshots Catalog And Locale.
     @Test func savedIndexInvalidatesForNewSnapshotsCatalogAndLocale() async throws {
+        // Exercise the workspace owner with this fixture’s dependencies instead of editing real user work.
         let owner = MyBuildsViewModel(store: MemoryBuildStore(), catalog: ComponentCatalog.legacyParts)
+        // Wait for queued workspace work before asserting its result; scheduling a save is not the same as
+        // completing it.
         await owner.waitForIdle()
         let search = SavedBuildSearchViewModel()
         search.query = "newtoken"
         search.synchronize(builds: [], catalog: owner.catalogParts, locale: english)
+        // Record whether the required condition holds; a failed expectation identifies the regression.
         #expect(search.results.isEmpty)
         let id = try await owner.importBuild(BuildConfiguration(cpuID: "7600"), name: "newtoken")
         search.synchronize(builds: owner.savedBuilds, catalog: owner.catalogParts, locale: english)
@@ -220,23 +268,28 @@ struct SearchTests {
         #expect(search.results.isEmpty && search.query == "UpdatedCatalogName")
     }
 
+    // Verify the scenario: retained Foreign References Remain Discoverable As Unverified.
     @Test func retainedForeignReferencesRemainDiscoverableAsUnverified() {
         var configuration = BuildConfiguration()
         configuration.transferRetention = TransferRetention(entries: [
             PortableComponent(fields: ["category": .string("cooling"), "nameHint": .string("Sender cooler"),
                 "product": .object(["namespace": .string("future.catalog"), "id": .string("COOLER-7")])])
         ])
+        // Give this fixture a fresh identity instead of depending on an existing persisted record.
         let saved = SavedBuild(id: UUID(), name: "Future", configuration: configuration)
         let search = SavedBuildSearchViewModel()
         search.synchronize(builds: [saved], catalog: ComponentCatalog.legacyParts, locale: english)
         search.query = "cooler-7 cooling"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(search.results.map(\.id) == [saved.id])
         #expect(search.results[0].selectionSummary.contains("Unverified"))
     }
 
+    // Verify the scenario: learn Category Terms Replacement And Locale Invalidation.
     @Test func learnCategoryTermsReplacementAndLocaleInvalidation() {
         let learn = KnowledgeViewModel(library: GuideArticle.library, locale: english)
         learn.query = "DDR5 essentials"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(learn.articles.map(\.id) == ["compatibility"])
         learn.query = "frames technology"
         #expect(learn.articles.map(\.id) == ["features"])
@@ -255,7 +308,10 @@ struct SearchTests {
         #expect(learn.articles.map(\.id) == ["turkish"])
     }
 
+    // Verify the scenario: gpu Preserves FPS Order Query And Hidden Highlight.
     @Test func gpuPreservesFPSOrderQueryAndHiddenHighlight() {
+        // Exercise prepared comparison state directly, so data and selection behavior can be checked
+        // without drawing a chart.
         let model = GPUComparisonViewModel(scores: [
             GPUScoreFixture(id: "RTX 3070", fullHD: 50, quadHD: 40, ultraHD: 20),
             GPUScoreFixture(id: "RTX 4070", fullHD: 80, quadHD: 40, ultraHD: 30),
@@ -263,6 +319,7 @@ struct SearchTests {
         ], locale: english)
         model.selectedGPU = "RTX 3070"
         model.query = "RTX"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(model.filteredResults.map { $0.gpu.id } == ["RTX 3070", "RTX 4070"])
         model.resolution = "1080p"
         #expect(model.query == "RTX" && model.filteredResults.map { $0.gpu.id } == ["RTX 4070", "RTX 3070"])
@@ -278,11 +335,15 @@ struct SearchTests {
         #expect(model.query == "ampere" && model.filteredResults.map { $0.gpu.id } == ["RTX 3070"])
     }
 
+    // Verify the scenario: gpu Source Replacement Keeps Query And Never Remaps Editor Products.
     @Test func gpuSourceReplacementKeepsQueryAndNeverRemapsEditorProducts() {
+        // Exercise prepared comparison state directly, so data and selection behavior can be checked
+        // without drawing a chart.
         let gpu = GPUComparisonViewModel(scores: GPUScoreFixture.sample, locale: english)
         gpu.query = "4070"
         let selected = gpu.selectedGPU
         gpu.replaceDataset(.fixture([GPUScoreFixture(id: "RTX 4070 Ti", fullHD: 100, quadHD: 80, ultraHD: 40)]))
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(gpu.query == "4070" && gpu.filteredResults.map { $0.gpu.id } == ["RTX 4070 Ti"])
         #expect(gpu.selectedGPU == selected && gpu.selectedRecord == nil)
         #expect(!ComponentCatalog.legacyParts.map(\.id).contains("RTX 4070 Ti"))
@@ -295,6 +356,7 @@ struct SearchTests {
         #expect(localeFixture.filteredResults.isEmpty)
     }
 
+    // Verify the scenario: representative Search Workloads.
     @Test func representativeSearchWorkloads() {
         let start = ProcessInfo.processInfo.systemUptime
         let parts = ComponentCatalog.legacyParts.map { SearchAdapters.component($0, locale: english) }
@@ -324,6 +386,7 @@ struct SearchTests {
         }
         let largeDone = ProcessInfo.processInfo.systemUptime
         large.query = "Guide 4999"
+        // Compare actual and expected values; the equality check is an assertion, not an assignment.
         #expect(large.articles.map(\.id) == ["fixture-4999"])
         let builds = (0..<1_000).map { index in
             SavedBuild(id: UUID(), name: "Fixture \(index)",
